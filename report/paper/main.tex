@@ -4,7 +4,7 @@
 \usepackage[letterpaper,margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,microtype,xcolor,float,needspace}
 \usepackage[font=small,labelfont=bf]{caption}
-\usepackage[colorlinks=true,urlcolor=blue!55!black,linkcolor=black,citecolor=black]{hyperref}
+\usepackage[colorlinks=true,urlcolor=blue!55!black,linkcolor=black,citecolor=black,pdftitle={What Survives a Discrete Bottleneck? Information Selection and Augmentation in Contrastive Self-Supervised Learning},pdfauthor={Heming Liu}]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{2pt}
 \usepackage[compact]{titlesec}
@@ -17,15 +17,18 @@
 \newtheorem{proposition}{Proposition}
 \newtheorem{lemma}{Lemma}
 \newcommand{\bit}{\,\mathrm{bit}}
+% shell commands of the repository; \nolinkurl keeps the underscore as a character, so that the command can be copied out of the PDF
+\newcommand{\cmdkey}{\texttt{bash }\nolinkurl{reproduce_figures.sh}\texttt{ key}}
+\newcommand{\cmdall}{\texttt{bash }\nolinkurl{reproduce_figures.sh}}
 \graphicspath{{../figs_core/}}
 \input{numbers_final.tex}
 \input{numbers_audit.tex}
 \input{numbers_pairs.tex}
 \input{numbers_pairs_posthoc.tex}
 \input{p1_status.tex}
-\title{What Survives a Discrete Bottleneck?\\ Information Selection and Augmentation in Contrastive Self-Supervised Learning}
+\title{What Survives a Discrete Bottleneck?\\[5pt]{\large Information Selection and Augmentation in Contrastive Self-Supervised Learning}}
 \author{Heming Liu\\STAT 578 Final Project}
-\date{December 2026}
+\date{{\small December 2026\quad$\cdot$\quad Code and saved results: \url{https://github.com/heming03/stat578-discrete-bottleneck}}}
 \begin{document}
 \maketitle
 \vspace{-1.5em}
