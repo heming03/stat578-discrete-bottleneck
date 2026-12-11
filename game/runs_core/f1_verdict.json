@@ -1,0 +1,79 @@
+{
+ "probes": {
+  "7 bits full": 62.8766655921936,
+  "7 bits crop": 38.5833332935969,
+  "32 bits full": 81.15333120028178,
+  "32 bits crop": 57.336666186650596,
+  "128 bits full": 84.15666421254475,
+  "128 bits crop": 59.916665156682335,
+  "continuous full": 84.69666242599487,
+  "continuous crop": 62.823331356048584
+ },
+ "F1a": {
+  "status": "REFUTED",
+  "interaction": {
+   "7 bits": 2.4200012286504133,
+   "32 bits": 1.9433339436848982,
+   "128 bits": 2.3666679859161306
+  },
+  "drop": {
+   "7 bits": 24.293332298596702,
+   "32 bits": 23.816665013631187,
+   "128 bits": 24.23999905586242,
+   "continuous": 21.87333106994629
+  }
+ },
+ "F1b": {
+  "status": "REFUTED",
+  "colour_group_change": {
+   "7 bits": 0.07305521561283516,
+   "32 bits": 0.28908885295540704,
+   "128 bits": 0.21881837564804654,
+   "continuous": 0.38258818133344025
+  }
+ },
+ "F1c": {
+  "status": "REFUTED",
+  "rho": {
+   "7 bits": 0.9166666666666666,
+   "32 bits": 0.8333333333333333,
+   "128 bits": 0.8833333333333333,
+   "continuous": 0.8833333333333333
+  }
+ },
+ "F1d": {
+  "status": "DESCRIPTIVE",
+  "rho_32": 0.8333333333333333,
+  "colour_group_change_32": 0.28908885295540704,
+  "per_seed_rho": {
+   "7 bits": [
+    0.9,
+    0.9666666666666667,
+    0.7
+   ],
+   "32 bits": [
+    0.8333333333333333,
+    0.8333333333333333,
+    0.8333333333333333
+   ],
+   "128 bits": [
+    0.8833333333333333,
+    0.8833333333333333,
+    0.8833333333333333
+   ],
+   "continuous": [
+    0.8833333333333333,
+    0.8833333333333333,
+    0.8833333333333333
+   ]
+  }
+ },
+ "may_claim": [
+  "the capacity-dependent selection of the game does not carry over to the quantised SimCLR cells measured here (Outcome D in part)"
+ ],
+ "never_claim": [
+  "a capacity law (four channels, three seeds)",
+  "that SimCLR and the game share a mechanism (they share a measured pattern)",
+  "anything about other backbones, datasets or temperatures"
+ ]
+}

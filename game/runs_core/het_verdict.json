@@ -1,0 +1,96 @@
+{
+ "cells": {
+  "het continuous": {
+   "n": 2,
+   "sender": 83.50499868392944,
+   "receiver": 77.05999612808228,
+   "eta": null,
+   "H": null,
+   "I": null
+  },
+  "het V=2048": {
+   "n": 2,
+   "sender": 80.03499805927277,
+   "receiver": 75.01499652862549,
+   "eta": 0.21627067535209848,
+   "H": 8.490750688978977,
+   "I": 1.8362361031202146
+  },
+  "het V=128": {
+   "n": 2,
+   "sender": 76.01999938488007,
+   "receiver": 74.33499991893768,
+   "eta": 0.27599555946032195,
+   "H": 5.5511468073599985,
+   "I": 1.5321263700755634
+  },
+  "het 32 bits": {
+   "n": 2,
+   "sender": 82.464998960495,
+   "receiver": 76.73499882221222,
+   "eta": null,
+   "H": null,
+   "I": null
+  },
+  "lum-lum continuous": {
+   "n": 2,
+   "sender": 69.200000166893,
+   "receiver": 69.39499974250793,
+   "eta": null,
+   "H": null,
+   "I": null
+  },
+  "lum-lum V=2048": {
+   "n": 2,
+   "sender": 51.444998383522034,
+   "receiver": 58.70499908924103,
+   "eta": 0.10034378784965872,
+   "H": 7.7042338352348825,
+   "I": 0.7730793631688
+  }
+ },
+ "floors": {
+  "lumchroma": {
+   "n": 2,
+   "sender": 39.80000019073486,
+   "receiver": 39.8049995303154
+  },
+  "lum": {
+   "n": 2,
+   "sender": 39.80000019073486,
+   "receiver": 39.50999975204468
+  }
+ },
+ "HX1": {
+  "status": "SUPPORTED",
+  "gap": 3.4700006246566772,
+  "limit": 9.6
+ },
+ "HX2": {
+  "status": "SUPPORTED",
+  "eta": 0.27599555946032195,
+  "full_augmentation_eta": 0.183,
+  "eta_V2048": 0.21627067535209848
+ },
+ "HX3": {
+  "status": "SUPPORTED",
+  "probe": 76.01999938488007,
+  "floor": 39.80000019073486,
+  "margin": 36.2199991941452
+ },
+ "HX4": {
+  "status": "SUPPORTED",
+  "eta_het": 0.21627067535209848,
+  "eta_lumlum": 0.10034378784965872
+ },
+ "may_claim": [
+  "when the two parties share no colour by construction, a one-word channel costs at most half of what it costs under crop-only RGB training",
+  "views chosen to share only structure raise the class share of the word above the augmentation-defined value",
+  "the heterogeneous narrow channel does not collapse below the untrained backbone",
+  "splitting the modality, not just removing colour, raises the class share of the word"
+ ],
+ "never_claim": [
+  "anything about other modalities (one heterogeneous pair on 32 x 32 images)",
+  "a new principle (CMC, Tian et al. 2019, splits luminance and colour with a continuous loss; InfoMin)"
+ ]
+}

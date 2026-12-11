@@ -1,0 +1,9 @@
+POST HOC, block E13: log2 k = unequal use + not copied + I(M;comp) + I(M;class) + joint (bits, means over 5 seeds; k = used symbols)
+cell         k  log2 k | unequal  notcop  I(comp) I(class)   joint |   I(col) I(size)
+V48_B     11.0   3.447 |   0.145   0.554    2.387    0.069   0.293 |    1.927   0.295
+V48_R     48.0   5.585 |   0.061   0.169    3.888    0.993   0.475 |    2.692   1.151
+V96_B     15.0   3.902 |   0.086   0.447    2.915    0.111   0.343 |    2.257   0.502
+V96_R     95.4   6.576 |   0.097   0.072    4.412    1.849   0.146 |    2.955   1.453
+the construction behind g24 at k = 48: unequal 0, not copied 0, I(comp) 4.585, I(class) 1.000, joint 0
+V=48 filled: competitor information kept 3.888 of 4.585 bits; the identity I(class) <= log2 k - I(comp) would allow up to 1.697 bits of class (not necessarily attainable), the codes carry 0.993
+V=96 filled: competitor information kept 4.412 of 4.585 bits; the identity I(class) <= log2 k - I(comp) would allow up to 2.164 bits of class (not necessarily attainable), the codes carry 1.849

@@ -1,0 +1,18 @@
+POST HOC, block XT (descriptive)
+(1) epoch 26's Receiver; accuracies (chance 0.0078): images whose symbol changes from epoch 25 to 26 (old word / own word / old words shuffled among them) and images that keep it (old / own)
+  arm        changed |     old     own  shuffled | kept-old kept-own
+  FFr          0.616 |  0.1023  0.1124    0.0065 |  0.2574  0.2574
+  CCr          0.677 |  0.0441  0.0838    0.0066 |  0.1762  0.1762
+  FCr          0.602 |  0.0965  0.1120    0.0061 |  0.2658  0.2658
+  CFr          0.714 |  0.0404  0.0796    0.0071 |  0.1739  0.1739
+  FF           0.629 |  0.0977  0.1172    0.0066 |  0.2744  0.2744
+  CC           0.664 |  0.0465  0.0846    0.0067 |  0.1626  0.1626
+  full_b0.3    0.608 |  0.2422  0.3009    0.0079 |  0.4706  0.4706
+(2) final Receiver, epoch-25 speaker translated into the run's final words: share of images given exactly the final word, intelligibility on the others, and overall (own run | strangers)
+  FFr        agreement 0.263 | 0.260    kappa where it differs 0.258 | 0.243    kappa_T 0.536 | 0.523    untranslated 0.372 | 0.003
+  CCr        agreement 0.273 | 0.272    kappa where it differs 0.264 | 0.250    kappa_T 0.544 | 0.534    untranslated -0.000 | 0.001
+  FCr        agreement 0.108 | 0.110    kappa where it differs 0.025 | 0.027    kappa_T 0.156 | 0.157    untranslated 0.011 | -0.001
+  CFr        agreement 0.150 | 0.149    kappa where it differs -0.009 | -0.012    kappa_T 0.161 | 0.155    untranslated -0.003 | 0.003
+  FF         agreement 0.261 | 0.256    kappa where it differs 0.259 | 0.250    kappa_T 0.530 | 0.530    untranslated 0.375 | 0.003
+  CC         agreement 0.280 | 0.261    kappa where it differs 0.312 | 0.294    kappa_T 0.579 | 0.538    untranslated -0.008 | -0.036
+  full_b0.3  agreement 0.242 | 0.215    kappa where it differs 0.369 | 0.269    kappa_T 0.563 | 0.461    untranslated 0.556 | 0.006

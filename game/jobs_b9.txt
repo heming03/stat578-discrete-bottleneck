@@ -1,0 +1,10 @@
+V32_N16_s1 --mode discrete --vocab 32 --seed 1 --n_cand 16 {RECIPE}
+V128_N16_s1 --mode discrete --vocab 128 --seed 1 --n_cand 16 {RECIPE}
+V512_N16_s1 --mode discrete --vocab 512 --seed 1 --n_cand 16 {RECIPE}
+V32_N64_s1 --mode discrete --vocab 32 --seed 1 --n_cand 64 {RECIPE}
+V128_N64_s1 --mode discrete --vocab 128 --seed 1 --n_cand 64 {RECIPE}
+V512_N64_s1 --mode discrete --vocab 512 --seed 1 --n_cand 64 {RECIPE}
+V4_relaxed_s1 --mode discrete --vocab 4 --seed 1 --emit relaxed --tau 5
+V32_relaxed_s1 --mode discrete --vocab 32 --seed 1 --emit relaxed --tau 5
+V128_relaxed_s1 --mode discrete --vocab 128 --seed 1 --emit relaxed --tau 5
+V512_relaxed_s1 --mode discrete --vocab 512 --seed 1 --emit relaxed --tau 5

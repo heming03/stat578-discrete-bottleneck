@@ -1,0 +1,29 @@
+{
+  "arch": "small",
+  "balance": 0.01,
+  "balance_mode": "all",
+  "batch_size": 128,
+  "colour_eps": null,
+  "cond": "colour_shared",
+  "device": "cuda",
+  "emit": "argmax",
+  "eps": {
+    "bg": 0.3,
+    "colour": 0.0,
+    "pos": 0.3,
+    "scale": 0.3,
+    "shape": 0.3
+  },
+  "lr": 0.001,
+  "mode": "discrete",
+  "msg_dim": 128,
+  "out": "runs_synth/syn_cs_V4_s3",
+  "quant": "none",
+  "seed": 3,
+  "steps": 6000,
+  "tau": 1.0,
+  "temperature": 0.1,
+  "vocab": 4,
+  "warmup": 300,
+  "wd": 0.01
+}

@@ -1,0 +1,7 @@
+# Block C (2026-11-20): a population of 3 Senders and 3 Receivers, paired at random at every step without ever pairing Sender k with Receiver k (--pairing derange),
+# hard one-hot V = 128 (the recipe of the main sweep), 100 epochs; full augmentation and crop-only, seeds 0 and 1.  Pre-registered in report/REPORT_NOTES.md
+# ("Pre-registration, block C") before the first run.  About 1.5 hours each (three agents of each kind on one GPU).  queue_pop.sh, train_population.py.
+pop3_V128_s0 --agents 3 --pairing derange --mode discrete --vocab 128 --seed 0 {RECIPE}
+pop3_crop_V128_s0 --agents 3 --pairing derange --aug crop --mode discrete --vocab 128 --seed 0 {RECIPE}
+pop3_V128_s1 --agents 3 --pairing derange --mode discrete --vocab 128 --seed 1 {RECIPE}
+pop3_crop_V128_s1 --agents 3 --pairing derange --aug crop --mode discrete --vocab 128 --seed 1 {RECIPE}

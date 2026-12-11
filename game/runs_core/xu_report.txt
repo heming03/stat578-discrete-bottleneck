@@ -1,0 +1,21 @@
+BLOCK XU OF THE PRE-REGISTRATION (do filled codebooks keep the names of their symbols?), applied mechanically
+
+XU0: SUPPORTED  {"largest_difference": 0.0, "tolerance": 0.005}
+XU1: SUPPORTED  {"difference": 0.181, "threshold": 0.15, "means": {"EP_full": 0.556162132432857, "FF": 0.37473059711034645}}
+XU2: SUPPORTED  {"difference": 0.595, "threshold": 0.1, "means": {"EP_crop": 0.5870883367956187, "CC": -0.007869036222389944}}
+XU3: SUPPORTED  {"difference": 0.165, "threshold": 0.15, "means": {"LP_full": 0.5397621974644291, "FF": 0.37473059711034645}}
+XU4: SUPPORTED  {"difference": 0.0, "tolerance": 0.1, "means": {"EP_full": 0.556162132432857, "B03": 0.5560932860889493}}
+XU5: SUPPORTED  {"mean": 0.098, "ci95": [0.051, 0.146], "per_run": {"bt_V128_full_ep_s0": 0.09317119973302185, "bt_V128_full_ep_s1": 0.1329270301433042, "bt_V128_full_ep_s2": 0.09929264349232003, "bt_V128_full_ep_s3": 0.12875631060181097, "bt_V128_full_ep_s4": 0.03826948264571056}, "threshold": 0.05}
+
+XU-D, arm means (k: as spoken; kT: translated; floor: the strangers' translated epoch-25 code; kept25: share of the epoch-25 symbols in use at the end)
+  arm          W end  k25>end kT25>end  floor25  k50>end kT50>end   kept25
+  EP_full      0.416    0.556    0.561    0.462    0.854    0.854    1.000
+  EP_crop      0.438    0.587    0.604    0.464    0.849    0.851    1.000
+  LP_full      0.327    0.540    0.574    0.487    0.837    0.834    1.000
+  LP_crop      0.343    0.469    0.560    0.488    0.757    0.761    1.000
+  FF           0.190    0.375    0.530    0.530    0.719    0.729    1.000
+  CC           0.107   -0.008    0.579    0.538    0.273    0.573    1.000
+  B03          0.412    0.556    0.563    0.461    0.856    0.856    1.000
+
+May claim: a codebook filled in the warm-up keeps more of the names of its epoch-25 symbols to the end than the recipe's (full augmentation); the same under crop-and-flip; a codebook filled after the warm-up keeps more of its names too; the early pulse keeps names as 0.3 throughout does; in filled codebooks, after renaming, a run's own epoch-25 code is understood better than a stranger's
+Never claim: that a Receiver understanding a word means that its meaning did not change; that the filled codebook, rather than the strong weight that filled it, keeps the names (the pulse also changes the early gradient); anything beyond CIFAR-10, one word of V = 128, the runs of blocks BT and LG and this clean-image game; a mechanism

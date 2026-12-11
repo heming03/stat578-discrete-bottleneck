@@ -1,0 +1,12 @@
+# Block L (2026-11-20): the ladder from SimCLR to the referential game, one factor at a time (train_simclr.py, queue_simclr.sh), temperature 0.1, full
+# augmentation, 100 epochs, batch 128.  Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block L") before the first run.
+#   L1 separate encoders (no weight sharing), MLP heads, symmetric NT-Xent     L2 = L1 with linear heads     L3 = L2 with the game's one-sided loss (= the continuous game)
+# Existing rungs: simclr_T0.5_s0-2 (84.7), simclr_T0.1_s0-2 (82.1), the continuous game cont_s0-4 (78.4).  About 28 minutes each.
+simclr_T0.1_sep_s0 --seed 0 --temperature 0.1 --separate 1 --head mlp --loss ntxent
+simclr_T0.1_seplin_s0 --seed 0 --temperature 0.1 --separate 1 --head linear --loss ntxent
+simclr_T0.1_gamelike_s0 --seed 0 --temperature 0.1 --separate 1 --head linear --loss onesided
+simclr_T0.1_sep_s1 --seed 1 --temperature 0.1 --separate 1 --head mlp --loss ntxent
+simclr_T0.1_seplin_s1 --seed 1 --temperature 0.1 --separate 1 --head linear --loss ntxent
+simclr_T0.1_gamelike_s1 --seed 1 --temperature 0.1 --separate 1 --head linear --loss onesided
+simclr_T0.1_sep_s2 --seed 2 --temperature 0.1 --separate 1 --head mlp --loss ntxent
+simclr_T0.1_seplin_s2 --seed 2 --temperature 0.1 --separate 1 --head linear --loss ntxent

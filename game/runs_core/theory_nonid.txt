@@ -1,0 +1,69 @@
+THE OBJECTIVE DOES NOT SAY WHICH EXACTLY COPIED FACTOR A WORD KEEPS (theory_nonid.py; N = 128 candidates)
+
+A. Two codes with identical cell sizes (exact copied factors: d4 class x colour x position, 432 states; d0 class x colour, 48 states).  A keeps the competitors: it attains the chain-rule minimum
+   of the class share for these cell sizes.  B determines the class (share 1) where a class-determining code with these sizes exists, otherwise it fills the cells class by class (d0 V = 8, 16).
+        V     cell sizes (count x size)          share A     share B    CE exact (nats) A = B  accuracy exact A = B  
+   d4   72    72 x 6                             0.000       1.000      0.894838               0.468607              
+   d4   96    48 x 3, 48 x 6                     0.129       1.000      0.768826               0.533715              
+   d4   128   112 x 3, 16 x 6                    0.301       1.000      0.600810               0.620525              
+   d4   160   48 x 2, 112 x 3                    0.437       1.000      0.482695               0.684341              
+   d4   192   144 x 2, 48 x 3                    0.538       1.000      0.414481               0.725162              
+   d4   256   80 x 1, 176 x 2                    0.685       1.000      0.331615               0.776249              
+   d0   8     8 x 6                              0.000       0.822      2.800273               0.062500              
+   d0   16    16 x 3                             0.387       0.911      2.139549               0.124968              
+   d0   24    24 x 2                             0.613       1.000      1.767743               0.186693              
+   d0   32    16 x 1, 16 x 2                     0.742       1.000      1.573370               0.241018              
+
+B. Independent Monte-Carlo of the full noisy game (distinct candidates, noisy views, 20,000 trials, common random numbers), codes of A
+   d4  V=72   A (competitor-keeping)   CE 0.8864 +- 0.0036   accuracy 0.47097 +- 0.00184
+   d4  V=72   B (class-determining)    CE 0.8822 +- 0.0036   accuracy 0.47392 +- 0.00186
+   d4  V=160  A (competitor-keeping)   CE 0.4669 +- 0.0033   accuracy 0.69321 +- 0.00205
+   d4  V=160  B (class-determining)    CE 0.4650 +- 0.0033   accuracy 0.69447 +- 0.00205
+   d0  V=24   A (competitor-keeping)   CE 1.7669 +- 0.0028   accuracy 0.18639 +- 0.00067
+   d0  V=24   B (class-determining)    CE 1.7669 +- 0.0028   accuracy 0.18641 +- 0.00067
+
+C. Noise on the competitor breaks the tie (d0: class x colour; exact product-code values, i.i.d. candidates).  'colour' = the code that keeps colour and splits the classes; 'class' = the code that
+   determines the class; eps = redraw probability of the colour per view (effective pair noise e = eps (2 - eps)).  Gap = CE(colour) - CE(class) > 0: the objective prefers the class code.
+   V = 6   class: 6 x (1 class, all colours)  |  colour: 8 colours into 6 groups (2,2,1,1,1,1), all classes
+      eps 0.00 (e 0.000):  CE class 3.0800  colour 3.1389  gap +0.0589 nats (+0.0850 bit)   accuracy class 0.0469 colour 0.0469
+      eps 0.02 (e 0.040):  CE class 3.0800  colour 3.3295  gap +0.2495 nats (+0.3600 bit)   accuracy class 0.0469 colour 0.0453
+      eps 0.05 (e 0.098):  CE class 3.0800  colour 3.5350  gap +0.4550 nats (+0.6564 bit)   accuracy class 0.0469 colour 0.0431
+      eps 0.10 (e 0.190):  CE class 3.0800  colour 3.8018  gap +0.7218 nats (+1.0413 bit)   accuracy class 0.0469 colour 0.0395
+      eps 0.15 (e 0.278):  CE class 3.0800  colour 4.0128  gap +0.9328 nats (+1.3458 bit)   accuracy class 0.0469 colour 0.0360
+      eps 0.30 (e 0.510):  CE class 3.0800  colour 4.4445  gap +1.3645 nats (+1.9685 bit)   accuracy class 0.0469 colour 0.0270
+      eps 0.50 (e 0.750):  CE class 3.0800  colour 4.7323  gap +1.6523 nats (+2.3837 bit)   accuracy class 0.0469 colour 0.0176
+      eps 0.70 (e 0.910):  CE class 3.0800  colour 4.8342  gap +1.7542 nats (+2.5308 bit)   accuracy class 0.0469 colour 0.0113
+      eps 0.90 (e 0.990):  CE class 3.0800  colour 4.8518  gap +1.7718 nats (+2.5562 bit)   accuracy class 0.0469 colour 0.0082
+      eps 1.00 (e 1.000):  CE class 3.0800  colour 4.8520  gap +1.7720 nats (+2.5565 bit)   accuracy class 0.0469 colour 0.0078
+   V = 8   class: 4 x (1, 8) + 4 x (1, 4)  |  colour: 8 x (all classes, 1 colour)
+      eps 0.00 (e 0.000):  CE class 2.8570  colour 2.8003  gap -0.0567 nats (-0.0818 bit)   accuracy class 0.0625 colour 0.0625
+      eps 0.02 (e 0.040):  CE class 2.8887  colour 3.0161  gap +0.1273 nats (+0.1837 bit)   accuracy class 0.0619 colour 0.0603
+      eps 0.05 (e 0.098):  CE class 2.9204  colour 3.2526  gap +0.3322 nats (+0.4793 bit)   accuracy class 0.0610 colour 0.0572
+      eps 0.10 (e 0.190):  CE class 2.9588  colour 3.5640  gap +0.6052 nats (+0.8731 bit)   accuracy class 0.0595 colour 0.0521
+      eps 0.15 (e 0.278):  CE class 2.9873  colour 3.8137  gap +0.8264 nats (+1.1922 bit)   accuracy class 0.0582 colour 0.0473
+      eps 0.30 (e 0.510):  CE class 3.0401  colour 4.3349  gap +1.2948 nats (+1.8680 bit)   accuracy class 0.0545 colour 0.0346
+      eps 0.50 (e 0.750):  CE class 3.0699  colour 4.6948  gap +1.6248 nats (+2.3441 bit)   accuracy class 0.0508 colour 0.0215
+      eps 0.70 (e 0.910):  CE class 3.0787  colour 4.8278  gap +1.7491 nats (+2.5234 bit)   accuracy class 0.0483 colour 0.0127
+      eps 0.90 (e 0.990):  CE class 3.0800  colour 4.8517  gap +1.7717 nats (+2.5560 bit)   accuracy class 0.0470 colour 0.0084
+      eps 1.00 (e 1.000):  CE class 3.0800  colour 4.8520  gap +1.7720 nats (+2.5565 bit)   accuracy class 0.0469 colour 0.0078
+   V = 24  class: 24 x (1 class, 2 colours)  |  colour: 24 x (2 classes, 1 colour)
+      eps 0.00 (e 0.000):  CE class 1.7677  colour 1.7677  gap +0.0000 nats (+0.0000 bit)   accuracy class 0.1867 colour 0.1867
+      eps 0.02 (e 0.040):  CE class 1.9277  colour 1.9783  gap +0.0506 nats (+0.0730 bit)   accuracy class 0.1812 colour 0.1802
+      eps 0.05 (e 0.098):  CE class 2.0949  colour 2.2081  gap +0.1132 nats (+0.1633 bit)   accuracy class 0.1731 colour 0.1708
+      eps 0.10 (e 0.190):  CE class 2.3069  colour 2.5099  gap +0.2030 nats (+0.2929 bit)   accuracy class 0.1601 colour 0.1557
+      eps 0.15 (e 0.278):  CE class 2.4710  colour 2.7518  gap +0.2808 nats (+0.4051 bit)   accuracy class 0.1479 colour 0.1414
+      eps 0.30 (e 0.510):  CE class 2.7961  colour 3.2572  gap +0.4611 nats (+0.6652 bit)   accuracy class 0.1154 colour 0.1034
+      eps 0.50 (e 0.750):  CE class 3.0014  colour 3.6074  gap +0.6061 nats (+0.8744 bit)   accuracy class 0.0818 colour 0.0643
+      eps 0.70 (e 0.910):  CE class 3.0690  colour 3.7375  gap +0.6684 nats (+0.9644 bit)   accuracy class 0.0595 colour 0.0381
+      eps 0.90 (e 0.990):  CE class 3.0798  colour 3.7609  gap +0.6811 nats (+0.9826 bit)   accuracy class 0.0483 colour 0.0251
+      eps 1.00 (e 1.000):  CE class 3.0800  colour 3.7613  gap +0.6813 nats (+0.9829 bit)   accuracy class 0.0469 colour 0.0234
+
+D. Check of the product-code formula against the Monte-Carlo of the noisy game (V = 24, colour eps 0.15, position redrawn, size and background 0.3: the strict world w8_strict)
+   class   exact CE 2.4710 accuracy 0.14789 | Monte-Carlo CE 2.4677 +- 0.0070 accuracy 0.14830 +- 0.00080
+   colour  exact CE 2.7518 accuracy 0.14139 | Monte-Carlo CE 2.7470 +- 0.0092 accuracy 0.14229 +- 0.00083
+
+E. T3: equal blocks of factors with different cardinalities but the same noise are tied for every N (class 6 -> 2 blocks of 3, colour 8 -> 2 blocks of 4); unequal noise favours the cleaner one
+   e = 0.0 on the cut factor:  class blocks CE 4.162805 acc 0.015625 | colour blocks CE 4.162805 acc 0.015625
+   e = 0.2 on the cut factor:  class blocks CE 4.486472 acc 0.014063 | colour blocks CE 4.486472 acc 0.014063
+   e = 0.5 on the cut factor:  class blocks CE 4.722196 acc 0.011719 | colour blocks CE 4.722196 acc 0.011719
+   class noise 0.2 against colour noise 0.3:  class blocks CE 4.486472 | colour blocks CE 4.583510 (the cleaner class is better)

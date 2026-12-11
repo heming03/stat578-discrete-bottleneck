@@ -1,0 +1,12 @@
+BLOCK E6 OF THE PRE-REGISTRATION (the channel-by-augmentation interaction in a world where the class factor can be taken), applied mechanically
+
+EI1  interaction at V = 8, c = 0.05: SUPPORTED  {"I_V8": 2.361, "ci95": [2.3196474332353714, 2.4023741440187982], "per_seed": [2.318918735136061, 2.3346413570683993, 2.367776171540981, 2.3953475586091915, 2.3883701207807895]}
+EI2  the word is captured by the shared colour: SUPPORTED  {"phi_colour_S": 0.623, "phi_shape_S": 0.007, "phi_shape_U": 0.877}
+EI3  negative control: no interaction at c = 1: SUPPORTED  {"I_V8_c1": -0.442, "ci95": [-0.8022757625708774, -0.0823552629283319], "per_seed": [-0.009699103094805928, -0.3691994915010759, -0.4824247608769152, -0.8050601332177145, -0.5451940750575119]}
+EI4  the interaction shrinks at V = 64: SUPPORTED  {"I_V64": 0.25, "I_V8": 2.361, "difference": -2.111}
+EI5  the backbone follows the word: SUPPORTED  {"spearman": 0.85, "n_runs": 40}
+EI6  the continuous reference holds class bits: SUPPORTED  {"B_continuous_U": 2.585, "needed_at_least": 1.0}
+EI7  descriptive: DESCRIPTIVE  {"interaction": {"V4 c0.05": {"mean": 2.328630028300654, "ci95": [2.186926396592524, 2.4703336600087837]}, "V8 c0.05": {"mean": 2.361010788627085, "ci95": [2.3196474332353714, 2.4023741440187982]}, "V16 c0.05": {"mean": 2.0415724079595217, "ci95": [1.5101746686576605, 2.572970147261383]}, "V64 c0.05": {"mean": 0.250407621337588, "ci95": [0.0906674403102736, 0.41014780236490234]}}, "B": {"u V4 c0.05": 2.5762147660435777, "s V4 c0.05": 0.24440661196710262, "u V8 c0.05": 2.578900967475505, "s V8 c0.05": 0.21471205307259994, "u V16 c0.05": 2.584960494673502, "s V16 c0.05": 0.5402099609381593, "u V64 c0.05": 2.58422304363725, "s V64 c0.05": 2.3306372965238413, "u cont c0.05": 2.5849605100124515, 
+
+May claim: in a world where the class factor can be taken, the channel-by-augmentation interaction appears: the narrow word that takes the class factor when the colour is unshared is captured by the colour when it is shared, and the Sender's backbone loses more class information than the continuous channel's
+Never claim: that this explains the CIFAR interaction (one synthetic world, a small CNN); anything about natural images from this world alone; a capacity law; a new principle

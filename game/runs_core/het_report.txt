@@ -1,0 +1,19 @@
+BLOCK X OF THE PRE-REGISTRATION (heterogeneous parties: luminance Sender, colour-difference Receiver), applied mechanically
+
+HX1  compression gap of the Sender <= 9.6 points (half of the RGB crop-only 19.2): SUPPORTED  [gap 3.470  limit 9.600]
+HX2  eta(het V=128) > 0.183: SUPPORTED  [eta 0.276  full_augmentation_eta 0.183  eta_V2048 0.216]
+HX3  Sender probe at het V=128 >= floor + 5: SUPPORTED  [probe 76.020  floor 39.800  margin 36.220]
+HX4  eta(het V=2048) > eta(lum-lum V=2048): SUPPORTED  [eta_het 0.216  eta_lumlum 0.100]
+
+Cells (Sender = luminance backbone on luminance inputs; Receiver = its own input type; probes in %, seed means):
+  het continuous       n=2  Sender  83.5  Receiver  77.1  H   -    I(word;class)   -    eta   -  
+  het V=2048           n=2  Sender  80.0  Receiver  75.0  H  8.49  I(word;class) 1.836  eta 0.216
+  het V=128            n=2  Sender  76.0  Receiver  74.3  H  5.55  I(word;class) 1.532  eta 0.276
+  het 32 bits          n=2  Sender  82.5  Receiver  76.7  H   -    I(word;class)   -    eta   -  
+  lum-lum continuous   n=2  Sender  69.2  Receiver  69.4  H   -    I(word;class)   -    eta   -  
+  lum-lum V=2048       n=2  Sender  51.4  Receiver  58.7  H  7.70  I(word;class) 0.773  eta 0.100
+  untrained backbones: lumchroma (n=2): Sender 39.8 Receiver 39.8  lum (n=2): Sender 39.8 Receiver 39.5
+  context, homogeneous RGB crop-only: continuous 61.0, V = 2048 41.8, V = 128 37.5, 128 bits 58.4; eta 0.058 (V = 128), 0.082 (V = 2048); full augmentation eta 0.183
+
+May claim: when the two parties share no colour by construction, a one-word channel costs at most half of what it costs under crop-only RGB training; views chosen to share only structure raise the class share of the word above the augmentation-defined value; the heterogeneous narrow channel does not collapse below the untrained backbone; splitting the modality, not just removing colour, raises the class share of the word
+Never claim: anything about other modalities (one heterogeneous pair on 32 x 32 images); a new principle (CMC, Tian et al. 2019, splits luminance and colour with a continuous loss; InfoMin)

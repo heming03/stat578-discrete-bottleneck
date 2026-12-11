@@ -1,0 +1,42 @@
+# Block A: is the advantage of the relaxed channel the leak?  (final report; written 2026-11-18)
+# Matched pair at tau = 5: relaxedbal (soft forward) vs gsst (Gumbel one-hot forward, same noise, same tau, same balance loss)
+# vs hardT5 (argmax forward, softmax Jacobian at tau 5).  Dose-response: relaxed at V = 128 with tau 0.3 ... 10.
+# 1. V = 128, seeds 0 and 1: the matched pair
+V128_relaxedbal_s0 --mode discrete --vocab 128 --seed 0 --emit relaxed --tau 5 --balance 0.01 --balance_mode all
+V128_gsst_s0 --mode discrete --vocab 128 --seed 0 --emit sample --tau 5 --balance 0.01 --balance_mode all
+V128_hardT5_s0 --mode discrete --vocab 128 --seed 0 --emit argmax --tau 5 --balance 0.01 --balance_mode all
+V128_relaxedbal_s1 --mode discrete --vocab 128 --seed 1 --emit relaxed --tau 5 --balance 0.01 --balance_mode all
+V128_gsst_s1 --mode discrete --vocab 128 --seed 1 --emit sample --tau 5 --balance 0.01 --balance_mode all
+V128_hardT5_s1 --mode discrete --vocab 128 --seed 1 --emit argmax --tau 5 --balance 0.01 --balance_mode all
+# 2. V = 128, the dose-response in tau (tau = 5 exists as V128_relaxed_s0/1)
+V128_relaxedT0.3_s0 --mode discrete --vocab 128 --seed 0 --emit relaxed --tau 0.3
+V128_relaxedT1_s0 --mode discrete --vocab 128 --seed 0 --emit relaxed --tau 1
+V128_relaxedT2_s0 --mode discrete --vocab 128 --seed 0 --emit relaxed --tau 2
+V128_relaxedT10_s0 --mode discrete --vocab 128 --seed 0 --emit relaxed --tau 10
+# 3. V = 2048: the matched pair (V2048_relaxedbal_s0 exists)
+V2048_gsst_s0 --mode discrete --vocab 2048 --seed 0 --emit sample --tau 5 --balance 0.01 --balance_mode all
+V2048_hardT5_s0 --mode discrete --vocab 2048 --seed 0 --emit argmax --tau 5 --balance 0.01 --balance_mode all
+V2048_relaxedbal_s1 --mode discrete --vocab 2048 --seed 1 --emit relaxed --tau 5 --balance 0.01 --balance_mode all
+V2048_gsst_s1 --mode discrete --vocab 2048 --seed 1 --emit sample --tau 5 --balance 0.01 --balance_mode all
+V2048_hardT5_s1 --mode discrete --vocab 2048 --seed 1 --emit argmax --tau 5 --balance 0.01 --balance_mode all
+# 4. V = 32: the matched pair
+V32_relaxedbal_s0 --mode discrete --vocab 32 --seed 0 --emit relaxed --tau 5 --balance 0.01 --balance_mode all
+V32_gsst_s0 --mode discrete --vocab 32 --seed 0 --emit sample --tau 5 --balance 0.01 --balance_mode all
+V32_hardT5_s0 --mode discrete --vocab 32 --seed 0 --emit argmax --tau 5 --balance 0.01 --balance_mode all
+V32_relaxedbal_s1 --mode discrete --vocab 32 --seed 1 --emit relaxed --tau 5 --balance 0.01 --balance_mode all
+V32_gsst_s1 --mode discrete --vocab 32 --seed 1 --emit sample --tau 5 --balance 0.01 --balance_mode all
+V32_hardT5_s1 --mode discrete --vocab 32 --seed 1 --emit argmax --tau 5 --balance 0.01 --balance_mode all
+# 5. the dose-response, second seed
+V128_relaxedT0.3_s1 --mode discrete --vocab 128 --seed 1 --emit relaxed --tau 0.3
+V128_relaxedT1_s1 --mode discrete --vocab 128 --seed 1 --emit relaxed --tau 1
+V128_relaxedT2_s1 --mode discrete --vocab 128 --seed 1 --emit relaxed --tau 2
+V128_relaxedT10_s1 --mode discrete --vocab 128 --seed 1 --emit relaxed --tau 10
+# 6. the relaxed channel at V = 10 (the class count) and a third seed everywhere
+V10_relaxed_s0 --mode discrete --vocab 10 --seed 0 --emit relaxed --tau 5
+V10_relaxed_s1 --mode discrete --vocab 10 --seed 1 --emit relaxed --tau 5
+V10_relaxed_s2 --mode discrete --vocab 10 --seed 2 --emit relaxed --tau 5
+V4_relaxed_s2 --mode discrete --vocab 4 --seed 2 --emit relaxed --tau 5
+V32_relaxed_s2 --mode discrete --vocab 32 --seed 2 --emit relaxed --tau 5
+V128_relaxed_s2 --mode discrete --vocab 128 --seed 2 --emit relaxed --tau 5
+V512_relaxed_s2 --mode discrete --vocab 512 --seed 2 --emit relaxed --tau 5
+V2048_relaxed_s2 --mode discrete --vocab 2048 --seed 2 --emit relaxed --tau 5

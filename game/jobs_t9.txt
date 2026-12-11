@@ -1,0 +1,6 @@
+# Block T9 (2026-11-21): does a clean shared tag win against the shared colour under crop-only augmentation?  crop-only V = 128 with a b-bit shared tag, b = 4 and 6, seeds 0 and 1 (the b = 2 cell of block T:
+# the word took none of the tag).  Same code and recipe as block T.  Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block T9") before the first run.  About 29 minutes each.
+tagc4_V128_s0 --aug crop --tag_bits 4 --tag_shared 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+tagc6_V128_s0 --aug crop --tag_bits 6 --tag_shared 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+tagc4_V128_s1 --aug crop --tag_bits 4 --tag_shared 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+tagc6_V128_s1 --aug crop --tag_bits 6 --tag_shared 1 --mode discrete --vocab 128 --seed 1 {RECIPE}

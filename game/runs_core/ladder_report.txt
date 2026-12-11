@@ -1,0 +1,18 @@
+BLOCK L OF THE PRE-REGISTRATION (the ladder from SimCLR to the game), applied mechanically
+
+Sender linear probe (%), seed means (values):
+  SimCLR T=0.5, shared, MLP head, NT-Xent    n=3  84.7  84.4 84.8 84.8
+  SimCLR T=0.1, shared, MLP head, NT-Xent    n=3  82.1  82.0 82.1 82.2
+  L1 separate encoders                       n=3  79.1  79.3 79.1 79.0
+  L2 + linear heads                          n=3  78.6  78.8 78.7 78.4
+  L3 + one-sided loss (= game)               n=2  78.4  78.3 78.5
+  continuous game (5 seeds)                  n=5  78.4  78.5 78.6 78.2 78.3 78.5
+
+rung costs (points): temperature 2.6 | weight sharing 3.0 | linear heads 0.5 | one-sided loss 0.2 | total 6.3
+
+HL2  L3 reproduces the continuous game (within 1.5 points): SUPPORTED  L3 78.4, game 78.4 (difference +0.0)
+HL1  weight sharing is not the main cost: REFUTED  within 2 points of SimCLR(0.1): False; c1 smaller than max(c2, c3): False
+
+discretisation stage (existing runs; Sender probe %, seed means): 128 bits 78.6  32 bits 77.3  16 bits 72.3  11 bits 69.0  one word, V = 2048 70.2  7 bits 63.5  one word, V = 128 67.1
+May claim: the ladder reproduces the continuous game, so its rung costs are those of the differences between SimCLR and the game (one path, one order)
+Never claim: which single factor 'causes' the gap when the factors interact (one path, one order); anything beyond CIFAR-10, one backbone, 100 epochs

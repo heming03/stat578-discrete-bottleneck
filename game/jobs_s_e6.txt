@@ -1,0 +1,72 @@
+# Block E6 (2026-11-22): the channel-by-augmentation interaction in W5 (u: colour drawn separately in each view; s: colour copied), V = 4, 8, 16, 64 and the continuous message at background contrast 0.05,
+# V = 8 and the continuous message at contrast 1 (negative control), seeds 20-24.  Pre-registered in MECHANISM_EXPERIMENTS.md before the first run.  Format: <name> <train_synth.py arguments>
+syn6_u_V8_c05_s20 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_u_V4_c05_s20 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_u_V16_c05_s20 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_u_V64_c05_s20 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_u_cont_c05_s20 --cond w5_class_only --bg_contrast 0.05 --mode continuous --seed 20
+syn6_s_V8_c05_s20 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_s_V4_c05_s20 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_s_V16_c05_s20 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_s_V64_c05_s20 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_s_cont_c05_s20 --cond w6_colour_shared --bg_contrast 0.05 --mode continuous --seed 20
+syn6_u_V8_c100_s20 --cond w5_class_only --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_u_cont_c100_s20 --cond w5_class_only --bg_contrast 1.0 --mode continuous --seed 20
+syn6_s_V8_c100_s20 --cond w6_colour_shared --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 20
+syn6_s_cont_c100_s20 --cond w6_colour_shared --bg_contrast 1.0 --mode continuous --seed 20
+syn6_u_V8_c05_s21 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_u_V4_c05_s21 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_u_V16_c05_s21 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_u_V64_c05_s21 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_u_cont_c05_s21 --cond w5_class_only --bg_contrast 0.05 --mode continuous --seed 21
+syn6_s_V8_c05_s21 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_s_V4_c05_s21 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_s_V16_c05_s21 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_s_V64_c05_s21 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_s_cont_c05_s21 --cond w6_colour_shared --bg_contrast 0.05 --mode continuous --seed 21
+syn6_u_V8_c100_s21 --cond w5_class_only --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_u_cont_c100_s21 --cond w5_class_only --bg_contrast 1.0 --mode continuous --seed 21
+syn6_s_V8_c100_s21 --cond w6_colour_shared --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 21
+syn6_s_cont_c100_s21 --cond w6_colour_shared --bg_contrast 1.0 --mode continuous --seed 21
+syn6_u_V8_c05_s22 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_u_V4_c05_s22 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_u_V16_c05_s22 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_u_V64_c05_s22 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_u_cont_c05_s22 --cond w5_class_only --bg_contrast 0.05 --mode continuous --seed 22
+syn6_s_V8_c05_s22 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_s_V4_c05_s22 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_s_V16_c05_s22 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_s_V64_c05_s22 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_s_cont_c05_s22 --cond w6_colour_shared --bg_contrast 0.05 --mode continuous --seed 22
+syn6_u_V8_c100_s22 --cond w5_class_only --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_u_cont_c100_s22 --cond w5_class_only --bg_contrast 1.0 --mode continuous --seed 22
+syn6_s_V8_c100_s22 --cond w6_colour_shared --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 22
+syn6_s_cont_c100_s22 --cond w6_colour_shared --bg_contrast 1.0 --mode continuous --seed 22
+syn6_u_V8_c05_s23 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_u_V4_c05_s23 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_u_V16_c05_s23 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_u_V64_c05_s23 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_u_cont_c05_s23 --cond w5_class_only --bg_contrast 0.05 --mode continuous --seed 23
+syn6_s_V8_c05_s23 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_s_V4_c05_s23 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_s_V16_c05_s23 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_s_V64_c05_s23 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_s_cont_c05_s23 --cond w6_colour_shared --bg_contrast 0.05 --mode continuous --seed 23
+syn6_u_V8_c100_s23 --cond w5_class_only --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_u_cont_c100_s23 --cond w5_class_only --bg_contrast 1.0 --mode continuous --seed 23
+syn6_s_V8_c100_s23 --cond w6_colour_shared --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 23
+syn6_s_cont_c100_s23 --cond w6_colour_shared --bg_contrast 1.0 --mode continuous --seed 23
+syn6_u_V8_c05_s24 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_u_V4_c05_s24 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_u_V16_c05_s24 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_u_V64_c05_s24 --cond w5_class_only --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_u_cont_c05_s24 --cond w5_class_only --bg_contrast 0.05 --mode continuous --seed 24
+syn6_s_V8_c05_s24 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_s_V4_c05_s24 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 4 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_s_V16_c05_s24 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 16 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_s_V64_c05_s24 --cond w6_colour_shared --bg_contrast 0.05 --mode discrete --vocab 64 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_s_cont_c05_s24 --cond w6_colour_shared --bg_contrast 0.05 --mode continuous --seed 24
+syn6_u_V8_c100_s24 --cond w5_class_only --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_u_cont_c100_s24 --cond w5_class_only --bg_contrast 1.0 --mode continuous --seed 24
+syn6_s_V8_c100_s24 --cond w6_colour_shared --bg_contrast 1.0 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 24
+syn6_s_cont_c100_s24 --cond w6_colour_shared --bg_contrast 1.0 --mode continuous --seed 24

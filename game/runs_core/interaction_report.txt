@@ -1,0 +1,63 @@
+=== Sender linear probe (%), per cell: seeds present ===
+continuous       full  n=5  mean 78.4  sd 0.1  seeds [0, 1, 2, 3, 4]
+continuous       crop  n=5  mean 61.0  sd 0.1  seeds [0, 1, 2, 3, 4]
+one-hot V=4      full  n=5  mean 46.5  sd 2.7  seeds [0, 1, 2, 3, 4]
+one-hot V=4      crop  n=5  mean 30.3  sd 2.8  seeds [0, 1, 2, 3, 4]
+one-hot V=128    full  n=5  mean 67.1  sd 0.3  seeds [0, 1, 2, 3, 4]
+one-hot V=128    crop  n=5  mean 37.5  sd 1.0  seeds [0, 1, 2, 3, 4]
+one-hot V=2048   full  n=5  mean 70.2  sd 0.2  seeds [0, 1, 2, 3, 4]
+one-hot V=2048   crop  n=2  mean 41.8  sd 0.5  seeds [0, 1]
+7 bits           full  n=2  mean 63.5  sd 0.2  seeds [0, 1]
+7 bits           crop  n=2  mean 39.9  sd 0.1  seeds [0, 1]
+128 bits         full  n=2  mean 78.6  sd 0.0  seeds [0, 1]
+128 bits         crop  n=2  mean 58.4  sd 0.1  seeds [0, 1]
+untrained floor: s0 43.4, s1 43.5, s2 43.0, s3 42.5, s4 43.8
+
+=== Interaction: drop(channel) - drop(continuous), per seed, three scales; confirmatory seeds 2-4, exploratory 0-1, all ===
+one-hot V=4      raw    confi: -3.08 [-10.87, +4.71] n=3 | explo: +1.67 [-18.72, +22.07] n=2 | all: -1.18 [-5.65, +3.30] n=5
+one-hot V=4      norm   confi: -0.09 [-0.30, +0.13] n=3 | explo: +0.05 [-0.53, +0.63] n=2 | all: -0.03 [-0.16, +0.09] n=5
+one-hot V=4      logit  confi: -0.22 [-0.59, +0.14] n=3 | explo: -0.03 [-0.72, +0.67] n=2 | all: -0.15 [-0.34, +0.05] n=5
+one-hot V=4      signs of the raw interaction by seed: s0 +3.3 s1 +0.1 s2 -1.3 s3 -6.7 s4 -1.2
+one-hot V=128    raw    confi: +12.81 [+10.42, +15.19] n=3 | explo: +11.50 [+10.74, +12.26] n=2 | all: +12.28 [+11.06, +13.51] n=5
+one-hot V=128    norm   confi: +0.36 [+0.30, +0.43] n=3 | explo: +0.33 [+0.31, +0.35] n=2 | all: +0.35 [+0.32, +0.38] n=5
+one-hot V=128    logit  confi: +0.41 [+0.30, +0.52] n=3 | explo: +0.35 [+0.31, +0.40] n=2 | all: +0.39 [+0.33, +0.44] n=5
+one-hot V=128    signs of the raw interaction by seed: s0 +11.6 s1 +11.4 s2 +13.7 s3 +12.9 s4 +11.8
+one-hot V=2048   raw    explo: +10.64 [+8.10, +13.18] n=2 | all: +10.64 [+8.10, +13.18] n=2
+one-hot V=2048   norm   explo: +0.30 [+0.23, +0.38] n=2 | all: +0.30 [+0.23, +0.38] n=2
+one-hot V=2048   logit  explo: +0.33 [+0.23, +0.42] n=2 | all: +0.33 [+0.23, +0.42] n=2
+one-hot V=2048   signs of the raw interaction by seed: s0 +10.4 s1 +10.8
+7 bits           raw    explo: +6.10 [+3.56, +8.64] n=2 | all: +6.10 [+3.56, +8.64] n=2
+7 bits           norm   explo: +0.17 [+0.10, +0.25] n=2 | all: +0.17 [+0.10, +0.25] n=2
+7 bits           logit  explo: +0.12 [-0.01, +0.24] n=2 | all: +0.12 [-0.01, +0.24] n=2
+7 bits           signs of the raw interaction by seed: s0 +6.3 s1 +5.9
+128 bits         raw    explo: +2.77 [-0.03, +5.57] n=2 | all: +2.77 [-0.03, +5.57] n=2
+128 bits         norm   explo: +0.08 [-0.00, +0.16] n=2 | all: +0.08 [-0.00, +0.16] n=2
+128 bits         logit  explo: +0.12 [-0.01, +0.24] n=2 | all: +0.12 [-0.01, +0.24] n=2
+128 bits         signs of the raw interaction by seed: s0 +3.0 s1 +2.5
+
+HA' (capacity or format), seeds 0-1: I(7 bits) = +6.1, I(V=128) = +11.5, ratio 0.53  (capacity-like if >= 0.5, format-like if <= 0.33)
+
+=== Three quantities per cell (seed means).  S = model-free shared bits (policy), C = Sender word information, R = backbone ===
+continuous       full  n=5 | NCE bound on own views 9.17 bits (other views 9.45) kappa nan | perm6 0.32 bright3 0.64 rot4 0.61 zoom3 0.99 quad4 0.76 flip2 0.51 | reid(own) 0.765 | nc1 2.5
+continuous       crop  n=5 | NCE bound on own views 10.63 bits (other views 0.78) kappa nan | perm6 0.76 bright3 0.91 rot4 0.48 zoom3 0.90 quad4 0.58 flip2 0.50 | reid(own) 0.959 | nc1 9.8
+one-hot V=4      full  n=5 | NCE bound on own views 0.79 bits (other views 0.82) kappa 0.47 H(word) 1.93 | perm6 0.19 bright3 0.49 rot4 0.41 zoom3 0.80 quad4 0.47 flip2 0.50 | reid(own) 0.015 | nc1 113.4
+one-hot V=4      crop  n=5 | NCE bound on own views 0.79 bits (other views -0.58) kappa 0.54 H(word) 1.90 | perm6 0.49 bright3 0.56 rot4 0.32 zoom3 0.45 quad4 0.35 flip2 0.50 | reid(own) 0.065 | nc1 348.9
+one-hot V=128    full  n=5 | NCE bound on own views 2.64 bits (other views 2.74) kappa 0.38 H(word) 5.24 | perm6 0.19 bright3 0.41 rot4 0.47 zoom3 0.72 quad4 0.56 flip2 0.50 | reid(own) 0.348 | nc1 4.9
+one-hot V=128    crop  n=5 | NCE bound on own views 2.47 bits (other views -2.00) kappa 0.50 H(word) 4.47 | perm6 0.60 bright3 0.62 rot4 0.28 zoom3 0.60 quad4 0.37 flip2 0.50 | reid(own) 0.488 | nc1 61.2
+one-hot V=2048   full  n=2 | NCE bound on own views 4.41 bits (other views 4.61) kappa 0.35 H(word) 7.78 | perm6 0.18 bright3 0.38 rot4 0.49 zoom3 0.72 quad4 0.58 flip2 0.51 | reid(own) 0.527 | nc1 4.0
+one-hot V=2048   crop  n=2 | NCE bound on own views 5.08 bits (other views -2.45) kappa 0.53 H(word) 7.49 | perm6 0.62 bright3 0.75 rot4 0.30 zoom3 0.53 quad4 0.37 flip2 0.50 | reid(own) 0.775 | nc1 21.1
+7 bits           full  n=2 | NCE bound on own views 3.21 bits (other views 3.33) kappa 0.64 H(word) 6.84 | perm6 0.20 bright3 0.53 rot4 0.49 zoom3 0.84 quad4 0.62 flip2 0.50 | reid(own) 0.080 | nc1 29.1
+7 bits           crop  n=2 | NCE bound on own views 4.13 bits (other views -3.65) kappa 0.77 H(word) 6.96 | perm6 0.62 bright3 0.65 rot4 0.35 zoom3 0.65 quad4 0.47 flip2 0.50 | reid(own) 0.338 | nc1 178.1
+128 bits         full  n=2 | NCE bound on own views 8.05 bits (other views 8.28) kappa 0.67 | perm6 0.29 bright3 0.56 rot4 0.59 zoom3 0.98 quad4 0.76 flip2 0.50 | reid(own) 0.826 | nc1 2.1
+128 bits         crop  n=2 | NCE bound on own views 9.45 bits (other views 0.68) kappa 0.79 | perm6 0.75 bright3 0.90 rot4 0.42 zoom3 0.83 quad4 0.55 flip2 0.50 | reid(own) 0.966 | nc1 10.0
+
+=== HB: information selection.  Delta S(a) = shared bits crop - full (model-free); Delta C(a) = word information crop - full ===
+Delta S: mean_r +0.62 mean_g +0.59 mean_b +0.67 brightnes +0.58 contrast +0.61 saturatio +0.92 edges +0.24 top_minus +0.05 left_minu +0.02
+[strict] one-hot V=4      n(full)=3 n(crop)=3  Delta C: mean_r -0.051 mean_g -0.087 mean_b -0.029 brightnes -0.088 contrast -0.045 saturatio +0.140 edges -0.043 top_minus -0.061 left_minu -0.007 | class 0.294 -> 0.130 (-0.164)  H(word) 1.92 -> 1.85 | Spearman(Delta S, Delta C) = +0.27 | backbone probes crop-full: perm6 +0.324 bright3 +0.054
+[strict] one-hot V=128    n(full)=3 n(crop)=3  Delta C: mean_r -0.140 mean_g -0.187 mean_b -0.113 brightnes -0.201 contrast -0.157 saturatio +0.248 edges -0.168 top_minus -0.193 left_minu -0.032 | class 0.969 -> 0.251 (-0.718)  H(word) 5.23 -> 4.48 | Spearman(Delta S, Delta C) = +0.45 | backbone probes crop-full: perm6 +0.420 bright3 +0.205
+[all] one-hot V=4      n(full)=5 n(crop)=5  Delta C: mean_r -0.043 mean_g -0.077 mean_b -0.040 brightnes -0.080 contrast -0.049 saturatio +0.149 edges -0.048 top_minus -0.060 left_minu -0.007 | class 0.322 -> 0.120 (-0.202)  H(word) 1.93 -> 1.90 | Spearman(Delta S, Delta C) = +0.35 | backbone probes crop-full: perm6 +0.296 bright3 +0.065
+[all] one-hot V=128    n(full)=5 n(crop)=5  Delta C: mean_r -0.140 mean_g -0.185 mean_b -0.106 brightnes -0.199 contrast -0.147 saturatio +0.253 edges -0.164 top_minus -0.188 left_minu -0.032 | class 0.960 -> 0.260 (-0.700)  H(word) 5.24 -> 4.47 | Spearman(Delta S, Delta C) = +0.45 | backbone probes crop-full: perm6 +0.415 bright3 +0.202
+[all] one-hot V=2048   n(full)=2 n(crop)=2  Delta C: mean_r -0.100 mean_g -0.170 mean_b -0.023 brightnes -0.202 contrast -0.089 saturatio +0.561 edges -0.189 top_minus -0.304 left_minu -0.031 | class 1.453 -> 0.618 (-0.836)  H(word) 7.78 -> 7.49 | Spearman(Delta S, Delta C) = +0.62 | backbone probes crop-full: perm6 +0.441 bright3 +0.364
+[all] 7 bits           n(full)=2 n(crop)=2  Delta C: mean_r -0.150 mean_g -0.229 mean_b -0.098 brightnes -0.256 contrast -0.141 saturatio +0.512 edges -0.174 top_minus -0.245 left_minu -0.038 | class 1.180 -> 0.445 (-0.735)  H(word) 6.84 -> 6.96 | Spearman(Delta S, Delta C) = +0.43 | backbone probes crop-full: perm6 +0.421 bright3 +0.121
+
+wrote runs_core/core_summary.json

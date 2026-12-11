@@ -1,0 +1,19 @@
+BLOCK F2 OF THE PRE-REGISTRATION (the temperature-matched capacity profile of SimCLR with a quantised projection), applied mechanically
+
+  7 bits full            57.24
+  7 bits crop            38.52
+  32 bits full           80.92
+  32 bits crop           57.72
+  128 bits full          82.81
+  128 bits crop          61.03
+  continuous full        82.11
+  continuous crop        61.97
+F2a  G5(7 bits) <= -0.05: REFUTED  {"G5_7_bits": -0.001, "needed_at_most": -0.05}
+F2b  G5 rises with capacity: SUPPORTED  {"G5": {"7 bits": -0.001473673473203152, "32 bits": 0.294469130496683, "128 bits": 0.37516650316749345, "continuous": 0.4418189986469181}, "needed": "G5(128) >= G5(7) + 0.10 and G5(continuous) >= G5(7) + 0.20"}
+F2c  G5(continuous) >= +0.40: SUPPORTED  {"G5_continuous": 0.442, "needed_at_least": 0.4}
+F2d  the continuous channel's loss <= 19.7 points: REFUTED  {"drop_continuous": 20.137, "needed_at_most": 19.7}
+F2e  the channel's own loss falls with capacity by >= 1.0 point: REFUTED  {"drop_7_bits_minus_drop_128_bits": -3.063, "needed_at_least": 1.0, "drop": {"7 bits": 18.716666102409363, "128 bits": 21.780000130335488, "continuous": 20.136666297912605}}
+F2f  descriptive: DESCRIPTIVE  {"G5": {"7 bits": -0.001473673473203152, "32 bits": 0.294469130496683, "128 bits": 0.37516650316749345, "continuous": 0.4418189986469181}, "G5_per_seed": {"7 bits": [0.027711564533524365, -0.04337777376938915, 0.011245188816255258], "32 bits": [0.31606338679411794, 0.2800717003365386, 0.2872723043593929], "128 bits": [0.376518831415003, 0.3745205305980978, 0.37446014748937995], "continuous": [0.4706659181156235, 0.4311927352618329, 0.4235983425632982]}, "rho": {"7 bits": 0.5499999999999999, "32 bits": 0.93333333333
+
+May claim: the narrow-channel loss seen post hoc at temperature 0.5 does not replicate at temperature 0.1; part of the difference between SimCLR and the game at wide channels is the temperature
+Never claim: a capacity law (four channels, three seeds); that SimCLR and the game share a mechanism (they share a measured pattern); anything about other backbones, datasets or the sign quantiser's alternatives

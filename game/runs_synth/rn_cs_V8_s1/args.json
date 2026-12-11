@@ -1,0 +1,29 @@
+{
+  "arch": "resnet18",
+  "balance": 0.01,
+  "balance_mode": "all",
+  "batch_size": 128,
+  "colour_eps": null,
+  "cond": "colour_shared",
+  "device": "cuda",
+  "emit": "argmax",
+  "eps": {
+    "bg": 0.3,
+    "colour": 0.0,
+    "pos": 0.3,
+    "scale": 0.3,
+    "shape": 0.3
+  },
+  "lr": 0.001,
+  "mode": "discrete",
+  "msg_dim": 128,
+  "out": "runs_synth/rn_cs_V8_s1",
+  "quant": "none",
+  "seed": 1,
+  "steps": 6000,
+  "tau": 1.0,
+  "temperature": 0.1,
+  "vocab": 8,
+  "warmup": 300,
+  "wd": 0.01
+}

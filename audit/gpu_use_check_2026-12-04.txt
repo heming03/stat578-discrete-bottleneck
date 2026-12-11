@@ -1,0 +1,13 @@
+server UTC: 2026-12-04T09:34:31Z
+PHYSICAL GPUs (index, MiB used / total, utilisation)
+  GPU 0:  43229 / 46068 MiB  util   2%
+  GPU 1:  43231 / 46068 MiB  util  50%
+  GPU 2:  43213 / 46068 MiB  util 100%
+  GPU 3:  43531 / 46068 MiB  util  15%
+COMPUTE APPS (every process with a CUDA context; command line and environment are read only for ours)
+  pid 330125 GPU 0  43220 MiB  not ours
+  pid 330122 GPU 1  43222 MiB  not ours
+  pid 315401 GPU 2  43204 MiB  not ours
+  pid 334126 GPU 3  43522 MiB  not ours
+OUR processes (working directory inside the project)
+(read-only check after block BW and block BM: nothing of ours is on any GPU; block BW ran only on physical GPU 3 from 2026-12-03 23:32 to 2026-12-04 08:20 UTC; block BM was CPU only; the four GPUs are in use by processes that do not belong to this project: other users', or the other project that shares the account; none was touched)

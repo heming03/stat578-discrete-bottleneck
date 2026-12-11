@@ -1,0 +1,51 @@
+{
+  "balance": 0.0,
+  "balance_mode": "all",
+  "ckpt": "runs/sigk128_nobal_s1/game.pt",
+  "classes": 10,
+  "dataset": "cifar10",
+  "emit": "sample",
+  "head": "linear",
+  "mode": "continuous",
+  "msg_dim": 128,
+  "quant": "sigmoid",
+  "receiver": {
+    "color_r2": 0.7253532409667969,
+    "eff_rank": 72.12937927246094,
+    "knn": 0.7793,
+    "knn_std": 0.7835,
+    "linear": {
+      "acc": 0.7860999703407288,
+      "ce": 0.5989435911178589,
+      "nats": 1.703641501876187,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.7954999804496765,
+      "ce": 0.5834932327270508,
+      "nats": 1.7190918602669951
+    }
+  },
+  "seed": 1,
+  "sender": {
+    "color_r2": 0.731345534324646,
+    "eff_rank": 66.14360809326172,
+    "knn": 0.777,
+    "knn_std": 0.7842,
+    "linear": {
+      "acc": 0.7865999937057495,
+      "ce": 0.601093053817749,
+      "nats": 1.7014920391762969,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.7955999970436096,
+      "ce": 0.5821236371994019,
+      "nats": 1.720461455794644
+    }
+  },
+  "tau": 5.0,
+  "temperature": 0.1,
+  "untrained": false,
+  "vocab": 2048
+}

@@ -1,0 +1,61 @@
+INDEPENDENT AUDIT OF BLOCK CUb (computed from the stored files with code that does not import cub_gate.py)
+
+A. Provenance: recorded arguments of the 20 runs
+   policies, switch, restart, seed and epochs as in jobs_cub.txt, 6 workers; the shared recipe fields equal those of the main-sweep run of the first half's policy (same seed); that sweep used 10 workers
+
+B. metrics.csv: epochs, losses, learning rate
+   20 runs, epochs 0-99 once each; learning rate (CUb) at epochs 0 4 49 50 54 99: 2.00e-04 1.00e-03 1.22e-06 2.00e-04 1.00e-03 1.22e-06; the single schedule of the main sweep there: 2.00e-04 1.00e-03 5.58e-04 5.41e-04 4.75e-04 2.73e-07
+
+C. The switch line in queue_cub.log, one per training run
+   20 runs, each with exactly one switch line at epoch 50 in the registered direction; none started twice: yes
+
+D. The switch in the data: the game's training accuracy, mean of epochs 47-49 against 50-52
+   FFr  jumps -0.0076 -0.0076 -0.0076 -0.0084 -0.0101  mean -0.0082
+   CCr  jumps -0.0029 -0.0029 -0.0042 -0.0031 -0.0030  mean -0.0032
+   FCr  jumps +0.0001 -0.0002 -0.0010 -0.0005 +0.0012  mean -0.0001
+   CFr  jumps -0.0537 -0.0541 -0.0469 -0.0426 -0.0464  mean -0.0487
+   FCr minus FFr (same seed, same first half and schedule): +0.0076 +0.0074 +0.0066 +0.0079 +0.0113
+   CFr minus CCr (same seed, same first half and schedule): -0.0508 -0.0511 -0.0427 -0.0394 -0.0434
+
+E. The first half: mean |loss difference| over epochs 0-49 to the constant arm of the same first-half policy (same seed), and to the constant arm of the other policy
+   FCr_s0  to FFr 0.0642   to CCr 0.1525
+   FCr_s1  to FFr 0.0420   to CCr 0.1521
+   FCr_s2  to FFr 0.0151   to CCr 0.1660
+   FCr_s3  to FFr 0.0690   to CCr 0.1716
+   FCr_s4  to FFr 0.0538   to CCr 0.1708
+   !! CFr_s0: the first half is not clearly closer to CCr (0.0874) than to FFr (0.1489)
+   CFr_s0  to CCr 0.0874   to FFr 0.1489
+   CFr_s1  to CCr 0.0743   to FFr 0.1508
+   CFr_s2  to CCr 0.0219   to FFr 0.1540
+   CFr_s3  to CCr 0.0000   to FFr 0.1552
+   CFr_s4  to CCr 0.0339   to FFr 0.1700
+
+E2. Diagnosis of the runs that fail E (E and its criterion are unchanged)
+   cub_V128_CFr_s0: distance to the seeds of CCr 0.0874 0.0424 0.0273 0.0480 0.0959; to the seeds of FFr 0.1489 0.1561 0.1480 0.1562 0.1528; between two seeds of CCr: median 0.0448, range 0.0231-0.0715
+      first half, game accuracy (epochs 40-49) 0.1034 and symbols used 23; CCr: accuracy 0.0865-0.0974, symbols 21-23
+      first half, game accuracy (epochs 40-49) 0.1034 and symbols used 23; FFr: accuracy 0.1386-0.1546, symbols 36-42
+
+F. The registered rules recomputed from readouts.json
+   CUb0  mean +29.592 [+28.596, +30.588]  per seed +30.27 +28.33 +29.35 +30.25 +29.76  -> SUPPORTED   (stored: +29.592 SUPPORTED)
+   CUb1  mean +6.558 [+4.435, +8.681]  per seed +7.43 +5.87 +4.25 +8.82 +6.42  -> SUPPORTED   (stored: +6.558 SUPPORTED)
+   CUb2  mean +11.980 [+10.674, +13.286]  per seed +12.11 +10.83 +13.52 +12.26 +11.18  -> SUPPORTED   (stored: +11.980 SUPPORTED)
+   CUb3  mean +6.344 [+2.866, +9.822]  per seed +7.77 +8.56 +2.55 +8.66 +4.18  -> SUPPORTED   (stored: +6.344 SUPPORTED)
+   CUb4  mean +7.904 [+5.771, +10.037]  per seed +6.34 +7.39 +10.70 +6.83 +8.26  -> SUPPORTED   (stored: +7.904 SUPPORTED)
+   CUb5  mean -11.054 [-12.508, -9.600]  per seed -10.73 -11.63 -11.58 -9.17 -12.16  -> REFUTED   (stored: -11.054 REFUTED)
+
+G. POST HOC (not registered): every curriculum cell of CU and CUb, V = 128, means over seeds 0-4; floor = untrained backbone
+   cell  probe   used@4  used@49  used@99   game test acc@49  @99
+   FF    67.10     39.4     39.4     39.4             0.1779  0.1798
+   CC    37.46     22.6     22.6     22.6             0.1043  0.0978
+   FC    51.92     39.0     39.0     39.0             0.1775  0.1790
+   CF    48.77     22.6     22.4     20.4             0.1095  0.1002
+   FFr   67.42     40.0     40.0     40.0             0.1923  0.1882
+   CCr   37.83     22.0     22.0     22.0             0.1058  0.0952
+   FCr   44.39     38.2     38.2     38.2             0.1886  0.1769
+   CFr   55.44     22.8     22.8     20.6             0.1146  0.1122
+   untrained 43.24; cells within 3 points of it or below: CC, CCr, FCr
+   constant policies, restart against single schedule (also 6 against 10 workers): FFr - FF +0.33, CCr - CC +0.37
+   CFr - FCr: symbols used at epoch 99 -17.6 (per seed -16 -17 -16 -20 -19), probe +11.05 (per seed +10.73 +11.63 +11.58 +9.17 +12.16)
+   CF - FC: symbols used at epoch 99 -18.6 (per seed -21 -14 -17 -18 -23), probe -3.15 (per seed -4.75 -3.56 -0.11 -6.28 -1.04)
+
+AUDIT RESULT: SOME CHECKS FAILED (see the lines marked !!)

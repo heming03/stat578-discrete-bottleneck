@@ -1,0 +1,25 @@
+# Block F2 (2026-11-22): the temperature-matched replication of block F1 (train_simclr.py, queue_simclr.sh): SimCLR with a shared encoder, MLP head and symmetric NT-Xent at temperature 0.1 (the game's score
+# temperature), the 128-d projection cut to k signs ('sigmoid' backward pass; k = 7, 32, 128) and the continuous projection under crop-only (the full-augmentation continuous cell is simclr_T0.1_s0-2, existing),
+# full augmentation and crop-and-flip only, seeds 0-2, 100 epochs, batch 128.  21 new runs of about 28 minutes.  One seed of each cell in turn, so that a partial result is a complete comparison.
+# Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block F2") before the first run.  Run names are new (T01 marks temperature 0.1; blocks F1 and H use simclrb* at temperature 0.5).
+simclrT01b7sig_s0 --seed 0 --temperature 0.1 --bits 7 --quant sigmoid
+simclrT01b7sig_crop_s0 --seed 0 --temperature 0.1 --bits 7 --quant sigmoid --aug crop
+simclrT01b128sig_s0 --seed 0 --temperature 0.1 --bits 128 --quant sigmoid
+simclrT01b128sig_crop_s0 --seed 0 --temperature 0.1 --bits 128 --quant sigmoid --aug crop
+simclr_T0.1_crop_s0 --seed 0 --temperature 0.1 --aug crop
+simclrT01b32sig_s0 --seed 0 --temperature 0.1 --bits 32 --quant sigmoid
+simclrT01b32sig_crop_s0 --seed 0 --temperature 0.1 --bits 32 --quant sigmoid --aug crop
+simclrT01b7sig_s1 --seed 1 --temperature 0.1 --bits 7 --quant sigmoid
+simclrT01b7sig_crop_s1 --seed 1 --temperature 0.1 --bits 7 --quant sigmoid --aug crop
+simclrT01b128sig_s1 --seed 1 --temperature 0.1 --bits 128 --quant sigmoid
+simclrT01b128sig_crop_s1 --seed 1 --temperature 0.1 --bits 128 --quant sigmoid --aug crop
+simclr_T0.1_crop_s1 --seed 1 --temperature 0.1 --aug crop
+simclrT01b32sig_s1 --seed 1 --temperature 0.1 --bits 32 --quant sigmoid
+simclrT01b32sig_crop_s1 --seed 1 --temperature 0.1 --bits 32 --quant sigmoid --aug crop
+simclrT01b7sig_s2 --seed 2 --temperature 0.1 --bits 7 --quant sigmoid
+simclrT01b7sig_crop_s2 --seed 2 --temperature 0.1 --bits 7 --quant sigmoid --aug crop
+simclrT01b128sig_s2 --seed 2 --temperature 0.1 --bits 128 --quant sigmoid
+simclrT01b128sig_crop_s2 --seed 2 --temperature 0.1 --bits 128 --quant sigmoid --aug crop
+simclr_T0.1_crop_s2 --seed 2 --temperature 0.1 --aug crop
+simclrT01b32sig_s2 --seed 2 --temperature 0.1 --bits 32 --quant sigmoid
+simclrT01b32sig_crop_s2 --seed 2 --temperature 0.1 --bits 32 --quant sigmoid --aug crop

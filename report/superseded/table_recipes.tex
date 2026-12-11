@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrr}\toprule
+recipe ($V=2048$) & epochs & used & eff.\ vocab. & train acc. & test acc. & $A(\hat p,N)$ \\\midrule
+Gumbel noise, hard forward, $\tau=5$ & 10 & 9 & 9 & 5.0\% & 7.0\% & 7.0\% \\
+argmax forward, $\tau=1$ & 2 & 7 & 6 & 3.6\% & 5.2\% & 5.5\% \\
+argmax, balance 0.1, whole network & 2 & 233 & 41 & 1.1\% & 1.8\% & 37.0\% \\
+argmax, balance 0.01, whole network & 20 & 303 & 275 & 37.0\% & 68.1\% & 79.0\% \\
+argmax, balance 0.1, biases only & 10 & 6 & 4 & 3.8\% & 4.5\% & 4.7\% \\
+argmax, balance 1, biases only & 10 & 8 & 8 & 4.6\% & 6.1\% & 6.2\% \\
+Gumbel noise, balance 1, biases only & 10 & 10 & 8 & 5.3\% & 6.4\% & 7.8\% \\
+relaxed Gumbel-Softmax, $\tau=5$ (leaky) & 20 & 322 & 144 & 80.4\% & 29.9\% & 61.5\% \\
+\bottomrule\end{tabular}

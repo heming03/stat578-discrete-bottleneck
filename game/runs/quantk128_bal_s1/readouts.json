@@ -1,0 +1,51 @@
+{
+  "balance": 0.01,
+  "balance_mode": "all",
+  "ckpt": "runs/quantk128_bal_s1/game.pt",
+  "classes": 10,
+  "dataset": "cifar10",
+  "emit": "sample",
+  "head": "linear",
+  "mode": "continuous",
+  "msg_dim": 128,
+  "quant": "sign",
+  "receiver": {
+    "color_r2": 0.658685564994812,
+    "eff_rank": 85.53523254394531,
+    "knn": 0.708,
+    "knn_std": 0.7134,
+    "linear": {
+      "acc": 0.7285000085830688,
+      "ce": 0.7640749216079712,
+      "nats": 1.5385101713860747,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.7216999530792236,
+      "ce": 0.7834739685058594,
+      "nats": 1.5191111244881865
+    }
+  },
+  "seed": 1,
+  "sender": {
+    "color_r2": 0.5945698618888855,
+    "eff_rank": 25.461957931518555,
+    "knn": 0.6974,
+    "knn_std": 0.6984,
+    "linear": {
+      "acc": 0.6998999714851379,
+      "ce": 0.8533771634101868,
+      "nats": 1.4492079295838591,
+      "wd": 0.0001
+    },
+    "mlp": {
+      "acc": 0.7063999772071838,
+      "ce": 0.8478211164474487,
+      "nats": 1.4547639765465972
+    }
+  },
+  "tau": 5.0,
+  "temperature": 0.1,
+  "untrained": false,
+  "vocab": 2048
+}

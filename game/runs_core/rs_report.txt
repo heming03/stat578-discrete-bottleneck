@@ -1,0 +1,22 @@
+BLOCK RS (PILOT) OF THE PRE-REGISTRATION (does a restart of the learning rate reopen the window at epoch 50?), applied mechanically
+
+RS0: SUPPORTED  {"births_A1": [0, 0], "births_A3": [0, 0], "threshold": 3}
+RS1: REFUTED  {"births_A3": [0, 0], "births_A4": [0, 0], "threshold": 10}
+RS2: SUPPORTED  {"births_A2": [0, 0], "threshold": 3}
+RS3: REFUTED  {"births_A4": [0, 0], "threshold": 20}
+RS4: SUPPORTED  {"abs_probe_gap": [1.05, 0.98], "threshold": 2.0}
+
+RS-D, per run: symbols in use, births, deaths, effective vocabulary, game accuracy, Sender probe (%), mean normalised Adam step of the unused / used rows and mean gradient norm of the unused rows in epochs 50-59
+  parent_s0  used 41
+  A1_s0      used 41  births 0  deaths 0  exp_H 39.4  acc 0.192  probe 66.79  adam 0.00633 / 0.144  grad 4.86e-08
+  A2_s0      used 41  births 0  deaths 0  exp_H 39.3  acc 0.189  probe 67.30  adam 0.00922 / 0.13  grad 5.51e-08
+  A3_s0      used 41  births 0  deaths 0  exp_H 39.9  acc 0.187  probe 66.66  adam 0.00527 / 0.138  grad 6.56e-08
+  A4_s0      used 41  births 0  deaths 0  exp_H 39.9  acc 0.192  probe 67.71  adam 0.00541 / 0.124  grad 9.47e-08
+  parent_s1  used 40
+  A1_s1      used 40  births 0  deaths 0  exp_H 38.4  acc 0.180  probe 67.18  adam 0.00558 / 0.148  grad 6.34e-08
+  A2_s1      used 40  births 0  deaths 0  exp_H 38.2  acc 0.178  probe 67.77  adam 0.0112 / 0.134  grad 7.24e-08
+  A3_s1      used 40  births 0  deaths 0  exp_H 38.9  acc 0.180  probe 66.75  adam 0.00314 / 0.133  grad 8.46e-08
+  A4_s1      used 40  births 0  deaths 0  exp_H 39.0  acc 0.181  probe 67.73  adam 0.00704 / 0.122  grad 1.69e-07
+
+May claim: in at least one parent, the restart did not let the strong weight bring 10 more symbols into use at epoch 50; the restart alone, at the default weight, brings no symbol into use; the Sender's probe differs by at most 2 points between A4 and A3
+Never claim: that two seeds show an effect size or a rate (no interval is claimed); that the learning rate is the only difference between the arms: the restart also changes the step size of the whole network for 50 epochs; anything beyond CIFAR-10, V = 128, full augmentation, a push to 0.3 at epoch 50 from a recipe run, and these two parents; a mechanism

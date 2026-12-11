@@ -1,0 +1,44 @@
+BLOCK E14 OF THE PRE-REGISTRATION (two ways of filling the codebook: the backbone against the word, at 6,000 and 12,000 steps), applied mechanically
+
+E14-0a: SUPPORTED  {"cells": {"R": {"perplexity_base": 29.289002643372548, "perplexity_arm": 123.3391804265492, "needed": 63.83785171819215, "pass": true}, "P3": {"perplexity_base": 29.289002643372548, "perplexity_arm": 107.79511001051567, "needed": 63.83785171819215, "pass": true}}}
+E14-0b: SUPPORTED  {"cells": {"R": {"perplexity_base": 29.521934762542237, "perplexity_arm": 121.50687501215641, "needed": 63.989257595652454, "pass": true}, "P3": {"perplexity_base": 29.521934762542237, "perplexity_arm": 121.19013809895239, "needed": 63.989257595652454, "pass": true}}}
+E14-1: SUPPORTED  {"mean": 1.708, "ci95": [1.366, 2.049], "threshold": 1.0}
+E14-2: SUPPORTED  {"mean": 1.23, "ci95": [0.9, 1.561], "threshold": 0.75}
+E14-3: SUPPORTED  {"mean": 0.905, "ci95": [0.504, 1.305], "threshold": 0.75}
+E14-4: REFUTED  {"mean": 0.558, "ci95": [0.185, 0.93], "threshold": 0.35}
+
+E14-D  every cell (means over the five seeds)
+  T6_B    used   30.6 perplexity   29.3  I_class 0.016  I_comp 4.415  colour 0.439  class bits 0.228  excess +0.211  I_b 4.57  game 0.1896
+          steps           0    100    300   1000   2500   4500   5000   6000
+          class bits   0.19   0.52   0.45   0.33   0.22   0.13   0.14   0.23
+          I_class      0.01   0.02   0.00   0.00   0.01   0.01   0.01   0.02
+  T6_R    used  128.0 perplexity  123.3  I_class 0.793  I_comp 5.890  colour 0.910  class bits 1.900  excess +1.107  I_b 6.81  game 0.6123
+          steps           0    100    300   1000   2500   4500   5000   6000
+          class bits   0.19   0.53   0.38   0.33   1.46   1.82   1.83   1.90
+          I_class      0.01   0.03   0.04   0.07   0.67   0.77   0.75   0.78
+  T6_P3   used  126.2 perplexity  107.8  I_class 0.315  I_comp 6.052  colour 0.961  class bits 0.192  excess -0.123  I_b 6.49  game 0.5206
+          steps           0    100    300   1000   2500   4500   5000   6000
+          class bits   0.19   0.83   0.43   0.28   0.15   0.10   0.12   0.19
+          I_class      0.01   0.34   0.06   0.06   0.07   0.15   0.20   0.31
+  T12_B   used   31.0 perplexity   29.5  I_class 0.019  I_comp 4.408  colour 0.446  class bits 0.123  excess +0.104  I_b 4.57  game 0.1985
+          steps           0    100    300   1000   2500   4500   5000   6000   9000  11000  12000
+          class bits   0.19   0.55   0.44   0.19   0.10   0.03   0.05   0.07   0.06   0.07   0.12
+          I_class      0.01   0.02   0.01   0.01   0.00   0.00   0.01   0.01   0.01   0.01   0.02
+  T12_R   used  128.0 perplexity  121.5  I_class 0.760  I_comp 5.802  colour 0.885  class bits 2.103  excess +1.343  I_b 6.72  game 0.5892
+          steps           0    100    300   1000   2500   4500   5000   6000   9000  11000  12000
+          class bits   0.19   0.51   0.34   0.32   1.52   1.89   1.92   1.96   2.03   2.05   2.10
+          I_class      0.01   0.02   0.03   0.08   0.68   0.79   0.82   0.79   0.78   0.75   0.75
+  T12_P3  used  128.0 perplexity  121.2  I_class 0.641  I_comp 5.736  colour 0.861  class bits 1.198  excess +0.558  I_b 6.62  game 0.5514
+          steps           0    100    300   1000   2500   4500   5000   6000   9000  11000  12000
+          class bits   0.19   0.79   0.37   0.32   0.12   0.13   0.17   0.36   0.88   1.11   1.20
+          I_class      0.01   0.34   0.06   0.05   0.06   0.12   0.13   0.25   0.51   0.60   0.63
+  R_minus_P3_B_T6              +1.708 [+1.366, +2.049]
+  R_minus_P3_I_class_T6        +0.478 [+0.414, +0.541]
+  R_minus_P3_perplexity_T6     +15.544 [+12.067, +19.021]
+  R_minus_P3_B_T12             +0.905 [+0.504, +1.305]
+  R_minus_P3_I_class_T12       +0.119 [+0.011, +0.228]
+  R_minus_P3_perplexity_T12    +0.317 [-1.539, +2.173]
+  B_gap_change_12_minus_6      -0.803 [-1.238, -0.368]
+
+May claim: on new seeds, under two fillings with similar utilisation the Sender's backbone reads at least 1.0 bit more of the class under the revival, a gap at least 0.75 bit larger than the gap in the words; doubling the training does not close the gap (it stays at least 0.75 bit); with doubled training the balance arm's backbone reads clearly more of the class than its word says (mean excess above 0.35 bit)
+Never claim: that the cutting of clusters is what makes the revival differ (R and P3 differ in more than that: P3 changes the objective for the whole run, R rewrites rows of the Sender's head); that equal utilisation means equal semantics; anything beyond this synthetic world, V and recipe; anything about CIFAR-10 or natural images

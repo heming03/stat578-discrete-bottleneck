@@ -1,0 +1,15 @@
+BLOCK E13 OF THE PRE-REGISTRATION (g on a held-out configuration: colour and size copied), applied mechanically
+
+E13-0: SUPPORTED  {"failed_V": [], "k_min": {"48": 48, "96": 93}}
+E13-1: SUPPORTED  {"mean_abs_gap": 0.01}
+E13-2: SUPPORTED  {"mean_abs_gap": 0.024}
+E13-3: REFUTED  {"mean_excess": {"48": -0.002757181062712255, "96": -0.023519322201696412}}
+
+E13-D  every cell (means over the five seeds)
+  V48_B  k 11.0 [12, 13, 11, 9, 10]  phi_c 0.027 [0.051 0.025 0.026 0.015 0.016]  g24 0.000  g8 0.145  colour 0.642  size 0.186  bg 0.006  class bits 0.76  game 0.0620
+  V48_R  k 48.0 [48, 48, 48, 48, 48]  phi_c 0.384 [0.387 0.380 0.400 0.362 0.392]  g24 0.387  g8 1.000  colour 0.897  size 0.726  bg 0.001  class bits 1.50  game 0.3317
+  V96_B  k 15.0 [17, 14, 16, 14, 14]  phi_c 0.043 [0.041 0.059 0.039 0.033 0.044]  g24 0.000  g8 0.334  colour 0.752  size 0.317  bg 0.001  class bits 0.82  game 0.0941
+  V96_R  k 95.4 [96, 96, 96, 96, 93]  phi_c 0.715 [0.721 0.727 0.729 0.710 0.689]  g24 0.739  g8 1.000  colour 0.985  size 0.917  bg 0.001  class bits 1.85  game 0.5293
+
+May claim: on a held-out configuration the filled word's class share is within 0.1 of g computed with every copied factor as a competitor, at both sizes
+Never claim: that g explains why training chooses a code; that readability decides which copied factors are kept (not manipulated here); anything beyond this synthetic world and recipe; anything about CIFAR-10 or natural images

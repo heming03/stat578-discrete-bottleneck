@@ -1,0 +1,14 @@
+# Block H (2026-11-20): SimCLR itself with a discrete bottleneck (train_simclr.py): the 128-d projection cut to 7 bits (the nominal 7 bits of V = 128 and of
+# the game's 7-bit codes), 'sigmoid' backward pass (tanh(z/2), the softmax Jacobian of the game's bit messages), temperature 0.5, 100 epochs, the same
+# backbone, optimiser and readouts as the game.  Full augmentation (3 seeds) and crop-and-flip only (3 seeds), plus continuous SimCLR under crop-only
+# (full-augmentation continuous SimCLR: simclr_T0.5_s0-2 exist).  Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block H").
+# One seed of each of the three cells in turn, so that a partial result is a complete comparison.  About 28 minutes each.
+simclrb7sig_s0 --seed 0 --temperature 0.5 --bits 7 --quant sigmoid
+simclrb7sig_crop_s0 --seed 0 --temperature 0.5 --bits 7 --quant sigmoid --aug crop
+simclr_T0.5_crop_s0 --seed 0 --temperature 0.5 --aug crop
+simclrb7sig_s1 --seed 1 --temperature 0.5 --bits 7 --quant sigmoid
+simclrb7sig_crop_s1 --seed 1 --temperature 0.5 --bits 7 --quant sigmoid --aug crop
+simclr_T0.5_crop_s1 --seed 1 --temperature 0.5 --aug crop
+simclrb7sig_s2 --seed 2 --temperature 0.5 --bits 7 --quant sigmoid
+simclrb7sig_crop_s2 --seed 2 --temperature 0.5 --bits 7 --quant sigmoid --aug crop
+simclr_T0.5_crop_s2 --seed 2 --temperature 0.5 --aug crop

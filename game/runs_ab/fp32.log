@@ -1,0 +1,12 @@
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0  165.2s  loss=3.8444  train_acc=0.125  | test_acc=0.629  rank_s=9.8 rank_r=10.7
+epoch   1  143.6s  loss=2.5836  train_acc=0.381  | test_acc=0.893  rank_s=17.2 rank_r=16.9
+epoch   2  145.1s  loss=1.8545  train_acc=0.563  | test_acc=0.993  rank_s=19.5 rank_r=17.7
+epoch   3  145.1s  loss=1.4668  train_acc=0.667  | test_acc=0.996  rank_s=22.0 rank_r=21.1
+epoch   4  145.0s  loss=1.2481  train_acc=0.727  | test_acc=1.000  rank_s=21.2 rank_r=21.5
+saved runs_ab/fp32/game.pt

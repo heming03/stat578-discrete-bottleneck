@@ -1,0 +1,24 @@
+BLOCK CB OF THE PRE-REGISTRATION (is the CIFAR-10 interaction of the one-word channel a matter of how many symbols it uses?), applied mechanically
+
+CB0a: SUPPORTED  {"mean_used": {"full": 128.0, "crop": 124.4}, "threshold": 96.0}
+CB0b: SUPPORTED  {"cells": {"full": {"mean": 82.4, "ci95": [75.62292032214465, 89.17707967785536]}, "crop": {"mean": 57.4, "ci95": [53.41569045379253, 61.38430954620747]}}}
+CB1: SUPPORTED  {"mean": 11.922, "ci95": [11.49038385557605, 12.35361028504895], "threshold": 5.0, "per_seed": [11.889994144439697, 11.969998478889465, 12.339997291564941, 11.379995942115784, 12.029999494552612]}
+CB2: REFUTED  {"mean": 0.362, "ci95": [-0.8802836563166081, 1.6042833950098454], "threshold": 5.0, "per_seed": [-0.32999515533447266, -0.5300045013427734, 1.3700008392333984, 1.5299975872039795, -0.22999942302703857]}
+CB3: REFUTED  {"mean": 2.626, "ci95": [1.2875585956505227, 3.9644414978095606], "threshold": 5.0, "per_seed": [1.5500009059906006, 1.639997959136963, 4.1700005531311035, 2.9100000858306885, 2.860000729560852]}
+CB4: SUPPORTED  {"mean": 12.382, "ci95": [11.674178923550858, 13.089818869646773], "threshold": 5.0, "per_seed": [11.779996752738953, 11.969998478889465, 12.409999966621399, 13.249996304512024, 12.500002980232239]}
+
+CB5  every cell (means over the seeds): probe (percent), symbols used, the game's test accuracy
+  crop_w0.01   probe  37.46  [38.42 38.20 36.09 36.97 37.62]   used 22.6   game acc 0.0978
+  crop_w0.1    probe  39.72  [39.63 39.38 39.74 39.92 39.95]   used 80.0   game acc 0.3071
+  crop_w0.3    probe  40.09  [39.97 39.84 40.26 39.88 40.48]   used 124.4   game acc 0.4307
+  crop_wcont   probe  61.05  [61.11 60.91 61.01 60.93 61.27]   used -   game acc 1.0000
+  full_w0.01   probe  67.10  [67.32 67.29 67.00 67.26 66.62]   used 39.4   game acc 0.1798
+  full_w0.1    probe  69.46  [68.75 69.00 69.35 70.55 69.65]   used 121.8   game acc 0.4037
+  full_w0.3    probe  69.36  [69.20 69.46 69.80 68.64 69.71]   used 128.0   game acc 0.4118
+  full_wcont   probe  78.40  [78.45 78.56 78.21 78.31 78.47]   used -   game acc 1.0000
+  interaction at w = 0.01  +12.28 [+11.06, +13.51]  per seed +11.56 +11.44 +13.71 +12.91 +11.80
+  interaction at w = 0.1   +12.38 [+11.67, +13.09]  per seed +11.78 +11.97 +12.41 +13.25 +12.50
+  interaction at w = 0.3   +11.92 [+11.49, +12.35]  per seed +11.89 +11.97 +12.34 +11.38 +12.03
+
+May claim: the extra loss that removing the colour jitter costs the one-word channel remains at least 5 points (11.9) when a usage-balance weight of 0.3 makes the word use at least 96 of its 128 symbols under both policies; the interaction is not shown to shrink by 5 points when the codebook is filled: it is not a codebook-use artefact of this recipe; at the intermediate weight 0.1, which raises the symbols used by at least 20, the interaction is also at least 5 points (12.4)
+Never claim: that the usage-balance weight changes only the number of symbols used; anything beyond CIFAR-10, V = 128, this recipe and 100 epochs; anything about CIFAR-100; that unused symbols play no role at other capacities; that the mechanism is that of the synthetic world

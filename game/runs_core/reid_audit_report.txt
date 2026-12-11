@@ -1,0 +1,36 @@
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project_dev/game/reid_audit.py:72: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(ck_path, map_location=device)
+V4_s0                  sender: stored 0.0158 | fixed draw strict 0.0158 aware 0.0157 | mean over 4 draws 0.0173 [0.0157, 0.0188] | tie rows 49 | reproduces True | rules agree False
+V4_s1                  sender: stored 0.0130 | fixed draw strict 0.0130 aware 0.0130 | mean over 4 draws 0.0160 [0.0130, 0.0207] | tie rows 35 | reproduces True | rules agree False
+V4_s2                  sender: stored 0.0174 | fixed draw strict 0.0174 aware 0.0174 | mean over 4 draws 0.0161 [0.0156, 0.0174] | tie rows 42 | reproduces True | rules agree False
+V4_s3                  sender: stored 0.0146 | fixed draw strict 0.0146 aware 0.0146 | mean over 4 draws 0.0154 [0.0139, 0.0166] | tie rows 42 | reproduces True | rules agree False
+V4_s4                  sender: stored 0.0148 | fixed draw strict 0.0148 aware 0.0148 | mean over 4 draws 0.0158 [0.0148, 0.0183] | tie rows 41 | reproduces True | rules agree False
+V32_s0                 sender: stored 0.1832 | fixed draw strict 0.1832 aware 0.1832 | mean over 4 draws 0.1770 [0.1726, 0.1832] | tie rows 12 | reproduces True | rules agree False
+V32_s1                 sender: stored 0.1806 | fixed draw strict 0.1806 aware 0.1806 | mean over 4 draws 0.1797 [0.1730, 0.1898] | tie rows 14 | reproduces True | rules agree True
+V32_s2                 sender: stored 0.1286 | fixed draw strict 0.1286 aware 0.1286 | mean over 4 draws 0.1306 [0.1214, 0.1388] | tie rows 15 | reproduces True | rules agree True
+V128_s0                sender: stored 0.3252 | fixed draw strict 0.3252 aware 0.3252 | mean over 4 draws 0.3307 [0.3246, 0.3394] | tie rows 10 | reproduces True | rules agree True
+V128_s1                sender: stored 0.3772 | fixed draw strict 0.3772 aware 0.3772 | mean over 4 draws 0.3724 [0.3640, 0.3772] | tie rows 6 | reproduces True | rules agree True
+V128_s2                sender: stored 0.3254 | fixed draw strict 0.3254 aware 0.3254 | mean over 4 draws 0.3305 [0.3254, 0.3342] | tie rows 6 | reproduces True | rules agree False
+V128_s3                sender: stored 0.3504 | fixed draw strict 0.3504 aware 0.3504 | mean over 4 draws 0.3519 [0.3472, 0.3622] | tie rows 5 | reproduces True | rules agree True
+V128_s4                sender: stored 0.3632 | fixed draw strict 0.3632 aware 0.3632 | mean over 4 draws 0.3713 [0.3632, 0.3768] | tie rows 9 | reproduces True | rules agree True
+V512_s0                sender: stored 0.4808 | fixed draw strict 0.4808 aware 0.4808 | mean over 4 draws 0.4839 [0.4762, 0.4928] | tie rows 3 | reproduces True | rules agree True
+V512_s1                sender: stored 0.4912 | fixed draw strict 0.4912 aware 0.4912 | mean over 4 draws 0.4966 [0.4912, 0.5024] | tie rows 4 | reproduces True | rules agree True
+V512_s2                sender: stored 0.4964 | fixed draw strict 0.4964 aware 0.4964 | mean over 4 draws 0.4998 [0.4964, 0.5042] | tie rows 3 | reproduces True | rules agree True
+V2048_s0               sender: stored 0.5244 | fixed draw strict 0.5244 aware 0.5244 | mean over 4 draws 0.5338 [0.5244, 0.5412] | tie rows 3 | reproduces True | rules agree True
+V2048_s1               sender: stored 0.5298 | fixed draw strict 0.5298 aware 0.5298 | mean over 4 draws 0.5352 [0.5298, 0.5414] | tie rows 4 | reproduces True | rules agree True
+V4_relaxed_s0          sender: stored 0.1710 | fixed draw strict 0.1710 aware 0.1710 | mean over 4 draws 0.1668 [0.1626, 0.1710] | tie rows 13 | reproduces True | rules agree True
+V4_relaxed_s1          sender: stored 0.1760 | fixed draw strict 0.1760 aware 0.1760 | mean over 4 draws 0.1713 [0.1626, 0.1760] | tie rows 12 | reproduces True | rules agree True
+V32_relaxed_s0         sender: stored 0.6976 | fixed draw strict 0.6976 aware 0.6976 | mean over 4 draws 0.7059 [0.6976, 0.7114] | tie rows 1 | reproduces True | rules agree True
+V32_relaxed_s1         sender: stored 0.6968 | fixed draw strict 0.6968 aware 0.6968 | mean over 4 draws 0.6958 [0.6886, 0.6990] | tie rows 3 | reproduces True | rules agree False
+V128_relaxed_s0        sender: stored 0.7766 | fixed draw strict 0.7766 aware 0.7766 | mean over 4 draws 0.7784 [0.7738, 0.7840] | tie rows 2 | reproduces True | rules agree True
+V128_relaxed_s1        sender: stored 0.7780 | fixed draw strict 0.7780 aware 0.7780 | mean over 4 draws 0.7802 [0.7780, 0.7832] | tie rows 2 | reproduces True | rules agree True
+V512_relaxed_s0        sender: stored 0.7926 | fixed draw strict 0.7926 aware 0.7926 | mean over 4 draws 0.7888 [0.7826, 0.7926] | tie rows 2 | reproduces True | rules agree True
+V512_relaxed_s1        sender: stored 0.7940 | fixed draw strict 0.7940 aware 0.7940 | mean over 4 draws 0.7914 [0.7876, 0.7948] | tie rows 2 | reproduces True | rules agree True
+V2048_relaxed_s0       sender: stored 0.7724 | fixed draw strict 0.7724 aware 0.7724 | mean over 4 draws 0.7771 [0.7724, 0.7816] | tie rows 2 | reproduces True | rules agree True
+V2048_relaxed_s1       sender: stored 0.7778 | fixed draw strict 0.7778 aware 0.7778 | mean over 4 draws 0.7808 [0.7778, 0.7837] | tie rows 2 | reproduces True | rules agree False
+
+checked 28 checkpoints; stored value not reproduced or tie rule mattered: ['V4_s0', 'V4_s1', 'V4_s2', 'V4_s3', 'V4_s4', 'V32_s0', 'V128_s2', 'V32_relaxed_s1', 'V2048_relaxed_s1']

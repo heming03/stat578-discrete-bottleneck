@@ -1,0 +1,26 @@
+change of the backbone's probe bits under crop-only (crop-only minus full), seed means; model-free change of shared bits in the first row
+                                 mean_r   mean_g   mean_b brightne contrast saturati    edges top_minu left_min
+model-free change                 +0.62    +0.59    +0.67    +0.58    +0.61    +0.92    +0.24    +0.05    +0.02
+SimCLR 7 bits (T 0.5, n=3)        -0.14    -0.22    +0.02    -0.27    -0.20    +1.25    -0.23    -0.39    -0.25
+SimCLR 32 bits (T 0.5, n=3)       +0.17    +0.08    +0.30    +0.03    -0.02    +1.17    +0.12    -0.49    -0.13
+SimCLR 128 bits (T 0.5, n=3)      +0.11    +0.02    +0.22    -0.02    -0.15    +1.13    -0.06    -0.71    -0.26
+SimCLR continuous (T 0.5, n=3)    +0.36    +0.26    +0.40    +0.22    -0.07    +1.12    -0.02    -0.65    -0.20
+game V128 (n=5)                   -0.32    -0.40    -0.17    -0.45    -0.32    +0.97    -0.18    -0.69    -0.14
+game V2048 (n=5)                  -0.09    -0.16    +0.08    -0.21    -0.06    +1.00    -0.22    -0.72    -0.11
+game 7 bits (n=5)                 -0.27    -0.35    -0.12    -0.40    -0.11    +0.93    +0.11    -0.59    -0.17
+game 128 bits (n=5)               +0.62    +0.58    +0.59    +0.55    +0.05    +1.24    +0.02    -0.71    -0.36
+game continuous (n=5)             +0.71    +0.69    +0.63    +0.65    +0.11    +1.19    +0.09    -0.46    -0.44
+
+means over groups of attributes (mean over seeds, sd over the paired per-seed changes)
+                               saturation         5 other colour     layout 3           8 non-saturation  
+SimCLR 7 bits (T 0.5, n=3)     +1.25 (sd 0.10)      -0.16 (sd 0.04)      -0.29 (sd 0.01)      -0.21 (sd 0.03)     
+SimCLR 32 bits (T 0.5, n=3)    +1.17 (sd 0.03)      +0.11 (sd 0.02)      -0.17 (sd 0.02)      +0.01 (sd 0.02)     
+SimCLR 128 bits (T 0.5, n=3)   +1.13 (sd 0.02)      +0.04 (sd 0.03)      -0.34 (sd 0.01)      -0.11 (sd 0.01)     
+SimCLR continuous (T 0.5, n=3) +1.12 (sd 0.01)      +0.24 (sd 0.04)      -0.29 (sd 0.01)      +0.04 (sd 0.03)     
+game V128 (n=5)                +0.97 (sd 0.01)      -0.33 (sd 0.05)      -0.33 (sd 0.02)      -0.33 (sd 0.03)     
+game V2048 (n=5)               +1.00 (sd 0.03)      -0.09 (sd 0.11)      -0.35 (sd 0.01)      -0.19 (sd 0.07)     
+game 7 bits (n=5)              +0.93 (sd 0.04)      -0.25 (sd 0.04)      -0.22 (sd 0.02)      -0.24 (sd 0.03)     
+game 128 bits (n=5)            +1.24 (sd 0.03)      +0.48 (sd 0.01)      -0.35 (sd 0.02)      +0.17 (sd 0.01)     
+game continuous (n=5)          +1.19 (sd 0.02)      +0.56 (sd 0.02)      -0.27 (sd 0.01)      +0.25 (sd 0.01)     
+
+reading: see report/REPORT_NOTES.md, 'Outcome of block F1' (post hoc paragraph).  The registered statistics are in runs_core/f1_report.txt and are not changed.

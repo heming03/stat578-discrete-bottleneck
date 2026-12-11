@@ -1,0 +1,148 @@
+{
+ "channels": {
+  "V128": {
+   "rho": 0.3666666666666667,
+   "per_seed_rho": [
+    0.35,
+    0.35,
+    0.26666666666666666,
+    0.35,
+    0.35
+   ],
+   "saturation_share": 1.0,
+   "delta_bits": {
+    "mean_r": -0.3154008408299341,
+    "mean_g": -0.39976988831227955,
+    "mean_b": -0.1682912496412194,
+    "brightness": -0.4498960549223444,
+    "contrast": -0.31992357178926384,
+    "saturation": 0.9699895633184928,
+    "edges": -0.17952783932493166,
+    "top_minus_bottom": -0.6881131802333906,
+    "left_minus_right": -0.13558035582629432
+   }
+  },
+  "V2048": {
+   "rho": 0.8166666666666667,
+   "per_seed_rho": [
+    0.8333333333333333,
+    0.8166666666666667,
+    0.9333333333333332,
+    0.8333333333333333,
+    0.45
+   ],
+   "saturation_share": 0.928583358547964,
+   "delta_bits": {
+    "mean_r": -0.08739081705453533,
+    "mean_g": -0.16243558434464261,
+    "mean_b": 0.07698039762903797,
+    "brightness": -0.21263185108319899,
+    "contrast": -0.06295414615874062,
+    "saturation": 1.0009252006164167,
+    "edges": -0.21527666908122756,
+    "top_minus_bottom": -0.7227663429175697,
+    "left_minus_right": -0.10549787286450546
+   }
+  },
+  "7 bits": {
+   "rho": 0.4666666666666666,
+   "per_seed_rho": [
+    0.3,
+    0.41666666666666663,
+    0.4666666666666666,
+    0.5,
+    0.4666666666666666
+   ],
+   "saturation_share": 0.8978158691049788,
+   "delta_bits": {
+    "mean_r": -0.27371864401540136,
+    "mean_g": -0.3544847925482918,
+    "mean_b": -0.12417866279775375,
+    "brightness": -0.3998401260268921,
+    "contrast": -0.11076092034273938,
+    "saturation": 0.926052708347679,
+    "edges": 0.10539788215129398,
+    "top_minus_bottom": -0.5906583168121956,
+    "left_minus_right": -0.17061590473640192
+   }
+  },
+  "128 bits": {
+   "rho": 0.9166666666666666,
+   "per_seed_rho": [
+    0.9166666666666666,
+    0.9166666666666666,
+    0.9166666666666666,
+    0.9166666666666666,
+    0.8666666666666667
+   ],
+   "saturation_share": 0.3414577392805354,
+   "delta_bits": {
+    "mean_r": 0.6205592720859985,
+    "mean_g": 0.5774405041888089,
+    "mean_b": 0.5912780906911097,
+    "brightness": 0.5456572847926378,
+    "contrast": 0.04592710699965874,
+    "saturation": 1.244961530902057,
+    "edges": 0.020195578725517804,
+    "top_minus_bottom": -0.7132385212580351,
+    "left_minus_right": -0.35702511388765623
+   }
+  },
+  "continuous": {
+   "rho": 0.7999999999999999,
+   "per_seed_rho": [
+    0.7999999999999999,
+    0.7999999999999999,
+    0.8166666666666667,
+    0.7999999999999999,
+    0.7999999999999999
+   ],
+   "saturation_share": 0.29335904041544936,
+   "delta_bits": {
+    "mean_r": 0.7102451288232379,
+    "mean_g": 0.6884019563024545,
+    "mean_b": 0.6264371403428017,
+    "brightness": 0.6528213599752322,
+    "contrast": 0.11353291951108091,
+    "saturation": 1.194516895418257,
+    "edges": 0.08590443979618845,
+    "top_minus_bottom": -0.4585188178817132,
+    "left_minus_right": -0.4369608269925905
+   }
+  }
+ },
+ "BC1": {
+  "status": "SUPPORTED",
+  "rho": {
+   "V128": 0.3666666666666667,
+   "V2048": 0.8166666666666667,
+   "7 bits": 0.4666666666666666,
+   "128 bits": 0.9166666666666666,
+   "continuous": 0.7999999999999999
+  }
+ },
+ "BC2": {
+  "status": "SUPPORTED",
+  "rho_128_bits": 0.9166666666666666,
+  "needed": 0.6
+ },
+ "BC3": {
+  "status": "SUPPORTED",
+  "saturation_share": {
+   "V128": 1.0,
+   "V2048": 0.928583358547964,
+   "7 bits": 0.8978158691049788,
+   "128 bits": 0.3414577392805354,
+   "continuous": 0.29335904041544936
+  }
+ },
+ "may_claim": [
+  "the backbone's selection of what the views share grows with channel capacity: from one winner (narrow) to a graded retention (wide)",
+  "the share of the single most shareable attribute (saturation) in the backbone's gain falls as the channel widens"
+ ],
+ "never_claim": [
+  "a capacity law (four channels)",
+  "that the nine coarse attributes capture everything that becomes shareable (they miss the layout information)",
+  "a new principle"
+ ]
+}

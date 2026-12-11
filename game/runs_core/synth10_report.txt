@@ -1,0 +1,39 @@
+BLOCK E10 OF THE PRE-REGISTRATION (does the used codebook, not the nominal vocabulary, decide when the class enters?), applied mechanically
+
+E10-0  manipulation check: SUPPORTED  {"d4_V256": {"pass": true, "kV_R": 0.9984375, "kV_B": 0.175, "diff": 0.8234375, "ci95": [0.7936615813402634, 0.8532134186597367]}, "d4_V128": {"pass": true, "kV_R": 1.0, "kV_B": 0.2203125, "diff": 0.7796875, "ci95": [0.7610312070771013, 0.7983437929228987]}, "d0_V16": {"pass": true, "kV_R": 1.0, "kV_B": 0.4625, "diff": 0.5375, "ci95": [0.44903201143916516, 0.6259679885608348]}, "d4_V64": {"pass": true, "kV_R": 1.0, "kV_B": 0.340625, "diff": 0.659375, "ci95": [0.6275010147220339, 0.6912489852779662]}, "d0_V8": {"pass": true, "kV_R": 1.0, "kV_B": 0.75, "diff": 0.25, "ci95": [0.14026896519215726, 0.35973103480784274]}}
+E10-1  d4 V256: revival brings the class in: SUPPORTED  {"mean": 2.315, "ci95": [2.201, 2.428], "B_R": 2.455, "B_B": 0.14}
+E10-2  d4 V128: the same: SUPPORTED  {"mean": 1.979, "ci95": [1.756, 2.201], "B_R": 2.098, "B_B": 0.119}
+E10-3  negative control d4 V64: SUPPORTED  {"B_R": 0.309, "ci95": [0.138, 0.48], "threshold": 1.0}
+E10-4  d0 V16: revival brings the class in: SUPPORTED  {"mean": 1.708, "ci95": [1.048, 2.367], "B_R": 2.398, "B_B": 0.691}
+E10-5  negative control d0 V8: REFUTED  {"B_R": 0.828, "ci95": [0.524, 1.131], "threshold": 0.6}
+E10-6  P (balance 0.1) at d4 V256: SUPPORTED  {"kV_P": 0.996, "B_P": 2.13}
+E10-7a  rho_obj rises at d4 V256: SUPPORTED  {"mean": 0.342, "ci95": [0.328, 0.355], "threshold": 0.1}
+E10-7b  rho_obj rises at d0 V16: SUPPORTED  {"mean": 0.249, "ci95": [0.159, 0.34], "threshold": 0.1}
+
+E10-D  every cell (means over the five seeds): B = class probe bits, k = symbols used on the clean states, I = I(M; b), rho_obj = I / I_opt, phi = the word's shares
+  d0_V8_B      B  0.25  [0.22 0.19 0.23 0.30 0.29]   k    6.0  k/V 0.75   I  2.07  rho_obj 0.688   phi shape 0.01 colour 0.66 pos 0.00   revived 0
+  d0_V8_R      B  0.83  [0.92 1.19 0.75 0.53 0.75]   k    8.0  k/V 1.00   I  2.50  rho_obj 0.834   phi shape 0.04 colour 0.74 pos 0.00   revived 2
+  d0_V16_B     B  0.69  [0.30 0.36 1.03 0.41 1.35]   k    7.4  k/V 0.46   I  2.35  rho_obj 0.587   phi shape 0.02 colour 0.72 pos 0.00   revived 0
+  d0_V16_P     B  2.16  [2.25 1.82 2.28 2.25 2.19]   k   14.6  k/V 0.91   I  3.17  rho_obj 0.791   phi shape 0.24 colour 0.78 pos 0.01   revived 0
+  d0_V16_R     B  2.40  [2.46 2.43 2.22 2.45 2.42]   k   16.0  k/V 1.00   I  3.35  rho_obj 0.836   phi shape 0.28 colour 0.77 pos 0.01   revived 13
+  d0_V32_B     B  1.52  [2.09 1.42 1.84 1.66 0.59]   k    9.8  k/V 0.31   I  2.75  rho_obj 0.559   phi shape 0.09 colour 0.79 pos 0.01   revived 0
+  d0_V32_R     B  2.58  [2.58 2.58 2.57 2.58 2.58]   k   32.0  k/V 1.00   I  4.51  rho_obj 0.918   phi shape 0.64 colour 0.91 pos 0.01   revived 58
+  d4_V64_B     B  0.24  [0.31 0.44 0.37 0.02 0.05]   k   21.8  k/V 0.34   I  4.06  rho_obj 0.680   phi shape 0.01 colour 0.30 pos 0.90   revived 0
+  d4_V64_R     B  0.31  [0.24 0.20 0.52 0.38 0.21]   k   64.0  k/V 1.00   I  5.83  rho_obj 0.975   phi shape 0.03 colour 0.83 pos 0.99   revived 75
+  d4_V128_B    B  0.12  [0.19 0.14 0.11 0.05 0.11]   k   28.2  k/V 0.22   I  4.50  rho_obj 0.647   phi shape 0.00 colour 0.42 pos 0.95   revived 0
+  d4_V128_R    B  2.10  [2.27 2.23 1.87 2.20 1.91]   k  128.0  k/V 1.00   I  6.79  rho_obj 0.977   phi shape 0.30 colour 0.89 pos 0.98   revived 246
+  d4_V256_B    B  0.14  [0.21 0.09 0.15 0.07 0.18]   k   44.8  k/V 0.17   I  5.11  rho_obj 0.650   phi shape 0.01 colour 0.60 pos 0.97   revived 0
+  d4_V256_P    B  2.13  [2.00 2.13 2.28 2.07 2.16]   k  255.0  k/V 1.00   I  7.69  rho_obj 0.977   phi shape 0.64 colour 0.86 pos 0.97   revived 0
+  d4_V256_R    B  2.45  [2.50 2.48 2.39 2.50 2.40]   k  255.6  k/V 1.00   I  7.80  rho_obj 0.992   phi shape 0.65 colour 0.93 pos 0.97   revived 666
+  paired differences against B (mean [95% t interval]):
+  d0_V8_R-B        B +0.582 [+0.229, +0.936]   k +2.000 [+1.122, +2.878]   I +0.436 [-0.019, +0.891]   rho +0.145 [-0.006, +0.297]
+  d0_V16_R-B       B +1.708 [+1.048, +2.367]   k +8.600 [+7.185, +10.015]   I +0.997 [+0.634, +1.360]   rho +0.249 [+0.159, +0.340]
+  d0_V16_P-B       B +1.468 [+0.905, +2.032]   k +7.200 [+4.656, +9.744]   I +0.817 [+0.434, +1.200]   rho +0.204 [+0.108, +0.300]
+  d0_V32_R-B       B +1.055 [+0.341, +1.769]   k +22.200 [+20.581, +23.819]   I +1.765 [+1.484, +2.045]   rho +0.359 [+0.302, +0.416]
+  d4_V64_R-B       B +0.070 [-0.218, +0.358]   k +42.200 [+40.160, +44.240]   I +1.764 [+1.583, +1.944]   rho +0.295 [+0.265, +0.325]
+  d4_V128_R-B      B +1.979 [+1.756, +2.201]   k +99.800 [+97.412, +102.188]   I +2.290 [+2.118, +2.461]   rho +0.330 [+0.305, +0.354]
+  d4_V256_R-B      B +2.315 [+2.201, +2.428]   k +210.800 [+203.177, +218.423]   I +2.689 [+2.583, +2.796]   rho +0.342 [+0.328, +0.355]
+  d4_V256_P-B      B +1.990 [+1.834, +2.145]   k +210.200 [+202.280, +218.120]   I +2.574 [+2.413, +2.734]   rho +0.327 [+0.307, +0.348]
+
+May claim: a negative control failed (E10-5): the revival changes how the class is learned even where the word cannot make room for it, so no gain at a larger V can be attributed to the codebook size; at d4, V = 256 a ten times stronger usage-balance weight also fills the codebook and brings the class in (this arm has no negative control)
+Never claim: anything about CIFAR-10 or natural images; that reviving unused symbols is a good training method; that the threshold equals the number of competitor states; a capacity law; that unused symbols are the only cause of the shortfall against the information-optimal code; a theorem

@@ -1,0 +1,17 @@
+BLOCK BW OF THE PRE-REGISTRATION (when does a late usage-balance push stop working?), applied mechanically
+
+BW0: SUPPORTED  {"u_at_push": {"10": [36.0, 41.0, 38.0, 38.0, 41.0], "25": [43.0, 37.0, 36.0, 42.0, 40.0], "50": [37.0, 39.0, 42.0, 39.0, 43.0]}, "threshold": 60.0}
+BW1: SUPPORTED  {"mean": 32.6, "ci95": [21.578, 43.622], "threshold": 20.0}
+BW2: REFUTED  {"mean": 4.6, "ci95": [-2.511, 11.711], "threshold": 20.0}
+BW3: REFUTED  {"mean": 0.0, "ci95": [0.0, 0.0], "threshold": 20.0}
+BW4: SUPPORTED  {"mean": 32.6, "ci95": [21.578, 43.622], "threshold": 20.0}
+BW5: SUPPORTED  {"largest_gap": {"10": 0.0, "25": 1.0, "50": 0.0}, "threshold": 3.0}
+
+BW-D, cell means: symbols in use after P epochs, P + 10 epochs and at the end; probe (percent); the game's test accuracy; births and deaths from epoch P (per seed)
+  full_p10   used 38.8/71.4/71.4   probe 66.95  acc 0.2812   births [47, 29, 33, 31, 23] deaths [0, 0, 0, 0, 0]
+  full_p25   used 39.6/44.0/44.2   probe 66.61  acc 0.2002   births [0, 8, 13, 0, 2] deaths [0, 0, 0, 0, 0]
+  full_p50   used 40.0/40.0/40.0   probe 67.15  acc 0.1866   births [0, 0, 0, 0, 0] deaths [0, 0, 0, 0, 0]
+  crop_p25   used 24.3/51.7/51.7   probe 36.44  acc 0.2240   births [33, 27, 22] deaths [0, 0, 0]
+
+May claim: a push of weight 0.3 at epoch 10 still brings at least 20 new symbols into use on average (full augmentation); a push at epoch 25, 50 brings fewer than 20 new symbols into use on average (full augmentation); later pushes reach fewer symbols: the push at epoch 10 brings at least 20 more new symbols than the push at epoch 50; after a push the count is constant again within ten epochs (within 3 symbols of its final value in every run)
+Never claim: that a push changes only the symbols in use: while 0.3 applies, the backbone's gradient changes too; that the end of the window is a property of the epoch rather than of the learning-rate phase or of the training so far; anything beyond CIFAR-10, one word of V = 128, this recipe, 100 epochs and a push to weight 0.3; a mechanism

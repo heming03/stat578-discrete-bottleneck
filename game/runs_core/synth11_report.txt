@@ -1,0 +1,30 @@
+BLOCK E11 OF THE PRE-REGISTRATION (at which colour noise does training keep the class that the objective prefers?), applied mechanically
+
+E11-0: SUPPORTED  {"failed_eps": []}
+E11-1: SUPPORTED  {"phi_c": 0.004, "phi_colour": 0.602}
+E11-2: REFUTED  {"phi_c": {"0.15": 0.10061391044520636, "0.3": 0.9518463828418918}}
+E11-3: REFUTED  {"phi_c": 0.853}
+E11-4: SUPPORTED  {"phi_c": 0.877}
+E11-5: SUPPORTED  {"means": [0.004, 0.101, 0.952, 0.853, 0.755, 0.863, 0.877], "largest_drop": 0.099}
+E11-6: REFUTED  {"mean": -0.199, "ci95": [-0.478, 0.081], "threshold": 0.2}
+E11-7: SUPPORTED  {"eps50_cb": 0.15, "eps50_none": 0.3}
+
+E11-D  every cell (means over the five seeds): phi_c (seeds), colour share, exact class share, class bits B, rho (learned I over the theory's best), game accuracy
+  e0.00_cb     phi_c 0.496 [0.40 0.44 0.34 0.78 0.52]  colour 0.112  exact 0.496  B 2.50  rho 0.589  game 0.0286
+  e0.00_none   phi_c 0.004 [0.00 0.00 0.00 0.01 0.00]  colour 0.602  exact 0.004  B 0.26  rho 0.622  game 0.0359
+  e0.15_cb     phi_c 0.682 [0.69 0.58 0.90 0.64 0.60]  colour 0.006  exact 0.684  B 2.58  rho 0.660  game 0.0330
+  e0.15_none   phi_c 0.101 [0.00 0.00 0.20 0.29 0.00]  colour 0.504  exact 0.100  B 0.81  rho 0.377  game 0.0313
+  e0.30_cb     phi_c 0.753 [0.64 0.56 0.98 0.61 0.98]  colour 0.001  exact 0.753  B 2.58  rho 0.739  game 0.0360
+  e0.30_none   phi_c 0.952 [0.92 0.98 0.96 0.97 0.92]  colour 0.013  exact 0.952  B 2.58  rho 0.938  game 0.0483
+  e0.45_cb     phi_c 0.764 [0.50 0.72 1.00 0.64 0.96]  colour 0.001  exact 0.764  B 2.58  rho 0.751  game 0.0364
+  e0.45_none   phi_c 0.853 [0.97 0.73 0.94 0.93 0.70]  colour 0.001  exact 0.853  B 2.58  rho 0.840  game 0.0418
+  e0.60_cb     phi_c 0.874 [0.95 0.71 0.99 0.72 1.00]  colour 0.001  exact 0.874  B 2.58  rho 0.857  game 0.0414
+  e0.60_none   phi_c 0.755 [0.74 0.74 0.85 0.70 0.74]  colour 0.001  exact 0.756  B 2.58  rho 0.743  game 0.0338
+  e0.75_cb     phi_c 0.725 [0.64 0.71 0.97 0.60 0.71]  colour 0.001  exact 0.726  B 2.58  rho 0.712  game 0.0337
+  e0.75_none   phi_c 0.863 [0.98 0.78 0.99 0.60 0.97]  colour 0.001  exact 0.865  B 2.58  rho 0.849  game 0.0396
+  e0.90_cb     phi_c 0.843 [0.99 0.64 0.93 0.93 0.72]  colour 0.001  exact 0.843  B 2.58  rho 0.827  game 0.0399
+  e0.90_none   phi_c 0.877 [0.99 0.74 0.97 0.69 1.00]  colour 0.001  exact 0.877  B 2.58  rho 0.860  game 0.0414
+  eps50: none 0.3, cb 0.15; value of the class ignored at eps 0.15: 1.20599094000311 bit
+
+May claim: E11-2 refuted: at colour noise 0.15 or 0.3 the word already gives the class more than 0.2 of its entropy; training first keeps the class at colour noise 0.30; at 0.15 it still keeps the colour although the class is worth 1.21 bit to the objective; with the class readable at the start the switch comes at a smaller colour noise (0.15 against 0.3)
+Never claim: a general exchange rate between readability and information; anything beyond this synthetic world, V = 8, this recipe and 6,000 steps; that readability is the only thing that selects a code; anything about CIFAR-10 or natural images

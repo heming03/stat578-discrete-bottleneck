@@ -1,0 +1,38 @@
+POST HOC, EXPLORATORY: symbols used after the starts of E8 and E8b (27 cells)
+
+  s6   V=8   start cb    (syn8, n=5)  k   5.4 [6 5 5 6 5]   class bits 2.53   word's class share 0.49
+  s6   V=8   start ckb   (syn8, n=5)  k   5.0 [6 4 4 5 6]   class bits 1.92   word's class share 0.19
+  s6   V=8   start cr    (syn8, n=5)  k   5.4 [6 6 5 5 5]   class bits 0.46   word's class share 0.02
+  s6   V=8   start cs    (syn8, n=5)  k   5.4 [6 7 5 4 5]   class bits 1.00   word's class share 0.13
+  s6   V=8   start kb    (syn8, n=5)  k   5.6 [6 5 5 7 5]   class bits 0.26   word's class share 0.00
+  s6   V=8   start none  (syn8, n=5)  k   6.0 [6 6 5 6 7]   class bits 0.26   word's class share 0.01
+  s6   V=8   start pb    (syn8b, n=5)  k   4.2 [5 4 4 4 4]   class bits 0.34   word's class share 0.02
+  s6   V=8   start psb   (syn8b, n=5)  k   4.6 [5 5 5 4 4]   class bits 0.35   word's class share 0.02
+  s6   V=8   start sb    (syn8b, n=5)  k   5.0 [5 5 4 6 5]   class bits 0.26   word's class share 0.00
+  s6   V=16  start cb    (syn8, n=5)  k   6.4 [9 7 6 3 7]   class bits 2.53   word's class share 0.50
+  s6   V=16  start ckb   (syn8, n=5)  k   7.6 [7 9 7 8 7]   class bits 2.46   word's class share 0.36
+  s6   V=16  start cr    (syn8, n=5)  k   6.8 [7 6 6 9 6]   class bits 1.12   word's class share 0.14
+  s6   V=16  start cs    (syn8, n=5)  k   8.8 [10 9 10 7 8]   class bits 1.86   word's class share 0.22
+  s6   V=16  start kb    (syn8, n=5)  k   7.6 [6 8 7 9 8]   class bits 0.97   word's class share 0.02
+  s6   V=16  start none  (syn8, n=5)  k   6.2 [6 5 6 6 8]   class bits 0.39   word's class share 0.00
+  s6   V=16  start pb    (syn8b, n=5)  k   6.8 [6 7 6 7 8]   class bits 0.44   word's class share 0.01
+  s6   V=16  start psb   (syn8b, n=5)  k   6.0 [5 6 6 7 6]   class bits 0.29   word's class share 0.00
+  s6   V=16  start sb    (syn8b, n=5)  k   7.4 [8 8 7 7 7]   class bits 0.60   word's class share 0.04
+  s6   V=64  start cb    (syn8, n=5)  k  12.6 [11 12 13 15 12]   class bits 2.57   word's class share 0.66
+  s6   V=64  start ckb   (syn8, n=5)  k  13.2 [14 13 11 15 13]   class bits 2.56   word's class share 0.41
+  s6   V=64  start none  (syn8, n=5)  k  14.0 [15 13 13 12 17]   class bits 2.17   word's class share 0.19
+  st   V=6   start cb    (syn8, n=5)  k   4.0 [4 3 4 5 4]   class bits 2.48   word's class share 0.52
+  st   V=6   start kb    (syn8, n=5)  k   5.2 [5 6 4 5 6]   class bits 0.48   word's class share 0.03
+  st   V=6   start none  (syn8, n=5)  k   6.0 [6 6 6 6 6]   class bits 0.40   word's class share 0.01
+  st   V=16  start cb    (syn8, n=5)  k   7.0 [9 8 8 3 7]   class bits 2.56   word's class share 0.82
+  st   V=16  start kb    (syn8, n=5)  k   9.6 [9 9 10 10 10]   class bits 2.04   word's class share 0.26
+  st   V=16  start none  (syn8, n=5)  k   8.2 [9 8 6 8 10]   class bits 0.93   word's class share 0.09
+
+Paired, class readable to both (cb) minus random start (none), same seeds: change of the symbols used [95% t interval] and of the word's class share
+  s6   V=8    k  -0.6 [-1.7, +0.5]   class share +0.48 [+0.34, +0.62]
+  s6   V=16   k  +0.2 [-2.8, +3.2]   class share +0.50 [+0.33, +0.66]
+  s6   V=64   k  -1.4 [-5.4, +2.6]   class share +0.47 [+0.30, +0.64]
+  st   V=6    k  -2.0 [-2.9, -1.1]   class share +0.52 [+0.33, +0.71]
+  st   V=16   k  -1.2 [-4.6, +2.2]   class share +0.73 [+0.36, +1.10]
+
+Not shown: what happens when the class is learned DURING the game (E7, E10), rather than given before it.

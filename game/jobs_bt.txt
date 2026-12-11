@@ -1,0 +1,21 @@
+# block BT: 20 runs (train_game_bs.py, queue_bt_polite.sh)
+bt_V128_full_ep_s0 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 0
+bt_V128_crop_ep_s0 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 0
+bt_V128_full_lp_s0 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 0
+bt_V128_crop_lp_s0 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 0
+bt_V128_full_ep_s1 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 1
+bt_V128_crop_ep_s1 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 1
+bt_V128_full_lp_s1 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 1
+bt_V128_crop_lp_s1 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 1
+bt_V128_full_ep_s2 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 2
+bt_V128_crop_ep_s2 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 2
+bt_V128_full_lp_s2 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 2
+bt_V128_crop_lp_s2 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 2
+bt_V128_full_ep_s3 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 3
+bt_V128_crop_ep_s3 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 3
+bt_V128_full_lp_s3 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 3
+bt_V128_crop_lp_s3 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 3
+bt_V128_full_ep_s4 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 4
+bt_V128_crop_ep_s4 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_to 0.01 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 4
+bt_V128_full_lp_s4 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 4
+bt_V128_crop_lp_s4 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_to 0.3 --balance_switch 5 --balance_mode all --save_epochs 5,10,25,50 --seed 4

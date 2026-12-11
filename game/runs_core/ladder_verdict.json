@@ -1,0 +1,114 @@
+{
+ "cells": {
+  "SimCLR T=0.5, shared, MLP head, NT-Xent": {
+   "n": 3,
+   "mean": 84.69666242599487,
+   "values": [
+    84.41999554634094,
+    84.84999537467957,
+    84.81999635696411
+   ]
+  },
+  "SimCLR T=0.1, shared, MLP head, NT-Xent": {
+   "n": 3,
+   "mean": 82.10999766985576,
+   "values": [
+    81.97999596595764,
+    82.10999965667725,
+    82.23999738693237
+   ]
+  },
+  "L1 separate encoders": {
+   "n": 3,
+   "mean": 79.14666533470154,
+   "values": [
+    79.32999730110168,
+    79.08999919891357,
+    79.01999950408936
+   ]
+  },
+  "L2 + linear heads": {
+   "n": 3,
+   "mean": 78.64666382471721,
+   "values": [
+    78.82999777793884,
+    78.66999506950378,
+    78.43999862670898
+   ]
+  },
+  "L3 + one-sided loss (= game)": {
+   "n": 2,
+   "mean": 78.42499613761902,
+   "values": [
+    78.34999561309814,
+    78.49999666213989
+   ]
+  },
+  "continuous game (5 seeds)": {
+   "n": 5,
+   "mean": 78.39999914169312,
+   "values": [
+    78.4500002861023,
+    78.56000065803528,
+    78.2099962234497,
+    78.31000089645386,
+    78.46999764442444
+   ]
+  }
+ },
+ "stage": {
+  "128 bits": {
+   "n": 2,
+   "mean": 78.63499820232391
+  },
+  "32 bits": {
+   "n": 2,
+   "mean": 77.26499736309052
+  },
+  "16 bits": {
+   "n": 2,
+   "mean": 72.26499915122986
+  },
+  "11 bits": {
+   "n": 2,
+   "mean": 69.00999844074249
+  },
+  "one word, V = 2048": {
+   "n": 5,
+   "mean": 70.19199728965759
+  },
+  "7 bits": {
+   "n": 2,
+   "mean": 63.50499987602234
+  },
+  "one word, V = 128": {
+   "n": 5,
+   "mean": 67.09799766540527
+  }
+ },
+ "costs": {
+  "c0_temperature": 2.5866647561391147,
+  "c1_weight_sharing": 2.9633323351542202,
+  "c2_heads": 0.5000015099843296,
+  "c3_loss": 0.22166768709818996
+ },
+ "total_gap": 6.2716662883758545,
+ "HL2": {
+  "status": "SUPPORTED",
+  "L3": 78.42499613761902,
+  "game": 78.39999914169312,
+  "difference": 0.02499699592590332
+ },
+ "HL1": {
+  "status": "REFUTED",
+  "within_2_points": false,
+  "c1_smaller_than_max_c2_c3": false
+ },
+ "may_claim": [
+  "the ladder reproduces the continuous game, so its rung costs are those of the differences between SimCLR and the game (one path, one order)"
+ ],
+ "never_claim": [
+  "which single factor 'causes' the gap when the factors interact (one path, one order)",
+  "anything beyond CIFAR-10, one backbone, 100 epochs"
+ ]
+}

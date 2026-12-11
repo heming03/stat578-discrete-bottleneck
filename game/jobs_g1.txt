@@ -1,0 +1,19 @@
+# Block G (2026-11-20): complete the channel-by-augmentation table to five paired seeds.  The cells with two seeds so far (V = 2048 crop-only, the 7-bit
+# and 128-bit codes under full and crop-only augmentation) get seeds 2, 3, 4, so that the capacity profile of the interaction (none at V = 4, +12.8 at
+# V = 128, about +10.6 at V = 2048, about +6 at 7 bits, about +3 at 128 bits) rests on five seeds everywhere and the capacity-or-format question (7 bits
+# against V = 128, HA') on more than two.  Same arguments as the existing runs.  About 28 minutes each; the most informative cells first.
+crop_V2048_s2 --aug crop --mode discrete --vocab 2048 --seed 2 {RECIPE}
+sigk7_s2 --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 2
+crop_sigk7_s2 --aug crop --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 2
+crop_V2048_s3 --aug crop --mode discrete --vocab 2048 --seed 3 {RECIPE}
+sigk7_s3 --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 3
+crop_sigk7_s3 --aug crop --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 3
+crop_V2048_s4 --aug crop --mode discrete --vocab 2048 --seed 4 {RECIPE}
+sigk7_s4 --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 4
+crop_sigk7_s4 --aug crop --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 4
+sigk128_s2 --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 2
+crop_sigk128_s2 --aug crop --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 2
+sigk128_s3 --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 3
+crop_sigk128_s3 --aug crop --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 3
+sigk128_s4 --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 4
+crop_sigk128_s4 --aug crop --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 4

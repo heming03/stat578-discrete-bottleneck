@@ -1,0 +1,9 @@
+msym2x65536_s0 --mode discrete --vocab 65536 --n_symbols 2 --seed 0 {RECIPE}
+msym8x16_s0 --mode discrete --vocab 16 --n_symbols 8 --seed 0 {RECIPE}
+msym4x256_s0 --mode discrete --vocab 256 --n_symbols 4 --seed 0 {RECIPE}
+msym2x256_s0 --mode discrete --vocab 256 --n_symbols 2 --seed 0 {RECIPE}
+msym4x16_s0 --mode discrete --vocab 16 --n_symbols 4 --seed 0 {RECIPE}
+msym8x4_s0 --mode discrete --vocab 4 --n_symbols 8 --seed 0 {RECIPE}
+clipk128_s0 --mode continuous --msg_dim 128 --quant clip --seed 0
+clipk9_s0 --mode continuous --msg_dim 9 --quant clip --seed 0
+clipk128_s1 --mode continuous --msg_dim 128 --quant clip --seed 1

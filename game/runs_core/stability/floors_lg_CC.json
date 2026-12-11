@@ -1,0 +1,55 @@
+{
+ "name": "lg_CC",
+ "runs": [
+  "lg_V128_CC_s0",
+  "lg_V128_CC_s1",
+  "lg_V128_CC_s2"
+ ],
+ "pairs": [
+  {
+   "a": "lg_V128_CC_s0",
+   "b": "lg_V128_CC_s1",
+   "ari": 0.08192550781086207,
+   "vi_bits": 6.907965433420951,
+   "matched_agreement": 0.2107,
+   "literal_agreement": 0.0101,
+   "receiver_ari": 0.18143356057821874,
+   "receiver_literal": 0.0022,
+   "cka": 0.4225127852274879,
+   "knn10_overlap": 0.22370000183582306,
+   "kmeans_k": 22,
+   "kmeans_ari": 0.2187155816954804,
+   "kmeans_retest_ari": 0.6356746688748175
+  },
+  {
+   "a": "lg_V128_CC_s0",
+   "b": "lg_V128_CC_s2",
+   "ari": 0.07895508686355196,
+   "vi_bits": 6.935591557571651,
+   "matched_agreement": 0.1987,
+   "literal_agreement": 0.0003,
+   "receiver_ari": 0.1778689129199373,
+   "receiver_literal": 0.0001,
+   "cka": 0.40850201796110985,
+   "knn10_overlap": 0.18599000573158264,
+   "kmeans_k": 22,
+   "kmeans_ari": 0.20645262475665763,
+   "kmeans_retest_ari": 0.6582313144391652
+  },
+  {
+   "a": "lg_V128_CC_s1",
+   "b": "lg_V128_CC_s2",
+   "ari": 0.10394777863695817,
+   "vi_bits": 6.794666218284024,
+   "matched_agreement": 0.2449,
+   "literal_agreement": 0.0001,
+   "receiver_ari": 0.20509993344735994,
+   "receiver_literal": 0.0,
+   "cka": 0.4262131303854313,
+   "knn10_overlap": 0.18253999948501587,
+   "kmeans_k": 25,
+   "kmeans_ari": 0.21266698527721906,
+   "kmeans_retest_ari": 0.6592843019488863
+  }
+ ]
+}

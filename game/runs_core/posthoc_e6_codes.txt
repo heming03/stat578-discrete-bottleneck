@@ -1,0 +1,16 @@
+POST HOC reading of the learned codes of block E6 (50 one-word runs; the numbers of a row are the five seeds 20-24 in order)
+I(M;b) = information of the word about what the Receiver sees (bits, factor level, clean latent states, the world's eps); acc = Bayes accuracy of the 128-candidate factor-level game (Monte Carlo, 1500 trials)
+
+c=05  V=4   world S  I(M;b) 1.72 1.28 1.25 1.32 1.08 mean 1.33 | opt 2.00  no-class opt 2.00  class-only 1.92  | learned/opt 0.67 | H(M) mean 1.85 | phi_class 0.00 0.00 0.00 0.00 0.00 phi_colour 0.57 0.42 0.41 0.42 0.35 | acc learned 0.028 opt 0.031
+c=05  V=4   world U  I(M;b) 1.40 1.56 1.47 1.47 1.44 mean 1.47 | opt 1.92  no-class opt 0.43  class-only 1.92  | learned/opt 0.76 | H(M) mean 1.78 | phi_class 0.54 0.60 0.57 0.56 0.55 phi_colour 0.00 0.00 0.00 0.00 0.00 | acc learned 0.027 opt 0.031
+c=05  V=8   world S  I(M;b) 2.02 1.78 1.99 2.16 1.77 mean 1.94 | opt 3.00  no-class opt 3.00  class-only 2.58  | learned/opt 0.65 | H(M) mean 2.40 | phi_class 0.01 0.01 0.00 0.02 0.01 phi_colour 0.65 0.57 0.65 0.68 0.57 | acc learned 0.042 opt 0.062
+c=05  V=8   world U  I(M;b) 2.52 1.65 2.55 2.08 2.56 mean 2.27 | opt 2.64  no-class opt 0.61  class-only 2.58  | learned/opt 0.86 | H(M) mean 2.39 | phi_class 0.97 0.63 0.99 0.80 0.99 phi_colour 0.00 0.00 0.00 0.00 0.00 | acc learned 0.042 opt 0.055
+c=05  V=16  world S  I(M;b) 2.16 2.97 2.60 1.76 1.78 mean 2.25 | opt 4.00  no-class opt 3.18  class-only 2.58  | learned/opt 0.56 | H(M) mean 2.74 | phi_class 0.01 0.00 0.02 0.01 0.01 phi_colour 0.69 0.98 0.80 0.56 0.57 | acc learned 0.056 opt 0.125
+c=05  V=16  world U  I(M;b) 2.52 2.44 2.41 2.51 2.57 mean 2.49 | opt 2.81  no-class opt 0.75  class-only 2.58  | learned/opt 0.89 | H(M) mean 2.76 | phi_class 0.97 0.93 0.92 0.94 0.99 phi_colour 0.00 0.00 0.00 0.00 0.00 | acc learned 0.050 opt 0.083
+c=05  V=64  world S  I(M;b) 3.09 3.51 3.17 3.19 3.23 mean 3.24 | opt 5.63  no-class opt 3.61  class-only 2.58  | learned/opt 0.57 | H(M) mean 3.89 | phi_class 0.27 0.28 0.25 0.29 0.28 phi_colour 0.70 0.89 0.75 0.75 0.74 | acc learned 0.106 opt 0.387
+c=05  V=64  world U  I(M;b) 2.82 2.68 2.64 2.57 2.85 mean 2.71 | opt 3.21  no-class opt 0.75  class-only 2.58  | learned/opt 0.84 | H(M) mean 4.13 | phi_class 0.97 0.92 0.95 0.90 0.95 phi_colour 0.00 0.00 0.00 0.00 0.00 | acc learned 0.096 opt 0.177
+c=100 V=8   world S  I(M;b) 0.54 1.78 2.20 2.26 1.75 mean 1.71 | opt 3.00  no-class opt 3.00  class-only 2.58  | learned/opt 0.57 | H(M) mean 2.60 | phi_class 0.01 0.03 0.04 0.12 0.02 phi_colour 0.01 0.52 0.65 0.61 0.51 | acc learned 0.045 opt 0.062
+c=100 V=8   world U  I(M;b) 0.47 0.51 0.47 0.47 0.48 mean 0.48 | opt 2.64  no-class opt 0.61  class-only 2.58  | learned/opt 0.18 | H(M) mean 2.72 | phi_class 0.01 0.01 0.01 0.01 0.01 phi_colour 0.06 0.00 0.01 0.04 0.05 | acc learned 0.025 opt 0.055
+
+Read: where opt = no-class opt the class factor is not needed by the objective (ties; the learned code cannot be called suboptimal for leaving it out); learned/opt < 1 is a real gap in the objective
+value (approximation or optimisation, not a tie); a learned I(M;b) above the no-class optimum means the word must carry class information.

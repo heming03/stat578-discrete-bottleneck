@@ -1,0 +1,19 @@
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project_dev/game/reid_audit.py:72: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(ck_path, map_location=device)
+V4_s0                  sender: stored 0.0158 | fixed draw strict 0.0144 aware 0.0144 | mean over 4 draws 0.0165 [0.0144, 0.0182] | tie rows 41 | reproduces True | rules agree False
+V4_s1                  sender: stored 0.0130 | fixed draw strict 0.0144 aware 0.0144 | mean over 4 draws 0.0147 [0.0128, 0.0162] | tie rows 43 | reproduces True | rules agree False
+V4_s2                  sender: stored 0.0174 | fixed draw strict 0.0172 aware 0.0172 | mean over 4 draws 0.0167 [0.0156, 0.0176] | tie rows 52 | reproduces True | rules agree False
+V4_s3                  sender: stored 0.0146 | fixed draw strict 0.0158 aware 0.0158 | mean over 4 draws 0.0156 [0.0148, 0.0163] | tie rows 40 | reproduces True | rules agree False
+V4_s4                  sender: stored 0.0148 | fixed draw strict 0.0128 aware 0.0128 | mean over 4 draws 0.0138 [0.0128, 0.0146] | tie rows 35 | reproduces False | rules agree False
+V32_s0                 sender: stored 0.1832 | fixed draw strict 0.1866 aware 0.1866 | mean over 4 draws 0.1800 [0.1732, 0.1866] | tie rows 7 | reproduces False | rules agree True
+V32_s1                 sender: stored 0.1806 | fixed draw strict 0.1806 aware 0.1806 | mean over 4 draws 0.1837 [0.1764, 0.1938] | tie rows 9 | reproduces True | rules agree True
+V32_s2                 sender: stored 0.1286 | fixed draw strict 0.1304 aware 0.1304 | mean over 4 draws 0.1315 [0.1240, 0.1392] | tie rows 11 | reproduces True | rules agree True
+V128_s0                sender: stored 0.3252 | fixed draw strict 0.3260 aware 0.3260 | mean over 4 draws 0.3331 [0.3260, 0.3426] | tie rows 5 | reproduces True | rules agree True
+V128_s1                sender: stored 0.3772 | fixed draw strict 0.3744 aware 0.3744 | mean over 4 draws 0.3719 [0.3650, 0.3767] | tie rows 7 | reproduces False | rules agree False
+V128_s2                sender: stored 0.3254 | fixed draw strict 0.3290 aware 0.3290 | mean over 4 draws 0.3320 [0.3290, 0.3364] | tie rows 8 | reproduces False | rules agree True
+V128_s3                sender: stored 0.3504 | fixed draw strict 0.3470 aware 0.3470 | mean over 4 draws 0.3511 [0.3470, 0.3540] | tie rows 5 | reproduces False | rules agree True
+V128_s4                sender: stored 0.3632 | fixed draw strict 0.3728 aware 0.3728 | mean over 4 draws 0.3700 [0.3652, 0.3748] | tie rows 5 | reproduces False | rules agree True

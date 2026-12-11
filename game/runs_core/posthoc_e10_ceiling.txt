@@ -1,0 +1,20 @@
+POST HOC (after block E10): the exact class share of the word against the ceiling g of a code that keeps the competitor factors (S_c = 8 states in d0, 72 in d4)
+
+  d0  V=8    B  k    6.0  share 0.005 (mi_frac 0.006)   g(V) 0.000 [share - g +0.005]   g(k used) 0.000 [share - g +0.005]   premise: colour 0.66, pos 0.00
+  d0  V=8    R  k    8.0  share 0.036 (mi_frac 0.036)   g(V) 0.000 [share - g +0.036]   g(k used) 0.000 [share - g +0.036]   premise: colour 0.74, pos 0.00
+  d0  V=16   B  k    7.4  share 0.024 (mi_frac 0.024)   g(V) 0.387 [share - g -0.363]   g(k used) 0.010 [share - g +0.014]   premise: colour 0.72, pos 0.00
+  d0  V=16   P  k   14.6  share 0.240 (mi_frac 0.239)   g(V) 0.387 [share - g -0.147]   g(k used) 0.319 [share - g -0.079]   premise: colour 0.79, pos 0.01
+  d0  V=16   R  k   16.0  share 0.278 (mi_frac 0.278)   g(V) 0.387 [share - g -0.109]   g(k used) 0.387 [share - g -0.109]   premise: colour 0.77, pos 0.01
+  d0  V=32   B  k    9.8  share 0.089 (mi_frac 0.089)   g(V) 0.742 [share - g -0.654]   g(k used) 0.087 [share - g +0.002]   premise: colour 0.79, pos 0.01
+  d0  V=32   R  k   32.0  share 0.646 (mi_frac 0.644)   g(V) 0.742 [share - g -0.096]   g(k used) 0.742 [share - g -0.096]   premise: colour 0.91, pos 0.01
+  d4  V=64   B  k   21.8  share 0.005 (mi_frac 0.005)   g(V) 0.000 [share - g +0.005]   g(k used) 0.000 [share - g +0.005]   premise: colour 0.30, pos 0.90
+  d4  V=64   R  k   64.0  share 0.028 (mi_frac 0.028)   g(V) 0.000 [share - g +0.028]   g(k used) 0.000 [share - g +0.028]   premise: colour 0.83, pos 1.00
+  d4  V=128  B  k   28.2  share 0.004 (mi_frac 0.004)   g(V) 0.301 [share - g -0.297]   g(k used) 0.000 [share - g +0.004]   premise: colour 0.42, pos 0.95
+  d4  V=128  R  k  128.0  share 0.309 (mi_frac 0.304)   g(V) 0.301 [share - g +0.009]   g(k used) 0.301 [share - g +0.009]   premise: colour 0.90, pos 1.00
+  d4  V=256  B  k   44.8  share 0.011 (mi_frac 0.011)   g(V) 0.685 [share - g -0.674]   g(k used) 0.000 [share - g +0.011]   premise: colour 0.60, pos 0.98
+  d4  V=256  P  k  255.0  share 0.652 (mi_frac 0.639)   g(V) 0.685 [share - g -0.032]   g(k used) 0.683 [share - g -0.031]   premise: colour 0.88, pos 0.99
+  d4  V=256  R  k  255.6  share 0.664 (mi_frac 0.648)   g(V) 0.685 [share - g -0.021]   g(k used) 0.684 [share - g -0.020]   premise: colour 0.96, pos 1.00
+  all runs  n=70: correlation of share with g(k used) 0.988; mean |share - g(k used)| 0.034, max 0.147
+  d0        n=35: correlation of share with g(k used) 0.987; mean |share - g(k used)| 0.052, max 0.147
+  d4        n=35: correlation of share with g(k used) 0.998; mean |share - g(k used)| 0.016, max 0.072
+  exact share minus mi_frac over the 70 runs: mean +0.0026, largest |difference| 0.0167

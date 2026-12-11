@@ -1,0 +1,20 @@
+# Block F (2026-11-20): a planted shared tag (tagdata.py).  A class-independent b-bit code is written into the corner of every image AFTER the
+# augmentation: shared = both views carry the same code (b bits of information shared across views, whatever the augmentation does);
+# unshared (names tag<b>u_...) = independent codes per view, the placebo.  Full augmentation, seeds 0 and 1 (no-tag partners of the same seeds exist).
+# Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block F") before the first run.  About 28 minutes each; most informative first.
+tag4_V128_s0 --tag_bits 4 --tag_shared 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+tag4_V128_s1 --tag_bits 4 --tag_shared 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+tag4u_V128_s0 --tag_bits 4 --tag_shared 0 --mode discrete --vocab 128 --seed 0 {RECIPE}
+tag4u_V128_s1 --tag_bits 4 --tag_shared 0 --mode discrete --vocab 128 --seed 1 {RECIPE}
+tag4_cont_s0 --tag_bits 4 --tag_shared 1 --mode continuous --seed 0
+tag4_cont_s1 --tag_bits 4 --tag_shared 1 --mode continuous --seed 1
+tag2_V128_s0 --tag_bits 2 --tag_shared 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+tag2_V128_s1 --tag_bits 2 --tag_shared 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+tag6_V128_s0 --tag_bits 6 --tag_shared 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+tag6_V128_s1 --tag_bits 6 --tag_shared 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+tag4_V2048_s0 --tag_bits 4 --tag_shared 1 --mode discrete --vocab 2048 --seed 0 {RECIPE}
+tag4_V2048_s1 --tag_bits 4 --tag_shared 1 --mode discrete --vocab 2048 --seed 1 {RECIPE}
+tag6_cont_s0 --tag_bits 6 --tag_shared 1 --mode continuous --seed 0
+tag6_cont_s1 --tag_bits 6 --tag_shared 1 --mode continuous --seed 1
+tag6_V2048_s0 --tag_bits 6 --tag_shared 1 --mode discrete --vocab 2048 --seed 0 {RECIPE}
+tag6_V2048_s1 --tag_bits 6 --tag_shared 1 --mode discrete --vocab 2048 --seed 1 {RECIPE}

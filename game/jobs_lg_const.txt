@@ -1,0 +1,10 @@
+# Block LG (2026-11-28), constant policies, seeds 0-2: train_game.py, 9 runs; registration in report/REPORT_NOTES.md
+lg_V128_FF_s0 --aug full --mode discrete --vocab 128 --seed 0 --emit argmax --tau 1 --balance 0.01 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CC_s0 --aug crop --mode discrete --vocab 128 --seed 0 --emit argmax --tau 1 --balance 0.01 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_full_b0.3_s0 --aug full --mode discrete --vocab 128 --seed 0 --emit argmax --tau 1 --balance 0.3 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FF_s1 --aug full --mode discrete --vocab 128 --seed 1 --emit argmax --tau 1 --balance 0.01 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CC_s1 --aug crop --mode discrete --vocab 128 --seed 1 --emit argmax --tau 1 --balance 0.01 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_full_b0.3_s1 --aug full --mode discrete --vocab 128 --seed 1 --emit argmax --tau 1 --balance 0.3 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FF_s2 --aug full --mode discrete --vocab 128 --seed 2 --emit argmax --tau 1 --balance 0.01 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CC_s2 --aug crop --mode discrete --vocab 128 --seed 2 --emit argmax --tau 1 --balance 0.01 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_full_b0.3_s2 --aug full --mode discrete --vocab 128 --seed 2 --emit argmax --tau 1 --balance 0.3 --balance_mode all --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99

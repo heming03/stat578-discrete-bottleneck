@@ -1,0 +1,9 @@
+BLOCK OPT OF THE PRE-REGISTRATION (optimisation diagnostics and early/late retention), applied mechanically
+
+OPT1  the interaction survives 200 epochs: SUPPORTED  {"I200": [16.859999299049377, 17.10999608039856], "mean_I200": 16.985, "I100_same_seeds": [11.559998989105225, 11.439993977546692]}
+OPT2  the hard channel's successive gradients agree less: REFUTED  {"pairs_with_lower_hard_cosine": 1, "late_cosine": {"cont full s0": 0.004476064565824345, "cont full s1": 0.010900155918352538, "cont crop s0": 0.0020837345742620527, "cont crop s1": 0.007095582458714489, "V128 full s0": 0.007260620110901073, "V128 full s1": 0.011402814710163512, "V128 crop s0": 0.0031403939676238222, "V128 crop s1": 0.00443941567937145}}
+OPT3  erasure of the colour group over training: REFUTED  {"colour_group_change_20_to_200_hard_crop": [-0.36296231902538484, -0.4011409196730704], "colour_group_change_20_to_200_cont_crop": [-0.23074999690777243, -0.24308405518186893]}
+OPT4  trajectories (descriptive): DESCRIPTIVE  {"relaxed_late_cosine": [0.010735268110875041, -0.001894532545702532]}
+
+May claim: twice the training does not close the gap between the narrow and the continuous channel under crop-only augmentation
+Never claim: that optimisation explains or does not explain the gap beyond 200 epochs; gradient cosines as a causal account of the gap; two seeds are not an interval

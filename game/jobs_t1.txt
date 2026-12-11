@@ -1,0 +1,16 @@
+# Block T (2026-11-20): the confirmatory replication of block F on NEW seeds (2, 3) with the prerequisite relaxed in advance (0.75 b), and the policy-dependence of
+# the budget (crop-only, b = 2, seeds 0, 1).  Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block T") before the first run.  About 29 minutes each.
+tag2_V128_s2 --tag_bits 2 --tag_shared 1 --mode discrete --vocab 128 --seed 2 {RECIPE}
+tag4_V128_s2 --tag_bits 4 --tag_shared 1 --mode discrete --vocab 128 --seed 2 {RECIPE}
+tag4u_V128_s2 --tag_bits 4 --tag_shared 0 --mode discrete --vocab 128 --seed 2 {RECIPE}
+tagc2_V128_s0 --aug crop --tag_bits 2 --tag_shared 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+tag4_cont_s2 --tag_bits 4 --tag_shared 1 --mode continuous --seed 2
+tag4_V2048_s2 --tag_bits 4 --tag_shared 1 --mode discrete --vocab 2048 --seed 2 {RECIPE}
+tag6_V2048_s2 --tag_bits 6 --tag_shared 1 --mode discrete --vocab 2048 --seed 2 {RECIPE}
+tag2_V128_s3 --tag_bits 2 --tag_shared 1 --mode discrete --vocab 128 --seed 3 {RECIPE}
+tag4_V128_s3 --tag_bits 4 --tag_shared 1 --mode discrete --vocab 128 --seed 3 {RECIPE}
+tag4u_V128_s3 --tag_bits 4 --tag_shared 0 --mode discrete --vocab 128 --seed 3 {RECIPE}
+tagc2_V128_s1 --aug crop --tag_bits 2 --tag_shared 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+tag4_cont_s3 --tag_bits 4 --tag_shared 1 --mode continuous --seed 3
+tag4_V2048_s3 --tag_bits 4 --tag_shared 1 --mode discrete --vocab 2048 --seed 3 {RECIPE}
+tag6_V2048_s3 --tag_bits 6 --tag_shared 1 --mode discrete --vocab 2048 --seed 3 {RECIPE}

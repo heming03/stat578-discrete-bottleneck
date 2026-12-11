@@ -1,0 +1,26 @@
+BLOCK B OF THE PRE-REGISTRATION (what the frozen backbone retains about the attributes and the class), applied mechanically
+
+probed runs per cell: V128 full 5, V128 crop 5, V128 color 2, cont full 5, cont crop 5, cont color 2
+
+BP1  colour bits of the backbone higher under crop-only than full (V128 and continuous): REFUTED
+      colour_bits_crop_vs_full {"V128": [0.35976060075191363, 0.47364260778133843], "cont": [1.4552883081607573, 0.7909624080985795]}
+BP2  layout bits higher under colour-only than full: REFUTED
+      layout_bits_colour_only_vs_full {"V128": [0.08249209437020562, 0.4758274753778995], "cont": [0.7926089900625827, 0.9280832755889573]}
+BP3  message and backbone diverge (V128): REFUTED
+      backbone_exceeds_word [27, 27]  colour_change_backbone -0.114  colour_change_word -0.087
+BP4  colour-characteristic classes lose less than shape-defined classes under crop-only: SUPPORTED
+      channels {"V128": {"loss_colour_classes": 0.2578000000000001, "loss_shape_classes": 0.26315999999999995, "loss_by_class": [0.24540000000000012, 0.37960000000000005, 0.21500000000000005, 0.1959999999999999, 0.22779999999999995, 0.35980000000000006, 0.22320000000000007, 0.31719999999999987, 0.30480000000000007, 0.49639999999999995]}, "cont": {"loss_colour_classes": 0.1563333333333334, "loss_shape_classes": 0.1653599999999999, "loss_by_class": [0.18200000000000016, 0.19020000000000004, 0.15719999999999995, 0.13379999999999992, 0.18759999999999977, 0.17580000000000007, 0.129, 0.1723999999999999, 0.15800000000000003, 0.2490000000000001]}}
+
+Backbone linear-probe bits by attribute (rows: cell; columns: mean_r, mean_g, mean_b, brightne, contrast, saturati, edges, top_minu, left_min):
+  V128 full     0.46  0.52  0.58  0.55  0.58  0.16  0.51  0.78  0.14
+  V128 crop     0.14  0.12  0.41  0.10  0.26  1.13  0.33  0.09  0.01
+  V128 color    0.04  0.07  0.11  0.07  0.09  0.01  0.14  0.10  0.01
+  cont full     0.78  0.80  1.00  0.84  0.86  0.47  0.89  1.32  0.57
+  cont crop     1.50  1.48  1.63  1.49  0.97  1.66  0.98  0.86  0.14
+  cont color    0.29  0.35  0.40  0.37  0.68  0.08  0.96  1.36  0.06
+  words full    0.18  0.21  0.25  0.22  0.20  0.07  0.18  0.22  0.04
+  words crop    0.04  0.03  0.15  0.02  0.06  0.32  0.02  0.04  0.00
+  words color   0.01  0.02  0.04  0.02  0.01  0.00  0.01  0.03  0.00
+
+May claim: under crop-only the classes with a characteristic colour lose less accuracy than the classes defined by shape
+Never claim: that more retained colour information means a better or worse representation; that linear-probe bits are the information in the features (a variational lower bound for one probe family); a new principle

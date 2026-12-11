@@ -1,0 +1,41 @@
+POST HOC, EXPLORATORY: the learned word's shortfall decomposed into the part from unused symbols and the part from the assignment among the symbols in use (discrete synthetic runs with V <= 64: 330)
+
+A. By vocabulary size, all blocks pooled
+  V = 4                              n   15   k/V 0.98   rho_obj 0.709 = ceiling 0.986 x rho_used 0.720   | shortfall 0.291 = unused symbols 0.014 + assignment 0.277  (unused:  5% of the shortfall)   corr(k/V, rho_obj) +0.26
+  V = 6                              n   15   k/V 0.84   rho_obj 0.440 = ceiling 0.880 x rho_used 0.512   | shortfall 0.560 = unused symbols 0.120 + assignment 0.440  (unused: 21% of the shortfall)   corr(k/V, rho_obj) -0.08
+  V = 8                              n  100   k/V 0.68   rho_obj 0.619 = ceiling 0.823 x rho_used 0.750   | shortfall 0.381 = unused symbols 0.177 + assignment 0.204  (unused: 46% of the shortfall)   corr(k/V, rho_obj) +0.59
+  V = 16                             n  140   k/V 0.48   rho_obj 0.591 = ceiling 0.763 x rho_used 0.773   | shortfall 0.409 = unused symbols 0.237 + assignment 0.172  (unused: 58% of the shortfall)   corr(k/V, rho_obj) +0.47
+  V = 32                             n   20   k/V 0.32   rho_obj 0.551 = ceiling 0.676 x rho_used 0.813   | shortfall 0.449 = unused symbols 0.324 + assignment 0.125  (unused: 72% of the shortfall)   corr(k/V, rho_obj) +0.89
+  V = 64                             n   40   k/V 0.24   rho_obj 0.528 = ceiling 0.678 x rho_used 0.787   | shortfall 0.472 = unused symbols 0.322 + assignment 0.149  (unused: 68% of the shortfall)   corr(k/V, rho_obj) +0.16
+
+B. By block and vocabulary size
+  syn7, V = 4                        n   15   k/V 0.98   rho_obj 0.709 = ceiling 0.986 x rho_used 0.720   | shortfall 0.291 = unused symbols 0.014 + assignment 0.277  (unused:  5% of the shortfall)   corr(k/V, rho_obj) +0.26
+  syn7, V = 8                        n   15   k/V 0.71   rho_obj 0.624 = ceiling 0.830 x rho_used 0.750   | shortfall 0.376 = unused symbols 0.170 + assignment 0.206  (unused: 45% of the shortfall)   corr(k/V, rho_obj) +0.90
+  syn7, V = 16                       n   20   k/V 0.54   rho_obj 0.627 = ceiling 0.776 x rho_used 0.807   | shortfall 0.373 = unused symbols 0.224 + assignment 0.149  (unused: 60% of the shortfall)   corr(k/V, rho_obj) +0.82
+  syn7, V = 32                       n   20   k/V 0.32   rho_obj 0.551 = ceiling 0.676 x rho_used 0.813   | shortfall 0.449 = unused symbols 0.324 + assignment 0.125  (unused: 72% of the shortfall)   corr(k/V, rho_obj) +0.89
+  syn7, V = 64                       n   25   k/V 0.25   rho_obj 0.527 = ceiling 0.689 x rho_used 0.775   | shortfall 0.473 = unused symbols 0.311 + assignment 0.162  (unused: 66% of the shortfall)   corr(k/V, rho_obj) +0.12
+  syn8, V = 6                        n   15   k/V 0.84   rho_obj 0.440 = ceiling 0.880 x rho_used 0.512   | shortfall 0.560 = unused symbols 0.120 + assignment 0.440  (unused: 21% of the shortfall)   corr(k/V, rho_obj) -0.08
+  syn8, V = 8                        n   30   k/V 0.68   rho_obj 0.587 = ceiling 0.811 x rho_used 0.720   | shortfall 0.413 = unused symbols 0.189 + assignment 0.224  (unused: 46% of the shortfall)   corr(k/V, rho_obj) +0.88
+  syn8, V = 16                       n   45   k/V 0.47   rho_obj 0.535 = ceiling 0.751 x rho_used 0.717   | shortfall 0.465 = unused symbols 0.249 + assignment 0.216  (unused: 54% of the shortfall)   corr(k/V, rho_obj) +0.38
+  syn8, V = 64                       n   15   k/V 0.21   rho_obj 0.531 = ceiling 0.659 x rho_used 0.806   | shortfall 0.469 = unused symbols 0.341 + assignment 0.128  (unused: 73% of the shortfall)   corr(k/V, rho_obj) +0.87
+  syn8b, V = 8                       n   15   k/V 0.57   rho_obj 0.573 = ceiling 0.729 x rho_used 0.784   | shortfall 0.427 = unused symbols 0.271 + assignment 0.157  (unused: 63% of the shortfall)   corr(k/V, rho_obj) +0.73
+  syn8b, V = 16                      n   15   k/V 0.42   rho_obj 0.549 = ceiling 0.685 x rho_used 0.801   | shortfall 0.451 = unused symbols 0.315 + assignment 0.135  (unused: 70% of the shortfall)   corr(k/V, rho_obj) +0.83
+  syn9, V = 8                        n   20   k/V 0.73   rho_obj 0.624 = ceiling 0.887 x rho_used 0.700   | shortfall 0.376 = unused symbols 0.113 + assignment 0.263  (unused: 30% of the shortfall)   corr(k/V, rho_obj) +0.61
+  syn9, V = 16                       n   40   k/V 0.47   rho_obj 0.580 = ceiling 0.763 x rho_used 0.759   | shortfall 0.420 = unused symbols 0.237 + assignment 0.183  (unused: 56% of the shortfall)   corr(k/V, rho_obj) +0.74
+  syn9b, V = 8                       n   20   k/V 0.68   rho_obj 0.693 = ceiling 0.844 x rho_used 0.819   | shortfall 0.307 = unused symbols 0.156 + assignment 0.151  (unused: 51% of the shortfall)   corr(k/V, rho_obj) +0.53
+  syn9b, V = 16                      n   20   k/V 0.47   rho_obj 0.731 = ceiling 0.833 x rho_used 0.871   | shortfall 0.269 = unused symbols 0.167 + assignment 0.102  (unused: 62% of the shortfall)   corr(k/V, rho_obj) +0.05
+
+C. The random-initialisation cells that the report quotes for the shortfall (block E8, none; the gate's rho_obj for the same cells is repeated for comparison)
+  E8 none, s6 V = 8                  n    5   k/V 0.75   rho_obj 0.666 = ceiling 0.859 x rho_used 0.773   | shortfall 0.334 = unused symbols 0.141 + assignment 0.193  (unused: 42% of the shortfall)   corr(k/V, rho_obj) +0.98
+      per run  k = 6 6 5 6 7   rho_used = 0.74 0.79 0.71 0.77 0.86
+  E8 none, s6 V = 16                 n    5   k/V 0.39   rho_obj 0.535 = ceiling 0.654 x rho_used 0.815   | shortfall 0.465 = unused symbols 0.346 + assignment 0.118  (unused: 75% of the shortfall)   corr(k/V, rho_obj) +0.84
+      per run  k = 6 5 6 6 8   rho_used = 0.77 0.89 0.76 0.69 0.97
+  E8 none, s6 V = 64                 n    5   k/V 0.22   rho_obj 0.551 = ceiling 0.672 x rho_used 0.820   | shortfall 0.449 = unused symbols 0.328 + assignment 0.121  (unused: 73% of the shortfall)   corr(k/V, rho_obj) +0.85
+      per run  k = 15 13 13 12 17   rho_used = 0.84 0.80 0.86 0.78 0.81
+  E8 none, st V = 6                  n    5   k/V 1.00   rho_obj 0.412 = ceiling 1.000 x rho_used 0.412   | shortfall 0.588 = unused symbols 0.000 + assignment 0.588  (unused:  0% of the shortfall)   corr(k/V, rho_obj) +nan
+      per run  k = 6 6 6 6 6   rho_used = 0.39 0.42 0.43 0.40 0.42
+  E8 none, st V = 16                 n    5   k/V 0.51   rho_obj 0.450 = ceiling 0.866 x rho_used 0.518   | shortfall 0.550 = unused symbols 0.134 + assignment 0.417  (unused: 24% of the shortfall)   corr(k/V, rho_obj) +0.83
+      per run  k = 9 8 6 8 10   rho_used = 0.53 0.47 0.44 0.46 0.68
+      (gate's EA4 rho_obj at V = 8, 16, 64: 0.666 0.535 0.551)
+
+What this does not show: why symbols go unused, that a code using them would be learned, or anything about CIFAR-10 (whose runs record only the number of symbols used).

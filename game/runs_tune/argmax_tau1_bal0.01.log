@@ -1,0 +1,27 @@
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0  117.4s  loss=4.3681  train_acc=0.051
+epoch   1  151.4s  loss=3.8980  train_acc=0.104  | test_acc=0.304  rank_s=5.5 rank_r=9.3  A_V=0.970 A_phat=0.632 eta=0.48 exp_H=147.4 used=253 H_pol=3.88
+epoch   2   95.2s  loss=3.6249  train_acc=0.143
+epoch   3   48.2s  loss=3.4422  train_acc=0.172  | test_acc=0.315  rank_s=1.2 rank_r=9.9  A_V=0.970 A_phat=0.672 eta=0.47 exp_H=175.9 used=289 H_pol=3.32
+epoch   4   45.8s  loss=3.3025  train_acc=0.195
+epoch   5   48.2s  loss=3.1783  train_acc=0.213  | test_acc=0.496  rank_s=1.2 rank_r=12.1  A_V=0.970 A_phat=0.728 eta=0.68 exp_H=217.0 used=299 H_pol=3.18
+epoch   6   45.8s  loss=3.1152  train_acc=0.226
+epoch   7   48.4s  loss=2.9910  train_acc=0.248  | test_acc=0.505  rank_s=1.6 rank_r=12.2  A_V=0.970 A_phat=0.752 eta=0.67 exp_H=236.7 used=302 H_pol=3.02
+epoch   8   98.4s  loss=2.9036  train_acc=0.264
+epoch   9  122.5s  loss=2.8313  train_acc=0.279  | test_acc=0.532  rank_s=7.2 rank_r=13.2  A_V=0.970 A_phat=0.752 eta=0.71 exp_H=238.0 used=303 H_pol=2.95
+epoch  10   77.5s  loss=2.7737  train_acc=0.286
+epoch  11  122.3s  loss=2.6770  train_acc=0.306  | test_acc=0.516  rank_s=5.8 rank_r=14.5  A_V=0.970 A_phat=0.759 eta=0.68 exp_H=246.1 used=302 H_pol=2.86
+epoch  12  136.8s  loss=2.6197  train_acc=0.314
+epoch  13  145.6s  loss=2.5772  train_acc=0.324  | test_acc=0.573  rank_s=1.1 rank_r=14.2  A_V=0.970 A_phat=0.774 eta=0.74 exp_H=259.4 used=303 H_pol=2.81
+epoch  14  136.9s  loss=2.5322  train_acc=0.332
+epoch  15  148.2s  loss=2.4735  train_acc=0.347  | test_acc=0.642  rank_s=1.4 rank_r=14.9  A_V=0.970 A_phat=0.784 eta=0.82 exp_H=268.9 used=303 H_pol=2.74
+epoch  16  138.7s  loss=2.4329  train_acc=0.355
+epoch  17  148.4s  loss=2.4172  train_acc=0.358  | test_acc=0.673  rank_s=2.1 rank_r=15.6  A_V=0.970 A_phat=0.789 eta=0.85 exp_H=273.6 used=303 H_pol=2.74
+epoch  18  131.1s  loss=2.3898  train_acc=0.363
+epoch  19  127.7s  loss=2.3683  train_acc=0.370  | test_acc=0.681  rank_s=2.9 rank_r=16.0  A_V=0.970 A_phat=0.790 eta=0.86 exp_H=274.9 used=303 H_pol=2.76
+saved runs_tune/argmax_tau1_bal0.01/game.pt

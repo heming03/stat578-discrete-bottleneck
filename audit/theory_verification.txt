@@ -1,0 +1,44 @@
+INDEPENDENT VERIFICATION OF THE FINITE-ALPHABET THEORY (exact enumeration and independent Monte-Carlo; numpy only)
+
+A. Proposition 1
+OK             deterministic codes: the exact Bayes accuracy equals (1/N) sum_v [1 - (1 - p_v)^N] (largest difference 5.6e-16) and is below the uniform value and min(1, V/N)
+OK             stochastic Senders (40 random channels, 4 states, 3 symbols, N = 3, Receiver sees the candidates' states exactly): the Bayes accuracy never exceeds A(p, N) of the message marginal (largest excess 0.0e+00)
+
+B. Proposition 2 by exhaustive search over every code (class 2 values exact, a second factor 'colour' M0 = 2 exact, one noisy factor with 2 values; 8 joint states)
+OK             e = 0.2, V = 2: I_opt = 1.0000, I_nc = 1.0000 (log2 V = 1.0000; I_noisy = 0.5310); (i): V | M0 gives I_opt = I_nc = log2 V
+OK             e = 0.2, V = 3: I_opt = 1.5000, I_nc = 1.2655 (log2 V = 1.5850; I_noisy = 0.5310); V does not divide K_c M0: not covered, gap 0.2345
+OK             e = 0.2, V = 4: I_opt = 2.0000, I_nc = 1.5310 (log2 V = 2.0000; I_noisy = 0.5310); (ii): gap 0.4690 >= log2 V - log2 M0 - I_noisy = 0.4690
+OK             e = 0.6, V = 2: I_opt = 1.0000, I_nc = 1.0000 (log2 V = 1.0000; I_noisy = 0.1187); (i): V | M0 gives I_opt = I_nc = log2 V
+OK             e = 0.6, V = 3: I_opt = 1.5000, I_nc = 1.0594 (log2 V = 1.5850; I_noisy = 0.1187); V does not divide K_c M0: not covered, gap 0.4406
+OK             e = 0.6, V = 4: I_opt = 2.0000, I_nc = 1.1187 (log2 V = 2.0000; I_noisy = 0.1187); (ii): gap 0.8813 >= log2 V - log2 M0 - I_noisy = 0.8813
+
+C. Proposition 3
+OK             random code 0: g and g o sigma (sigma permutes the exactly copied factors' joint states): Bayes accuracy 0.689167 = 0.689167, cross-entropy 0.515806 = 0.515806; a sigma that does not preserve the channel gives 0.641759 / 0.625951
+OK             random code 1: g and g o sigma (sigma permutes the exactly copied factors' joint states): Bayes accuracy 0.672593 = 0.672593, cross-entropy 0.565427 = 0.565427; a sigma that does not preserve the channel gives 0.657778 / 0.596664
+OK             random code 2: g and g o sigma (sigma permutes the exactly copied factors' joint states): Bayes accuracy 0.629120 = 0.629120, cross-entropy 0.651547 = 0.651547; a sigma that does not preserve the channel gives 0.629120 / 0.651547 (equal here by chance)
+   the paper's example (class 6 exact x colour 8, V = 24, N = 128; Bayes game by independent Monte-Carlo, 20,000 games per code, common random numbers):
+OK             colour redrawn with probability 0.00 in each view: cross-entropy of the class-keeping code 1.768, of the colour-keeping code 1.768; gap -0.001 nats
+OK             colour redrawn with probability 0.15 in each view: cross-entropy of the class-keeping code 2.478, of the colour-keeping code 2.755; gap 0.278 nats
+OK             colour redrawn with probability 0.30 in each view: cross-entropy of the class-keeping code 2.797, of the colour-keeping code 3.254; gap 0.456 nats
+OK                both factors exact: the two codes are tied (the gap -0.001 is Monte-Carlo noise, below 0.03); with colour noise the gap is positive and grows (0.278, 0.456)
+
+D. Proposition 4 (minimum-entropy coupling by dynamic programming over all integer tables; units of 1/24)
+OK             eight equally used symbols, six equally likely classes: min H(class | M) = 0.396241 bit (the claim: (1/4) log2 3 = 0.396241); so I(M; class) <= 2.1887 of log2 6 = 2.5850
+OK             symbol frequencies 4 x 1/6 and 4 x 1/12 (message entropy 2.9183 bit): min H(class | M) = 0.000000: the class can be carried entirely
+
+E. Convexity of the finite-alphabet curve against the concavity of the Gaussian bottleneck
+OK             I(s) = s - H_V(e) over s = log2 V = 0..12 and six noise levels: every second difference is non-negative (smallest 7.07e-05): convex, so the marginal value of a bit grows
+OK             with V real (400 points of s in [0.1, 10], three noise levels): convex as well (smallest second difference 1.88e-07)
+OK             Gaussian channel (x -> y with noise variance 0.5; bottleneck rate I(T; x) from 0.05 to 6 bit): I(T; y) is concave in the rate (largest second difference -1.8e-06): the graded, reverse-water-filling picture; the finite alphabet's curve is convex: a corner
+
+F. g(V): the exact maximum over the codes that keep every competitor state, and a code outside that family
+OK             S_c = 3 competitor states, V in (3, 4, 5, 6, 9, 10, 13): the formula (the most even split, the same number of symbols for every competitor state, a remainder of one) equals the dynamic-programming maximum over all allocations and all partitions of the classes (largest difference 0.0e+00)
+OK             S_c = 8 competitor states, V in (8, 12, 24, 31): the formula (the most even split, the same number of symbols for every competitor state, a remainder of one) equals the dynamic-programming maximum over all allocations and all partitions of the classes (largest difference 4.4e-16)
+CLAIM LIMITED  outside the family: with S_c = 8 and V = 8, g = 0 (every symbol is needed for a competitor state), whereas the code (class, 0, 1) -> symbol class (6 symbols) carries the whole log2 6 = 2.585 bit of the class and keeps no competitor state: g is an upper bound for the codes that keep every competitor state, not for all codes
+
+G. A message-capacity bound does not determine representation quality
+   (i) the loss depends on the backbone only through M = g(H): two Senders with the same g have identical game loss and accuracy for every Receiver and every N, while I(H; class) can be anything between I(M; class) and log2 6
+OK             (ii) class (6, exact) x colour (8, exact), V = 24: code A = (class, colour // 2) and code B = (colour, class // 2) have the same 24 cells of two states, so by Proposition 3 the same game loss and accuracy at every N and the same symbol entropy 4.585 bit
+OK                 but I(M; class) = 2.585 bit for A and 1.585 bit for B (a difference of 1.000 bit); a class probe of the backbone is at most 1/2 as accurate under B among the classes that share a symbol, against exact under A
+
+no check failed

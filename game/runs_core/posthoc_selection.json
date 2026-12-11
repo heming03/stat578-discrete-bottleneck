@@ -1,0 +1,240 @@
+{
+ "note": "post hoc; the gate verdict (STOP) is unchanged",
+ "delta_S": {
+  "mean_r": 0.617581874480266,
+  "mean_g": 0.5909800824509637,
+  "mean_b": 0.6658173977313745,
+  "brightness": 0.5784030063196047,
+  "contrast": 0.6083767912472351,
+  "saturation": 0.9178343573266082,
+  "edges": 0.23922526637267771,
+  "top_minus_bottom": 0.054898773926130684,
+  "left_minus_right": 0.019955263974865883
+ },
+ "channels": {
+  "one-hot V=4 (seeds 2-4)": {
+   "n_runs": [
+    3,
+    3
+   ],
+   "spearman_preregistered": 0.26666666666666666,
+   "perm_p_two_sided": 0.4933311287477954,
+   "perm_p_one_sided": 0.2466655643738977,
+   "bootstrap_runs_95": [
+    0.09999999999999999,
+    0.45
+   ],
+   "bootstrap_share_above_0.5": 0.002,
+   "variant_relative_to_H(word)": 0.26666666666666666,
+   "variant_pearson": 0.3820188170802538,
+   "variant_without_saturation_spearman": -0.04761904761904763,
+   "variant_without_saturation_perm_p_two_sided": 0.9348710317460317,
+   "delta_C": {
+    "mean_r": -0.05089508307088506,
+    "mean_g": -0.08655374336732305,
+    "mean_b": -0.02881248108305727,
+    "brightness": -0.08823332379550904,
+    "contrast": -0.04461791135486236,
+    "saturation": 0.14044134661993604,
+    "edges": -0.04259694133345329,
+    "top_minus_bottom": -0.060780217746986,
+    "left_minus_right": -0.0072146416086063744
+   },
+   "attributes_whose_word_information_rises": [
+    "saturation"
+   ],
+   "class_full": [
+    0.2675752139875475,
+    0.3063287271261636,
+    0.30847476139287083
+   ],
+   "class_crop": [
+    0.13009623261397188,
+    0.11081367849715015,
+    0.14965175811904388
+   ],
+   "H_word_full": [
+    1.9676792793868545,
+    1.8424799502150533,
+    1.9600391887291748
+   ],
+   "H_word_crop": [
+    1.9649913874441547,
+    1.5826894615527138,
+    1.9969261879400284
+   ]
+  },
+  "one-hot V=128 (seeds 2-4)": {
+   "n_runs": [
+    3,
+    3
+   ],
+   "spearman_preregistered": 0.45,
+   "perm_p_two_sided": 0.22981701940035273,
+   "perm_p_one_sided": 0.11490850970017637,
+   "bootstrap_runs_95": [
+    0.35,
+    0.48333333333333334
+   ],
+   "bootstrap_share_above_0.5": 0.0,
+   "variant_relative_to_H(word)": 0.45,
+   "variant_pearson": 0.4126216615311363,
+   "variant_without_saturation_spearman": 0.2142857142857143,
+   "variant_without_saturation_perm_p_two_sided": 0.6190972222222222,
+   "delta_C": {
+    "mean_r": -0.14036474400158905,
+    "mean_g": -0.18663782106742624,
+    "mean_b": -0.11259128544752514,
+    "brightness": -0.20054833320827675,
+    "contrast": -0.15718648990291392,
+    "saturation": 0.24754239241201453,
+    "edges": -0.16820549124699116,
+    "top_minus_bottom": -0.19314965565536008,
+    "left_minus_right": -0.03179587280995899
+   },
+   "attributes_whose_word_information_rises": [
+    "saturation"
+   ],
+   "class_full": [
+    0.9596179352980494,
+    0.9854003021072496,
+    0.9616872133720793
+   ],
+   "class_crop": [
+    0.23454412229621463,
+    0.2511922551896529,
+    0.2680487887915297
+   ],
+   "H_word_full": [
+    5.077508208810568,
+    5.233034636492004,
+    5.366971994407947
+   ],
+   "H_word_crop": [
+    4.499502531968826,
+    4.367917173540062,
+    4.559034119495593
+   ]
+  },
+  "one-hot V=4 (all seeds)": {
+   "n_runs": [
+    5,
+    5
+   ],
+   "spearman_preregistered": 0.35,
+   "perm_p_two_sided": 0.3585813492063492,
+   "perm_p_one_sided": 0.1792906746031746,
+   "bootstrap_runs_95": [
+    0.11666666666666665,
+    0.39999999999999997
+   ],
+   "bootstrap_share_above_0.5": 0.002,
+   "variant_relative_to_H(word)": 0.35,
+   "variant_pearson": 0.40552682055194705,
+   "variant_without_saturation_spearman": 0.07142857142857144,
+   "variant_without_saturation_perm_p_two_sided": 0.8819940476190476,
+   "delta_C": {
+    "mean_r": -0.04290705116335522,
+    "mean_g": -0.07732700285050807,
+    "mean_b": -0.03987543881158111,
+    "brightness": -0.08012757361741088,
+    "contrast": -0.049283373930364284,
+    "saturation": 0.14866672856653426,
+    "edges": -0.048312056369050206,
+    "top_minus_bottom": -0.06024861580860042,
+    "left_minus_right": -0.006969183756891514
+   },
+   "attributes_whose_word_information_rises": [
+    "saturation"
+   ],
+   "class_full": [
+    0.37692528046037305,
+    0.34894552703889314,
+    0.2675752139875475,
+    0.3063287271261636,
+    0.30847476139287083
+   ],
+   "class_crop": [
+    0.10438676124867843,
+    0.10329118794374977,
+    0.13009623261397188,
+    0.11081367849715015,
+    0.14965175811904388
+   ],
+   "H_word_full": [
+    1.9470562199674488,
+    1.9379959598263743,
+    1.9676792793868545,
+    1.8424799502150533,
+    1.9600391887291748
+   ],
+   "H_word_crop": [
+    1.9917800025717434,
+    1.9798621078400052,
+    1.9649913874441547,
+    1.5826894615527138,
+    1.9969261879400284
+   ]
+  },
+  "one-hot V=128 (all seeds)": {
+   "n_runs": [
+    5,
+    5
+   ],
+   "spearman_preregistered": 0.45,
+   "perm_p_two_sided": 0.22981701940035273,
+   "perm_p_one_sided": 0.11490850970017637,
+   "bootstrap_runs_95": [
+    0.38333333333333336,
+    0.4666666666666666
+   ],
+   "bootstrap_share_above_0.5": 0.0,
+   "variant_relative_to_H(word)": 0.45,
+   "variant_pearson": 0.4187887360080079,
+   "variant_without_saturation_spearman": 0.2142857142857143,
+   "variant_without_saturation_perm_p_two_sided": 0.6190972222222222,
+   "delta_C": {
+    "mean_r": -0.13958572064366292,
+    "mean_g": -0.18531362320063322,
+    "mean_b": -0.10573041414999182,
+    "brightness": -0.19856860932116688,
+    "contrast": -0.14748481089291932,
+    "saturation": 0.25265492867379075,
+    "edges": -0.16378902649408894,
+    "top_minus_bottom": -0.18835312493467254,
+    "left_minus_right": -0.032054312248240235
+   },
+   "attributes_whose_word_information_rises": [
+    "saturation"
+   ],
+   "class_full": [
+    0.9272415572555156,
+    0.9656082984810872,
+    0.9596179352980494,
+    0.9854003021072496,
+    0.9616872133720793
+   ],
+   "class_crop": [
+    0.2527451632087969,
+    0.2932139959218673,
+    0.23454412229621463,
+    0.2511922551896529,
+    0.2680487887915297
+   ],
+   "H_word_full": [
+    5.185121292874564,
+    5.3499970927123375,
+    5.077508208810568,
+    5.233034636492004,
+    5.366971994407947
+   ],
+   "H_word_crop": [
+    4.35101772723915,
+    4.548434359470832,
+    4.499502531968826,
+    4.367917173540062,
+    4.559034119495593
+   ]
+  }
+ }
+}

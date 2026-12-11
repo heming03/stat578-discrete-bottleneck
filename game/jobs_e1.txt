@@ -1,0 +1,8 @@
+# Block E1 (2026-11-20, after the gate verdict STOP; pre-registered in report/REPORT_NOTES.md, "Pre-registration, block E").
+# The mirror image of the crop-only policy: colour-only (flip + colour jitter + grayscale, NO random-resized-crop), so the two views share layout
+# and texture and differ in colour.  Hard one-hot V = 128 (the recipe of the main sweep) and the continuous message, seeds 0 and 1; the full and
+# crop-only partners of the same seeds exist.  About 28 minutes each; paired order so that a partial result is still a pair.
+color_V128_s0 --aug color --mode discrete --vocab 128 --seed 0 {RECIPE}
+color_cont_s0 --aug color --mode continuous --seed 0
+color_V128_s1 --aug color --mode discrete --vocab 128 --seed 1 {RECIPE}
+color_cont_s1 --aug color --mode continuous --seed 1

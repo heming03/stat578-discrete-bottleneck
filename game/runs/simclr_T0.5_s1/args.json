@@ -1,0 +1,21 @@
+{
+  "aug": "full",
+  "batch_size": 128,
+  "bits": 0,
+  "ckpt_every": 10,
+  "data": "<server-home>/<root>/miniproject1/data",
+  "dataset": "cifar10",
+  "device": "cuda",
+  "epochs": 100,
+  "fast": true,
+  "lr": 0.001,
+  "out": "runs/simclr_T0.5_s1",
+  "proj_dim": 128,
+  "quant": "sign",
+  "resume": true,
+  "seed": 1,
+  "temperature": 0.5,
+  "warmup": 5,
+  "wd": 0.01,
+  "workers": 10
+}

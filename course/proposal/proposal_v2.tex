@@ -1,0 +1,86 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,left=0.7in,right=0.7in,top=0.55in,bottom=0.55in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlist{nosep,leftmargin=1.1em,itemsep=1.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{empty}
+\newcommand{\Acc}{\mathrm{Acc}}
+\newcommand{\flex}{\mathrm{flex}}
+\newcommand{\lin}{\mathrm{lin}}
+\makeatletter
+\renewenvironment{thebibliography}[1]
+  {\par\vspace{3pt}\noindent\textbf{References}\par\vspace{1pt}\footnotesize
+   \list{[\arabic{enumiv}]}{\settowidth\labelwidth{[12]}\leftmargin\labelwidth
+   \advance\leftmargin\labelsep\usecounter{enumiv}\itemsep0pt\parsep0pt\topsep0pt}\sloppy}
+  {\endlist}
+\makeatother
+\begin{document}
+
+\begin{center}
+{\large\bfseries What a Discrete Message Bottleneck Leaves in the Backbone:\\[1pt]
+Retention versus Linear Accessibility in a Contrastive Referential Game}\\[3pt]
+\small Heming Liu \quad|\quad STAT 578 Final Project Proposal, revised after instructor feedback
+\end{center}
+\vspace{-8pt}
+
+\textbf{Claim in one sentence.} We test whether what a contrastive agent's backbone learns is governed by what its message can \emph{name} (semantic capacity, at most $\log C$ for $C$ classes) or by what it can \emph{discriminate} (the collision-limited capacity $A(V,N)$ below), and how much of the information the backbone retains a linear reader can access.
+
+\textbf{1.\ Question and flavor.} In the referential game of Dess\`{\i}, Kharitonov and Baroni~\cite{dessi}, a Sender network sees a target image and sends one symbol from a vocabulary of size $V$; a Receiver network must pick the target among $N=128$ candidates. The loss is a contrastive cross-entropy over cosine scores, so the message is the only supervised channel between the two networks, and for large $V$ the Sender's backbone becomes a usable visual representation~\cite{dessi}. \emph{Question:} when the channel is narrow ($V<N$), what class information does the Sender's backbone \emph{retain}, and how much of it is \emph{linearly accessible}? \emph{Flavor:} empirical diagnostics with a small analytical component (themes 3, 5, 6). \emph{What changed:} the first draft centred a bound on game accuracy, which concerns the message, not the representation; it is now an explanatory variable we test.
+
+\textbf{2.\ Why it matters, and what is known.} Wang shows that augmentation supplies information that improves the optimal rate of linear separation of manifolds~\cite{wang24} and improves $k$-NN classification on the learned representation, more so for richer augmentations~\cite{wang25}. A discrete message is the dual manipulation: with augmentation fixed, it limits how much the training signal says about each image. For InfoNCE, $\log N-L\le I(M;X')\le\log V$ \cite{cpc} ($X'$ is the Receiver's view of the target), so for $V<N$ the loss can certify only $\log V$ of the $\log N$ nats it asks for. This binds the message, not the backbone: by data processing the symbol holds no more class information than the features that produced it, but nothing caps those features at $\log V$, just as a SimCLR projection head discards information its backbone keeps~\cite{simclr,guillotine,xue}. Mutual-information arguments are unreliable guides to representation quality~\cite{tschannen}, so what survives in the backbone is an empirical question. Over-clustering (more clusters than classes) helps clustering-based SSL~\cite{deepcluster}, without an agreed mechanism. Finally, \cite{dessi} trains with the relaxed Gumbel-Softmax, whose continuous message can carry more than $\log V$ bits; we use the straight-through estimator, so the bottleneck is real in the forward pass.
+
+\textbf{3.\ Hypotheses.} The channel has two natural capacities. Its \emph{semantic} capacity $\kappa(V)=\min(\log V,\log C)$ bounds the class information of a symbol, $I(M;Y)\le\kappa(V)$, and saturates at $V=C=10$. Its \emph{discrimination} capacity is the best achievable game accuracy,
+\[
+\Acc\;\le\;A(V,N)=\tfrac{V}{N}\bigl[1-(1-\tfrac1V)^{N}\bigr]\;=\;3.1,\ 7.8,\ 24.6,\ 63.4,\ 88.6,\ 97.0\%\quad\text{at } V=4,10,32,128,512,2048,\ N=128,
+\]
+which keeps growing until $V\gg N$. \emph{Proof sketch:} give the Receiver the Sender's noise; the $N$ candidates' symbols are then i.i.d.\ with marginal $\bar p$, the Bayes Receiver picks uniformly among candidates matching the message, so $\Acc=\mathbb{E}[\#\text{distinct symbols}]/N=\frac1N\sum_v[1-(1-\bar p_v)^N]$, which is concave in $\bar p$ and maximised at $\bar p=1/V$. So for $V<C$ a symbol cannot name every class; for $C\le V\ll N$ it names a cell shared by about $N/V$ candidates and the game rewards cluster-level agreement; only for $V\gg N$ does it reward telling individual images apart.
+
+Let $s_\flex(V)$ and $s_\lin(V)$ be the held-out class accuracy of the MLP (flexible; $k$-NN reported separately) and linear readouts on the Sender's backbone, each rescaled so that the untrained backbone is 0 and the continuous-message control is 1.
+\begin{itemize}
+\item \textbf{H1 (retention, primary).} $s_\flex$ keeps rising past $V=C$ and follows the discrimination capacity $A(V,N)$, not the semantic capacity $\kappa(V)$. \emph{Refuted if} $s_\flex(V)$ for all $V\ge32$ differs from $s_\flex(10)$ by less than the seed-to-seed range (the backbone then learns only what a symbol can name).
+\item \textbf{H2 (accessibility, secondary).} The gap $s_\flex-s_\lin$ is positive at small $V$ and closes as $V$ grows, tracking the backbone's effective rank: the loss reaches the backbone's output only through the differences between the $V$ rows of the head, at most $V-1$ directions (128 for the control; checked numerically), so with few symbols few directions are trained, and part of the class information the backbone keeps lies outside them. \emph{Refuted if} the gap is flat in $V$ or unrelated to rank.
+\item \textbf{Alternatives, stated in advance.} \emph{Compression:} both readouts fall together, so the bottleneck removes information from the backbone itself. \emph{Starvation:} both stay at the untrained level below some $V^*$. \emph{Regularisation:} a moderate $V$ beats the continuous control.
+\item \textbf{Identifiability.} The semantic account saturates at $V=10$ whatever $N$ is, the discrimination account near $V\approx N$, and raw $\log V$ never. The core sweep at $N=128$ separates the first from the other two; only changing $N$ (stretch) separates $N$-dependent from $N$-independent accounts.
+\end{itemize}
+
+\textbf{4.\ Plan.}
+\begin{itemize}
+\item \emph{Game.} Two CIFAR ResNet-18s, CIFAR-10, batch 128 (so $N=128$ in-batch candidates), cosine scores with temperature 0.1, SimCLR-style augmentation with independent views for the two agents, 200 epochs. Straight-through Gumbel-Softmax ($\tau=5$ as in~\cite{dessi}; retuned on the pilot if $V=4$ stays at chance); argmax and no augmentation at test.
+\item \emph{Sweep.} $V\in\{4,10,32,128,512,2048\}$, two seeds. Floor: the untrained backbone (Mini-Project~1: 32.3\% linear probe, effective rank 2.3). Ceiling: the same game with a continuous 128-d message (SimCLR-like; Mini-Project~1: about 81\%, rank 40), two seeds. Reproduction check: at $V=512,2048$ game accuracy is far above $1/N$ and the $V=2048$ Sender probe is close to the control, as in~\cite{dessi}.
+\item \emph{Readouts} (both backbones, Sender primary; clean test images; probes fit on the 50k training images, hyperparameters chosen on a validation split of them). \emph{Flexible:} MLP probe and $k$-NN ($k=20$, cosine), the downstream rule of~\cite{wang25}; held-out cross-entropy gives $\log C-\mathrm{CE}$ nats, a variational lower bound on $I(H;Y)$~\cite{usable}. \emph{Linear:} logistic-regression probe, the notion of~\cite{wang24}. \emph{Geometry:} effective rank~\cite{rankme}, centred. \emph{Nuisance (descriptive):} linear $R^2$ of mean RGB. \emph{Channel:} game accuracy against $A(V,N)$, symbol-usage entropy $\exp H$~\cite{kharitonov}, AMI between symbol and class, and the accuracy of the best symbol$\to$class lookup.
+\item \emph{Analysis.} Each readout is plotted against $\log V$ with both seeds and summarised by the $V$ at which it reaches half its range; the paired within-run gap $s_\flex-s_\lin$ is compared with effective rank over the 14 runs (rank correlation, descriptive); symbol and backbone information in nats are plotted against $\kappa(V)$. Differences smaller than the seed-to-seed range are not interpreted.
+\end{itemize}
+
+\textbf{5.\ Minimal and stretch outcomes.} \emph{Minimal:} the 14 core runs (12 sweep $+$ 2 control) with all readouts, three figures (readouts versus $\log V$ with floor and ceiling; rank and the flexible--linear gap versus $V$; nats in symbol and backbone versus the two capacities) and a written verdict on H1 and H2, including a negative one (readouts saturate at $V\approx C$, or stay at the floor). \emph{Stretch:} decouple $N$ from the batch (batch fixed at 128; each softmax restricted to the target plus $N{-}1$ random batch-mates) and repeat $V\in\{10,32,128,512\}$ at $N=32$, one seed. The discrimination account predicts the curve moves left by about $4\times$ in $V$ (compared by where each curve reaches half of its own range, since fewer negatives also lowers levels); the semantic and raw-$\log V$ accounts predict no shift. This also breaks the tie between $N=128$ and the control head's 128 outputs.
+
+\textbf{6.\ Feasibility.} \emph{Data and compute:} CIFAR-10 only, on one A40 GPU. A pilot measured 22 s per epoch (batch 128, one run on the GPU; sharing the GPU between runs gave no speed-up), so a 200-epoch run takes 74 minutes, the 14 core runs about 17 GPU-hours and the stretch 5 more, one after another. The game, probes and tests are about 1,000 lines on top of the encoder, data and metric code from Mini-Project~1 (joint work with Junzhe Zhu). \emph{Main risk:} at $V=4$ the game may not leave chance, or readout differences may fall inside seed noise. \emph{Fallback:} retune $\tau$ on the pilot; otherwise start the sweep at $V=10$ and report the failure; report null results with ranges; if compute runs short, 100 epochs and one seed at $V\in\{4,32,2048\}$. \emph{Timeline:} implementation and pilot by Nov~4; core runs Nov~5--11; readouts and figures by Nov~13 (before the talks); stretch and report by Dec~13.
+
+\textbf{7.\ Connection to the course.} (i)~\emph{Information versus usable information.} InfoNCE and data-processing bounds constrain the message; downstream value depends on what a restricted reader can use, which we estimate with held-out cross-entropy under linear, MLP and $k$-NN readers~\cite{usable}. This extends the InfoNCE discussion~\cite{cpc,tschannen} from the message to the representation. (ii)~\emph{The dual of augmentation.} Wang's theory~\cite{wang24,wang25} asks how augmentation adds information and improves linear and $k$-NN performance; holding augmentation fixed and varying channel capacity probes the same two notions from the other side. (iii)~\emph{Rank as an intervention.} Rank diagnostics~\cite{rankme} are usually correlated with accuracy across methods; here $V$ is a controlled intervention on the number of directions the loss can train, giving a dose--response curve rather than a correlation. (iv)~\emph{Identifiability} of the explanatory variable (Section~3).
+
+\textbf{AI statement.} Generative AI tools (ChatGPT and Claude) were used to discuss the project design and related work, to check the channel-capacity derivation, to help revise this proposal after the instructor's feedback, and to improve writing clarity. I verified the claims and the derivation myself and am responsible for implementing, testing and interpreting everything in the project; any AI-assisted code will be acknowledged in the report.
+
+\begingroup
+\footnotesize
+\setlength{\parskip}{1pt}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt}
+\bibitem{dessi} R.\ Dess\`{\i}, E.\ Kharitonov, M.\ Baroni. Interpretable agent communication from scratch (with a generic visual processor emerging on the side). NeurIPS 2021.
+\bibitem{wang24} S.\ Wang. On linear separation capacity of self-supervised representation learning. arXiv:2310.19041, 2024 (JMLR 26, 2025).
+\bibitem{wang25} S.\ Wang. Augmentation invariant manifold learning. arXiv:2211.00460 (rev.\ 2025).
+\bibitem{cpc} A.\ van den Oord, Y.\ Li, O.\ Vinyals. Representation learning with contrastive predictive coding. arXiv:1807.03748, 2018.
+\bibitem{simclr} T.\ Chen, S.\ Kornblith, M.\ Norouzi, G.\ Hinton. A simple framework for contrastive learning of visual representations. ICML 2020.
+\bibitem{guillotine} F.\ Bordes, R.\ Balestriero, Q.\ Garrido, A.\ Bardes, P.\ Vincent. Guillotine regularization: why removing layers is needed to improve generalization in self-supervised learning. TMLR 2023.
+\bibitem{xue} Y.\ Xue, E.\ Gan, J.\ Ni, S.\ Joshi, B.\ Mirzasoleiman. Investigating the benefits of projection head for representation learning. ICLR 2024.
+\bibitem{tschannen} M.\ Tschannen, J.\ Djolonga, P.\ K.\ Rubenstein, S.\ Gelly, M.\ Lucic. On mutual information maximization for representation learning. ICLR 2020.
+\bibitem{deepcluster} M.\ Caron, P.\ Bojanowski, A.\ Joulin, M.\ Douze. Deep clustering for unsupervised learning of visual features. ECCV 2018.
+\bibitem{kharitonov} E.\ Kharitonov, R.\ Chaabouni, D.\ Bouchacourt, M.\ Baroni. Entropy minimization in emergent languages. ICML 2020.
+\bibitem{rankme} Q.\ Garrido, R.\ Balestriero, L.\ Najman, Y.\ LeCun. RankMe: assessing the downstream performance of pretrained self-supervised representations by their rank. ICML 2023.
+\bibitem{usable} Y.\ Xu, S.\ Zhao, J.\ Song, R.\ Stewart, S.\ Ermon. A theory of usable information under computational constraints. ICLR 2020.
+\end{thebibliography}
+\endgroup
+
+\end{document}

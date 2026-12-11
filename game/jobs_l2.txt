@@ -1,0 +1,18 @@
+# Block L2 (2026-11-21): the full 2 x 2 x 2 factorial of the ladder's three structural factors at temperature 0.1 (full augmentation, 100 epochs, batch 128, train_simclr.py, queue_simclr.sh).
+# factors: weight sharing (S shared encoder / U separate encoders), head (M MLP / L linear), loss (Sym symmetric NT-Xent / One the game's one-sided loss).
+# Existing cells: S/M/Sym = simclr_T0.1_s0-2, U/M/Sym = simclr_T0.1_sep_s0-2, U/L/Sym = simclr_T0.1_seplin_s0-2, U/L/One = simclr_T0.1_gamelike_s0-1 (= the continuous game).
+# New cells: S/L/Sym (shlin), S/M/One (shone), S/L/One (shlinone), U/M/One (sepone), seeds 0-2, and seed 2 of U/L/One.  13 runs, about 28 minutes each.
+# Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block L2") before the first run.
+simclr_T0.1_gamelike_s2 --seed 2 --temperature 0.1 --separate 1 --head linear --loss onesided
+simclr_T0.1_shlin_s0 --seed 0 --temperature 0.1 --separate 0 --head linear --loss ntxent
+simclr_T0.1_shone_s0 --seed 0 --temperature 0.1 --separate 0 --head mlp --loss onesided
+simclr_T0.1_shlinone_s0 --seed 0 --temperature 0.1 --separate 0 --head linear --loss onesided
+simclr_T0.1_sepone_s0 --seed 0 --temperature 0.1 --separate 1 --head mlp --loss onesided
+simclr_T0.1_shlin_s1 --seed 1 --temperature 0.1 --separate 0 --head linear --loss ntxent
+simclr_T0.1_shone_s1 --seed 1 --temperature 0.1 --separate 0 --head mlp --loss onesided
+simclr_T0.1_shlinone_s1 --seed 1 --temperature 0.1 --separate 0 --head linear --loss onesided
+simclr_T0.1_sepone_s1 --seed 1 --temperature 0.1 --separate 1 --head mlp --loss onesided
+simclr_T0.1_shlin_s2 --seed 2 --temperature 0.1 --separate 0 --head linear --loss ntxent
+simclr_T0.1_shone_s2 --seed 2 --temperature 0.1 --separate 0 --head mlp --loss onesided
+simclr_T0.1_shlinone_s2 --seed 2 --temperature 0.1 --separate 0 --head linear --loss onesided
+simclr_T0.1_sepone_s2 --seed 2 --temperature 0.1 --separate 1 --head mlp --loss onesided

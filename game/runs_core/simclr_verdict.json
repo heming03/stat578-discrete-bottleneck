@@ -1,0 +1,94 @@
+{
+ "probes": {
+  "cont_full": [
+   84.41999554634094,
+   84.84999537467957,
+   84.81999635696411
+  ],
+  "cont_crop": [
+   62.73999810218811,
+   62.87999749183655,
+   62.849998474121094
+  ],
+  "b7_full": [
+   60.87999939918518,
+   63.71999979019165,
+   64.02999758720398
+  ],
+  "b7_crop": [
+   37.83999979496002,
+   39.079999923706055,
+   38.830000162124634
+  ]
+ },
+ "HS1": {
+  "status": "SUPPORTED",
+  "interaction": [
+   1.3600021600723267,
+   2.670001983642578,
+   3.229999542236328
+  ],
+  "mean": 2.420001228650411,
+  "drop_b7": [
+   23.03999960422516,
+   24.639999866485596,
+   25.199997425079346
+  ],
+  "drop_cont": [
+   21.679997444152832,
+   21.969997882843018,
+   21.969997882843018
+  ]
+ },
+ "HS4": {
+  "drop_continuous_simclr": 21.87333106994629,
+  "game_continuous_drop": 17.4
+ },
+ "HS2": {
+  "status": "SUPPORTED",
+  "eta_full": 0.21156342448333262,
+  "eta_crop": 0.06315706487303192,
+  "ratio": 0.29852544232194334,
+  "full_in_band": true,
+  "crop_at_most_two_thirds": true,
+  "cells": {
+   "b7_full": {
+    "eta": 0.21156342448333262,
+    "H": 6.185325106603362,
+    "I": 1.3085174165816953,
+    "probe": 62.8766655921936,
+    "eta_runs": [
+     0.21099588587812745,
+     0.21599834444742996,
+     0.20769604312444043
+    ]
+   },
+   "b7_crop": {
+    "eta": 0.06315706487303192,
+    "H": 6.152402951303664,
+    "I": 0.38856326406087355,
+    "probe": 38.5833332935969,
+    "eta_runs": [
+     0.06336855621088008,
+     0.06519601670174993,
+     0.060906621706465776
+    ]
+   }
+  }
+ },
+ "HS3": {
+  "status": "SUPPORTED",
+  "spearman_I_class": 0.8787878787878788,
+  "n_cells": 10
+ },
+ "may_claim": [
+  "SimCLR with a 7-bit bottleneck loses more than continuous SimCLR when colour augmentation is removed: the interaction is not specific to the referential game",
+  "the class information per used bit of a SimCLR code behaves as in the game (supported)",
+  "the Sender probe follows the code's class information across the game and SimCLR (association)"
+ ],
+ "never_claim": [
+  "a new principle",
+  "an exact mutual information (plug-in estimates)",
+  "that SimCLR with 7 bits is a better method (it is a measuring instrument, not a competitor)"
+ ]
+}

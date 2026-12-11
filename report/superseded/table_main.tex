@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrrrr}\toprule
+ & & & \multicolumn{5}{c}{Sender backbone} & \multicolumn{2}{c}{Receiver backbone} \\
+\cmidrule(lr){4-8}\cmidrule(lr){9-10}
+condition & eff.\ vocab. & game acc. & linear & MLP & $k$-NN & rank & colour $R^2$ & linear & $k$-NN \\\midrule
+untrained & -- & -- & 43.2 $\pm$ 0.5 & 46.4 & 34.3 & 2.9 & 0.97 & 43.3 & 34.4 \\
+$V=4$ & 4 & 2.6 & 46.5 $\pm$ 2.7 & 45.6 & 34.8 & 4.2 & 0.48 & 62.1 & 48.0 \\
+$V=10$ & 7 & 4.0 & 55.0 $\pm$ 4.2 & 53.8 & 46.6 & 7.9 & 0.55 & 64.4 & 53.1 \\
+$V=32$ & 12 & 6.2 & 62.0 $\pm$ 1.6 & 60.4 & 55.0 & 16.3 & 0.58 & 69.3 & 60.2 \\
+$V=128$ & 38 & 18.0 & 67.1 $\pm$ 0.3 & 66.6 & 63.9 & 50.3 & 0.56 & 73.5 & 67.7 \\
+$V=512$ & 104 & 37.8 & 69.2 $\pm$ 0.3 & 68.8 & 67.4 & 70.3 & 0.57 & 74.8 & 70.0 \\
+$V=2048$ & 223 & 58.3 & 70.2 $\pm$ 0.2 & 69.4 & 67.9 & 58.7 & 0.58 & 74.9 & 70.0 \\
+\midrule
+continuous control & -- & -- & 78.4 $\pm$ 0.1 & 79.5 & 78.2 & 61.3 & 0.77 & 78.5 & 78.2 \\
+\bottomrule\end{tabular}

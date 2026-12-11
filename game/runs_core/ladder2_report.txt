@@ -1,0 +1,25 @@
+BLOCK L2 OF THE PRE-REGISTRATION (the complete 2x2x2 factorial of the ladder), applied mechanically
+
+  S/M/Sym (SimCLR, T=0.1)        81.98  82.11  82.24
+  U/M/Sym                        79.33  79.09  79.02
+  U/L/Sym                        78.83  78.67  78.44
+  U/L/One (= continuous game)    78.35  78.50  78.26
+  S/L/Sym                        81.92  82.14  82.15
+  S/M/One                        81.68  81.29  81.92
+  S/L/One                        81.58  81.62  81.52
+  U/M/One                        79.13  78.84  78.70
+
+  effect A   -3.08  [-3.69, -2.48]  per seed -2.88 -3.02 -3.35
+  effect B   -0.28  [-0.67, +0.11]  per seed -0.36 -0.10 -0.38
+  effect C   -0.38  [-0.52, -0.24]  per seed -0.33 -0.44 -0.36
+  effect AB  -0.23  [-0.44, -0.02]  per seed -0.28 -0.28 -0.13
+  effect AC  +0.11  [-0.19, +0.41]  per seed -0.01 +0.23 +0.11
+  effect BC  -0.01  [-0.24, +0.22]  per seed -0.08 +0.09 -0.04
+  effect ABC -0.00  [-0.24, +0.24]  per seed -0.06 -0.05 +0.11
+  total gap S/M/Sym - U/L/One: 3.74 points; Shapley (points of the gap): A 3.08 [2.56, 3.61]  B 0.28 [-0.07, 0.63]  C 0.38 [0.20, 0.55]
+HL2a  main effect of unsharing negative: SUPPORTED  {"effect_A": -3.082, "interval": [-3.687123679302275, -2.4778761236050326]}
+HL2b  unsharing carries at least half of the gap (Shapley): SUPPORTED  {"shapley_share_of_unsharing": 0.824}
+HL2c  interactions within +-1.0 point: SUPPORTED  {"abs_interactions": {"AB": 0.23083388805389404, "AC": 0.1108338435490926, "BC": 0.009168187777201334, "ABC": 0.0008324782053629557}}
+
+May claim: averaged over the head and the loss, giving up weight sharing costs 3.1 points
+Never claim: a causal ranking beyond CIFAR-10, one backbone, 100 epochs, temperature 0.1; that the Shapley shares are costs of separate mechanisms (they average over orders and interactions)

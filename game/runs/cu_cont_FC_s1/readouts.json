@@ -1,0 +1,54 @@
+{
+  "balance": 0.0,
+  "balance_mode": "bias",
+  "bit_embed": "none",
+  "ckpt": "runs/cu_cont_FC_s1/game.pt",
+  "classes": 10,
+  "dataset": "cifar10",
+  "emit": "sample",
+  "head": "linear",
+  "mode": "continuous",
+  "msg_dim": 128,
+  "n_symbols": 1,
+  "quant": "none",
+  "receiver": {
+    "color_r2": 0.9646867513656616,
+    "eff_rank": 61.896018981933594,
+    "knn": 0.7071,
+    "knn_std": 0.7153,
+    "linear": {
+      "acc": 0.7405999898910522,
+      "ce": 0.7261182069778442,
+      "nats": 1.5764668860162017,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.7547999620437622,
+      "ce": 0.7027520537376404,
+      "nats": 1.5998330392564055
+    }
+  },
+  "seed": 1,
+  "sender": {
+    "color_r2": 0.9622976183891296,
+    "eff_rank": 60.53731918334961,
+    "knn": 0.7105,
+    "knn_std": 0.7132,
+    "linear": {
+      "acc": 0.746399998664856,
+      "ce": 0.7269207835197449,
+      "nats": 1.575664309474301,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.755899965763092,
+      "ce": 0.7093408107757568,
+      "nats": 1.593244282218289
+    }
+  },
+  "tau": 5.0,
+  "temperature": 0.1,
+  "untrained": false,
+  "views": "rgb",
+  "vocab": 2048
+}

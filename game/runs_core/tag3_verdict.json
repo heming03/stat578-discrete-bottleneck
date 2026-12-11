@@ -1,0 +1,112 @@
+{
+ "cells": {
+  "crop V128 b=0": {
+   "n": 5,
+   "probe": 37.45999872684479,
+   "tag_probe": null,
+   "H": 4.465181182342892,
+   "I_tag": 0.0,
+   "I_class": 0.2599488650816123,
+   "eta": 0.05819676017417519,
+   "probes": [
+    38.419997692108154,
+    38.199999928474426,
+    36.08999848365784,
+    36.969998478889465,
+    37.619999051094055
+   ]
+  },
+  "crop V128 b=2 (block T)": {
+   "n": 2,
+   "probe": 37.824998795986176,
+   "tag_probe": 26.305000483989716,
+   "H": 4.3792231502273555,
+   "I_tag": 0.0013329463620390305,
+   "I_class": 0.25265814965853084,
+   "eta": 0.05767620768781166,
+   "probes": [
+    38.269999623298645,
+    37.379997968673706
+   ]
+  },
+  "crop V128 b=4": {
+   "n": 2,
+   "probe": 36.47499978542328,
+   "tag_probe": 6.16999976336956,
+   "H": 4.5243852022774504,
+   "I_tag": 0.0003733471725249349,
+   "I_class": 0.24748277940292868,
+   "eta": 0.054773222509413806,
+   "probes": [
+    36.86999976634979,
+    36.079999804496765
+   ]
+  },
+  "crop V128 b=6": {
+   "n": 2,
+   "probe": 37.52499967813492,
+   "tag_probe": 1.4699999708682299,
+   "H": 4.34668822046763,
+   "I_tag": -0.0025523808049286167,
+   "I_class": 0.24317986305931277,
+   "eta": 0.055946178958026435,
+   "probes": [
+    37.34000027179718,
+    37.709999084472656
+   ]
+  }
+ },
+ "T9a": {
+  "status": "REFUTED",
+  "I_tag_b6": -0.0025523808049286167,
+  "needed": 2.0
+ },
+ "T9b": {
+  "status": "REFUTED",
+  "I_class_b6": 0.24317986305931277,
+  "no_tag": 0.2599488650816123,
+  "ratio": 0.935491151242246
+ },
+ "T9c": {
+  "status": "VOID",
+  "why": "the word did not take the tag at b = 6 (T9a), so the budget model is not tested",
+  "cells": {
+   "b=4": {
+    "observed": 0.24748277940292868,
+    "predicted": 0.2633738026131402,
+    "H": 4.5243852022774504,
+    "I_tag": 0.0003733471725249349,
+    "pass": true
+   },
+   "b=6": {
+    "observed": 0.24317986305931277,
+    "predicted": 0.2531991675362325,
+    "H": 4.34668822046763,
+    "I_tag": -0.0025523808049286167,
+    "pass": true
+   }
+  }
+ },
+ "T9d": {
+  "status": "DESCRIPTIVE",
+  "tag_probe": {
+   "crop V128 b=2 (block T)": 26.305000483989716,
+   "crop V128 b=4": 6.16999976336956,
+   "crop V128 b=6": 1.4699999708682299
+  },
+  "I_tag": {
+   "crop V128 b=0": 0.0,
+   "crop V128 b=2 (block T)": 0.0013329463620390305,
+   "crop V128 b=4": 0.0003733471725249349,
+   "crop V128 b=6": -0.0025523808049286167
+  }
+ },
+ "may_claim": [
+  "even 6 bits of a clean shared tag are not taken by the word under crop-only augmentation: the shared colour holds the capacity (what is shared decides, not how clean it is)"
+ ],
+ "never_claim": [
+  "a new principle",
+  "that an easier game is excluded as the cause",
+  "anything beyond CIFAR-10, V = 128, crop-only, two seeds"
+ ]
+}

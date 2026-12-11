@@ -1,0 +1,36 @@
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/xt_export.py:62: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(os.path.join(OUT, run, "e%s.pt" % e), map_location="cpu")["s"].long()        # our own audit tensors
+<server-home>/<root>/final_project/game/stability_audit.py:108: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(p, map_location="cpu")
+raw: lg_V128_FFr_s5 done
+raw: lg_V128_FFr_s6 done
+raw: lg_V128_FFr_s7 done
+raw: lg_V128_FFr_s8 done
+raw: lg_V128_FFr_s9 done
+raw: lg_V128_CCr_s5 done
+raw: lg_V128_CCr_s6 done
+raw: lg_V128_CCr_s7 done
+raw: lg_V128_CCr_s8 done
+raw: lg_V128_CCr_s9 done
+raw: lg_V128_FCr_s5 done
+raw: lg_V128_FCr_s6 done
+raw: lg_V128_FCr_s7 done
+raw: lg_V128_FCr_s8 done
+raw: lg_V128_FCr_s9 done
+raw: lg_V128_CFr_s5 done
+raw: lg_V128_CFr_s6 done
+raw: lg_V128_CFr_s7 done
+raw: lg_V128_CFr_s8 done
+raw: lg_V128_CFr_s9 done
+raw: lg_V128_FF_s0 done
+raw: lg_V128_FF_s1 done
+raw: lg_V128_FF_s2 done
+raw: lg_V128_CC_s0 done
+raw: lg_V128_CC_s1 done
+raw: lg_V128_CC_s2 done
+raw: lg_V128_full_b0.3_s0 done
+raw: lg_V128_full_b0.3_s1 done
+raw: lg_V128_full_b0.3_s2 done
+wrote xt_raw.npz (320 arrays)

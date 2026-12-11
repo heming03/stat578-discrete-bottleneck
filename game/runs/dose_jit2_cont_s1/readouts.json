@@ -1,0 +1,54 @@
+{
+  "balance": 0.0,
+  "balance_mode": "bias",
+  "bit_embed": "none",
+  "ckpt": "runs/dose_jit2_cont_s1/game.pt",
+  "classes": 10,
+  "dataset": "cifar10",
+  "emit": "sample",
+  "head": "linear",
+  "mode": "continuous",
+  "msg_dim": 128,
+  "n_symbols": 1,
+  "quant": "none",
+  "receiver": {
+    "color_r2": 0.6089993119239807,
+    "eff_rank": 58.63201904296875,
+    "knn": 0.7831,
+    "knn_std": 0.7871,
+    "linear": {
+      "acc": 0.7877999544143677,
+      "ce": 0.6165444254875183,
+      "nats": 1.6860406675065276,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.7985000014305115,
+      "ce": 0.5803564190864563,
+      "nats": 1.7222286739075896
+    }
+  },
+  "seed": 1,
+  "sender": {
+    "color_r2": 0.6030716896057129,
+    "eff_rank": 57.110836029052734,
+    "knn": 0.7887,
+    "knn_std": 0.79,
+    "linear": {
+      "acc": 0.7856000065803528,
+      "ce": 0.6176915764808655,
+      "nats": 1.6848935165131804,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.7928999662399292,
+      "ce": 0.5889617204666138,
+      "nats": 1.7136233725274321
+    }
+  },
+  "tau": 5.0,
+  "temperature": 0.1,
+  "untrained": false,
+  "views": "rgb",
+  "vocab": 2048
+}

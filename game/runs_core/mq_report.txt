@@ -1,0 +1,15 @@
+BLOCK MQ OF THE PRE-REGISTRATION (matched quality), applied mechanically
+
+  hard V=2048      class 70.2%  colour group 0.50 bits  layout group 0.52 bits  (n=5)
+  hard V=128       class 67.2%  colour group 0.47 bits  layout group 0.48 bits  (n=5)
+  relaxed V=4      class 69.6%  colour group 0.62 bits  layout group 0.74 bits  (n=2)
+  relaxed V=32     class 74.3%  colour group 0.68 bits  layout group 0.85 bits  (n=2)
+  relaxed V=128    class 75.9%  colour group 0.69 bits  layout group 0.86 bits  (n=2)
+  relaxed V=512    class 77.1%  colour group 0.73 bits  layout group 0.92 bits  (n=2)
+  relaxed V=2048   class 77.1%  colour group 0.74 bits  layout group 0.97 bits  (n=2)
+MQ0: MATCHED  {"class_probe_hard": 70.202, "class_probe_relaxed": 69.635, "difference": 0.567}
+MQ1: REFUTED  {"hard": 0.496, "relaxed": 0.615, "difference": -0.119}
+MQ2: SUPPORTED  {"hard": 0.523, "relaxed": 0.736, "difference": -0.213}
+
+May claim: nothing from block MQ beyond the table
+Never claim: that matched class accuracy means matched information (it does not); that fewer retained attributes is better or worse (retention and invariance are both reported); one matched pair is a law

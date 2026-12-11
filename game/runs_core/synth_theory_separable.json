@@ -1,0 +1,214 @@
+{
+ "vs": [
+  2,
+  4,
+  8,
+  16,
+  32,
+  64,
+  128,
+  256
+ ],
+ "conditions": {
+  "colour_shared": {
+   "per_V": {
+    "2": {
+     "I_separable": 1.0,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 2,
+      "pos": 1,
+      "scale": 1,
+      "bg": 1
+     },
+     "I_optimum": 1.0,
+     "gap": 0.0
+    },
+    "4": {
+     "I_separable": 2.0,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 4,
+      "pos": 1,
+      "scale": 1,
+      "bg": 1
+     },
+     "I_optimum": 2.0,
+     "gap": 0.0
+    },
+    "8": {
+     "I_separable": 3.0,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 8,
+      "pos": 1,
+      "scale": 1,
+      "bg": 1
+     },
+     "I_optimum": 3.0000000000000018,
+     "gap": 1.7763568394002505e-15
+    },
+    "16": {
+     "I_separable": 3.180892820172317,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 8,
+      "pos": 1,
+      "scale": 1,
+      "bg": 2
+     },
+     "I_optimum": 3.1808928201723177,
+     "gap": 8.881784197001252e-16
+    },
+    "32": {
+     "I_separable": 3.433963269032911,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 8,
+      "pos": 1,
+      "scale": 1,
+      "bg": 4
+     },
+     "I_optimum": 3.433963269032912,
+     "gap": 8.881784197001252e-16
+    },
+    "64": {
+     "I_separable": 3.7424006418773885,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 8,
+      "pos": 8,
+      "scale": 1,
+      "bg": 1
+     },
+     "I_optimum": 3.6431131388046616,
+     "gap": -0.09928750307272693
+    },
+    "128": {
+     "I_separable": 3.9232934620497053,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 8,
+      "pos": 8,
+      "scale": 1,
+      "bg": 2
+     },
+     "I_optimum": 3.8851103390774995,
+     "gap": -0.03818312297220583
+    },
+    "256": {
+     "I_separable": 4.1763639109102995,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 8,
+      "pos": 8,
+      "scale": 1,
+      "bg": 4
+     },
+     "I_optimum": 4.063697938045221,
+     "gap": -0.11266597286507807
+    }
+   }
+  },
+  "colour_unshared": {
+   "per_V": {
+    "2": {
+     "I_separable": 0.180892820172317,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 1,
+      "pos": 1,
+      "scale": 1,
+      "bg": 2
+     },
+     "I_optimum": 0.18089282017231767,
+     "gap": 6.661338147750939e-16
+    },
+    "4": {
+     "I_separable": 0.4339632690329107,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 1,
+      "pos": 1,
+      "scale": 1,
+      "bg": 4
+     },
+     "I_optimum": 0.4339632690329154,
+     "gap": 4.6629367034256575e-15
+    },
+    "8": {
+     "I_separable": 0.7424006418773885,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 1,
+      "pos": 8,
+      "scale": 1,
+      "bg": 1
+     },
+     "I_optimum": 0.7424006418773921,
+     "gap": 3.552713678800501e-15
+    },
+    "16": {
+     "I_separable": 0.9232934620497055,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 1,
+      "pos": 8,
+      "scale": 1,
+      "bg": 2
+     },
+     "I_optimum": 0.908517995458686,
+     "gap": -0.014775466591019581
+    },
+    "32": {
+     "I_separable": 1.1763639109102992,
+     "allocation_blocks_per_factor": {
+      "shape": 1,
+      "colour": 1,
+      "pos": 8,
+      "scale": 1,
+      "bg": 4
+     },
+     "I_optimum": 1.1763639109102986,
+     "gap": -6.661338147750939e-16
+    },
+    "64": {
+     "I_separable": 1.4306526926086458,
+     "allocation_blocks_per_factor": {
+      "shape": 6,
+      "colour": 1,
+      "pos": 9,
+      "scale": 1,
+      "bg": 1
+     },
+     "I_optimum": 1.4306526926086427,
+     "gap": -3.1086244689504383e-15
+    },
+    "128": {
+     "I_separable": 1.6115455127809628,
+     "allocation_blocks_per_factor": {
+      "shape": 6,
+      "colour": 1,
+      "pos": 9,
+      "scale": 1,
+      "bg": 2
+     },
+     "I_optimum": 1.4615952148646567,
+     "gap": -0.1499502979163061
+    },
+    "256": {
+     "I_separable": 1.8646159616415565,
+     "allocation_blocks_per_factor": {
+      "shape": 6,
+      "colour": 1,
+      "pos": 9,
+      "scale": 1,
+      "bg": 4
+     },
+     "I_optimum": 1.6571817012440455,
+     "gap": -0.207434260397511
+    }
+   }
+  }
+ }
+}

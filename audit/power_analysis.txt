@@ -1,0 +1,33 @@
+POWER AND MINIMUM DETECTABLE EFFECTS (two-sided 95% t test on n seeds, power 0.80); described, not a proof of power
+
+a) minimum detectable effect in units of the standard deviation of the per-seed differences
+   n =  2 seeds: t_crit(1 df) = 12.706, MDE = 11.55 sd
+   n =  3 seeds: t_crit(2 df) = 4.303, MDE = 3.26 sd
+   n =  4 seeds: t_crit(3 df) = 3.182, MDE = 2.13 sd
+   n =  5 seeds: t_crit(4 df) = 2.776, MDE = 1.68 sd
+   n = 10 seeds: t_crit(9 df) = 2.262, MDE = 1.00 sd
+
+b) the interaction of the first gate and block G (raw points of the Sender probe): per-seed values, their sd, and the MDE for 3 and 5 seeds
+   one-hot V=4      n = 5  values +3.3 +0.1 -1.3 -6.7 -1.2  mean -1.18  sd 3.60  MDE(3 seeds) 11.76  MDE(5 seeds) 6.06 points
+   one-hot V=128    n = 5  values +11.6 +11.4 +13.7 +12.9 +11.8  mean +12.28  sd 0.99  MDE(3 seeds) 3.22  MDE(5 seeds) 1.66 points
+   one-hot V=2048   n = 5  values +10.4 +10.8 +11.3 +11.0 +13.6  mean +11.44  sd 1.27  MDE(3 seeds) 4.13  MDE(5 seeds) 2.13 points
+   7 bits           n = 5  values +6.3 +5.9 +4.2 +5.0 +5.0  mean +5.30  sd 0.81  MDE(3 seeds) 2.66  MDE(5 seeds) 1.37 points
+   128 bits         n = 5  values +3.0 +2.5 +2.6 +2.5 +2.7  mean +2.66  sd 0.19  MDE(3 seeds) 0.63  MDE(5 seeds) 0.33 points
+
+c) the pass probability of a rule 'mean >= threshold' as a function of the margin (true mean minus threshold) in standard errors of the mean (normal approximation)
+   margin -2.0 se: P(pass) = 0.02
+   margin -1.0 se: P(pass) = 0.16
+   margin -0.5 se: P(pass) = 0.31
+   margin +0.0 se: P(pass) = 0.50
+   margin +0.5 se: P(pass) = 0.69
+   margin +1.0 se: P(pass) = 0.84
+   margin +2.0 se: P(pass) = 0.98
+   margin +3.0 se: P(pass) = 1.00
+   so a rule whose threshold sits at the expected value is a coin flip.  Near misses of this project, in standard errors of the mean over seeds (computed from the raw synthetic runs):
+   SE1  phi_colour, CS, V = 8 (threshold 0.60)                              mean 0.520, sd over seeds 0.342, se 0.153: missed by 0.080 = 0.5 se
+   ES1  phi_colour, V = 4, c = 0.05 (threshold 0.50)                        mean 0.482, sd over seeds 0.031, se 0.014: missed by 0.018 = 1.3 se
+   EC3  phi_shape(c = 0.05) - phi_shape(c = 1), W3, V = 8 (needed 0.30)     mean 0.228, sd over seeds 0.330, se 0.148: missed by 0.072 = 0.5 se
+   (Rule F1 of the planted-tag block F, not the SimCLR block F1, missed its threshold by 0.0004 bit.)  In the three cases above the seed-to-seed sd of the quantity is 0.03 to 0.34, so a rule on one cell mean has little power when the sd is at the high end: a miss of one half standard error says nothing about the true mean.
+
+d) Spearman correlation over n = 9 attributes: the two-sided 5% critical value of |rho| (exact permutation distribution)
+   |rho| >= 0.700 is needed for a two-sided exact permutation p <= 0.05 (all 9! rankings); rho = 0.6 has p = 0.097 and rho = 0.8 has p = 0.0138, so the thresholds 0.6 (BC2, F1c) are below the 5% level

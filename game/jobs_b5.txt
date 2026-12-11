@@ -1,0 +1,20 @@
+quantk128_s0 --mode continuous --msg_dim 128 --quant sign --seed 0
+sigk128_s0 --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+quantk9_s0 --mode continuous --msg_dim 9 --quant sign --seed 0
+sigk9_s0 --mode continuous --msg_dim 9 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+sigk128_nobal_s0 --mode continuous --msg_dim 128 --quant sigmoid --balance 0 --balance_mode all --seed 0
+sigk3_s0 --mode continuous --msg_dim 3 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+sigk11_s0 --mode continuous --msg_dim 11 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+sigk7_s0 --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+sigk5_s0 --mode continuous --msg_dim 5 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+sigk128_s1 --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+quantk128_s1 --mode continuous --msg_dim 128 --quant sign --seed 1
+sigk32_s0 --mode continuous --msg_dim 32 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+sigk16_s0 --mode continuous --msg_dim 16 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+sigk64_s0 --mode continuous --msg_dim 64 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+quantk128_bal_s0 --mode continuous --msg_dim 128 --quant sign --balance 0.01 --balance_mode all --seed 0
+sigk9_s1 --mode continuous --msg_dim 9 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+sigk3_s1 --mode continuous --msg_dim 3 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+sigk128_nobal_s1 --mode continuous --msg_dim 128 --quant sigmoid --balance 0 --balance_mode all --seed 1
+quantk128_bal_s1 --mode continuous --msg_dim 128 --quant sign --balance 0.01 --balance_mode all --seed 1
+quantk3_s0 --mode continuous --msg_dim 3 --quant sign --seed 0

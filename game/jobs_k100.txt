@@ -1,0 +1,15 @@
+# Block K100 (2026-11-21): the first gate's channel-by-augmentation interaction on a second data set, CIFAR-100.  Channels: continuous, one word V = 2048, one word V = 128 (the hard recipe of the main sweep);
+# policies: full augmentation (existing runs c100_cont_s0-1, c100_V2048_s0-1, c100_V128_s0-1 plus seed 2 here) and crop-and-flip only (--aug crop, all new); seeds 0-2; 100 epochs.
+# Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block K100") before the first run.  About 29 minutes each; the crop-only runs first.
+c100_crop_cont_s0 --dataset cifar100 --aug crop --mode continuous --seed 0
+c100_crop_V2048_s0 --dataset cifar100 --aug crop --mode discrete --vocab 2048 --seed 0 {RECIPE}
+c100_crop_V128_s0 --dataset cifar100 --aug crop --mode discrete --vocab 128 --seed 0 {RECIPE}
+c100_crop_cont_s1 --dataset cifar100 --aug crop --mode continuous --seed 1
+c100_crop_V2048_s1 --dataset cifar100 --aug crop --mode discrete --vocab 2048 --seed 1 {RECIPE}
+c100_crop_V128_s1 --dataset cifar100 --aug crop --mode discrete --vocab 128 --seed 1 {RECIPE}
+c100_crop_cont_s2 --dataset cifar100 --aug crop --mode continuous --seed 2
+c100_crop_V2048_s2 --dataset cifar100 --aug crop --mode discrete --vocab 2048 --seed 2 {RECIPE}
+c100_crop_V128_s2 --dataset cifar100 --aug crop --mode discrete --vocab 128 --seed 2 {RECIPE}
+c100_cont_s2 --dataset cifar100 --mode continuous --seed 2
+c100_V2048_s2 --dataset cifar100 --mode discrete --vocab 2048 --seed 2 {RECIPE}
+c100_V128_s2 --dataset cifar100 --mode discrete --vocab 128 --seed 2 {RECIPE}

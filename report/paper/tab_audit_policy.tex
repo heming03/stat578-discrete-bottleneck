@@ -1,0 +1,17 @@
+\setlength{\tabcolsep}{2.8pt}\begin{tabular}{lrrr@{\hspace{10pt}}rrr}
+\toprule
+ & \multicolumn{3}{c}{0.3 throughout} & \multicolumn{3}{c}{0.01 throughout (the recipe)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & full & crop-and-flip & full $-$ crop-and-flip [95\% $t$] & full & crop-and-flip & full $-$ crop-and-flip [95\% $t$] \\
+\midrule
+symbols used (of 128) & 128.0 & 124.4 & +3.6 [2.2, 5.0] & 39.4 & 22.6 & +16.8 [13.4, 20.2] \\
+effective vocabulary $e^{H}$ & 123.4 & 121.4 & +2.0 [0.6, 3.3] & 38.0 & 22.1 & +15.8 [12.5, 19.2] \\
+message entropy $H$ (bit) & 6.95 & 6.92 & +0.02 [0.01, 0.04] & 5.24 & 4.47 & +0.78 [0.64, 0.92] \\
+InfoNCE bound (bit) & 4.58 & 4.76 & $-$0.18 [$-$0.21, $-$0.15] & 3.24 & 2.71 & +0.53 [0.42, 0.63] \\
+clean-image game accuracy & 0.412 & 0.431 & $-$0.019 [$-$0.025, $-$0.013] & 0.180 & 0.098 & +0.082 [0.067, 0.097] \\
+word's class information (bit) & 1.34 & 0.54 & +0.80 [0.77, 0.83] & 0.95 & 0.26 & +0.69 [0.66, 0.73] \\
+Sender linear probe (\%) & 69.4 & 40.1 & +29.3 [28.9, 29.7] & 67.1 & 37.5 & +29.6 [28.5, 30.8] \\
+Sender $k$-NN probe (\%) & 67.6 & 39.1 & +28.6 [28.0, 29.1] & 63.9 & 32.2 & +31.7 [30.1, 33.4] \\
+Receiver linear probe (\%) & 74.9 & 51.9 & +23.0 [22.9, 23.2] & 73.5 & 46.5 & +27.0 [25.6, 28.5] \\
+\bottomrule
+\end{tabular}

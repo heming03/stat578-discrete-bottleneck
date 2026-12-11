@@ -1,0 +1,30 @@
+\section{What a finite alphabet can and cannot do: theory}\label{sec:theory}
+Let $X_1,X_2$ be two views of one image, $H=f(X_1)$ the Sender's backbone, $M=g(H)$ its message in $[V]$, and $R$ the Receiver's representation of $X_2$. Because $X_2-X_1-H-M$ is a Markov chain,
+\begin{equation}\label{eq:dpi}
+I(M;X_2)\le \min\{\,I(X_1;X_2),\ I(H;X_2),\ H(M)\,\}\le\log_2V .
+\end{equation}
+The channel bounds the message but not what $H$ holds, although the gradient of the loss with respect to $H$ lies in a $(V-1)$-dimensional subspace.
+
+\begin{proposition}[collision bound]\label{prop:collision}
+If $N$ candidates are drawn i.i.d., the Sender sees only the target and sends $M$ with symbol distribution $p$, then every Receiver has accuracy at most $A(p,N)=\frac1N\sum_v[1-(1-p_v)^N]\le\frac VN\bigl[1-(1-\tfrac1V)^N\bigr]\le\min(1,V/N)$.
+\end{proposition}
+It is attained for exact copies and a known code (proof in Appendix~\ref{app:proofs}); it bounds identification, not a probe of the backbone.
+
+\textbf{A factorised model.} Latent factors are independent and uniform; each view keeps factor $j$ with probability $1-\epsilon_j$ and otherwise redraws it uniformly (effective noise $e_j=\epsilon_j(2-\epsilon_j)$ for the pair of views), and the factor-level objective is $I(M;b)$, the information that the code $M=g(a)$ carries about what the Receiver sees ($a$, $b$ the noisy copies), which InfoNCE lower-bounds for a critic. For separable codes the optimal allocation is a corner: a clean shared factor takes its entropy in bits before any noisier factor gets any, and at most one factor is coded partially (Appendix~\ref{app:proofs}).
+
+\begin{proposition}[optional and needed factors]\label{prop:need}
+Let the class factor be noiseless ($K_c=6$), let $M_0$ be the number of states of the other factors that are shared without noise, and $I_{\mathrm{noisy}}$ the shared information of the remaining factors. Write $I_{\mathrm{opt}}(V)$ for the largest $I(M;b)$ over all $V$-symbol codes and $I_{\mathrm{nc}}(V)$ for the largest over codes that ignore the class. (i)~If $V$ divides $M_0$ then $I_{\mathrm{opt}}(V)=I_{\mathrm{nc}}(V)=\log_2V$: every balanced partition of the noiseless states is optimal and the class is \emph{optional} (an exact tie). (ii)~If $V$ divides $6M_0$, then $I_{\mathrm{opt}}(V)-I_{\mathrm{nc}}(V)\ge\log_2V-\log_2M_0-I_{\mathrm{noisy}}$; in particular the class is \emph{needed} whenever $V$ divides $6M_0$ and $V>M_02^{I_{\mathrm{noisy}}}$.
+\end{proposition}
+This is the finite-alphabet counterpart of the tied minimisers of~\cite{robinson21}, with a threshold. In the synthetic world below (class and colour copied into both views, $M_0=8$, $I_{\mathrm{noisy}}=0.75\bit$) the class is optional at $V=2,4,8$, needed from $V=9$--$12$ on (numerically $0.14$, $0.50$, $0.82\bit$ at $V=9,12,16$) and the threshold is far below $2^{I_{\mathrm{tot}}}=81$. Which of the tied codes a network finds is therefore not decided by the objective; where the class is needed, the objective does say that a code without it falls short. (In linear self-supervised models directions are learned in the order of the cross-view covariance~\cite{simon}; nothing here claims that for the argmax channel.)
+
+The tie is not a property of the proxy $I(M;b)$: it holds for the game's loss with any number of candidates.
+\begin{proposition}[the game does not say which copied factor a word keeps]\label{prop:nonid}
+Let the Receiver compare $m=g(a)$ with the target's view $b$ and the views of $N-1$ independent states. (i)~For every permutation $\sigma$ of the latent states that preserves the pair channel $Q(b\mid a)$, the codes $g$ and $g\circ\sigma$ have the same Bayes loss and accuracy for every $N$; for a learned Receiver $r$, the game loss of $(g,r)$ equals that of $(g\circ\sigma,r\circ\sigma)$, and the usage term sees symbol frequencies only. (ii)~Every permutation of the joint states of the exactly copied factors preserves $Q$; so two codes of these factors with the same cell sizes are exactly tied, with accuracy $\frac1N\sum_v[1-(1-p_v)^N]$, the bound of Proposition~\ref{prop:collision}. (iii)~A code that cuts one factor into $V$ equal blocks sees a $V$-ary resample channel with that factor's effective noise $e$ and uniform distractors; two factors with equal $e$ are tied even if their cardinalities differ, and for every $N$ more noise cannot help.
+\end{proposition}
+A preference between $g$ and $g\circ\sigma$ can therefore come only from which pairs $(g,r)$ the networks and the optimiser can reach. Unequal noise ends the tie, because only channel-preserving permutations remain: with the colour copied with noise (redrawn with probability \NNonidEps\ in each view) and $V=24$, the code that keeps the class has a Bayes loss \NNonidGap\ nats below that of the code with the same cell sizes that keeps the colour (exact values; checked by Monte Carlo). This is the finite-alphabet, finite-candidate form of known non-identifiability results (Section~\ref{sec:related}), not a new principle.
+
+Nor does the number of symbols in use fix what a code can say.
+\begin{proposition}[occupancy does not determine information]\label{prop:occupancy}
+Let the class be uniform on six values and a code use its symbols with frequencies $p$. (i)~The most such a code can say about the class is $\log_26-h^*(p)$, where $h^*(p)$ is the smallest $H(\mathrm{class}\mid M)$ over the couplings of $p$ with the uniform class, a minimum-entropy coupling~\cite{kovacevic,cicalese}. (ii)~Eight symbols used equally often carry at most \NOccBound\ of the class's \NEsixMax\ bit, whereas eight symbols with frequencies $\frac16$ (four) and $\frac1{12}$ (four), whose message has less entropy (\NOccEntropy\ bit), can carry all of it.
+\end{proposition}
+Proofs are in Appendix~\ref{app:proofs}.

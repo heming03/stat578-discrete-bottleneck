@@ -1,0 +1,14 @@
+c100_cont_s0 --dataset cifar100 --mode continuous --seed 0
+c100_V2048_s0 --dataset cifar100 --mode discrete --vocab 2048 --seed 0 {RECIPE}
+c100_V32_s0 --dataset cifar100 --mode discrete --vocab 32 --seed 0 {RECIPE}
+c100_V512_s0 --dataset cifar100 --mode discrete --vocab 512 --seed 0 {RECIPE}
+c100_V128_s0 --dataset cifar100 --mode discrete --vocab 128 --seed 0 {RECIPE}
+c100_V10_s0 --dataset cifar100 --mode discrete --vocab 10 --seed 0 {RECIPE}
+c100_sigk128_s0 --dataset cifar100 --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+c100_sigk32_s0 --dataset cifar100 --mode continuous --msg_dim 32 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+c100_cont_s1 --dataset cifar100 --mode continuous --seed 1
+c100_V2048_s1 --dataset cifar100 --mode discrete --vocab 2048 --seed 1 {RECIPE}
+c100_V32_s1 --dataset cifar100 --mode discrete --vocab 32 --seed 1 {RECIPE}
+c100_V512_s1 --dataset cifar100 --mode discrete --vocab 512 --seed 1 {RECIPE}
+c100_V128_s1 --dataset cifar100 --mode discrete --vocab 128 --seed 1 {RECIPE}
+c100_V10_s1 --dataset cifar100 --mode discrete --vocab 10 --seed 1 {RECIPE}

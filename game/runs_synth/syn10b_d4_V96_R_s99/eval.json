@@ -1,0 +1,1005 @@
+{
+ "sender": {
+  "shape": {
+   "acc": 0.9083999991416931,
+   "bits": 2.2051646136882725,
+   "bits_raw": 2.2051646136882725,
+   "wd": 0.0001
+  },
+  "colour": {
+   "acc": 1.0,
+   "bits": 2.990867122658943,
+   "bits_raw": 2.990867122658943,
+   "wd": 0.0001
+  },
+  "pos": {
+   "acc": 1.0,
+   "bits": 3.1695293786573155,
+   "bits_raw": 3.1695293786573155,
+   "wd": 0.0001
+  },
+  "scale": {
+   "acc": 0.47099998593330383,
+   "bits": 0.1243095473770508,
+   "bits_raw": 0.1243095473770508,
+   "wd": 0.0001
+  },
+  "bg": {
+   "acc": 0.2590000033378601,
+   "bits": 0.0,
+   "bits_raw": -0.005810267372419631,
+   "wd": 0.01
+  }
+ },
+ "receiver": {
+  "shape": {
+   "acc": 0.9477999806404114,
+   "bits": 2.2954133481439545,
+   "bits_raw": 2.2954133481439545,
+   "wd": 0.0001
+  },
+  "colour": {
+   "acc": 1.0,
+   "bits": 2.9959891499394695,
+   "bits_raw": 2.9959891499394695,
+   "wd": 0.0001
+  },
+  "pos": {
+   "acc": 1.0,
+   "bits": 3.1695270607124324,
+   "bits_raw": 3.1695270607124324,
+   "wd": 0.0001
+  },
+  "scale": {
+   "acc": 0.6308000087738037,
+   "bits": 0.4543375470593969,
+   "bits_raw": 0.4543375470593969,
+   "wd": 0.0001
+  },
+  "bg": {
+   "acc": 0.2515999972820282,
+   "bits": 0.0,
+   "bits_raw": -0.010492667024810665,
+   "wd": 0.01
+  }
+ },
+ "message": {
+  "shape": {
+   "acc": 0.251800000667572,
+   "bits": 0.36314649541397115,
+   "bits_raw": 0.36314649541397115,
+   "wd": 0.0001
+  },
+  "colour": {
+   "acc": 0.9531999826431274,
+   "bits": 2.8363478555286,
+   "bits_raw": 2.8363478555286,
+   "wd": 0.0001
+  },
+  "pos": {
+   "acc": 0.9926000237464905,
+   "bits": 3.140048169959967,
+   "bits_raw": 3.140048169959967,
+   "wd": 0.0001
+  },
+  "scale": {
+   "acc": 0.3495999872684479,
+   "bits": 0.00027239190442673866,
+   "bits_raw": 0.00027239190442673866,
+   "wd": 0.0001
+  },
+  "bg": {
+   "acc": 0.2513999938964844,
+   "bits": 0.0,
+   "bits_raw": -0.013551378470405773,
+   "wd": 0.01
+  }
+ },
+ "erank_sender": 67.88512782337979,
+ "erank_receiver": 84.31187141086654,
+ "word": {
+  "H": 6.523163563314234,
+  "eff_vocab": 91.97459818526104,
+  "used": 96,
+  "n_codes": 96,
+  "mi": {
+   "shape": 0.39370354235891175,
+   "colour": 2.806922742196919,
+   "pos": 3.1101054933022736,
+   "scale": 0.012184695026402332,
+   "bg": 0.00102478906912668
+  },
+  "mi_frac": {
+   "shape": 0.15230532057972826,
+   "colour": 0.9356409140656398,
+   "pos": 0.9811290462352198,
+   "scale": 0.007687686630351387,
+   "bg": 0.00051239453456334
+  }
+ },
+ "game": {
+  "acc": 0.523828125,
+  "bits_128": 5.669478118419647
+ },
+ "dynamics": [
+  {
+   "step": 0,
+   "sender": {
+    "shape": 0.21256760139899145,
+    "colour": 2.650050239470141,
+    "pos": 3.14060584789045,
+    "scale": 0.4493287243356685,
+    "bg": 1.2402107454520124
+   },
+   "receiver": {
+    "shape": 0.24318292100968364,
+    "colour": 2.6680298217392915,
+    "pos": 3.1628721864109104,
+    "scale": 0.6769831051873479,
+    "bg": 0.7583412411233774
+   },
+   "message": {
+    "shape": 0.0,
+    "colour": 0.0,
+    "pos": 0.0,
+    "scale": 0.0,
+    "bg": 4.8493611872535425e-05
+   },
+   "erank_sender": 54.3245741473568,
+   "word": {
+    "H": -0.0,
+    "used": 1,
+    "mi_frac": {
+     "shape": 0.0,
+     "colour": 0.0,
+     "pos": 0.0,
+     "scale": 0.0,
+     "bg": 0.0
+    }
+   }
+  },
+  {
+   "step": 100,
+   "sender": {
+    "shape": 0.6849200157855058,
+    "colour": 2.6487047332011158,
+    "pos": 3.169925001442312,
+    "scale": 0.990232090490554,
+    "bg": 0.06374622395988361
+   },
+   "receiver": {
+    "shape": 0.8304001401503556,
+    "colour": 2.840992236266234,
+    "pos": 3.16992408502697,
+    "scale": 1.0958571703227702,
+    "bg": 0.3383878988624658
+   },
+   "message": {
+    "shape": 0.0,
+    "colour": 0.9873068149573996,
+    "pos": 3.101446696220557,
+    "scale": 0.04575664357811382,
+    "bg": 0.0
+   },
+   "erank_sender": 30.293507046398133,
+   "word": {
+    "H": 4.396168467060561,
+    "used": 25,
+    "mi_frac": {
+     "shape": 0.004192409269057701,
+     "colour": 0.3324861476442174,
+     "pos": 0.9701770029986335,
+     "scale": 0.03155096712885908,
+     "bg": 0.0003863930208198507
+    }
+   }
+  },
+  {
+   "step": 300,
+   "sender": {
+    "shape": 0.4155962164302527,
+    "colour": 2.9751409020924813,
+    "pos": 3.1699244788538667,
+    "scale": 0.769960451888125,
+    "bg": 0.0365029681846587
+   },
+   "receiver": {
+    "shape": 0.5599242290169726,
+    "colour": 2.971779820961609,
+    "pos": 3.1698505519172975,
+    "scale": 0.9992595458256683,
+    "bg": 0.1672608616876996
+   },
+   "message": {
+    "shape": 0.0,
+    "colour": 2.192550569279609,
+    "pos": 3.166119873199442,
+    "scale": 0.023244458545473856,
+    "bg": 0.0
+   },
+   "erank_sender": 40.43396685219118,
+   "word": {
+    "H": 5.604118469573613,
+    "used": 58,
+    "mi_frac": {
+     "shape": 0.014619997358361793,
+     "colour": 0.726237268557495,
+     "pos": 0.9813874142141082,
+     "scale": 0.028265632204660784,
+     "bg": 0.0012792202803733731
+    }
+   }
+  },
+  {
+   "step": 1000,
+   "sender": {
+    "shape": 0.2691720792948167,
+    "colour": 2.9769990537097524,
+    "pos": 3.1661614369050475,
+    "scale": 0.8230124561477282,
+    "bg": 0.0
+   },
+   "receiver": {
+    "shape": 0.3660244530935093,
+    "colour": 2.989353668613278,
+    "pos": 3.1654220727400726,
+    "scale": 0.9204288040542624,
+    "bg": 0.005835021882802716
+   },
+   "message": {
+    "shape": 0.0,
+    "colour": 2.99670412212754,
+    "pos": 3.1685143466671644,
+    "scale": 0.0,
+    "bg": 0.0
+   },
+   "erank_sender": 48.22243312822832,
+   "word": {
+    "H": 6.271821745717084,
+    "used": 88,
+    "mi_frac": {
+     "shape": 0.013301951464970214,
+     "colour": 0.9746971011754296,
+     "pos": 0.9717908618189464,
+     "scale": 0.019635400533609636,
+     "bg": 0.0005236193227549091
+    }
+   }
+  },
+  {
+   "step": 2500,
+   "sender": {
+    "shape": 1.1897272762163407,
+    "colour": 2.9770866546853068,
+    "pos": 3.1686196448926247,
+    "scale": 0.42130939684842517,
+    "bg": 0.0
+   },
+   "receiver": {
+    "shape": 1.279086881864893,
+    "colour": 2.9913587948572777,
+    "pos": 3.1688826397882037,
+    "scale": 0.8672393426609571,
+    "bg": 0.0
+   },
+   "message": {
+    "shape": 0.2501251726944118,
+    "colour": 2.88417612324439,
+    "pos": 3.134554442152131,
+    "scale": 0.0,
+    "bg": 0.0
+   },
+   "erank_sender": 58.795671755564705,
+   "word": {
+    "H": 6.4426516396370985,
+    "used": 96,
+    "mi_frac": {
+     "shape": 0.12179514467365186,
+     "colour": 0.93535332106325,
+     "pos": 0.9585192995702898,
+     "scale": 0.003123445583508654,
+     "bg": 0.001277789505991861
+    }
+   }
+  },
+  {
+   "step": 4500,
+   "sender": {
+    "shape": 2.0971896489059927,
+    "colour": 2.9849539284938453,
+    "pos": 3.1687329891013505,
+    "scale": 0.09390851814933376,
+    "bg": 0.0
+   },
+   "receiver": {
+    "shape": 2.2240014864763116,
+    "colour": 2.996352848906767,
+    "pos": 3.169598103319287,
+    "scale": 0.5079232994759528,
+    "bg": 0.0
+   },
+   "message": {
+    "shape": 0.3753794493871916,
+    "colour": 2.751483478663721,
+    "pos": 3.0150119941407705,
+    "scale": 0.0,
+    "bg": 0.0
+   },
+   "erank_sender": 66.88982770862255,
+   "word": {
+    "H": 6.448560079863245,
+    "used": 96,
+    "mi_frac": {
+     "shape": 0.17909543754529786,
+     "colour": 0.8923501946791358,
+     "pos": 0.9257338299277965,
+     "scale": 0.00458861271078912,
+     "bg": -0.0011602075775528665
+    }
+   }
+  },
+  {
+   "step": 5000,
+   "sender": {
+    "shape": 2.144459338469612,
+    "colour": 2.9876690454753057,
+    "pos": 3.1691022354328737,
+    "scale": 0.07012658520537363,
+    "bg": 0.0
+   },
+   "receiver": {
+    "shape": 2.2742078657947387,
+    "colour": 2.9963856320918767,
+    "pos": 3.1695283267751453,
+    "scale": 0.4535692145666672,
+    "bg": 0.0
+   },
+   "message": {
+    "shape": 0.28487340738798794,
+    "colour": 2.8497420256115307,
+    "pos": 3.1350345102241834,
+    "scale": 0.0,
+    "bg": 0.0
+   },
+   "erank_sender": 67.72977479730906,
+   "word": {
+    "H": 6.5037127444613025,
+    "used": 96,
+    "mi_frac": {
+     "shape": 0.14548690808301415,
+     "colour": 0.9270007412345503,
+     "pos": 0.963825008448823,
+     "scale": 0.0037191813980423987,
+     "bg": 0.0004323216725177319
+    }
+   }
+  },
+  {
+   "step": 6000,
+   "sender": {
+    "shape": 2.2051646136882725,
+    "colour": 2.990867122658943,
+    "pos": 3.1695293786573155,
+    "scale": 0.1243095473770508,
+    "bg": 0.0
+   },
+   "receiver": {
+    "shape": 2.2954133481439545,
+    "colour": 2.9959891499394695,
+    "pos": 3.1695270607124324,
+    "scale": 0.4543375470593969,
+    "bg": 0.0
+   },
+   "message": {
+    "shape": 0.36314649541397115,
+    "colour": 2.8363478555286,
+    "pos": 3.140048169959967,
+    "scale": 0.00027239190442673866,
+    "bg": 0.0
+   },
+   "erank_sender": 67.88512782337979,
+   "word": {
+    "H": 6.523163563314234,
+    "used": 96,
+    "mi_frac": {
+     "shape": 0.15230532057972826,
+     "colour": 0.9356409140656398,
+     "pos": 0.9811290462352198,
+     "scale": 0.007687686630351387,
+     "bg": 0.00051239453456334
+    }
+   }
+  }
+ ],
+ "eps": {
+  "shape": 0.0,
+  "colour": 0.0,
+  "pos": 0.0,
+  "scale": 0.3,
+  "bg": 0.3
+ },
+ "cross_view_information": {
+  "shape": 2.584962500721156,
+  "colour": 3.0,
+  "pos": 3.169925001442312,
+  "scale": 0.32014379574812646,
+  "bg": 0.43396326903291116
+ },
+ "args": {
+  "cond": "w7_pos0_s",
+  "eps": "",
+  "phases": "",
+  "mode": "discrete",
+  "vocab": 96,
+  "msg_dim": 128,
+  "quant": "none",
+  "tau": 1.0,
+  "temperature": 0.1,
+  "emit": "argmax",
+  "balance": 0.01,
+  "balance_mode": "all",
+  "dyn_steps": "100,300,1000,2500,4500,5000",
+  "dyn_rel": "100,300,600,1000,2000",
+  "grad_steps": "0,50,200",
+  "bg_contrast": 0.05,
+  "arch": "small",
+  "steps": 6000,
+  "batch_size": 128,
+  "lr": 0.001,
+  "wd": 0.01,
+  "warmup": 300,
+  "seed": 99,
+  "pretrain": "",
+  "pretrain_agents": "sender,receiver",
+  "pretrain_steps": 600,
+  "reset_at": 0,
+  "reset": "",
+  "revive_every": 100,
+  "revive_until": 4500,
+  "revive_margin": 0.5,
+  "revive_noise": 0.05,
+  "revive_probe": 1024,
+  "out": "runs_synth/syn10b_d4_V96_R_s99",
+  "device": null
+ },
+ "phases": [
+  {
+   "cond": "w7_pos0_s",
+   "steps": 6000,
+   "eps": {
+    "shape": 0.0,
+    "colour": 0.0,
+    "pos": 0.0,
+    "scale": 0.3,
+    "bg": 0.3
+   }
+  }
+ ],
+ "pretrain": {},
+ "grad_signal": [
+  {
+   "step": 0,
+   "loss": 5.004352688789368,
+   "acc": 0.005859375,
+   "sender": {
+    "grad_norm": 0.0317605641568168,
+    "shape": {
+     "rho": 0.008336981402481803,
+     "chance": 0.004887585532746823,
+     "rho_adj": 0.0034663378926708104
+    },
+    "colour": {
+     "rho": 0.032737204801606246,
+     "chance": 0.006842619745845552,
+     "rho_adj": 0.02607299262996377
+    },
+    "pos": {
+     "rho": 0.24766204216119406,
+     "chance": 0.007820136852394917,
+     "rho_adj": 0.24173228485803105
+    },
+    "scale": {
+     "rho": 0.0047471002011200665,
+     "chance": 0.0019550342130987292,
+     "rho_adj": 0.002797535265177109
+    },
+    "bg": {
+     "rho": 0.003794138251270911,
+     "chance": 0.002932551319648094,
+     "rho_adj": 0.0008641210108334726
+    }
+   },
+   "receiver": {
+    "grad_norm": 2.7628259177107974,
+    "shape": {
+     "rho": 0.007774144436654175,
+     "chance": 0.004887585532746823,
+     "rho_adj": 0.002900736501667211
+    },
+    "colour": {
+     "rho": 0.01966572787326262,
+     "chance": 0.006842619745845552,
+     "rho_adj": 0.01291145631333431
+    },
+    "pos": {
+     "rho": 0.06294710722278785,
+     "chance": 0.007820136852394917,
+     "rho_adj": 0.055561468659026565
+    },
+    "scale": {
+     "rho": 0.002383997394682879,
+     "chance": 0.0019550342130987292,
+     "rho_adj": 0.0004298034620573802
+    },
+    "bg": {
+     "rho": 0.0026518156523445808,
+     "chance": 0.002932551319648094,
+     "rho_adj": -0.00028156136044264106
+    }
+   }
+  },
+  {
+   "step": 50,
+   "loss": 3.279546320438385,
+   "acc": 0.080078125,
+   "sender": {
+    "grad_norm": 0.04168486563750256,
+    "shape": {
+     "rho": 0.008783581435592986,
+     "chance": 0.004887585532746823,
+     "rho_adj": 0.003915131442644032
+    },
+    "colour": {
+     "rho": 0.018625733208532464,
+     "chance": 0.006842619745845552,
+     "rho_adj": 0.011864296331032195
+    },
+    "pos": {
+     "rho": 0.35543502131833404,
+     "chance": 0.007820136852394917,
+     "rho_adj": 0.35035470621542436
+    },
+    "scale": {
+     "rho": 0.004758045547209577,
+     "chance": 0.0019550342130987292,
+     "rho_adj": 0.002808502051709498
+    },
+    "bg": {
+     "rho": 0.0034458291479932375,
+     "chance": 0.002932551319648094,
+     "rho_adj": 0.000514787469016747
+    }
+   },
+   "receiver": {
+    "grad_norm": 1.9171946699216158,
+    "shape": {
+     "rho": 0.011446702984904779,
+     "chance": 0.004887585532746823,
+     "rho_adj": 0.006591333156736334
+    },
+    "colour": {
+     "rho": 0.015485083579768065,
+     "chance": 0.006842619745845552,
+     "rho_adj": 0.00870200836821135
+    },
+    "pos": {
+     "rho": 0.0604337026778854,
+     "chance": 0.007820136852394917,
+     "rho_adj": 0.05302825402904115
+    },
+    "scale": {
+     "rho": 0.0037167831343940714,
+     "chance": 0.0019550342130987292,
+     "rho_adj": 0.0017651999475858326
+    },
+    "bg": {
+     "rho": 0.002170951596175385,
+     "chance": 0.002932551319648094,
+     "rho_adj": -0.0007638397226593933
+    }
+   }
+  },
+  {
+   "step": 200,
+   "loss": 1.7928821444511414,
+   "acc": 0.23046875,
+   "sender": {
+    "grad_norm": 0.09191771053124753,
+    "shape": {
+     "rho": 0.006443663186319555,
+     "chance": 0.004887585532746823,
+     "rho_adj": 0.0015637204711246608
+    },
+    "colour": {
+     "rho": 0.05334054493939054,
+     "chance": 0.006842619745845552,
+     "rho_adj": 0.046818284914366654
+    },
+    "pos": {
+     "rho": 0.08248274958190742,
+     "chance": 0.007820136852394917,
+     "rho_adj": 0.07525108652442491
+    },
+    "scale": {
+     "rho": 0.002073321524852681,
+     "chance": 0.0019550342130987292,
+     "rho_adj": 0.00011851902049392055
+    },
+    "bg": {
+     "rho": 0.002234775298154735,
+     "chance": 0.002932551319648094,
+     "rho_adj": -0.0006998283039095159
+    }
+   },
+   "receiver": {
+    "grad_norm": 0.4598436492207959,
+    "shape": {
+     "rho": 0.007727176711340787,
+     "chance": 0.004887585532746823,
+     "rho_adj": 0.002853538090080182
+    },
+    "colour": {
+     "rho": 0.03694797060990479,
+     "chance": 0.006842619745845552,
+     "rho_adj": 0.030312769620012402
+    },
+    "pos": {
+     "rho": 0.03820731087659705,
+     "chance": 0.007820136852394917,
+     "rho_adj": 0.030626678844097324
+    },
+    "scale": {
+     "rho": 0.0037111024977504806,
+     "chance": 0.0019550342130987292,
+     "rho_adj": 0.0017595081833484247
+    },
+    "bg": {
+     "rho": 0.0022805441705188553,
+     "chance": 0.002932551319648094,
+     "rho_adj": -0.0006539248172149128
+    }
+   }
+  }
+ ],
+ "reset": {
+  "at": 0,
+  "components": ""
+ },
+ "revival": {
+  "every": 100,
+  "until": 4500,
+  "margin": 0.5,
+  "noise": 0.05,
+  "probe": 1024,
+  "events": [
+   {
+    "step": 100,
+    "used_in_training": 68,
+    "dead": 28,
+    "revived": 28,
+    "probe_used_before": 25,
+    "clean_used_before": 25,
+    "probe_used_after": 44,
+    "clean_used_after": 44
+   },
+   {
+    "step": 200,
+    "used_in_training": 52,
+    "dead": 44,
+    "revived": 44,
+    "probe_used_before": 40,
+    "clean_used_before": 39,
+    "probe_used_after": 75,
+    "clean_used_after": 72
+   },
+   {
+    "step": 300,
+    "used_in_training": 80,
+    "dead": 16,
+    "revived": 16,
+    "probe_used_before": 57,
+    "clean_used_before": 60,
+    "probe_used_after": 68,
+    "clean_used_after": 71
+   },
+   {
+    "step": 400,
+    "used_in_training": 79,
+    "dead": 17,
+    "revived": 17,
+    "probe_used_before": 66,
+    "clean_used_before": 66,
+    "probe_used_after": 81,
+    "clean_used_after": 82
+   },
+   {
+    "step": 500,
+    "used_in_training": 92,
+    "dead": 4,
+    "revived": 4,
+    "probe_used_before": 72,
+    "clean_used_before": 73,
+    "probe_used_after": 75,
+    "clean_used_after": 76
+   },
+   {
+    "step": 600,
+    "used_in_training": 83,
+    "dead": 13,
+    "revived": 13,
+    "probe_used_before": 76,
+    "clean_used_before": 77,
+    "probe_used_after": 89,
+    "clean_used_after": 90
+   },
+   {
+    "step": 700,
+    "used_in_training": 93,
+    "dead": 3,
+    "revived": 3,
+    "probe_used_before": 88,
+    "clean_used_before": 90,
+    "probe_used_after": 91,
+    "clean_used_after": 93
+   },
+   {
+    "step": 800,
+    "used_in_training": 95,
+    "dead": 1,
+    "revived": 1,
+    "probe_used_before": 92,
+    "clean_used_before": 93,
+    "probe_used_after": 93,
+    "clean_used_after": 94
+   },
+   {
+    "step": 900,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 1000,
+    "used_in_training": 94,
+    "dead": 2,
+    "revived": 2,
+    "probe_used_before": 87,
+    "clean_used_before": 88,
+    "probe_used_after": 89,
+    "clean_used_after": 90
+   },
+   {
+    "step": 1100,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 1200,
+    "used_in_training": 94,
+    "dead": 2,
+    "revived": 2,
+    "probe_used_before": 82,
+    "clean_used_before": 84,
+    "probe_used_after": 84,
+    "clean_used_after": 86
+   },
+   {
+    "step": 1300,
+    "used_in_training": 94,
+    "dead": 2,
+    "revived": 2,
+    "probe_used_before": 86,
+    "clean_used_before": 88,
+    "probe_used_after": 88,
+    "clean_used_after": 90
+   },
+   {
+    "step": 1400,
+    "used_in_training": 94,
+    "dead": 2,
+    "revived": 2,
+    "probe_used_before": 86,
+    "clean_used_before": 90,
+    "probe_used_after": 87,
+    "clean_used_after": 90
+   },
+   {
+    "step": 1500,
+    "used_in_training": 95,
+    "dead": 1,
+    "revived": 1,
+    "probe_used_before": 85,
+    "clean_used_before": 87,
+    "probe_used_after": 86,
+    "clean_used_after": 88
+   },
+   {
+    "step": 1600,
+    "used_in_training": 95,
+    "dead": 1,
+    "revived": 1,
+    "probe_used_before": 90,
+    "clean_used_before": 92,
+    "probe_used_after": 91,
+    "clean_used_after": 93
+   },
+   {
+    "step": 1700,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 1800,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 1900,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2000,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2100,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2200,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2300,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2400,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2500,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2600,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2700,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2800,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 2900,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3000,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3100,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3200,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3300,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3400,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3500,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3600,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3700,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3800,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 3900,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 4000,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 4100,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 4200,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 4300,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 4400,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   },
+   {
+    "step": 4500,
+    "used_in_training": 96,
+    "dead": 0,
+    "revived": 0
+   }
+  ],
+  "revived_total": 136
+ },
+ "train_seconds": 134.4
+}

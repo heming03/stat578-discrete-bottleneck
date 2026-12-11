@@ -1,0 +1,190 @@
+DISSOCIATION AUDIT (descriptive; no threshold; independent of the gates and post hoc scripts)
+
+pipeline: the largest difference between the InfoNCE bound of the export (float32) and the one recomputed here from the stored Receiver representations (float16) for the 18 runs of block BW: 3.9e-06 bits; the clean-test accuracy of every run is within 0.005 of metrics.csv
+
+T1. condition means over the seeds (95% t interval in the JSON); stability on the runs named in the last columns: kappa(25 -> end) as spoken, ARI of the codes at epoch 25 and the end
+  condition pol       used  eff.voc   H bits cls bits      acc NCE bits    S lin    S knn    S mlp    R lin    R knn    R mlp  kappa25    ARI25  stability runs
+  recipe    full      39.4     38.0     5.24     0.95    0.180     3.24    67.10    63.91    66.63    73.50    67.71    72.98     0.37     0.12  n=3: lg_V128_FF
+  CB 0.1    full     121.8    115.7     6.85     1.31    0.404     4.54    69.46    67.50    68.96    74.68    70.04    74.47        -        -  not measured
+  CB 0.3    full     128.0    123.4     6.95     1.34    0.412     4.58    69.36    67.63    68.87    74.94    70.26    74.31     0.56     0.11  n=3: lg_V128_full_b0.3
+  BT EP     full     126.0    118.6     6.89     1.33    0.416     4.60    69.38    67.44    68.88    74.76    70.00    74.58     0.56     0.12  n=5: bt_V128_full_ep
+  BT LP     full      89.2     86.5     6.43     1.22    0.327     4.17    68.01    66.09    67.37    74.88    69.81    74.36     0.54     0.11  n=5: bt_V128_full_lp
+  recipe    crop      22.6     22.1     4.47     0.26    0.098     2.71    37.46    32.16    36.53    46.49    36.35    46.27    -0.01     0.12  n=3: lg_V128_CC
+  CB 0.1    crop      80.0     78.3     6.29     0.45    0.307     4.13    39.72    38.01    39.83    51.39    42.06    51.60        -        -  not measured
+  CB 0.3    crop     124.4    121.4     6.92     0.54    0.431     4.76    40.09    39.06    39.87    51.90    42.31    51.66        -        -  not measured
+  BT EP     crop     124.8    120.5     6.91     0.53    0.438     4.80    40.19    38.60    40.40    51.06    41.82    51.09     0.59     0.14  n=5: bt_V128_crop_ep
+  BT LP     crop      88.2     86.3     6.42     0.46    0.343     4.34    36.90    35.07    36.53    49.44    39.12    49.72     0.47     0.12  n=5: bt_V128_crop_lp
+  BW P=10   full      71.4     69.4     6.11     1.12    0.281     3.88    66.95    64.78    67.16    74.40    69.15    73.89     0.49     0.11  n=5: bw_V128_full_p10
+  BW P=25   full      44.2     43.2     5.43     0.98    0.200     3.36    66.61    63.38    66.42    73.47    67.85    73.33     0.38     0.11  n=5: bw_V128_full_p25
+  BW P=50   full      40.0     38.9     5.28     0.98    0.187     3.26    67.15    63.98    66.88    73.64    67.95    73.26     0.46     0.12  n=5: bw_V128_full_p50
+  BW P=25   crop      51.7     50.8     5.66     0.37    0.224     3.66    36.44    33.52    36.14    48.43    37.42    47.50     0.04     0.09  n=3: bw_V128_crop_p25
+
+T2. each condition minus the recipe of the same policy, mean [95% t interval] over the seeds in common (n = 5; stability: seeds 0-2 for the recipe, so n = 3; BW crop n = 3)
+  CB 0.1    full  n=5  H bits +1.61 [+1.43, +1.79]  eff.voc +77.8 [+71.4, +84.2]  class bits +0.36 [+0.35, +0.37]  acc +0.224 [+0.203, +0.245]  NCE bits +1.30 [+1.17, +1.43]  S lin +2.36 [+1.36, +3.36]
+                        S knn +3.59 [+3.03, +4.15]  R lin +1.18 [+0.44, +1.92]  R knn +2.33 [+1.87, +2.79]
+  CB 0.3    full  n=5  H bits +1.70 [+1.56, +1.85]  eff.voc +85.4 [+81.7, +89.1]  class bits +0.39 [+0.35, +0.43]  acc +0.232 [+0.215, +0.249]  NCE bits +1.34 [+1.22, +1.45]  S lin +2.26 [+1.41, +3.12]  kappa +0.18 [-0.02, +0.38]
+                        S knn +3.72 [+3.13, +4.30]  R lin +1.44 [+0.86, +2.02]  R knn +2.56 [+1.77, +3.35]
+  BT EP     full  n=5  H bits +1.65 [+1.48, +1.81]  eff.voc +80.6 [+75.0, +86.2]  class bits +0.38 [+0.35, +0.40]  acc +0.237 [+0.217, +0.256]  NCE bits +1.36 [+1.24, +1.48]  S lin +2.29 [+1.81, +2.77]  kappa +0.19 [+0.08, +0.30]
+                        S knn +3.53 [+3.14, +3.92]  R lin +1.26 [+0.60, +1.93]  R knn +2.29 [+1.63, +2.95]
+  BT LP     full  n=5  H bits +1.19 [+1.06, +1.32]  eff.voc +48.5 [+44.4, +52.6]  class bits +0.27 [+0.22, +0.32]  acc +0.148 [+0.133, +0.162]  NCE bits +0.93 [+0.83, +1.04]  S lin +0.91 [-0.06, +1.88]  kappa +0.15 [-0.10, +0.41]
+                        S knn +2.18 [+1.48, +2.88]  R lin +1.38 [+0.71, +2.06]  R knn +2.11 [+1.35, +2.86]
+  CB 0.1    crop  n=5  H bits +1.82 [+1.67, +1.98]  eff.voc +56.1 [+52.3, +60.0]  class bits +0.19 [+0.17, +0.22]  acc +0.209 [+0.193, +0.225]  NCE bits +1.42 [+1.28, +1.56]  S lin +2.26 [+0.92, +3.61]
+                        S knn +5.85 [+4.33, +7.37]  R lin +4.90 [+3.55, +6.25]  R knn +5.71 [+3.78, +7.64]
+  CB 0.3    crop  n=5  H bits +2.46 [+2.33, +2.59]  eff.voc +99.3 [+96.5, +102.0]  class bits +0.28 [+0.27, +0.29]  acc +0.333 [+0.315, +0.351]  NCE bits +2.05 [+1.91, +2.19]  S lin +2.63 [+1.29, +3.96]
+                        S knn +6.90 [+5.35, +8.44]  R lin +5.41 [+4.10, +6.73]  R knn +5.96 [+3.79, +8.13]
+  BT EP     crop  n=5  H bits +2.45 [+2.32, +2.57]  eff.voc +98.4 [+95.3, +101.5]  class bits +0.27 [+0.24, +0.31]  acc +0.340 [+0.323, +0.358]  NCE bits +2.09 [+1.98, +2.20]  S lin +2.73 [+0.77, +4.69]  kappa +0.58 [+0.54, +0.63]
+                        S knn +6.44 [+3.39, +9.49]  R lin +4.57 [+2.84, +6.31]  R knn +5.47 [+2.74, +8.21]
+  BT LP     crop  n=5  H bits +1.96 [+1.73, +2.19]  eff.voc +64.2 [+52.0, +76.4]  class bits +0.20 [+0.16, +0.24]  acc +0.245 [+0.202, +0.288]  NCE bits +1.63 [+1.37, +1.89]  S lin -0.56 [-2.29, +1.16]  kappa +0.50 [+0.38, +0.63]
+                        S knn +2.91 [+0.51, +5.31]  R lin +2.96 [+1.60, +4.31]  R knn +2.77 [+0.43, +5.11]
+  BW P=10   full  n=5  H bits +0.87 [+0.59, +1.15]  eff.voc +31.4 [+20.5, +42.4]  class bits +0.17 [+0.11, +0.22]  acc +0.101 [+0.070, +0.133]  NCE bits +0.65 [+0.44, +0.85]  S lin -0.15 [-0.85, +0.54]  kappa +0.14 [-0.03, +0.32]
+                        S knn +0.87 [-0.09, +1.83]  R lin +0.90 [+0.27, +1.53]  R knn +1.45 [+0.55, +2.34]
+  BW P=25   full  n=5  H bits +0.19 [-0.05, +0.43]  eff.voc +5.2 [-1.4, +11.9]  class bits +0.03 [-0.02, +0.08]  acc +0.020 [-0.004, +0.044]  NCE bits +0.12 [-0.05, +0.29]  S lin -0.49 [-0.81, -0.17]  kappa -0.04 [-0.22, +0.13]
+                        S knn -0.53 [-1.02, -0.03]  R lin -0.03 [-0.73, +0.66]  R knn +0.15 [-0.47, +0.76]
+  BW P=50   full  n=5  H bits +0.04 [-0.14, +0.21]  eff.voc +1.0 [-3.6, +5.5]  class bits +0.02 [-0.01, +0.06]  acc +0.007 [-0.009, +0.022]  NCE bits +0.02 [-0.09, +0.13]  S lin +0.05 [-0.37, +0.48]  kappa +0.09 [+0.03, +0.15]
+                        S knn +0.07 [-0.40, +0.55]  R lin +0.14 [-0.20, +0.48]  R knn +0.25 [-0.46, +0.96]
+  BW P=25   crop  n=3  H bits +1.20 [+0.68, +1.72]  eff.voc +28.7 [+14.8, +42.6]  class bits +0.11 [+0.04, +0.18]  acc +0.124 [+0.049, +0.200]  NCE bits +0.95 [+0.37, +1.52]  S lin -1.13 [-4.62, +2.37]  kappa +0.05 [-0.02, +0.11]
+                        S knn +1.47 [-3.73, +6.66]  R lin +2.12 [-2.14, +6.38]  R knn +1.31 [-4.47, +7.08]
+
+T3. the policy gap G = full - crop of the Sender's linear probe, and the interaction I = (full - crop) - (cont - crop_cont) (points), per seed, mean [95% t interval]; BW has crop at P = 25 only (n = 3)
+  recipe    n=5  G +29.64 [+28.51, +30.76]   I +12.28 [+11.06, +13.51]
+  CB 0.1    n=5  G +29.74 [+29.05, +30.42]   I +12.38 [+11.67, +13.09]
+  CB 0.3    n=5  G +29.28 [+28.86, +29.70]   I +11.92 [+11.49, +12.35]
+  BT EP     n=5  G +29.19 [+27.78, +30.60]   I +11.84 [+10.34, +13.34]
+  BT LP     n=5  G +31.11 [+29.88, +32.34]   I +13.76 [+12.43, +15.08]
+  BW P=25   n=3  G +30.18 [+29.27, +31.08]   I +12.78 [+11.75, +13.81]
+
+T4. Spearman correlations across the condition means within a policy (descriptive; 8 full conditions, 6 crop-and-flip; many are the same runs seen through different measures)
+  full  n=8  H bits     vs S lin +0.71  S knn +0.90  R lin +0.86
+  full  n=8  used       vs S lin +0.71  S knn +0.90  R lin +0.86
+  full  n=8  NCE bits   vs S lin +0.74  S knn +0.86  R lin +0.81
+  full  n=8  acc        vs S lin +0.74  S knn +0.86  R lin +0.81
+  full  n=8  class bits vs S lin +0.71  S knn +0.90  R lin +0.86
+  crop  n=6  H bits     vs S lin +0.66  S knn +0.94  R lin +0.83
+  crop  n=6  used       vs S lin +0.71  S knn +0.89  R lin +0.71
+  crop  n=6  NCE bits   vs S lin +0.71  S knn +0.89  R lin +0.71
+  crop  n=6  acc        vs S lin +0.71  S knn +0.89  R lin +0.71
+  crop  n=6  class bits vs S lin +0.66  S knn +0.94  R lin +0.83
+T4b. stability against the probes, across the 7 full-policy conditions where kappa(25 -> end) was measured (descriptive): Spearman of kappa25 vs S lin +0.82  S knn +0.93  R lin +0.86
+
+T5. what a fully used codebook could add (the recipe against 0.3 throughout, the same seeds): the change in the probe per bit of message entropy, and the gain at the 7-bit maximum, against the policy gap and the interaction
+  full  H 5.24 -> 6.95 bits (+1.70), Sender linear probe 67.10 -> 69.36 (+2.26): 1.33 points per bit; at 7 bits +2.33 points in all
+  crop  H 4.47 -> 6.92 bits (+2.46), Sender linear probe 37.46 -> 40.09 (+2.63): 1.07 points per bit; at 7 bits +2.71 points in all
+  against the policy gap G = 29.64 points and the interaction I = +12.28 points of the recipe
+
+T6. within-condition coupling (descriptive): each run's value minus its condition mean, pooled over the conditions of a policy; Pearson r of use or communication against the representation readouts, with a 95% bootstrap interval that resamples the runs inside each condition (2000 resamples, seed 0)
+  full  H bits     (n=40 runs in 8 conditions)  S lin +0.07 [-0.22, +0.33]   S knn +0.34 [-0.01, +0.60]   R lin +0.40 [+0.10, +0.65]
+  full  used       (n=40 runs in 8 conditions)  S lin +0.11 [-0.22, +0.40]   S knn +0.35 [+0.00, +0.62]   R lin +0.32 [+0.04, +0.58]
+  full  NCE bits   (n=40 runs in 8 conditions)  S lin +0.08 [-0.21, +0.36]   S knn +0.34 [+0.03, +0.60]   R lin +0.35 [+0.01, +0.63]
+  full  acc        (n=40 runs in 8 conditions)  S lin +0.10 [-0.20, +0.41]   S knn +0.36 [+0.04, +0.61]   R lin +0.31 [-0.00, +0.59]
+  full  class bits (n=40 runs in 8 conditions)  S lin +0.34 [+0.10, +0.57]   S knn +0.50 [+0.25, +0.70]   R lin +0.51 [+0.19, +0.72]
+  crop  H bits     (n=28 runs in 6 conditions)  S lin -0.26 [-0.65, +0.06]   S knn -0.22 [-0.60, +0.29]   R lin -0.29 [-0.61, +0.19]
+  crop  used       (n=28 runs in 6 conditions)  S lin -0.28 [-0.58, -0.04]   S knn -0.24 [-0.53, +0.18]   R lin -0.22 [-0.47, +0.21]
+  crop  NCE bits   (n=28 runs in 6 conditions)  S lin -0.36 [-0.65, -0.07]   S knn -0.42 [-0.67, +0.01]   R lin -0.40 [-0.64, +0.02]
+  crop  acc        (n=28 runs in 6 conditions)  S lin -0.36 [-0.63, -0.07]   S knn -0.43 [-0.67, -0.16]   R lin -0.37 [-0.59, -0.01]
+  crop  class bits (n=28 runs in 6 conditions)  S lin +0.10 [-0.34, +0.43]   S knn -0.03 [-0.40, +0.39]   R lin -0.10 [-0.61, +0.28]
+
+T3b. the interaction I_m = (full - crop) - (cont - crop_cont) on each readout m (points), mean [95% t interval] over the seeds in common
+  recipe    n=5  Sender linear +12.28 [+11.06, +13.51]  Sender MLP +13.53 [+12.75, +14.32]  Sender kNN +10.07 [+8.29, +11.84]  Receiver linear +10.01 [+8.78, +11.24]  Receiver MLP +9.92 [+7.84, +12.01]  Receiver kNN +10.23 [+8.33, +12.13]
+  CB 0.1    n=5  Sender linear +12.38 [+11.67, +13.09]  Sender MLP +12.57 [+11.13, +14.01]  Sender kNN +7.81 [+7.01, +8.60]  Receiver linear +6.29 [+5.19, +7.39]  Receiver MLP +6.09 [+5.11, +7.07]  Receiver kNN +6.85 [+6.44, +7.26]
+  CB 0.3    n=5  Sender linear +11.92 [+11.49, +12.35]  Sender MLP +12.43 [+12.03, +12.84]  Sender kNN +6.88 [+5.73, +8.03]  Receiver linear +6.04 [+5.63, +6.44]  Receiver MLP +5.86 [+4.80, +6.92]  Receiver kNN +6.83 [+5.90, +7.76]
+  BT EP     n=5  Sender linear +11.84 [+10.34, +13.34]  Sender MLP +11.91 [+10.55, +13.26]  Sender kNN +7.16 [+5.76, +8.55]  Receiver linear +6.70 [+6.04, +7.36]  Receiver MLP +6.70 [+5.58, +7.81]  Receiver kNN +7.05 [+5.64, +8.47]
+  BT LP     n=5  Sender linear +13.76 [+12.43, +15.08]  Sender MLP +14.27 [+13.51, +15.04]  Sender kNN +9.34 [+7.60, +11.07]  Receiver linear +8.44 [+8.00, +8.87]  Receiver MLP +7.85 [+7.47, +8.23]  Receiver kNN +9.57 [+8.36, +10.78]
+  BW P=25   n=3  Sender linear +12.78 [+11.75, +13.81]  Sender MLP +13.97 [+12.44, +15.51]  Sender kNN +8.43 [+6.13, +10.73]  Receiver linear +8.22 [+6.66, +9.79]  Receiver MLP +9.08 [+6.08, +12.07]  Receiver kNN +9.34 [+6.99, +11.68]
+
+T7. full minus crop-and-flip at the same usage-balance weight, paired by seed (same initial weights and batches under both policies), mean [95% t interval]; BW P=25 has three crop seeds
+  recipe   n=5  used +16.8 [+13.4, +20.2]  eff.voc +15.8 [+12.5, +19.2]  H bits +0.78 [+0.64, +0.92]  NCE bits +0.53 [+0.42, +0.63]  acc +0.082 [+0.067, +0.097]  class bits +0.69 [+0.66, +0.73]  S lin +29.6 [+28.5, +30.8]  S knn +31.7 [+30.1, +33.4]  R lin +27.0 [+25.6, +28.5]
+                seeds in which the crop-only word has the higher game accuracy: 0 of 5; the higher InfoNCE bound: 0 of 5
+  CB 0.1   n=5  used +41.8 [+36.3, +47.3]  eff.voc +37.4 [+32.5, +42.4]  H bits +0.56 [+0.49, +0.64]  NCE bits +0.40 [+0.32, +0.48]  acc +0.097 [+0.083, +0.111]  class bits +0.86 [+0.83, +0.89]  S lin +29.7 [+29.1, +30.4]  S knn +29.5 [+29.2, +29.8]  R lin +23.3 [+22.5, +24.1]
+                seeds in which the crop-only word has the higher game accuracy: 0 of 5; the higher InfoNCE bound: 0 of 5
+  CB 0.3   n=5  used +3.6 [+2.2, +5.0]  eff.voc +2.0 [+0.6, +3.3]  H bits +0.02 [+0.01, +0.04]  NCE bits -0.18 [-0.21, -0.15]  acc -0.019 [-0.025, -0.013]  class bits +0.80 [+0.77, +0.83]  S lin +29.3 [+28.9, +29.7]  S knn +28.6 [+28.0, +29.1]  R lin +23.0 [+22.9, +23.2]
+                seeds in which the crop-only word has the higher game accuracy: 5 of 5; the higher InfoNCE bound: 5 of 5
+  BT EP    n=5  used +1.2 [-0.4, +2.8]  eff.voc -1.9 [-3.9, -0.0]  H bits -0.02 [-0.05, -0.00]  NCE bits -0.20 [-0.24, -0.16]  acc -0.022 [-0.031, -0.013]  class bits +0.80 [+0.78, +0.82]  S lin +29.2 [+27.8, +30.6]  S knn +28.8 [+27.5, +30.1]  R lin +23.7 [+22.9, +24.5]
+                seeds in which the crop-only word has the higher game accuracy: 5 of 5; the higher InfoNCE bound: 5 of 5
+  BT LP    n=5  used +1.0 [-11.4, +13.4]  eff.voc +0.2 [-11.3, +11.7]  H bits +0.01 [-0.17, +0.19]  NCE bits -0.17 [-0.38, +0.05]  acc -0.015 [-0.053, +0.022]  class bits +0.76 [+0.73, +0.80]  S lin +31.1 [+29.9, +32.3]  S knn +31.0 [+29.6, +32.4]  R lin +25.4 [+25.0, +25.9]
+                seeds in which the crop-only word has the higher game accuracy: 4 of 5; the higher InfoNCE bound: 5 of 5
+  BW P=25  n=3  used -6.0 [-24.8, +12.8]  eff.voc -6.2 [-24.5, +12.1]  H bits -0.19 [-0.74, +0.36]  NCE bits -0.26 [-0.81, +0.28]  acc -0.020 [-0.099, +0.059]  class bits +0.63 [+0.44, +0.81]  S lin +30.2 [+29.3, +31.1]  S knn +30.0 [+27.5, +32.5]  R lin +25.2 [+24.7, +25.7]
+                seeds in which the crop-only word has the higher game accuracy: 2 of 3; the higher InfoNCE bound: 3 of 3
+
+R. recomputation against the values stored by earlier scripts (posthoc_bt.json, posthoc_bt_readouts.json, posthoc_bw.json, xu_verdict.json)
+  OK        recipe: interaction mean                                                   recomputed    12.2840  stored    12.2840  (tol 1e-06)
+  OK        recipe: interaction, lower end of the 95% interval                         recomputed    11.0586  stored    11.0586  (tol 2e-03)
+  OK        recipe: symbols used, full                                                 recomputed    39.4000  stored    39.4000  (tol 1e-09)
+  OK        recipe: Sender linear probe, crop                                          recomputed    37.4600  stored    37.4600  (tol 1e-06)
+  OK        recipe: game accuracy, full                                                recomputed     0.1798  stored     0.1798  (tol 1e-09)
+  OK        BT LP: interaction mean                                                    recomputed    13.7560  stored    13.7560  (tol 1e-06)
+  OK        BT LP: interaction, lower end of the 95% interval                          recomputed    12.4326  stored    12.4326  (tol 2e-03)
+  OK        BT LP: symbols used, full                                                  recomputed    89.2000  stored    89.2000  (tol 1e-09)
+  OK        BT LP: Sender linear probe, crop                                           recomputed    36.8980  stored    36.8980  (tol 1e-06)
+  OK        BT LP: game accuracy, full                                                 recomputed     0.3274  stored     0.3274  (tol 1e-09)
+  OK        CB 0.1: interaction mean                                                   recomputed    12.3820  stored    12.3820  (tol 1e-06)
+  OK        CB 0.1: interaction, lower end of the 95% interval                         recomputed    11.6741  stored    11.6741  (tol 2e-03)
+  OK        CB 0.1: symbols used, full                                                 recomputed   121.8000  stored   121.8000  (tol 1e-09)
+  OK        CB 0.1: Sender linear probe, crop                                          recomputed    39.7240  stored    39.7240  (tol 1e-06)
+  OK        CB 0.1: game accuracy, full                                                recomputed     0.4037  stored     0.4037  (tol 1e-09)
+  OK        BT EP: interaction mean                                                    recomputed    11.8400  stored    11.8400  (tol 1e-06)
+  OK        BT EP: interaction, lower end of the 95% interval                          recomputed    10.3378  stored    10.3378  (tol 2e-03)
+  OK        BT EP: symbols used, full                                                  recomputed   126.0000  stored   126.0000  (tol 1e-09)
+  OK        BT EP: Sender linear probe, crop                                           recomputed    40.1900  stored    40.1900  (tol 1e-06)
+  OK        BT EP: game accuracy, full                                                 recomputed     0.4164  stored     0.4164  (tol 1e-09)
+  OK        CB 0.3: interaction mean                                                   recomputed    11.9220  stored    11.9220  (tol 1e-06)
+  OK        CB 0.3: interaction, lower end of the 95% interval                         recomputed    11.4903  stored    11.4903  (tol 2e-03)
+  OK        CB 0.3: symbols used, full                                                 recomputed   128.0000  stored   128.0000  (tol 1e-09)
+  OK        CB 0.3: Sender linear probe, crop                                          recomputed    40.0860  stored    40.0860  (tol 1e-06)
+  OK        CB 0.3: game accuracy, full                                                recomputed     0.4118  stored     0.4118  (tol 1e-09)
+  OK        recipe on sender linear (registered): mean                                 recomputed    12.2840  stored    12.2840  (tol 1e-06)
+  OK        CB 0.3 on sender linear (registered): mean                                 recomputed    11.9220  stored    11.9220  (tol 1e-06)
+  OK        BT EP on sender linear (registered): mean                                  recomputed    11.8400  stored    11.8400  (tol 1e-06)
+  OK        BT LP on sender linear (registered): mean                                  recomputed    13.7560  stored    13.7560  (tol 1e-06)
+  OK        recipe on sender MLP: mean                                                 recomputed    13.5340  stored    13.5340  (tol 1e-06)
+  OK        CB 0.3 on sender MLP: mean                                                 recomputed    12.4320  stored    12.4320  (tol 1e-06)
+  OK        BT EP on sender MLP: mean                                                  recomputed    11.9080  stored    11.9080  (tol 1e-06)
+  OK        BT LP on sender MLP: mean                                                  recomputed    14.2720  stored    14.2720  (tol 1e-06)
+  OK        recipe on sender kNN: mean                                                 recomputed    10.0660  stored    10.0660  (tol 1e-06)
+  OK        CB 0.3 on sender kNN: mean                                                 recomputed     6.8840  stored     6.8840  (tol 1e-06)
+  OK        BT EP on sender kNN: mean                                                  recomputed     7.1560  stored     7.1560  (tol 1e-06)
+  OK        BT LP on sender kNN: mean                                                  recomputed     9.3360  stored     9.3360  (tol 1e-06)
+  OK        recipe on receiver linear: mean                                            recomputed    10.0100  stored    10.0100  (tol 1e-06)
+  OK        CB 0.3 on receiver linear: mean                                            recomputed     6.0380  stored     6.0380  (tol 1e-06)
+  OK        BT EP on receiver linear: mean                                             recomputed     6.6980  stored     6.6980  (tol 1e-06)
+  OK        BT LP on receiver linear: mean                                             recomputed     8.4360  stored     8.4360  (tol 1e-06)
+  OK        recipe on receiver MLP: mean                                               recomputed     9.9240  stored     9.9240  (tol 1e-06)
+  OK        CB 0.3 on receiver MLP: mean                                               recomputed     5.8620  stored     5.8620  (tol 1e-06)
+  OK        BT EP on receiver MLP: mean                                                recomputed     6.6960  stored     6.6960  (tol 1e-06)
+  OK        BT LP on receiver MLP: mean                                                recomputed     7.8520  stored     7.8520  (tol 1e-06)
+  OK        recipe on receiver kNN: mean                                               recomputed    10.2320  stored    10.2320  (tol 1e-06)
+  OK        CB 0.3 on receiver kNN: mean                                               recomputed     6.8320  stored     6.8320  (tol 1e-06)
+  OK        BT EP on receiver kNN: mean                                                recomputed     7.0520  stored     7.0520  (tol 1e-06)
+  OK        BT LP on receiver kNN: mean                                                recomputed     9.5700  stored     9.5700  (tol 1e-06)
+  OK        BW P=25 crop-and-flip: interaction mean                                    recomputed    12.7800  stored    12.7800  (tol 1e-06)
+  OK        BW P=25 crop-and-flip: lower end of the interval                           recomputed    11.7465  stored    11.7465  (tol 1e-06)
+  OK        kappa(25 -> end), lg_V128_FF_s0                                            recomputed     0.3453  stored     0.3453  (tol 1e-04)
+  OK        kappa(25 -> end), lg_V128_FF_s1                                            recomputed     0.4529  stored     0.4529  (tol 1e-04)
+  OK        kappa(25 -> end), lg_V128_FF_s2                                            recomputed     0.3260  stored     0.3260  (tol 1e-04)
+  OK        kappa(25 -> end), lg_V128_full_b0.3_s0                                     recomputed     0.5746  stored     0.5746  (tol 1e-04)
+  OK        kappa(25 -> end), lg_V128_full_b0.3_s1                                     recomputed     0.5430  stored     0.5430  (tol 1e-04)
+  OK        kappa(25 -> end), lg_V128_full_b0.3_s2                                     recomputed     0.5507  stored     0.5507  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_ep_s0                                       recomputed     0.5571  stored     0.5571  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_ep_s1                                       recomputed     0.5955  stored     0.5955  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_ep_s2                                       recomputed     0.5508  stored     0.5508  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_ep_s3                                       recomputed     0.5703  stored     0.5703  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_ep_s4                                       recomputed     0.5071  stored     0.5071  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_lp_s0                                       recomputed     0.5905  stored     0.5905  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_lp_s1                                       recomputed     0.4961  stored     0.4961  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_lp_s2                                       recomputed     0.4931  stored     0.4931  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_lp_s3                                       recomputed     0.5998  stored     0.5998  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_full_lp_s4                                       recomputed     0.5194  stored     0.5194  (tol 1e-04)
+  OK        kappa(25 -> end), lg_V128_CC_s0                                            recomputed    -0.0181  stored    -0.0181  (tol 1e-04)
+  OK        kappa(25 -> end), lg_V128_CC_s1                                            recomputed    -0.0015  stored    -0.0015  (tol 1e-04)
+  OK        kappa(25 -> end), lg_V128_CC_s2                                            recomputed    -0.0040  stored    -0.0040  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_ep_s0                                       recomputed     0.5762  stored     0.5762  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_ep_s1                                       recomputed     0.5919  stored     0.5919  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_ep_s2                                       recomputed     0.5592  stored     0.5592  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_ep_s3                                       recomputed     0.5808  stored     0.5808  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_ep_s4                                       recomputed     0.6274  stored     0.6274  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_lp_s0                                       recomputed     0.4763  stored     0.4763  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_lp_s1                                       recomputed     0.4582  stored     0.4582  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_lp_s2                                       recomputed     0.5539  stored     0.5539  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_lp_s3                                       recomputed     0.3566  stored     0.3566  (tol 1e-04)
+  OK        kappa(25 -> end), bt_V128_crop_lp_s4                                       recomputed     0.4981  stored     0.4981  (tol 1e-04)
+  recomputation: 0 value(s) differ
+the continuous message loses 17.35 points of the Sender linear probe when the colour jitter is removed (mean over the seeds in common)

@@ -1,0 +1,12 @@
+BLOCK H OF THE PRE-REGISTRATION (SimCLR with a 7-bit bottleneck), applied mechanically
+
+HS1  interaction carries over to SimCLR: SUPPORTED   I_S per seed +1.4 +2.7 +3.2, mean +2.42  (drop of the 7-bit SimCLR 23.0 24.6 25.2, of continuous SimCLR 21.7 22.0 22.0)
+HS2  exchange rate of the 7-bit SimCLR code: SUPPORTED   eta full 0.212 (band 0.12-0.25: True), crop 0.063 (ratio 0.30, <= 0.67: True)
+      b7_full  probe 62.9  H 6.19  I(code; class) 1.309  eta 0.212  runs 0.211 0.216 0.208
+      b7_crop  probe 38.6  H 6.15  I(code; class) 0.389  eta 0.063  runs 0.063 0.065 0.061
+HS3  tracking across objectives: SUPPORTED   Spearman(I_class, probe) 0.88 over 10 cells (needs >= 0.85)
+HS4  (descriptive) drop of continuous SimCLR under crop-only 21.9 points; the game's continuous channel 17.4
+
+Probes (%, Sender linear): cont_full 84.4 84.8 84.8  cont_crop 62.7 62.9 62.8  b7_full 60.9 63.7 64.0  b7_crop 37.8 39.1 38.8
+May claim: SimCLR with a 7-bit bottleneck loses more than continuous SimCLR when colour augmentation is removed: the interaction is not specific to the referential game; the class information per used bit of a SimCLR code behaves as in the game (supported); the Sender probe follows the code's class information across the game and SimCLR (association)
+Never claim: a new principle; an exact mutual information (plug-in estimates); that SimCLR with 7 bits is a better method (it is a measuring instrument, not a competitor)

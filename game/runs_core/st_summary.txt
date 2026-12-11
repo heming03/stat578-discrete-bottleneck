@@ -1,0 +1,228 @@
+A. Pipeline checks (final checkpoint: game accuracy within .005 of metrics.csv, probe within .3 points of readouts.json)
+  runs 70; max |game - metrics| 0.00037; max |probe - readouts| 0.760 points; failing runs: 2
+  FAILED crop_V128_s4 {'probe_final_minus_readouts_points': 0.76, 'game_clean_minus_metrics_efinal': 0.0, 'used_channels_last_minus_metrics_efinal': 0.0} (weight decay chosen: audit 0.001, readouts 0.01); its audit probe is not used
+  FAILED cub_V128_CCr_s3 {'probe_final_minus_readouts_points': -0.51, 'game_clean_minus_metrics_efinal': -0.0001, 'used_channels_last_minus_metrics_efinal': 0.0} (weight decay chosen: audit 0.01, readouts 0.001); its audit probe is not used
+
+B. OPT arms (seeds 0 and 1; 'final' = epoch 200): means over the two seeds
+
+  opt_V128_full (own views: full)
+    epoch  used  H(M)  2^H   I_class  view_ref view_ari | probe  erank  totvar  game_clean game_own
+    0         2  0.00   1.0   0.000    1.000  -0.000 | 43.41    3.1    97.4      0.008    0.008
+    20       36  4.84  28.7   0.879    0.519   0.245 | 60.17   27.3    86.2      0.146    0.111
+    50       36  4.87  29.3   0.967    0.561   0.273 | 64.91   42.7    29.5      0.153    0.126
+    100      36  4.82  28.3   0.996    0.579   0.294 | 67.22   41.1    28.2      0.149    0.128
+    final    36  5.11  34.4   0.971    0.441   0.168 | 69.41   42.3    37.7      0.153    0.134
+    against the final checkpoint:  epoch   ARI  VI(bit) matched literal recvARI |  CKA   kNN  kmARI (retest)
+                                  0 0.000    5.11   0.051   0.013   0.000 | 0.072 0.015 0.036 (0.671)
+                                 20 0.099    7.19   0.216   0.116   0.157 | 0.421 0.102 0.158 (0.671)
+                                 50 0.110    6.94   0.248   0.159   0.242 | 0.491 0.178 0.195 (0.671)
+                                100 0.116    6.86   0.292   0.268   0.337 | 0.624 0.312 0.252 (0.671)
+    between-seed floor (final vs final):    0.098    7.38   0.236   0.009   0.264 | 0.452 0.253 0.220 (0.612)
+
+  opt_V128_crop (own views: crop)
+    epoch  used  H(M)  2^H   I_class  view_ref view_ari | probe  erank  totvar  game_clean game_own
+    0         2  0.00   1.0   0.000    1.000  -0.000 | 43.41    3.1    97.4      0.008    0.008
+    20       22  4.25  19.1   0.340    0.715   0.482 | 40.14   28.4    59.3      0.111    0.101
+    50       22  4.12  17.5   0.291    0.735   0.535 | 37.67   27.7      30      0.105    0.094
+    100      22  4.13  17.7   0.289    0.741   0.518 | 34.77   26.3    30.6      0.093    0.088
+    final    22  4.45  22.0   0.219    0.553   0.283 | 33.74   25.8    34.1      0.095    0.093
+    against the final checkpoint:  epoch   ARI  VI(bit) matched literal recvARI |  CKA   kNN  kmARI (retest)
+                                  0 -0.000    4.45   0.064   0.043   0.000 | 0.025 0.007 0.021 (0.657)
+                                 20 0.094    6.60   0.226   0.044   0.183 | 0.408 0.111 0.182 (0.657)
+                                 50 0.103    6.43   0.239   0.059   0.205 | 0.412 0.149 0.182 (0.657)
+                                100 0.095    6.50   0.251   0.167   0.253 | 0.483 0.227 0.249 (0.657)
+    between-seed floor (final vs final):    0.068    7.18   0.202   0.009   0.183 | 0.337 0.183 0.183 (0.619)
+
+  opt_V128relaxed_full (own views: full)
+    epoch  used  H(M)  2^H   I_class  view_ref view_ari | probe  erank  totvar  game_clean game_own
+    0         2  0.00   1.0   0.000    1.000  -0.000 | 43.41    3.1    97.4      0.008    0.008
+    20      128  6.44  86.9   0.729    0.435   0.177 | 70.84   26.0     331      0.318    0.203
+    50      128  6.76 108.4   0.631    0.433   0.149 | 74.59   42.8     156      0.378    0.248
+    100     128  6.82 112.8   0.670    0.452   0.180 | 76.91   61.4     118      0.415    0.283
+    final   128  6.84 114.2   0.643    0.459   0.192 | 78.37   69.4     121      0.450    0.320
+    against the final checkpoint:  epoch   ARI  VI(bit) matched literal recvARI |  CKA   kNN  kmARI (retest)
+                                  0 -0.000    6.84   0.022   0.015   0.000 | 0.129 0.023 0.023 (0.304)
+                                 20 0.040    9.39   0.157   0.149   0.047 | 0.722 0.229 0.148 (0.304)
+                                 50 0.111    8.30   0.328   0.328   0.146 | 0.860 0.408 0.218 (0.304)
+                                100 0.313    5.82   0.567   0.567   0.366 | 0.954 0.637 0.260 (0.304)
+    between-seed floor (final vs final):    0.027    9.59   0.101   0.008   0.030 | 0.893 0.494 0.238 (0.301)
+
+  opt_cont_full (own views: full)
+    epoch  used  H(M)  2^H   I_class  view_ref view_ari | probe  erank  totvar  game_clean game_own
+    0         -     -     -       -        -       - | 43.46    3.1    97.4      0.007    0.008
+    20        -     -     -       -        -       - | 73.37   42.8     197      1.000    0.893
+    50        -     -     -       -        -       - | 76.93   57.3     102      1.000    0.940
+    100       -     -     -       -        -       - | 79.40   71.1      65      1.000    0.966
+    final     -     -     -       -        -       - | 80.72   77.3    57.1      1.000    0.977
+    against the final checkpoint:  epoch   ARI  VI(bit) matched literal recvARI |  CKA   kNN  kmARI (retest)
+                                  0     -       -       -       -       - | 0.117 0.026 0.039 (0.457)
+                                 20     -       -       -       -       - | 0.693 0.299 0.243 (0.457)
+                                 50     -       -       -       -       - | 0.836 0.468 0.304 (0.457)
+                                100     -       -       -       -       - | 0.949 0.670 0.444 (0.457)
+    between-seed floor (final vs final):        -       -       -       -       - | 0.934 0.593 0.391 (0.486)
+
+  opt_cont_crop (own views: crop)
+    epoch  used  H(M)  2^H   I_class  view_ref view_ari | probe  erank  totvar  game_clean game_own
+    0         -     -     -       -        -       - | 43.46    3.1    97.4      0.007    0.007
+    20        -     -     -       -        -       - | 57.48   50.9     398      1.000    0.982
+    50        -     -     -       -        -       - | 59.94   73.1     215      1.000    0.991
+    100       -     -     -       -        -       - | 61.30   91.1     121      1.000    0.996
+    final     -     -     -       -        -       - | 62.04   97.9     105      1.000    0.998
+    against the final checkpoint:  epoch   ARI  VI(bit) matched literal recvARI |  CKA   kNN  kmARI (retest)
+                                  0     -       -       -       -       - | 0.128 0.023 0.027 (0.418)
+                                 20     -       -       -       -       - | 0.836 0.372 0.241 (0.418)
+                                 50     -       -       -       -       - | 0.908 0.534 0.301 (0.418)
+                                100     -       -       -       -       - | 0.966 0.713 0.399 (0.418)
+    between-seed floor (final vs final):        -       -       -       -       - | 0.943 0.684 0.310 (0.393)
+
+C. The plan's reading (discrete OPT arms): progress towards the final checkpoint, normalised from the between-seed floor ('floor') and from the initial model ('init')
+
+  opt_V128_full
+    epoch 20   floor code ARI 0.00 matched -0.03 VI 0.03 | CKA -0.06 kNN -0.20 kmeans -0.14 probe 0.64
+    epoch 20   init  code ARI 0.10 matched 0.17 VI -0.41 | CKA 0.38 kNN 0.09 kmeans 0.19 probe 0.64
+    -> depends on the measure (seed 0 alone: depends on the measure; seed 1 alone: depends on the measure)
+    epoch 50   floor code ARI 0.01 matched 0.02 VI 0.06 | CKA 0.07 kNN -0.10 kmeans -0.05 probe 0.83
+    epoch 50   init  code ARI 0.11 matched 0.21 VI -0.36 | CKA 0.45 kNN 0.17 kmeans 0.25 probe 0.83
+    -> depends on the measure (seed 0 alone: depends on the measure; seed 1 alone: depends on the measure)
+    epoch 100  floor code ARI 0.02 matched 0.07 VI 0.07 | CKA 0.31 kNN 0.08 kmeans 0.07 probe 0.92
+    epoch 100  init  code ARI 0.12 matched 0.25 VI -0.34 | CKA 0.60 kNN 0.30 kmeans 0.34 probe 0.92
+    -> representation first (seed 0 alone: representation first; seed 1 alone: representation first)
+
+  opt_V128_crop
+    epoch 20   floor code ARI 0.03 matched 0.03 VI 0.08 | CKA 0.11 kNN -0.09 kmeans -0.00 probe 0.34
+    epoch 20   init  code ARI 0.09 matched 0.17 VI -0.48 | CKA 0.39 kNN 0.10 kmeans 0.25 probe 0.34
+    -> depends on the measure (seed 0 alone: depends on the measure; seed 1 alone: depends on the measure)
+    epoch 50   floor code ARI 0.04 matched 0.05 VI 0.10 | CKA 0.11 kNN -0.04 kmeans -0.00 probe 0.59
+    epoch 50   init  code ARI 0.10 matched 0.19 VI -0.45 | CKA 0.40 kNN 0.14 kmeans 0.25 probe 0.59
+    -> depends on the measure (seed 0 alone: depends on the measure; seed 1 alone: depends on the measure)
+    epoch 100  floor code ARI 0.03 matched 0.06 VI 0.10 | CKA 0.22 kNN 0.05 kmeans 0.14 probe 0.89
+    epoch 100  init  code ARI 0.09 matched 0.20 VI -0.46 | CKA 0.47 kNN 0.22 kmeans 0.36 probe 0.89
+    -> representation first (seed 0 alone: representation first; seed 1 alone: depends on the measure)
+
+  opt_V128relaxed_full
+    epoch 20   floor code ARI 0.01 matched 0.06 VI 0.02 | CKA -1.61 kNN -0.53 kmeans -1.36 probe 0.78
+    epoch 20   init  code ARI 0.04 matched 0.14 VI -0.37 | CKA 0.68 kNN 0.21 kmeans 0.44 probe 0.78
+    -> depends on the measure (seed 0 alone: depends on the measure; seed 1 alone: depends on the measure)
+    epoch 50   floor code ARI 0.09 matched 0.25 VI 0.14 | CKA -0.32 kNN -0.17 kmeans -0.30 probe 0.89
+    epoch 50   init  code ARI 0.11 matched 0.31 VI -0.21 | CKA 0.84 kNN 0.39 kmeans 0.69 probe 0.89
+    -> depends on the measure (seed 0 alone: depends on the measure; seed 1 alone: depends on the measure)
+    epoch 100  floor code ARI 0.29 matched 0.52 VI 0.39 | CKA 0.57 kNN 0.28 kmeans 0.34 probe 0.96
+    epoch 100  init  code ARI 0.31 matched 0.56 VI 0.15 | CKA 0.95 kNN 0.63 kmeans 0.85 probe 0.96
+    -> depends on the measure (seed 0 alone: depends on the measure; seed 1 alone: depends on the measure)
+
+D. Final checkpoints, every arm: means over the seeds (probe = registered readouts.json); excess information of the code in bits (plug-in minus shuffled)
+  arm                    n  used   H(M)  I_cls  I_R    I_G    I_B    I_sat  I_bri  I_edge I_tmb  | ref=view(own) view_ari | recv_agree | game clean full crop | probe erank
+  main_full              5  39.4   5.24  0.960  0.176  0.215  0.251  0.067  0.223  0.183  0.225 |    0.436        0.156 |      0.494 |  0.180 0.149 0.155 | 67.10  50.3
+  main_crop              5  22.6   4.47  0.260  0.036  0.029  0.146  0.320  0.024  0.019  0.036 |    0.548        0.260 |      0.467 |  0.098 0.031 0.091 | 37.46  31.3
+  cb_V128_full_b0.1      5 121.8   6.85  1.321  0.243  0.291  0.342  0.101  0.305  0.265  0.341 |    0.423        0.154 |      0.510 |  0.404 0.302 0.316 | 69.46  72.9
+  cb_V128_full_b0.3      5 128.0   6.95  1.351  0.242  0.296  0.348  0.101  0.306  0.272  0.338 |    0.414        0.145 |      0.504 |  0.412 0.306 0.323 | 69.36  80.4
+  cb_V128_crop_b0.1      5  80.0   6.29  0.460  0.131  0.125  0.282  0.483  0.113  0.091  0.065 |    0.537        0.253 |      0.488 |  0.307 0.061 0.270 | 39.72  88.1
+  cb_V128_crop_b0.3      5 124.4   6.92  0.559  0.150  0.143  0.344  0.607  0.127  0.108  0.078 |    0.559        0.276 |      0.528 |  0.431 0.074 0.373 | 40.09  92.1
+  cu_V128_FC             5  39.0   5.25  0.557  0.162  0.154  0.307  0.377  0.147  0.118  0.090 |    0.523        0.245 |      0.497 |  0.179 0.055 0.161 | 51.92  49.2
+  cu_V128_CF             5  20.4   4.15  0.544  0.196  0.221  0.336  0.144  0.222  0.144  0.184 |    0.394        0.110 |      0.427 |  0.100 0.074 0.084 | 48.77  23.3
+  cub_V128_FFr           5  40.0   5.27  1.002  0.178  0.215  0.256  0.069  0.223  0.192  0.243 |    0.449        0.168 |      0.499 |  0.188 0.152 0.161 | 67.42  51.9
+  cub_V128_CCr           5  22.0   4.41  0.258  0.049  0.040  0.157  0.327  0.032  0.016  0.038 |    0.568        0.292 |      0.475 |  0.095 0.030 0.089 | 37.83  29.4
+  cub_V128_FCr           5  38.2   5.21  0.446  0.123  0.123  0.259  0.388  0.113  0.091  0.069 |    0.555        0.278 |      0.501 |  0.177 0.048 0.160 | 44.39  48.1
+  cub_V128_CFr           5  20.6   4.32  0.671  0.205  0.234  0.302  0.105  0.242  0.181  0.215 |    0.431        0.146 |      0.468 |  0.112 0.088 0.094 | 55.44  28.1
+  opt_V128_full          2  35.5   5.11  0.971  0.136  0.169  0.214  0.056  0.177  0.170  0.177 |    0.441        0.168 |      0.478 |  0.153 0.134 0.140 | 69.42  42.3
+  opt_V128_crop          2  22.5   4.45  0.219  0.030  0.019  0.103  0.282  0.012  0.014  0.029 |    0.553        0.283 |      0.433 |  0.095 0.030 0.093 | 33.74  25.8
+  opt_V128relaxed_full   2 128.0   6.84  0.643  0.122  0.143  0.157  0.051  0.149  0.130  0.163 |    0.459        0.192 |      0.633 |  0.450 0.320 0.337 | 78.37  69.4
+  opt_cont_full          2     -      -      -      -      -      -      -      -      -      - |        -            - |          - |  1.000 0.977 0.984 | 80.72  77.3
+  opt_cont_crop          2     -      -      -      -      -      -      -      -      -      - |        -            - |          - |  1.000 0.266 0.998 | 62.03  97.9
+
+  other attributes (contrast, left_minus_right) and the share of reference images whose symbol flips between the two memory formats
+    main_full              I_contrast 0.205 I_lmr 0.036  flip 0.0009
+    main_crop              I_contrast 0.057 I_lmr 0.004  flip 0.0012
+    cb_V128_full_b0.1      I_contrast 0.296 I_lmr 0.050  flip 0.0010
+    cb_V128_full_b0.3      I_contrast 0.302 I_lmr 0.049  flip 0.0007
+    cb_V128_crop_b0.1      I_contrast 0.187 I_lmr 0.015  flip 0.0015
+    cb_V128_crop_b0.3      I_contrast 0.222 I_lmr 0.019  flip 0.0011
+    cu_V128_FC             I_contrast 0.169 I_lmr 0.015  flip 0.0012
+    cu_V128_CF             I_contrast 0.192 I_lmr 0.023  flip 0.0008
+    cub_V128_FFr           I_contrast 0.214 I_lmr 0.038  flip 0.0009
+    cub_V128_CCr           I_contrast 0.056 I_lmr 0.003  flip 0.0009
+    cub_V128_FCr           I_contrast 0.158 I_lmr 0.015  flip 0.0010
+    cub_V128_CFr           I_contrast 0.238 I_lmr 0.035  flip 0.0008
+    opt_V128_full          I_contrast 0.189 I_lmr 0.032  flip 0.0019
+    opt_V128_crop          I_contrast 0.032 I_lmr 0.003  flip 0.0038
+    opt_V128relaxed_full   I_contrast 0.125 I_lmr 0.028  flip 0.0008
+
+  between-seed floors of the final checkpoints (means over the pairs)
+    arm                    pairs  ARI   VI    matched literal recvARI  CKA   kNN  kmARI (retest)
+    main_full                 10 0.117  7.23   0.255   0.007   0.281 0.609 0.276 0.196 (0.582)
+    main_crop                 10 0.077  7.07   0.211   0.005   0.161 0.418 0.200 0.200 (0.629)
+    cb_V128_full_b0.1         10 0.115  7.33   0.237   0.010   0.247 0.833 0.444 0.193 (0.361)
+    cb_V128_full_b0.3         10 0.110  7.38   0.226   0.010   0.230 0.830 0.435 0.188 (0.363)
+    cb_V128_crop_b0.1         10 0.091  7.82   0.202   0.008   0.188 0.614 0.309 0.162 (0.457)
+    cb_V128_crop_b0.3         10 0.111  7.31   0.222   0.008   0.206 0.768 0.408 0.179 (0.379)
+    cu_V128_FC                10 0.087  7.52   0.205   0.004   0.179 0.478 0.176 0.172 (0.586)
+    cu_V128_CF                10 0.101  6.43   0.243   0.005   0.155 0.514 0.089 0.165 (0.683)
+    cub_V128_FFr              10 0.122  7.09   0.267   0.009   0.277 0.595 0.279 0.195 (0.593)
+    cub_V128_CCr              10 0.086  6.89   0.226   0.005   0.182 0.411 0.195 0.195 (0.625)
+    cub_V128_FCr              10 0.086  7.49   0.201   0.009   0.174 0.467 0.179 0.173 (0.586)
+    cub_V128_CFr              10 0.126  6.33   0.293   0.005   0.219 0.558 0.139 0.190 (0.645)
+    opt_V128_full              1 0.098  7.38   0.236   0.009   0.264 0.452 0.253 0.220 (0.612)
+    opt_V128_crop              1 0.068  7.18   0.202   0.009   0.183 0.337 0.183 0.183 (0.619)
+    opt_V128relaxed_full       1 0.027  9.59   0.101   0.008   0.030 0.893 0.494 0.238 (0.301)
+    opt_cont_full              1     -     -       -       -       - 0.934 0.593 0.391 (0.486)
+    opt_cont_crop              1     -     -       -       -       - 0.943 0.684 0.310 (0.393)
+
+E. Per symbol (final checkpoints): the code's class information I(M; class) is the sum of the symbols' contributions p_m KL(P(class|m) || P(class)) (plug-in, not shuffle-corrected)
+  main_full              plug-in I 0.985 bit; use-weighted majority share 0.433; symbols with majority share >= .5: 0.27; share of I from the top 10% symbols 0.25; classes that lead some symbol with share >= .3: 10.0 of 10
+  main_crop              plug-in I 0.274 bit; use-weighted majority share 0.212; symbols with majority share >= .5: 0.00; share of I from the top 10% symbols 0.22; classes that lead some symbol with share >= .3: 1.6 of 10
+  cb_V128_full_b0.1      plug-in I 1.402 bit; use-weighted majority share 0.527; symbols with majority share >= .5: 0.47; share of I from the top 10% symbols 0.24; classes that lead some symbol with share >= .3: 10.0 of 10
+  cb_V128_full_b0.3      plug-in I 1.436 bit; use-weighted majority share 0.532; symbols with majority share >= .5: 0.47; share of I from the top 10% symbols 0.23; classes that lead some symbol with share >= .3: 10.0 of 10
+  cb_V128_crop_b0.1      plug-in I 0.513 bit; use-weighted majority share 0.276; symbols with majority share >= .5: 0.01; share of I from the top 10% symbols 0.25; classes that lead some symbol with share >= .3: 9.2 of 10
+  cb_V128_crop_b0.3      plug-in I 0.642 bit; use-weighted majority share 0.305; symbols with majority share >= .5: 0.04; share of I from the top 10% symbols 0.23; classes that lead some symbol with share >= .3: 9.4 of 10
+  cu_V128_FC             plug-in I 0.582 bit; use-weighted majority share 0.300; symbols with majority share >= .5: 0.03; share of I from the top 10% symbols 0.23; classes that lead some symbol with share >= .3: 8.4 of 10
+  cu_V128_CF             plug-in I 0.557 bit; use-weighted majority share 0.293; symbols with majority share >= .5: 0.06; share of I from the top 10% symbols 0.25; classes that lead some symbol with share >= .3: 7.0 of 10
+  cub_V128_FFr           plug-in I 1.027 bit; use-weighted majority share 0.442; symbols with majority share >= .5: 0.33; share of I from the top 10% symbols 0.24; classes that lead some symbol with share >= .3: 10.0 of 10
+  cub_V128_CCr           plug-in I 0.271 bit; use-weighted majority share 0.212; symbols with majority share >= .5: 0.00; share of I from the top 10% symbols 0.25; classes that lead some symbol with share >= .3: 1.4 of 10
+  cub_V128_FCr           plug-in I 0.470 bit; use-weighted majority share 0.268; symbols with majority share >= .5: 0.01; share of I from the top 10% symbols 0.25; classes that lead some symbol with share >= .3: 6.6 of 10
+  cub_V128_CFr           plug-in I 0.684 bit; use-weighted majority share 0.338; symbols with majority share >= .5: 0.07; share of I from the top 10% symbols 0.21; classes that lead some symbol with share >= .3: 7.8 of 10
+
+F. POST HOC paired contrasts (added after A-E were read): code symbols used, excess information of the code in bits, agreement of own-policy views with the reference symbol; per-seed differences, 95% t
+  codebook filled (w 0.3 - w 0.01), full
+      used +88.6 [+84.6, +92.6]; I_class +0.391 [+0.352, +0.430]; I_saturation +0.033 [+0.026, +0.041]; I_mean_b +0.097 [+0.078, +0.115]; I_brightness +0.083 [+0.060, +0.107]
+  codebook filled (w 0.3 - w 0.01), crop
+      used +101.8 [+98.8, +104.8]; I_class +0.299 [+0.286, +0.312]; I_saturation +0.287 [+0.244, +0.330]; I_mean_b +0.198 [+0.182, +0.214]; I_brightness +0.104 [+0.085, +0.122]
+  restart, same second half crop, first half full - crop (FCr - CCr)
+      used +16.2 [+14.2, +18.2]; I_class +0.188 [+0.152, +0.223]; I_saturation +0.061 [+0.043, +0.080]; I_mean_b +0.101 [+0.097, +0.106]; I_brightness +0.081 [+0.047, +0.115]
+  restart, same second half full, first half crop - full (CFr - FFr)
+      used -19.4 [-23.2, -15.6]; I_class -0.330 [-0.395, -0.266]; I_saturation +0.037 [+0.009, +0.064]; I_mean_b +0.046 [+0.016, +0.076]; I_brightness +0.020 [+0.003, +0.036]
+  restart, same first half full, second half crop - full (FCr - FFr)
+      used -1.8 [-6.7, +3.1]; I_class -0.556 [-0.596, -0.516]; I_saturation +0.319 [+0.305, +0.334]; I_mean_b +0.003 [-0.014, +0.019]; I_brightness -0.110 [-0.136, -0.083]
+  restart, same first half crop, second half full - crop (CFr - CCr)
+      used -1.4 [-2.5, -0.3]; I_class +0.414 [+0.362, +0.466]; I_saturation -0.222 [-0.244, -0.200]; I_mean_b +0.145 [+0.133, +0.157]; I_brightness +0.210 [+0.192, +0.229]
+  one cosine, same second half crop, first half full - crop (FC - CC)
+      used +16.4 [+13.4, +19.4]; I_class +0.297 [+0.247, +0.347]; I_saturation +0.057 [+0.019, +0.095]; I_mean_b +0.161 [+0.114, +0.209]; I_brightness +0.123 [+0.105, +0.141]
+  one cosine, same second half full, first half crop - full (CF - FF)
+      used -19.0 [-23.2, -14.8]; I_class -0.416 [-0.520, -0.311]; I_saturation +0.077 [+0.066, +0.088]; I_mean_b +0.084 [+0.056, +0.113]; I_brightness -0.000 [-0.046, +0.046]
+  one cosine, same first half full, second half crop - full (FC - FF)
+      used -0.4 [-4.0, +3.2]; I_class -0.403 [-0.444, -0.362]; I_saturation +0.310 [+0.277, +0.343]; I_mean_b +0.056 [+0.015, +0.097]; I_brightness -0.076 [-0.105, -0.047]
+  one cosine, same first half crop, second half full - crop (CF - CC)
+      used -2.2 [-4.4, +0.0]; I_class +0.284 [+0.179, +0.389]; I_saturation -0.176 [-0.230, -0.122]; I_mean_b +0.190 [+0.148, +0.231]; I_brightness +0.199 [+0.152, +0.246]
+
+  OPT arms per seed: ARI of the epoch-100 code to the final code (between-seed floor of the arm in brackets)
+    opt_V128_full          seed 0 0.128  seed 1 0.105  (floor 0.098)
+    opt_V128_crop          seed 0 0.100  seed 1 0.089  (floor 0.068)
+    opt_V128relaxed_full   seed 0 0.295  seed 1 0.330  (floor 0.027)
+
+  Pairs of snapshots (hard and relaxed OPT arms, two-seed means; from runs_core/stability/st_pairs.json): code ARI / literal agreement / feature CKA
+    opt_V128_full          20-50 0.150/0.214/0.664  20-100 0.110/0.139/0.518  20-final 0.099/0.116/0.421  50-100 0.125/0.197/0.564  50-final 0.110/0.159/0.491  100-final 0.116/0.268/0.624
+                           smallest and largest ARI over the pairs: 0.099 0.150
+    opt_V128_crop          20-50 0.138/0.032/0.530  20-100 0.138/0.048/0.454  20-final 0.094/0.044/0.408  50-100 0.122/0.037/0.419  50-final 0.103/0.059/0.412  100-final 0.095/0.167/0.483
+                           smallest and largest ARI over the pairs: 0.094 0.138
+    opt_V128relaxed_full   20-50 0.051/0.198/0.867  20-100 0.044/0.170/0.771  20-final 0.040/0.149/0.722  50-100 0.133/0.368/0.900  50-final 0.111/0.328/0.860  100-final 0.313/0.567/0.954
+                           smallest and largest ARI over the pairs: 0.040 0.313
+
+  OPT arms: excess information of the code (bits) at the snapshots 20 / 50 / 100 / final, two-seed means
+    opt_V128_full          class 0.879/0.967/0.996/0.971  mean_b 0.345/0.281/0.226/0.214  saturation 0.080/0.080/0.062/0.056  brightness 0.299/0.242/0.191/0.177
+    opt_V128_crop          class 0.340/0.291/0.289/0.219  mean_b 0.222/0.194/0.155/0.103  saturation 0.510/0.434/0.364/0.282  brightness 0.040/0.032/0.019/0.012
+    opt_V128relaxed_full   class 0.729/0.631/0.670/0.643  mean_b 0.226/0.159/0.162/0.157  saturation 0.074/0.055/0.046/0.051  brightness 0.205/0.154/0.155/0.149
+
+  100-epoch runs: perplexity of the code (metrics.csv, mean of five seeds) at epochs 80, 90, 95 and 100
+    V128_                  33.5  34.6  35.4  38.0
+    crop_V128_             18.6  18.6  18.9  22.1
+    cb_V128_full_b0.3_     118.6  122.1  122.8  123.4
+    cb_V128_crop_b0.3_     113.8  117.9  120.4  121.4

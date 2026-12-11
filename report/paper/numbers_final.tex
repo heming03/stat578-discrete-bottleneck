@@ -1,0 +1,705 @@
+% Numbers quoted in the text, each with the artifact it was read from (checked by `python ../../audit/recompute_headlines.py` and `python ../../audit/number_index.py`).
+% Format: \newcommand{\Name}{value} % file :: key
+\newcommand{\NSimclrHalf}{84.7}      % report/REPORT_NOTES.md (ladder L): SimCLR, temperature 0.5, linear probe (percent)
+\newcommand{\NSimclrTenth}{82.1}     % ladder L, temperature 0.1
+\newcommand{\NUnshared}{79.1}        % ladder L, unshared encoders
+\newcommand{\NLinearHead}{78.6}      % ladder L, linear head
+\newcommand{\NContGame}{78.4}        % ladder L, one-way loss = the continuous game
+\newcommand{\NLTwoShare}{82}         % block L2: share (percent) of the 3.74-point gap that encoder unsharing explains along the matched-temperature path
+\newcommand{\NLTwoGap}{3.74}         % block L2
+\newcommand{\NLTwoUnshare}{3.08}     % block L2: points
+\newcommand{\NEsixInter}{2.36}       % game/runs_core/synth6_verdict.json :: EI1.I_V8 (bit)
+\newcommand{\NEsixLo}{2.32}          % synth6_verdict.json :: EI1.ci95[0]
+\newcommand{\NEsixHi}{2.40}          % synth6_verdict.json :: EI1.ci95[1]
+\newcommand{\NEsixMax}{2.585}        % log2 6 (bit)
+\newcommand{\NGvHundred}{12.3}       % scientific_conclusions.md C1 (block G, five paired seeds): interaction at V=128 (points); 95% t interval [11.1, 13.5]
+\newcommand{\NGvHundredLo}{11.1}
+\newcommand{\NGvHundredHi}{13.5}
+\newcommand{\NGvTwentyK}{11.4}       % block G, V=2048, [9.9, 13.0]
+\newcommand{\NGvTwentyKLo}{9.9}
+\newcommand{\NGvTwentyKHi}{13.0}
+\newcommand{\NGsevenbit}{5.3}        % block G, 7 bits, [4.3, 6.3]
+\newcommand{\NGhundredbit}{2.7}      % block G, 128 bits, [2.4, 2.9]
+\newcommand{\NGvFour}{-1.2}          % block G, V=4, [-5.7, 3.3]
+\newcommand{\NGvFourLo}{-5.7}
+\newcommand{\NGvFourHi}{3.3}
+\newcommand{\NVTwentyK}{70.2}        % game/runs_core/ladder_verdict.json :: stage['one word, V = 2048'].mean (five seeds, percent)
+\newcommand{\NVHundred}{67.1}        % ladder_verdict.json :: stage['one word, V = 128'].mean
+\newcommand{\NGfirstgate}{12.8}      % game/runs_core/gate_verdict.json: interaction at V=128, confirmatory seeds 2-4 (points); interval [10.4, 15.2]
+\newcommand{\NGfirstLo}{10.4}
+\newcommand{\NGfirstHi}{15.2}
+\newcommand{\NDRzero}{12.24}         % game/runs_core/dose_verdict.json :: DR1.I["0.0"] (points, seed means 0-2); per seed 11.56, 11.44, 13.71
+\newcommand{\NDRquarter}{16.65}      % DR1.I["0.25"]; per seed 17.28, 14.84, 17.82
+\newcommand{\NDRhalf}{5.28}          % DR1.I["0.5"]
+\newcommand{\NDRvfull}{67.20}        % dose_report.txt: V=128 full pipeline (colour 1.0)
+\newcommand{\NDRvcrop}{37.57}        % V=128 crop and flip only (colour 0.0)
+\newcommand{\NDRcfull}{78.41}        % continuous, full
+\newcommand{\NDRccrop}{61.01}        % continuous, crop and flip only
+\newcommand{\NDRcquarter}{75.71}     % continuous, colour 0.25
+\newcommand{\NDRvquarter}{47.86}     % V=128, colour 0.25
+\newcommand{\NDRjit}{2.44}           % jit2 minus jit1 at V=128 (points; descriptive)
+\newcommand{\NDRnocrop}{24.77}       % V=128, no crop
+\newcommand{\NDRcnocrop}{52.87}      % continuous, no crop
+\newcommand{\NHsimclr}{2.42}         % game/runs_core/simclr_verdict.json (block H): interaction of 7-bit SimCLR, points, three seeds
+\newcommand{\NBCvhundred}{0.37}      % game/runs_core/bc5_verdict.json: rho at V=128 (five seeds)
+\newcommand{\NBCvtwentyK}{0.82}
+\newcommand{\NBCseven}{0.47}
+\newcommand{\NBChundredbit}{0.92}
+\newcommand{\NBCcont}{0.80}
+\newcommand{\NRvfour}{2.98}          % report/REPORT_NOTES.md (block R): bits carried by the relaxed training message at V=4
+\newcommand{\NGvcrop}{37.5}        % mean of game/runs/crop_V128_s0-4/readouts.json sender.linear.acc (percent, five seeds)
+\newcommand{\NGccrop}{61.0}        % mean of game/runs/crop_cont_s0-4/readouts.json
+\newcommand{\NEsixFour}{2.33}        % synth6_verdict.json :: EI7.interaction['V4 c0.05'].mean (bit)
+\newcommand{\NEsixSixteen}{2.04}     % EI7.interaction['V16 c0.05'].mean; ci95 [1.51, 2.57]
+\newcommand{\NEsixSixtyfour}{0.25}   % EI4.I_V64; ci95 [0.09, 0.41]
+\newcommand{\NEsixPhiColour}{0.62}   % EI2.phi_colour_S (V=8, world S)
+\newcommand{\NEsixPhiClassS}{0.007}  % EI2.phi_shape_S
+\newcommand{\NEsixPhiClassU}{0.88}   % EI2.phi_shape_U
+\newcommand{\NEsixBSfour}{0.24}      % EI7.B['s V4 c0.05'] (bit)
+\newcommand{\NEsixBSeight}{0.21}     % EI7.B['s V8 c0.05']
+\newcommand{\NEsixFloor}{0.20}       % untrained Sender backbone, class probe bits (dynamics step 0 of the E6 runs; game/runs_core/posthoc_e6_cells.txt)
+\newcommand{\NEsixNeg}{-0.44}        % EI3.I_V8_c1; ci95 [-0.80, -0.08]
+\newcommand{\NEsixSpearman}{0.85}    % EI5.spearman over the 40 discrete runs; within S 0.61 and within U 0.19 (posthoc_e6_cells.txt)
+\newcommand{\NEsixRhoS}{0.65}        % game/runs_core/posthoc_e6_codes.txt: learned I(M;b) / optimal, world S, V=8 (V=4, 16, 64: 0.67, 0.56, 0.57)
+\newcommand{\NEsixRhoSsixteen}{0.56}
+% ---- block F2: SimCLR with a quantised projection at the game's temperature 0.1 (game/runs_core/f2_verdict.json; game/runs_core/posthoc_f2_matched.txt, computed from the stored runs)
+\newcommand{\NFtwoGsev}{-0.001}       % f2_verdict.json :: F2f.G5['7 bits'] (bit; per seed +0.028, -0.043, +0.011); the rule F2a needed <= -0.05
+\newcommand{\NFtwoGthirtytwo}{0.294}  % F2f.G5['32 bits']
+\newcommand{\NFtwoGhundred}{0.375}    % F2f.G5['128 bits']
+\newcommand{\NFtwoGcont}{0.442}       % F2f.G5['continuous']
+\newcommand{\NFoneGsev}{-0.162}       % posthoc_f2_matched.txt section 2: G5 at 7 bits, temperature 0.5 (block F1; per seed -0.155, -0.123, -0.208)
+\newcommand{\NFtwoSatSev}{1.14}       % posthoc_f2_matched.txt section 2: change of the saturation probe bits at 7 bits, temperature 0.1 (bit)
+\newcommand{\NFtwoISev}{-1.42}        % f2_verdict.json :: F2f.interaction_I_S['7 bits'] (points; per seed -1.46, -1.09, -1.71)
+\newcommand{\NFtwoIthirtytwo}{3.06}   % F2f.interaction_I_S['32 bits'] (per seed 3.64, 2.95, 2.59)
+\newcommand{\NFtwoIhundred}{1.64}     % F2f.interaction_I_S['128 bits'] (per seed 1.56, 1.20, 2.17)
+\newcommand{\NFtwoDropCont}{20.14}    % f2_verdict.json :: F2d.drop_continuous (points; per seed 19.96, 20.08, 20.37); the rule F2d allowed 19.7
+\newcommand{\NGameDropCont}{17.35}    % posthoc_f2_matched.txt section 4: the game's continuous reference under crop-only, block BC5, five seeds (points)
+\newcommand{\NFtwoShareHundred}{77}   % posthoc_f2_matched.txt section 4: percent of the F1-to-game gap in G5 that the temperature closes, 128 bits
+\newcommand{\NFtwoShareCont}{64}      % the same for the continuous projection
+\newcommand{\NFtwoShareDrop}{38}      % the same for the loss of the continuous reference under crop-only (F2d asked for 50)
+% ---- block E8: guided initialisation (game/runs_core/synth8_verdict.json; game/runs_core/posthoc_e8_cells.txt, computed from the stored runs)
+\newcommand{\NEeightNone}{0.007}      % synth8_verdict.json :: EA7.cells['s6 V8 none'].phi_class (share of the class factor's entropy identified by the word)
+\newcommand{\NEeightCb}{0.486}        % EA7.cells['s6 V8 cb'].phi_class
+\newcommand{\NEeightEA}{0.479}        % EA1.mean (cb minus none, s6 V=8); ci95 [0.336, 0.623]; the rule needed >= 0.30
+\newcommand{\NEeightEALo}{0.336}
+\newcommand{\NEeightEAHi}{0.623}
+\newcommand{\NEeightKb}{0.005}        % EA3.mean (colour readable minus none, pooled over V=8, 16)
+\newcommand{\NEeightCkbA}{0.180}      % posthoc_e8_cells.txt B: phi_c(ckb) - phi_c(none), s6 V=8 (per seed all positive)
+\newcommand{\NEeightCkbB}{0.358}      % the same at V=16
+\newcommand{\NEeightCkbC}{0.222}      % the same at V=64
+\newcommand{\NEeightCbCkb}{0.299}     % phi_c(cb) - phi_c(ckb), s6 V=8
+\newcommand{\NEeightCs}{0.121}        % phi_c(cs) - phi_c(none), s6 V=8 (class readable to the Sender only)
+\newcommand{\NEeightCr}{0.015}        % phi_c(cr) - phi_c(none), s6 V=8 (to the Receiver only)
+\newcommand{\NEeightEAsix}{-0.106}    % EA6.mean (cr minus cs); ci95 [-0.293, 0.081]; the rule needed >= +0.10
+\newcommand{\NEeightEAsixLo}{-0.293}
+\newcommand{\NEeightEAsixHi}{0.081}
+\newcommand{\NEeightEAtwo}{0.012}     % EA2.mean (rho_obj(ckb) - rho_obj(none), s6 V=16); ci95 [-0.180, 0.204]; the rule needed >= +0.15
+\newcommand{\NEeightEAtwoLo}{-0.180}
+\newcommand{\NEeightEAtwoHi}{0.204}
+\newcommand{\NEeightRhoA}{0.666}      % EA4.by_V['8'].rho_obj (random initialisation)
+\newcommand{\NEeightRhoB}{0.535}      % EA4.by_V['16'].rho_obj
+\newcommand{\NEeightRhoC}{0.551}      % EA4.by_V['64'].rho_obj
+\newcommand{\NEeightStrict}{0.412}    % EA5a.rho_obj (strict world, V=6, random initialisation)
+\newcommand{\NEeightEAfiveb}{0.117}   % EA5b.mean (rho_obj(cb) - rho_obj(none), strict world, V=6); ci95 [-0.070, 0.304]; the rule needed >= +0.15
+\newcommand{\NEeightEAfivebLo}{-0.070}
+\newcommand{\NEeightEAfivebHi}{0.304}
+% ---- block OPT: 200 epochs (game/runs_core/posthoc_opt_probes.txt, computed from runs/opt_*/readouts.json and the 100-epoch references; opt_verdict.json for the gate)
+\newcommand{\NOptIone}{11.50}         % posthoc_opt_probes.txt B: interaction at 100 epochs, seed mean (per seed 11.56, 11.44)
+\newcommand{\NOptItwo}{16.98}         % opt_verdict.json :: OPT1.mean_I200 (16.985; per seed 16.86, 17.11); the rule needed >= 6.0
+\newcommand{\NOptVcropOne}{38.31}     % posthoc_opt_probes.txt A: V = 128, crop-only, 100 epochs
+\newcommand{\NOptVcropTwo}{33.74}     % the same at 200 epochs
+\newcommand{\NOptCcropOne}{61.01}     % continuous message, crop-only, 100 epochs
+\newcommand{\NOptCcropTwo}{62.03}     % the same at 200 epochs
+\newcommand{\NOptFloor}{43.5}         % posthoc_opt_probes.txt B: the untrained Sender's probe on seeds 0 and 1
+% ---- block E8b: readability dose-response (game/runs_core/synth8b_verdict.json, posthoc_e8b_cells.txt)
+\newcommand{\NEbPhiLow}{0.003}        % posthoc_e8b_cells.txt B: smallest class share of the word among the cells pb, sb, psb at V = 8 and 16
+\newcommand{\NEbPhiHigh}{0.037}       % the largest (sb at V = 16)
+\newcommand{\NEbCkbA}{0.187}          % posthoc_e8b_cells.txt B: class share in ckb at V = 8
+\newcommand{\NEbCkbB}{0.362}          % the same at V = 16
+\newcommand{\NEbSpearA}{0.411}        % posthoc_e8b_cells.txt C: Spearman(R, phi_c), 35 runs, V = 8 (the void rule EB1 required 0.80)
+\newcommand{\NEbSpearB}{0.252}        % the same at V = 16 (EB3)
+% ---- block E9: order of the training distributions (game/runs_core/synth9_verdict.json, posthoc_e9_cells.txt)
+\newcommand{\NEnineEC}{0.688}         % synth9_verdict.json :: EC1.mean (phi_c(US) - phi_c(SS), V = 16); ci95 [0.462, 0.914]; the rule needed >= 0.25
+\newcommand{\NEnineEClo}{0.462}
+\newcommand{\NEnineEChi}{0.914}
+\newcommand{\NEnineUS}{0.696}         % posthoc_e9_cells.txt D: phi_c after US, V = 16
+\newcommand{\NEnineSS}{0.008}         % phi_c after SS, V = 16
+\newcommand{\NEnineEcFive}{0.687}     % EC5.mean (V = 8)
+\newcommand{\NEnineSend}{-0.688}      % EC4a.mean (Sender backbone and head re-initialised at the switch, against US); ci95 [-0.913, -0.463]
+\newcommand{\NEnineSendEnd}{0.007}    % posthoc_e9_cells.txt E: phi_c after US_rsend
+\newcommand{\NEnineHead}{-0.027}      % posthoc_e9_cells.txt E: phi_c(US_rhead) - phi_c(US) (the Sender's head alone); [-0.232, 0.179]
+\newcommand{\NEnineHeadLo}{-0.232}
+\newcommand{\NEnineHeadHi}{0.179}
+\newcommand{\NEnineRho}{0.046}        % EC3.mean (rho_obj(US) - rho_obj(SS)); ci95 [-0.084, 0.176]; the rule needed >= 0.10
+\newcommand{\NEnineRhoLo}{-0.084}
+\newcommand{\NEnineRhoHi}{0.176}
+\newcommand{\NEnineSU}{0.304}         % EC2.phi_c_SU (V = 16)
+\newcommand{\NEnineUU}{0.956}         % phi_c after UU
+\newcommand{\NEnineAccSU}{0.0173}     % posthoc_e9_cells.txt D: game accuracy after SU, V = 16
+\newcommand{\NEnineAccUU}{0.0497}     % after UU
+% ---- block E7: capacity edge (game/runs_core/synth7_verdict.json ER6, posthoc_e7_edges.txt)
+\newcommand{\NEsevenOne}{4.66}        % posthoc_e7_edges.txt B: edge(d3) - edge(d0), a lower bound (censoring only raises it); ci95 [4.39, 4.93]
+\newcommand{\NEsevenOneLo}{4.39}
+\newcommand{\NEsevenOneHi}{4.93}
+\newcommand{\NEsevenInvB}{5.95}       % edge(inv) - edge(d0), a lower bound; ci95 [4.60, 7.30]
+\newcommand{\NEsevenInvBLo}{4.60}
+\newcommand{\NEsevenInvBHi}{7.30}
+\newcommand{\NEsevenSpear}{0.89}      % posthoc_e7_edges.txt E: Spearman of x_info with the six observed edges
+\newcommand{\NEsevenMae}{0.95}        % posthoc_e7_edges.txt E: mean absolute error of the calibrated x_info on d1, d2, inv, ignoring the censoring
+\newcommand{\NEsevenMaeAcc}{2.29}     % the same for x_acc
+% ---- block E9b: E9 with the learning-rate schedule restarted at the switch (game/runs_core/synth9b_verdict.json, posthoc_e9b_cells.txt)
+\newcommand{\NEnbEC}{0.658}          % synth9b_verdict.json :: ED1.mean (phi_c(US) - phi_c(SS), V = 16); ci95 [0.571, 0.745]
+\newcommand{\NEnbEClo}{0.571}
+\newcommand{\NEnbEChi}{0.745}
+\newcommand{\NEnbEcFive}{0.573}      % ED4.mean (V = 8); ci95 [0.356, 0.790]
+\newcommand{\NEnbUS}{0.667}          % posthoc_e9b_cells.txt: phi_c after US, V = 16
+\newcommand{\NEnbSS}{0.009}          % after SS
+\newcommand{\NEnbSU}{0.867}          % after SU
+\newcommand{\NEnbUU}{0.973}          % after UU
+\newcommand{\NEnbBack}{0.563}        % ED5a.mean: phi_c(SU) of E9b minus E9 (unpaired); ci95 [0.288, 0.838]
+\newcommand{\NEnbBackLo}{0.288}
+\newcommand{\NEnbBackHi}{0.838}
+\newcommand{\NEnbRho}{0.011}         % ED3.mean (rho_obj(US) - rho_obj(SS)); ci95 [-0.163, 0.185]
+\newcommand{\NEnbRhoLo}{-0.163}
+\newcommand{\NEnbRhoHi}{0.185}
+% ---- block E7b: block E7 on extended grids (game/runs_core/synth7b_verdict.json ER6, posthoc_e7b_edges.txt)
+\newcommand{\NEsbOne}{4.72}          % synth7b_verdict.json :: ER1.mean (edge(d3) - edge(d0), bits of log2 V); ci95 [4.36, 5.08]
+\newcommand{\NEsbOneLo}{4.36}
+\newcommand{\NEsbOneHi}{5.08}
+\newcommand{\NEsbTwoA}{-0.10}        % ER2a.mean (d1 - d0); ci95 [-1.20, 1.00]
+\newcommand{\NEsbTwoB}{0.52}         % ER2b.mean (d2 - d0); ci95 [-0.86, 1.89]
+\newcommand{\NEsbInv}{8.69}          % posthoc_e7b_edges.txt B: edge(inv) - edge(d0), a lower bound; ci95 [7.74, 9.65]
+\newcommand{\NEsbInvFour}{3.82}      % edge(inv) - edge(d4), a lower bound; ci95 [3.08, 4.57]
+\newcommand{\NEsbSpear}{0.89}        % posthoc_e7b_edges.txt E: Spearman of the total-information predictor with the six observed edges
+\newcommand{\NEsbMae}{1.88}          % posthoc_e7b_edges.txt E: mean absolute error of x_info on d1, d2, inv, as if the flagged edges were values
+\newcommand{\NEsbMaeInv}{3.57}       % its error on inv
+% ---- block K100: CIFAR-100 (game/runs_core/k100_verdict.json, k100_report.txt K3)
+\newcommand{\NKcontF}{52.47}         % continuous message, full augmentation, 3 seeds
+\newcommand{\NKcontC}{36.09}         % continuous message, crop only
+\newcommand{\NKwideF}{31.66}         % V = 2048, full
+\newcommand{\NKwideC}{19.24}         % V = 2048, crop only
+\newcommand{\NKnarrowF}{27.16}       % V = 128, full
+\newcommand{\NKnarrowC}{14.94}       % V = 128, crop only
+\newcommand{\NKfloor}{20.43}         % untrained backbone
+\newcommand{\NKone}{-3.96}           % K1.raw (interaction at V = 2048); ci95 [-4.77, -3.15]
+\newcommand{\NKoneLo}{-4.77}
+\newcommand{\NKoneHi}{-3.15}
+\newcommand{\NKoneLogit}{-0.005}     % K1.logit
+% ---- block CU: augmentation switched at epoch 50 (game/runs_core/cu_verdict.json, posthoc_cu_audit.txt F and G)
+\newcommand{\NCUVff}{67.10}          % V = 128, full 100 epochs (existing runs)
+\newcommand{\NCUVfc}{51.92}          % full 50, then crop 50
+\newcommand{\NCUVcf}{48.77}          % crop 50, then full 50
+\newcommand{\NCUVcc}{37.46}          % crop 100 (existing runs)
+\newcommand{\NCUCff}{78.41}          % continuous message, FF
+\newcommand{\NCUCfc}{74.32}
+\newcommand{\NCUCcc}{61.01}
+\newcommand{\NCUfloor}{43.24}        % untrained backbone
+\newcommand{\NCUone}{14.46}          % CU1.mean (FC - CC); ci95 [13.28, 15.64]
+\newcommand{\NCUoneLo}{13.28}
+\newcommand{\NCUoneHi}{15.64}
+\newcommand{\NCUtwo}{18.32}          % CU2.mean (FF - CF); ci95 [15.27, 21.38]
+\newcommand{\NCUtwoLo}{15.27}
+\newcommand{\NCUtwoHi}{21.38}
+\newcommand{\NCUthree}{-0.29}        % CU3.mean (share of the FF - CC gap kept, V = 128 minus continuous); ci95 [-0.36, -0.23]
+\newcommand{\NCUshareVLo}{0.46}      % CU4: the share kept at V = 128, seeds 0-4, range
+\newcommand{\NCUshareVHi}{0.52}
+\newcommand{\NCUshareCLo}{0.76}      % continuous, seeds 0-2
+\newcommand{\NCUshareCHi}{0.78}
+\newcommand{\NCUorder}{3.15}         % posthoc_cu_audit.txt G: FC - CF at a fixed dose, V = 128; ci95 [-0.03, 6.33]
+\newcommand{\NCUorderLo}{-0.03}
+\newcommand{\NCUorderHi}{6.33}
+% ---- block CUb (CU with the learning rate restarted at the switch): game/runs_core/cub_report.txt (gate) and posthoc_cub_audit.txt (cells, symbols; post hoc)
+\newcommand{\NCUbVff}{67.42}       % FFr, Sender linear probe (%), seeds 0-4
+\newcommand{\NCUbVcf}{55.44}       % CFr
+\newcommand{\NCUbVfc}{44.39}       % FCr
+\newcommand{\NCUbVcc}{37.83}       % CCr
+\newcommand{\NCUbOne}{6.56}        % CUb1: FCr - CCr; ci95 [4.44, 8.68]
+\newcommand{\NCUbOneLo}{4.44}
+\newcommand{\NCUbOneHi}{8.68}
+\newcommand{\NCUbTwo}{11.98}       % CUb2: FFr - CFr; ci95 [10.67, 13.29]
+\newcommand{\NCUbTwoLo}{10.67}
+\newcommand{\NCUbTwoHi}{13.29}
+\newcommand{\NCUbThree}{6.34}      % CUb3: shrinkage of the deficit; ci95 [2.87, 9.82]
+\newcommand{\NCUbThreeLo}{2.87}
+\newcommand{\NCUbThreeHi}{9.82}
+\newcommand{\NCUbFour}{7.90}       % CUb4: shrinkage of the trace; ci95 [5.77, 10.04]
+\newcommand{\NCUbFourLo}{5.77}
+\newcommand{\NCUbFourHi}{10.04}
+\newcommand{\NCUbOrder}{11.05}     % CFr - FCr at a fixed dose (minus CUb5.mean); ci95 [9.60, 12.51]
+\newcommand{\NCUbOrderLo}{9.60}
+\newcommand{\NCUbOrderHi}{12.51}
+\newcommand{\NCUbUsedCF}{20.6}     % posthoc_cub_audit.txt G: symbols used at epoch 99, CFr
+\newcommand{\NCUbUsedFC}{38.2}     % FCr
+% ---- the unused symbols (post hoc; game/runs_core/posthoc_codebook.txt A; posthoc_e7_usedk.txt A, B)
+\newcommand{\NCbEight}{46}           % percent of the shortfall that the unused symbols account for, V = 8
+\newcommand{\NCbSixteen}{58}         % V = 16
+\newcommand{\NCbLarge}{72}           % V = 32 (68 at V = 64)
+\newcommand{\NCbSixtyfour}{68}
+\newcommand{\NCbFour}{5}             % V = 4
+\newcommand{\NCbWithin}{0.67}        % within-cell correlation of the class bits with the relative excess of used symbols, without inv, n = 190
+
+% block E10 (revival of unused symbols): game/runs_core/synth10_report.txt (gate) and game/runs_core/posthoc_e10_ceiling.txt (exact word shares, post hoc)
+\newcommand{\NEtKV}{99.8}          % smallest mean share of the vocabulary in use under the revival, percent (E10-0)
+\newcommand{\NEtA}{+2.31}          % E10-1: class bits R - B, d4 V=256
+\newcommand{\NEtAlo}{+2.20}
+\newcommand{\NEtAhi}{+2.43}
+\newcommand{\NEtB}{+1.98}          % E10-2: d4 V=128
+\newcommand{\NEtBlo}{+1.76}
+\newcommand{\NEtBhi}{+2.20}
+\newcommand{\NEtC}{+1.71}          % E10-4: d0 V=16
+\newcommand{\NEtClo}{+1.05}
+\newcommand{\NEtChi}{+2.37}
+\newcommand{\NEtCtrlA}{0.31}       % E10-3: class bits of R, d4 V=64
+\newcommand{\NEtCtrlB}{0.83}       % E10-5: class bits of R, d0 V=8 (refuted control)
+\newcommand{\NEtCtrlBbase}{0.25}   % class bits of B, d0 V=8
+\newcommand{\NEtWordA}{0.04}       % exact class share of the word, d0 V=8, R (post hoc)
+\newcommand{\NEtWordB}{0.03}       % d4 V=64, R
+\newcommand{\NEtWordLo}{0.28}      % smallest exact class share under R where V exceeds the competitor states (d0 V=16)
+\newcommand{\NEtWordHi}{0.66}      % largest (d4 V=256)
+\newcommand{\NEtRhoLo}{97.1}       % rho_obj of R in d4 against the best bound, percent (posthoc_e10_optima.txt, E10 d4 R cells; the stored optimum of E10-D was not tight)
+\newcommand{\NEtRhoHi}{98.3}
+% block E10b (new vocabulary sizes): game/runs_core/synth10b_report.txt (gate), posthoc_e10b_cells.txt and posthoc_e10_optima.txt (both post hoc)
+\newcommand{\NEtbRuns}{65}
+\newcommand{\NEtGerr}{0.034}      % posthoc_e10_ceiling.txt: mean |share - g(k used)| over the 70 runs of E10
+\newcommand{\NEtbBand}{0.06}      % registered half-width of E10b-1 to E10b-8
+\newcommand{\NEtbA}{0.048}        % E10b-1: R d4 V=72
+\newcommand{\NEtbB}{0.186}        % E10b-2: V=96
+\newcommand{\NEtbBg}{0.129}
+\newcommand{\NEtbC}{0.441}        % E10b-3: V=160
+\newcommand{\NEtbCg}{0.437}
+\newcommand{\NEtbD}{0.541}        % E10b-4: V=192
+\newcommand{\NEtbDg}{0.538}
+\newcommand{\NEtbRun}{0.023}      % E10b-9: mean |share - g(k)| over the 40 d4 runs
+\newcommand{\NEtbRunHi}{0.029}    % posthoc_e10b_cells.txt: the 29 d4 runs with k >= 72
+\newcommand{\NEtbColB}{0.86}      % colour share of the R cell at d4 V=96
+\newcommand{\NEtbE}{0.137}        % E10b-7: d0 V=12
+\newcommand{\NEtbEg}{0.193}
+\newcommand{\NEtbF}{0.495}        % E10b-8: d0 V=24
+\newcommand{\NEtbFg}{0.613}
+\newcommand{\NEtbRep}{+0.68}      % E10b-10: class bits R - B at d0 V=8
+\newcommand{\NEtbRepLo}{+0.52}
+\newcommand{\NEtbRepHi}{+0.84}
+\newcommand{\NEtbFloorMax}{0.03}  % posthoc_e10_optima.txt (d): largest |share - floor| of d4 R for V = 96 to 256 is 0.028
+\newcommand{\NEtbFloorB}{0.157}   % floor at d4 V=96
+\newcommand{\NEtbRhoDLo}{84}      % posthoc_e10_optima.txt: rho_obj of the d0 R cells at V = 12 to 32, E10 and E10b, percent
+\newcommand{\NEtbRhoDHi}{92}
+% ---- non-identifiability and the decomposition (both post hoc, 2026-11-27): game/runs_core/theory_nonid.txt, posthoc_e10_decomposition.txt; synth8_verdict.json (EA7, st V=6)
+\newcommand{\NNonidGap}{0.28}      % theory_nonid.txt C: V=24, colour eps 0.15, CE(colour code) - CE(class code) in nats
+\newcommand{\NNonidEps}{0.15}
+\newcommand{\NNonidGapSix}{0.93}   % theory_nonid.txt C: V=6, colour eps 0.15 (the strict world of E8)
+\newcommand{\NDecDefLo}{0.14}      % posthoc_e10_decomposition.txt: H*(V) - J, bit, d4 R at V = 160 (0.136) ...
+\newcommand{\NDecDefHi}{0.23}      % ... to V = 128 (0.231)
+\newcommand{\NDecAmbLo}{0.06}      % posthoc_e10_decomposition.txt: amb, d4 R at V = 160 (0.057) ...
+\newcommand{\NDecAmbHi}{0.08}      % ... to V = 128 (0.083)
+\newcommand{\NEightStrictPhiC}{0.006}     % synth8_verdict.json EA7, st V=6, random start: class share of the word
+\newcommand{\NEightStrictPhiCol}{0.708}   % colour share
+\newcommand{\NEightStrictCb}{0.523}       % class share after the class pretraining (cb)
+% CIFAR symbol use (post hoc): game/runs_core/posthoc_cifar_usage.txt
+\newcommand{\NCfUfull}{39.4}       % mean symbols used, V=128, full policy (5 seeds)
+\newcommand{\NCfUcrop}{22.6}       % crop-and-flip
+\newcommand{\NCfUbalLo}{16.5}      % V=128 full, balance 0.003: symbols used (2 seeds)
+\newcommand{\NCfUbalLoP}{63.1}     % its linear probe
+\newcommand{\NCfUbalHi}{72}        % balance 0.03 (2 seeds)
+\newcommand{\NCfUbalHiP}{68.0}
+\newcommand{\NEtShufDiff}{0.017}  % largest |exact share - mi_frac| over the 70 runs (posthoc_e10_ceiling.txt)
+
+% ---- the rule ledger and the calibration of my probabilities (audit/rule_ledger_summary.txt, audit/calibration.txt; 2026-12-06, through block RS; refresh after every judged block)
+\newcommand{\NLedgerRules}{319}       % rule_ledger_summary.txt: TOTAL rules
+\newcommand{\NLedgerPred}{255}        % rules that made a prediction (supported, refuted or partial)
+\newcommand{\NLedgerSup}{167}          % supported
+\newcommand{\NLedgerRef}{87}          % refuted
+\newcommand{\NLedgerPartial}{1}       % audit/rule_ledger_summary.txt: partial
+\newcommand{\NLedgerPct}{65}          % percent supported among those that made a prediction
+\newcommand{\NCalRules}{157}           % calibration.txt: rules with a probability written before their runs and a verdict
+\newcommand{\NCalBrier}{0.169}        % Brier score of my probabilities
+\newcommand{\NCalBrierHalf}{0.250}    % for a probability of 0.5 on every rule
+\newcommand{\NCalBrierShare}{0.219}   % for always stating the observed share
+\newcommand{\NCalShare}{0.675}        % the observed share supported
+\newcommand{\NCalBinOneS}{0.36}      % calibration.txt reliability: prior bin 0.00-0.50, share supported
+\newcommand{\NCalBinOneP}{0.28}      % mean prior of the bin
+\newcommand{\NCalBinTwoS}{0.66}      % 0.50-0.70
+\newcommand{\NCalBinTwoP}{0.57}
+\newcommand{\NCalBinThreeS}{0.78}    % 0.70-0.85
+\newcommand{\NCalBinThreeP}{0.76}
+\newcommand{\NCalBinFourS}{0.88}     % 0.85-1.00
+\newcommand{\NCalBinFourP}{0.91}
+
+% ---- block E11 (at which colour noise a trained word of V=8 takes the class; gate 2026-11-28 04:21 UTC; game/runs_core/synth11_verdict.json, synth11_theory.json, posthoc_e11.json)
+\newcommand{\NElevenRuns}{70}          % synth11_verdict.json: 7 noise levels x 2 starts x 5 seeds
+\newcommand{\NElevenDeltaA}{1.21}      % synth11_theory.json per_eps 0.15 delta_bits (objective's preference for the class)
+\newcommand{\NElevenDeltaB}{1.89}      % per_eps 0.30 delta_bits
+\newcommand{\NElevenPhiZ}{0.004}       % synth11_verdict.json E11-1.phi_c (random start, eps 0)
+\newcommand{\NElevenPhiA}{0.10}        % E11-2.phi_c 0.15
+\newcommand{\NElevenPhiB}{0.95}        % E11-2.phi_c 0.3
+\newcommand{\NElevenHiLo}{0.76}        % E11-5.means, smallest of eps 0.45-0.9
+\newcommand{\NElevenHiHi}{0.88}        % largest of eps 0.45-0.9
+\newcommand{\NElevenSix}{-0.20}        % E11-6.mean (class readable minus random start, eps 0.3)
+\newcommand{\NElevenSixLo}{-0.48}
+\newcommand{\NElevenSixHi}{0.08}
+\newcommand{\NElevenDrop}{0.099}       % E11-5.largest_drop (threshold 0.1)
+\newcommand{\NElevenFall}{0.20}        % posthoc_e11.json margins.none_fall_0.30_to_0.60
+\newcommand{\NElevenCbZ}{0.496}        % margins.cb_phi_eps0
+\newcommand{\NElevenPHz}{+0.49}        % paired_cb_minus_none 0.00 mean
+\newcommand{\NElevenPHa}{+0.58}        % 0.15 mean
+\newcommand{\NElevenWords}{55}         % correlation_used_Iclass.class_only_runs
+\newcommand{\NElevenSixB}{2.48}        % by_used_class_only 6 mean (bit)
+\newcommand{\NElevenSevenB}{2.56}      % by_used_class_only 7 mean
+\newcommand{\NElevenFiveB}{1.81}       % by_used_class_only 5 mean
+\newcommand{\NElevenCeil}{2.25}        % by_used_class_only 5 ceiling
+\newcommand{\NElevenR}{0.88}           % correlation_used_Iclass.class_only_pearson
+
+% block CB (codebook use moved by the usage-balance weight; gate 2026-11-28 00:17 UTC)
+\newcommand{\NCBuFull}{128.0}      % game/runs_core/cb_verdict.json :: CB0a.mean_used.full (w = 0.3, symbols used of 128)
+\newcommand{\NCBuCrop}{124.4}      % CB0a.mean_used.crop
+\newcommand{\NCBIthree}{11.9}      % cb_verdict.json :: CB1.mean (interaction at w = 0.3, points)
+\newcommand{\NCBIthreeLo}{11.5}
+\newcommand{\NCBIthreeHi}{12.4}
+\newcommand{\NCBImid}{12.4}        % CB4.mean (w = 0.1)
+\newcommand{\NCBshrink}{0.4}       % CB2.mean, I(0.01) - I(0.3)
+\newcommand{\NCBshrinkLo}{-0.9}
+\newcommand{\NCBshrinkHi}{1.6}
+\newcommand{\NCBcropGain}{2.6}     % CB3.mean, crop-only probe w = 0.3 minus w = 0.01
+\newcommand{\NCBcropGainLo}{1.3}
+\newcommand{\NCBcropGainHi}{4.0}
+\newcommand{\NCBcropHi}{40.1}      % CB5, crop w = 0.3, Sender linear probe (percent)
+\newcommand{\NCBfallLo}{3.2}       % game/runs_core/posthoc_cb_readouts.txt (a): smallest and largest fall on the Sender kNN and Receiver readouts
+\newcommand{\NCBfallHi}{4.1}
+\newcommand{\NCBremain}{59}        % posthoc_cb_readouts.txt (e): smallest share of I(0.01) left at w = 0.3 over the six readouts (percent)
+\newcommand{\NCBcolLo}{0.24}       % posthoc_cb_readouts.txt (b): crop-only Sender colour R^2, w = 0.01
+\newcommand{\NCBcolHi}{0.48}       % w = 0.3
+\newcommand{\NCBsymLo}{0.18}       % posthoc_cb_readouts.txt (b): crop-only symbol class information (nats), w = 0.01
+\newcommand{\NCBsymHi}{0.38}       % w = 0.3
+\newcommand{\NCBgameCrop}{43.1}    % posthoc_cb_readouts.txt (e): clean-test game accuracy at w = 0.3 (percent)
+\newcommand{\NCBgameFull}{41.2}
+\newcommand{\NCBgap}{29.3}         % posthoc_cb_readouts.txt (e): Sender linear probe, full minus crop at w = 0.3
+
+% block ST (checkpoint stability audit, exploratory; 2026-11-28)
+\newcommand{\NSTruns}{70}              % game/runs_core/st_summary.txt A: runs
+\newcommand{\NSTariLo}{0.09}           % st_summary.txt F: smallest ARI over the snapshot pairs, hard full and crop arms
+\newcommand{\NSTariHi}{0.15}           % largest
+\newcommand{\NSTfloorCrop}{0.07}       % st_summary.txt B: ARI between the final codes of the two seeds, crop
+\newcommand{\NSTfloorFull}{0.10}       % full
+\newcommand{\NSTrelax}{0.31}           % soft word: ARI of epoch 100 against the end
+\newcommand{\NSTrelaxFloor}{0.03}      % between seeds
+\newcommand{\NSTclassTwenty}{0.88}     % st_summary.txt F: class information of the hard full word at epoch 20 (bit)
+\newcommand{\NSTclassFifty}{0.97}
+\newcommand{\NSTclassHundred}{1.00}
+\newcommand{\NSTclassEnd}{0.97}
+\newcommand{\NSTsatCrop}{0.32}         % st_summary.txt D: saturation information, crop-only word (5 seeds)
+\newcommand{\NSTclassCrop}{0.26}       % its class information
+\newcommand{\NSTsatGain}{0.29}         % st_summary.txt F: filled minus original codebook, crop: saturation
+\newcommand{\NSTclassGain}{0.30}       % class
+\newcommand{\NSTviewCrop}{7.4}         % st_summary.txt D: filled crop-only word, game accuracy on full-policy views (percent)
+\newcommand{\NSTviewFull}{30.6}        % filled full-augmentation word, same views
+
+% block E13 (g on a held-out factor configuration): synth13_verdict.json (E13-D cells, E13-1, E13-2) and posthoc_e13.json
+\newcommand{\NThirteenRuns}{20}        % V = 48 and 96, arms B and R, five seeds
+\newcommand{\NThirteenBkA}{11}         % E13-D V48_B k (mean symbols used without the revival)
+\newcommand{\NThirteenBkB}{15}         % E13-D V96_B k
+\newcommand{\NThirteenBphi}{0.04}      % E13-D phi_c of the two B cells: 0.027 and 0.043
+\newcommand{\NThirteenPhiA}{0.38}      % E13-D V48_R phi_c
+\newcommand{\NThirteenPhiB}{0.72}      % E13-D V96_R phi_c
+\newcommand{\NThirteenGA}{0.39}        % E13-D V48_R g_24 of the symbols used
+\newcommand{\NThirteenGB}{0.74}        % E13-D V96_R g_24 of the symbols used
+\newcommand{\NThirteenGapMax}{0.037}   % largest per-seed |phi_c - g_24(k)| (E13-2 per_seed)
+\newcommand{\NThirteenColA}{0.90}      % E13-D V48_R colour share
+\newcommand{\NThirteenSizeA}{0.73}     % E13-D V48_R size share
+\newcommand{\NThirteenColB}{0.98}      % E13-D V96_R colour share
+\newcommand{\NThirteenSizeB}{0.92}     % E13-D V96_R size share
+\newcommand{\NThirteenComp}{3.89}      % posthoc_e13 V48_R I(M; colour x size), bit
+\newcommand{\NThirteenCompMax}{4.585}   % log2 24
+\newcommand{\NThirteenJoint}{0.48}     % posthoc_e13 V48_R class information readable only with colour x size
+\newcommand{\NThirteenClassBits}{0.99} % posthoc_e13 V48_R I(M; class)
+\newcommand{\NThirteenBound}{1.70}     % log2 48 - I(M; colour x size)
+\newcommand{\NThirteenLost}{0.70}      % log2 24 - I(M; colour x size), posthoc_e13 V48_R
+\newcommand{\NThirteenNotCopied}{0.17} % posthoc_e13 V48_R H(M) - I(M; class, colour, size)
+\newcommand{\NThirteenUnequal}{0.06}   % posthoc_e13 V48_R log2 k - H(M)
+
+% block E12 (how the codebook is filled): runs_core/synth12_report.txt (gate) and posthoc_e12.txt (post hoc)
+\newcommand{\NTwelveRuns}{60}  % synth12_gate.py: cells d4c, d4x, e60 x arms B, R, I, P3 x five seeds
+\newcommand{\NTwelveMiR}{0.49}  % synth12_report.txt E12-4R: paired I(M; class), R - B, e60 (bit)
+\newcommand{\NTwelveMiRLo}{0.01}
+\newcommand{\NTwelveMiRHi}{0.97}
+\newcommand{\NTwelveMiP}{0.53}  % E12-4P3
+\newcommand{\NTwelveMiPLo}{0.11}
+\newcommand{\NTwelveMiPHi}{0.94}
+\newcommand{\NTwelveDbR}{2.05}  % E12-1R: paired Sender class bits, R - B, d4c
+\newcommand{\NTwelveDbRLo}{1.70}
+\newcommand{\NTwelveDbRHi}{2.40}
+\newcommand{\NTwelveDbP}{0.41}  % E12-1P3
+\newcommand{\NTwelveDbPLo}{0.02}
+\newcommand{\NTwelveDbPHi}{0.81}
+\newcommand{\NTwelveXR}{0.17}  % E12-3R: paired Sender class bits, R - B, d4x (class redrawn)
+\newcommand{\NTwelveXRLo}{0.06}
+\newcommand{\NTwelveXRHi}{0.28}
+\newcommand{\NTwelveXP}{0.03}  % E12-3P3
+\newcommand{\NTwelveFive}{-0.04}  % E12-5: paired I(M; class), R - P3, e60
+\newcommand{\NTwelveGapR}{0.022}  % E12-2R: mean |phi_c - g72(k)|, d4c
+\newcommand{\NTwelveGapP}{0.075}  % E12-2P3
+\newcommand{\NTwelveGapBits}{1.64}  % posthoc_e12: paired Sender class bits, R - P3, d4c
+\newcommand{\NTwelveGapBitsLo}{1.02}
+\newcommand{\NTwelveGapBitsHi}{2.26}
+\newcommand{\NTwelveGapWord}{0.24}  % posthoc_e12: paired I(M; class), R - P3, d4c
+\newcommand{\NTwelveGapWordLo}{0.12}
+\newcommand{\NTwelveGapWordHi}{0.37}
+\newcommand{\NTwelveDidR}{1.88}  % posthoc_e12: d4c minus d4x difference of R - B in the Sender class bits
+\newcommand{\NTwelveCompR}{5.88}  % posthoc_e12 d4c_R I(M; colour x position)
+\newcommand{\NTwelveCompP}{5.87}  % d4c_P3
+\newcommand{\NTwelveCompMax}{6.17}  % log2 72
+\newcommand{\NTwelveCompLost}{0.29}  % log2 72 - I(M; colour x position), d4c_R (P3 0.30)
+\newcommand{\NTwelveColKept}{2.71}  % posthoc_e12 I(colour), d4c_R and d4c_P3
+\newcommand{\NTwelveSizeX}{1.57}  % posthoc_e12 probes: d4x_R size bits
+\newcommand{\NTwelveSizeXB}{0.18}  % d4x_B size bits
+\newcommand{\NTwelveUsedR}{128.0}  % synth12_report E12-D d4c_R used
+\newcommand{\NTwelveUsedP}{127.4}  % d4c_P3 used
+\newcommand{\NTwelveIFirstLo}{126}  % posthoc_e12 prototype start, d4c and d4x, fewest symbols used in steps 1-100
+\newcommand{\NTwelveBFirstHi}{85}  % recipe, most used in steps 1-100
+\newcommand{\NTwelveISecondLo}{33}  % prototype start, steps 101-200, range over d4c and d4x
+\newcommand{\NTwelveISecondHi}{47}
+\newcommand{\NTwelvePAEnd}{0.49}  % posthoc_e12 snapshots (exact, codes_dyn) d4c_P3 word bits at step 5,000
+\newcommand{\NTwelvePEnd}{0.58}  % at the end (exact)
+\newcommand{\NTwelveRBackA}{0.32}  % d4c_R Sender class bits at step 1,000
+\newcommand{\NTwelveRBackB}{1.87}  % at step 2,500
+\newcommand{\NTwelveRWordA}{0.10}  % d4c_R word bits at step 1,000 (exact, codes_dyn; posthoc_e12)
+\newcommand{\NTwelveRWordB}{0.75}  % at step 2,500 (exact)
+\newcommand{\NTwelveEarlierMax}{0.052}  % posthoc_e12: largest excess of an earlier snapshot of d4c_R word bits over the final one, any seed (exact)
+
+% block E14 (two fillings: backbone against word, 6,000 and 12,000 steps): game/runs_core/synth14_verdict.json, synth14_report.txt and posthoc_e14.json
+\newcommand{\NFourteenRuns}{30}  % synth14_gate.py: d4c, arms B, R, P3, five seeds, two lengths
+\newcommand{\NFourteenGapSix}{1.71}  % synth14_verdict E14-1: paired Sender class bits R - P3, 6,000 steps
+\newcommand{\NFourteenGapSixLo}{1.37}
+\newcommand{\NFourteenGapSixHi}{2.05}
+\newcommand{\NFourteenExcessSix}{1.23}  % E14-2: backbone gap minus word gap, 6,000 steps
+\newcommand{\NFourteenExcessSixLo}{0.90}
+\newcommand{\NFourteenExcessSixHi}{1.56}
+\newcommand{\NFourteenGapTwelve}{0.90}  % E14-3: paired Sender class bits R - P3, 12,000 steps
+\newcommand{\NFourteenGapTwelveLo}{0.50}
+\newcommand{\NFourteenGapTwelveHi}{1.31}
+\newcommand{\NFourteenPExcess}{0.56}  % E14-4: P3 mean class bits minus word, 12,000 steps
+\newcommand{\NFourteenPExcessLo}{0.19}
+\newcommand{\NFourteenPExcessHi}{0.93}
+\newcommand{\NFourteenShrink}{0.80}  % E14-D: fall of the backbone gap from 6,000 to 12,000 steps (sign flipped)
+\newcommand{\NFourteenShrinkLo}{0.37}
+\newcommand{\NFourteenShrinkHi}{1.24}
+\newcommand{\NFourteenWordSix}{0.48}  % E14-D contrasts: R - P3 in I(M; class), 6,000
+\newcommand{\NFourteenWordTwelve}{0.12}  % 12,000
+\newcommand{\NFourteenPerpSixR}{123.3}  % E14-D T6_R perplexity
+\newcommand{\NFourteenPerpSixP}{107.8}  % T6_P3
+\newcommand{\NFourteenPerpDiff}{0.3}  % E14-D R - P3 perplexity, 12,000
+\newcommand{\NFourteenPerpDiffLo}{-1.5}
+\newcommand{\NFourteenPerpDiffHi}{2.2}
+\newcommand{\NFourteenCorrP}{0.98}  % posthoc_e14: correlation of class bits with word within P3, 12,000 steps
+\newcommand{\NFourteenPExcessLowA}{0.22}  % E14-4 per seed, the two smallest
+\newcommand{\NFourteenPExcessLowB}{0.24}
+
+% block LG (longitudinal; gate 2026-11-29 02:12 UTC): game/runs_core/lg_verdict.json, lg_report.txt and posthoc_lg.json
+\newcommand{\NLGRuns}{29}  % lg jobs: restart curricula seeds 5-9, constant policies and balance 0.3 seeds 0-2
+\newcommand{\NLGAriFFr}{0.20}  % lg_verdict LG1: ARI of the codes after epochs 25 and 26, FFr
+\newcommand{\NLGAriFFrLo}{0.16}
+\newcommand{\NLGAriFFrHi}{0.23}
+\newcommand{\NLGAriCCr}{0.18}  % LG2: CCr
+\newcommand{\NLGAriCCrLo}{0.16}
+\newcommand{\NLGAriCCrHi}{0.20}
+\newcommand{\NLGAriFill}{0.17}  % LG3: balance 0.3, epoch 50 against the end
+\newcommand{\NLGCountGap}{15.4}  % LG4: symbols used at the end, FCr - CCr
+\newcommand{\NLGCountGapLo}{12.4}
+\newcommand{\NLGCountGapHi}{18.4}
+\newcommand{\NLGSatFC}{0.32}  % LG5: change of the word's saturation information after epoch 50, FCr (bit)
+\newcommand{\NLGSatFCLo}{0.28}
+\newcommand{\NLGSatFCHi}{0.37}
+\newcommand{\NLGSatCF}{0.25}  % LG6: fall of the saturation information after epoch 50, CFr (sign flipped)
+\newcommand{\NLGSatCFLo}{0.22}
+\newcommand{\NLGSatCFHi}{0.29}
+\newcommand{\NLGRise}{17.2}  % LG7: rise of the probe after epoch 50, CFr (points)
+\newcommand{\NLGRiseLo}{15.5}
+\newcommand{\NLGRiseHi}{19.0}
+\newcommand{\NLGAbove}{12.8}  % LG7: final CFr probe above the untrained backbones
+\newcommand{\NLGEndCF}{56.1}  % posthoc_lg cells: CFr final probe
+\newcommand{\NLGEndFF}{67.2}  % FFr final
+\newcommand{\NLGEndFC}{45.4}  % FCr final
+\newcommand{\NLGFiftyFC}{63.9}  % FCr after epoch 50
+\newcommand{\NLGUntrained}{43.2}  % posthoc_lg: untrained backbones' probe
+\newcommand{\NLGUsedFC}{38.0}  % FCr symbols used
+\newcommand{\NLGClassFiftyFC}{0.93}  % FCr word class information after epoch 50 (bit)
+\newcommand{\NLGClassEndFC}{0.46}  % at the end
+\newcommand{\NLGPlainRuns}{26}  % posthoc_lg (1): runs at weight 0.01
+\newcommand{\NLGSameSet}{22}  % with the same set at all six snapshots
+\newcommand{\NLGKeepLo}{29}  % posthoc_lg (2): smallest arm mean share keeping the symbol 25->26 (percent: 28.6)
+\newcommand{\NLGKeepHi}{40}  % largest (39.8)
+\newcommand{\NLGAriHiStepLo}{0.09}  % posthoc_lg (3): consecutive-snapshot ARI at step sizes >= 1.6e-4
+\newcommand{\NLGAriHiStepHi}{0.35}
+\newcommand{\NLGAriLoStepLo}{0.38}  % at step sizes <= 5e-6
+\newcommand{\NLGAriLoStepHi}{0.77}
+\newcommand{\NLGFlip}{0.05}  % posthoc_lg (4): median share of images (percent) changing symbol between memory layouts
+
+% block TV (ties and vocabulary): game/runs_core/tv_verdict.json, tv_report.txt and posthoc_tv.json; the occupancy bound: THEORY_NOTES.md
+\newcommand{\NTVRunnerFFr}{0.48}  % tv_verdict T2
+\newcommand{\NTVRunnerCCr}{0.39}
+\newcommand{\NTVPairFFr}{-0.04}  % T3: same leading pair minus same winner, 25->26
+\newcommand{\NTVPairCCr}{-0.08}
+\newcommand{\NTVRatioFFr}{0.74}  % T4
+\newcommand{\NTVRatioCCr}{0.88}
+\newcommand{\NTVGapLo}{0.016}  % posthoc_tv gaps: smallest arm median gap after epoch 25, weight 0.01
+\newcommand{\NTVGapHi}{0.049}  % largest
+\newcommand{\NTVGapEndLo}{0.0002}  % after epoch 99, weight 0.01
+\newcommand{\NTVGapEndHi}{0.001}
+\newcommand{\NTVChangeLo}{60}  % tv T-D: percent of images changing symbol 25->26, arm means
+\newcommand{\NTVChangeHi}{71}
+\newcommand{\NTVSoftLo}{0.64}  % posthoc_tv (1) ranges over arms, 25-26: normalised softmax stability
+\newcommand{\NTVSoftHi}{0.85}
+\newcommand{\NTVHardLo}{0.25}  % normalised winner stability
+\newcommand{\NTVHardHi}{0.39}
+\newcommand{\NTVSoftEndLo}{0.98}  % 99-final
+\newcommand{\NTVSoftEndHi}{1.00}
+\newcommand{\NTVHardEndLo}{0.67}
+\newcommand{\NTVHardEndHi}{0.88}
+\newcommand{\NTVEffLo}{3.4}  % posthoc_tv (2) effective symbols of the softmax, weight 0.01, all snapshots
+\newcommand{\NTVEffHi}{4.2}
+\newcommand{\NTVSynRuns}{35}  % tv_verdict V2
+\newcommand{\NTVSynBad}{9}  % synthetic base runs with a new symbol after step 1,000
+\newcommand{\NTVSynNew}{11}  % new symbols summed
+\newcommand{\NTVSynUsed}{768}  % used at the end summed
+\newcommand{\NOccCond}{0.396}  % game/runs_core/theory_occupancy.txt
+\newcommand{\NOccBound}{2.189}  % game/runs_core/theory_occupancy.txt
+\newcommand{\NOccEntropy}{2.918}  % game/runs_core/theory_occupancy.txt
+
+% ---- block XT (cross-time play; gate 2026-12-01 00:34 UTC; game/runs_core/xt_report.txt, xt_verdict.json, posthoc_xt.txt, posthoc_xt.json)
+\newcommand{\NXTchFullLo}{0.83}  % xt_verdict.json XT1 arm_means: smallest among the runs on the full policy at epoch 25 (FF)
+\newcommand{\NXTchFullHi}{0.91}  % largest (FFr)
+\newcommand{\NXTchCropLo}{0.50}  % smallest among those on crop-and-flip (CFr)
+\newcommand{\NXTchCropHi}{0.51}  % largest (CC)
+\newcommand{\NXTfarFull}{0.37}  % XT4 arm_means FFr, FF
+\newcommand{\NXTkin}{0.01}  % XT5 mean
+\newcommand{\NXTkinLo}{-0.02}  % XT5 ci95
+\newcommand{\NXTkinHi}{0.04}
+\newcommand{\NXTkinThr}{0.05}  % XT5 threshold
+\newcommand{\NXTpipe}{0.0001}  % XT0 largest_difference
+\newcommand{\NXTfarFill}{0.56}  % XT-D arms full_b0.3 kappa_25-final
+\newcommand{\NXTfarFillT}{0.56}  % XT-D arms full_b0.3 kappa_T_25-final
+\newcommand{\NXTfarFillStr}{0.46}  % XT-D arms full_b0.3 floor_25-final
+\newcommand{\NXTchOwnLo}{0.11}  % posthoc_xt.json (1) acc_own_changed, FF, FFr, FCr
+\newcommand{\NXTchOwnHi}{0.12}
+\newcommand{\NXTkeptOwnLo}{0.26}  % acc_own_kept, the same runs
+\newcommand{\NXTkeptOwnHi}{0.27}
+\newcommand{\NXTchOld}{0.10}  % acc_old_changed, the same runs
+\newcommand{\NXTshufLo}{0.006}  % acc_shuffled_changed, the same runs
+\newcommand{\NXTshufHi}{0.007}
+\newcommand{\NXTagreeFullOwn}{0.263}  % posthoc_xt.json (2) translation_agreement, FFr, own
+\newcommand{\NXTagreeFullStr}{0.260}  % strangers
+\newcommand{\NXTagreeCropOwn}{0.273}  % CCr, own
+\newcommand{\NXTagreeCropStr}{0.272}  % strangers
+
+% ---- block BT (timing of the usage-balance weight; gate applied 2026-12-02 18:50 UTC; game/runs_core/bt_report.txt, bt_verdict.json, posthoc_bt.txt, posthoc_bt.json, posthoc_bt_readouts.txt, posthoc_bt_readouts.json)
+\newcommand{\NBTepFull}{126.0}  % posthoc_bt.txt (2): symbols in use at the end, early pulse (EP), full
+\newcommand{\NBTepCrop}{124.8}  % crop
+\newcommand{\NBTepI}{11.8}  % bt_verdict.json BT6 mean (interaction after the early pulse)
+\newcommand{\NBTepILo}{10.3}  % BT6 ci95
+\newcommand{\NBTepIHi}{13.3}
+\newcommand{\NBTlpFull}{89.2}  % BT2 mean_u100 full (late pulse, LP)
+\newcommand{\NBTlpCrop}{88.2}  % crop
+\newcommand{\NBTlpI}{13.8}  % BT5 mean (interaction after the late pulse)
+\newcommand{\NBTlpILo}{12.4}  % BT5 ci95
+\newcommand{\NBTlpIHi}{15.1}
+\newcommand{\NBTbirthFull}{51}  % BT1 cells full mean (births from epoch 5)
+\newcommand{\NBTbirthCrop}{66}  % crop
+\newcommand{\NBTriseFull}{50}  % posthoc_bt.txt (1): LP rise of the number in use from epoch 5 to 10, full
+\newcommand{\NBTriseCrop}{66}  % crop
+\newcommand{\NBTlater}{0.2}  % largest mean change of the LP count from epoch 10 to the end
+\newcommand{\NBTkeepFull}{0.99}  % BT3 cells full mean (retention)
+\newcommand{\NBTkeepCrop}{1.00}  % crop
+\newcommand{\NBTlpDrop}{-1.5}  % BT7 mean, I(0.01) - I(LP)
+\newcommand{\NBTlpDropLo}{-3.5}  % BT7 ci95
+\newcommand{\NBTlpDropHi}{0.6}
+\newcommand{\NBTepDrop}{0.4}  % BT8 mean, I(0.01) - I(EP)
+\newcommand{\NBTepDropLo}{-1.6}  % BT8 ci95
+\newcommand{\NBTepDropHi}{2.5}
+\newcommand{\NBTfallLo}{2.9}  % posthoc_bt_readouts.json shrink_ep: smallest fall of the interaction after the early pulse on the Sender kNN and the three Receiver readouts
+\newcommand{\NBTfallHi}{3.3}  % largest
+\newcommand{\NBTfallLpLo}{0.7}  % shrink_lp, the same four readouts
+\newcommand{\NBTfallLpHi}{2.1}
+\newcommand{\NBTprobeEpFull}{2.3}  % posthoc_bt.txt (3): EP minus the recipe, Sender linear probe, full
+\newcommand{\NBTprobeEpCrop}{2.7}  % crop
+\newcommand{\NBTprobeLpFull}{0.9}  % LP minus the recipe, full
+\newcommand{\NBTprobeLpCrop}{-0.6}  % crop
+\newcommand{\NBTgameEpFull}{41.6}  % posthoc_bt.txt (2): the game's test accuracy (percent), EP, full
+\newcommand{\NBTgameEpCrop}{43.8}  % crop (percent)
+\newcommand{\NBTgameRecFull}{18.0}  % recipe, full (percent)
+\newcommand{\NBTgameRecCrop}{9.8}  % crop (percent)
+\newcommand{\NBTremainLo}{6.7}  % posthoc_bt_readouts.json ep: smallest interaction left after the early pulse on the Sender kNN and the three Receiver readouts
+\newcommand{\NBTremainHi}{7.2}  % largest
+
+% ---- block XU (cross-time play under filled codebooks; gate 2026-12-03 23:38 UTC; game/runs_core/xu_report.txt, xu_verdict.json)
+\newcommand{\NXUepFull}{0.56}  % xu_verdict.json XU1 means EP_full (kappa from epoch 25 to the end, as spoken)
+\newcommand{\NXUepCrop}{0.59}  % XU2 means EP_crop
+\newcommand{\NXUffRec}{0.37}  % XU1 means FF (the recipe, full)
+\newcommand{\NXUccRec}{-0.01}  % XU2 means CC (the recipe, crop)
+\newcommand{\NXUlpFull}{0.54}  % XU3 means LP_full
+\newcommand{\NXUlpCrop}{0.47}  % XU-D arms LP_crop kappa_25
+\newcommand{\NXUkin}{0.10}  % XU5 mean (own translated code minus the strangers' floor, EP full)
+\newcommand{\NXUkinLo}{0.05}  % XU5 ci95
+\newcommand{\NXUkinHi}{0.15}
+
+% ---- block BW (window of a late usage-balance push; gate 2026-12-04 08:21 UTC; game/runs_core/bw_report.txt, bw_verdict.json, posthoc_bw.txt)
+\newcommand{\NBWbirthTen}{32.6}  % bw_verdict.json BW1 mean (symbols brought into use by a push at epoch 10, full, five runs)
+\newcommand{\NBWbirthTenLo}{21.6}  % BW1 ci95
+\newcommand{\NBWbirthTenHi}{43.6}
+\newcommand{\NBWbirthTwFive}{4.6}  % BW2 mean (push at epoch 25)
+\newcommand{\NBWbirthTwFiveLo}{-2.5}  % BW2 ci95
+\newcommand{\NBWbirthTwFiveHi}{11.7}
+\newcommand{\NBWbirthTenR}{33}  % BW1 mean rounded to a whole symbol (32.6), for the running text of Section 5
+\newcommand{\NBWbirthTwFiveR}{5}  % BW2 mean rounded to a whole symbol (4.6)
+\newcommand{\NBWcropTwFive}{27}  % posthoc_bw.txt (2): births, crop-and-flip, push at epoch 25 (27.3, three runs)
+\newcommand{\NBWcropTwFiveLo}{13.7}  % 95% t interval, n = 3
+\newcommand{\NBWcropTwFiveHi}{41.0}
+\newcommand{\NBWusedCropTwFive}{52}  % BW-D crop_p25: symbols in use at the end (51.7)
+\newcommand{\NBWcropI}{12.8}  % posthoc_bw.txt (4): interaction of the crop cell (push at 25), three seeds
+\newcommand{\NBWcropILo}{11.7}  % 95% t interval, n = 3
+\newcommand{\NBWcropIHi}{13.8}
+\newcommand{\NBWrecI}{12.2}  % the recipe's interaction on the same three seeds
+\newcommand{\NBWfiveShare}{97}  % posthoc_bw.txt (3): smallest share (percent) of the new symbols already in use five epochs after the push, runs with at least five births, except one run (88)
+\newcommand{\NBWfiveShareMin}{88}  % that run (push at epoch 25)
+
+% ---- block BM (probability of the unused symbols at the push epoch; gate 2026-12-04 about 09:30 UTC; game/runs_core/bm_report.txt, bm_verdict.json, posthoc_bm.txt)
+\newcommand{\NBMmFive}{-6.2}  % bm_verdict.json BM1 cell_means: log10 of the mean probability of the median unused symbol, push at epoch 5 (full)
+\newcommand{\NBMmTen}{-6.7}  % epoch 10 (-6.654)
+\newcommand{\NBMmTwFive}{-7.5}  % epoch 25
+\newcommand{\NBMmFifty}{-9.3}  % epoch 50
+\newcommand{\NBMfall}{3.0}  % BM1 fall_5_to_50 (orders of magnitude)
+\newcommand{\NBMrho}{0.89}  % BM4 spearman of births and m over the 28 runs
+\newcommand{\NBMauc}{0.48}  % BM2 mean AUC (epoch 10, five runs)
+\newcommand{\NBMaucLo}{0.40}  % BM2 min
+\newcommand{\NBMaucHi}{0.56}  % largest of the five (0.561)
+\newcommand{\NBMaucMax}{0.48}  % posthoc_bm.txt: mean AUC of the largest probability on any image, epoch 10 (0.482)
+\newcommand{\NBMaucMarg}{0.49}  % the smallest gap to the top logit (0.49)
+\newcommand{\NBMcropM}{-7.6}  % BM3 m_crop mean (-7.594), epoch 25, three crop runs
+\newcommand{\NBMfullM}{-7.5}  % BM3 m_full mean (-7.517), epoch 25, five full runs
+\newcommand{\NBMdiffFive}{27}  % BM5 difference_of_means, epoch 5 (26.6): the threshold fitted at epoch 10 predicts 27 more symbols than the push brought into use
+\newcommand{\NBMdiffTwFive}{-2.6}  % epoch 25
+\newcommand{\NBMwithin}{0.02}  % posthoc_bm.txt (5): correlation of births and m within the cells (residuals from the cell means, 23 runs)
+\newcommand{\NBMbetween}{0.94}  % (5): Spearman over the six cell means
+\newcommand{\NBWlrTen}{99}  % game/runs/bw_V128_full_p25_s0/metrics.csv, lr at epoch index 10 over the peak 0.001 (99.3%; every run has the same schedule)
+\newcommand{\NBWlrTwFive}{89}  % the same at epoch index 25 (89.5%: 0.000894570...)
+\newcommand{\NBWlrFifty}{54}  % the same at epoch index 50 (54.1%)
+
+% ---- block RS (pilot: does a restart of the learning rate at epoch 50 let the strong usage-balance weight reach symbols? registered 2026-12-05 21:56 UTC, run 2026-12-06 19:19-22:50 UTC; game/runs_core/rs_report.txt, rs_verdict.json, rs_table_numbers.txt, audit/priors.csv)
+\newcommand{\NRSparentA}{41}      % rs_verdict.json :: RS-D.runs.parent_s0.used (symbols in use at epoch 50, seed 0)
+\newcommand{\NRSparentB}{40}      % RS-D.runs.parent_s1.used
+\newcommand{\NRSctrlMax}{3}       % RS0.threshold and RS2.threshold: at most this many births
+\newcommand{\NRSgainMin}{10}      % RS1 (rs_gate.py, GAIN_MIN): births(A4) - births(A3) at least this
+\newcommand{\NRSreachMin}{20}     % RS3.threshold
+\newcommand{\NRSprobeTol}{2.0}    % RS4.threshold, points
+\newcommand{\NRSgapA}{1.05}       % RS4.abs_probe_gap[0] (seed 0), points
+\newcommand{\NRSgapB}{0.98}       % RS4.abs_probe_gap[1] (seed 1)
+\newcommand{\NRSupLo}{0.51}       % rs_table_numbers.txt: smallest probe(restart) - probe(original) over the four contrasts, points
+\newcommand{\NRSupHi}{1.05}       % largest
+\newcommand{\NRSadamUnLo}{0.003}  % rs_table_numbers.txt: mean normalised Adam step of the unused rows, epochs 50-59: 0.0031 to 0.0112
+\newcommand{\NRSadamUnHi}{0.011}
+\newcommand{\NRSadamUsLo}{0.12}   % the same for the used rows: 0.122 to 0.148
+\newcommand{\NRSadamUsHi}{0.15}
+\newcommand{\NRSlogpHi}{-9.0}     % rs_table_numbers.txt: median over the unused symbols of log10 of their mean probability at the end, largest (-8.97)
+\newcommand{\NRSlogpLo}{-10.3}    % smallest (-10.30)
+\newcommand{\NRSpriorA}{0.90}     % audit/priors.csv: my probabilities for RS0, RS1, RS2, RS3, RS4 written before any run
+\newcommand{\NRSpriorB}{0.20}
+\newcommand{\NRSpriorC}{0.90}
+\newcommand{\NRSpriorD}{0.10}
+\newcommand{\NRSpriorE}{0.75}

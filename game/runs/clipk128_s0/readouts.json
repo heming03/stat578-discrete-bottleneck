@@ -1,0 +1,52 @@
+{
+  "balance": 0.0,
+  "balance_mode": "bias",
+  "ckpt": "runs/clipk128_s0/game.pt",
+  "classes": 10,
+  "dataset": "cifar10",
+  "emit": "sample",
+  "head": "linear",
+  "mode": "continuous",
+  "msg_dim": 128,
+  "n_symbols": 1,
+  "quant": "clip",
+  "receiver": {
+    "color_r2": 0.7326959371566772,
+    "eff_rank": 74.82026672363281,
+    "knn": 0.7886,
+    "knn_std": 0.7882,
+    "linear": {
+      "acc": 0.7940999865531921,
+      "ce": 0.5873886942863464,
+      "nats": 1.7151963987076995,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.7989999651908875,
+      "ce": 0.5792351365089417,
+      "nats": 1.7233499564851043
+    }
+  },
+  "seed": 0,
+  "sender": {
+    "color_r2": 0.7322129011154175,
+    "eff_rank": 89.25607299804688,
+    "knn": 0.7832,
+    "knn_std": 0.7905,
+    "linear": {
+      "acc": 0.7915999889373779,
+      "ce": 0.5821324586868286,
+      "nats": 1.7204526343072173,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.8023999929428101,
+      "ce": 0.56374591588974,
+      "nats": 1.738839177104306
+    }
+  },
+  "tau": 5.0,
+  "temperature": 0.1,
+  "untrained": false,
+  "vocab": 2048
+}

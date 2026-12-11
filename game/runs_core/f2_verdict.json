@@ -1,0 +1,129 @@
+{
+ "probes": {
+  "7 bits full": 57.23666548728943,
+  "7 bits crop": 38.519999384880066,
+  "32 bits full": 80.91666499773662,
+  "32 bits crop": 57.71999955177307,
+  "128 bits full": 82.80666470527649,
+  "128 bits crop": 61.026664574941,
+  "continuous full": 82.10999766985576,
+  "continuous crop": 61.973331371943154
+ },
+ "F2d": {
+  "status": "REFUTED",
+  "drop_continuous": 20.136666297912605,
+  "needed_at_most": 19.7
+ },
+ "F2e": {
+  "status": "REFUTED",
+  "drop_7_bits_minus_drop_128_bits": -3.0633340279261247,
+  "needed_at_least": 1.0,
+  "drop": {
+   "7 bits": 18.716666102409363,
+   "128 bits": 21.780000130335488,
+   "continuous": 20.136666297912605
+  }
+ },
+ "F2a": {
+  "status": "REFUTED",
+  "G5_7_bits": -0.001473673473203152,
+  "needed_at_most": -0.05
+ },
+ "F2b": {
+  "status": "SUPPORTED",
+  "G5": {
+   "7 bits": -0.001473673473203152,
+   "32 bits": 0.294469130496683,
+   "128 bits": 0.37516650316749345,
+   "continuous": 0.4418189986469181
+  },
+  "needed": "G5(128) >= G5(7) + 0.10 and G5(continuous) >= G5(7) + 0.20"
+ },
+ "F2c": {
+  "status": "SUPPORTED",
+  "G5_continuous": 0.4418189986469181,
+  "needed_at_least": 0.4
+ },
+ "F2f": {
+  "status": "DESCRIPTIVE",
+  "G5": {
+   "7 bits": -0.001473673473203152,
+   "32 bits": 0.294469130496683,
+   "128 bits": 0.37516650316749345,
+   "continuous": 0.4418189986469181
+  },
+  "G5_per_seed": {
+   "7 bits": [
+    0.027711564533524365,
+    -0.04337777376938915,
+    0.011245188816255258
+   ],
+   "32 bits": [
+    0.31606338679411794,
+    0.2800717003365386,
+    0.2872723043593929
+   ],
+   "128 bits": [
+    0.376518831415003,
+    0.3745205305980978,
+    0.37446014748937995
+   ],
+   "continuous": [
+    0.4706659181156235,
+    0.4311927352618329,
+    0.4235983425632982
+   ]
+  },
+  "rho": {
+   "7 bits": 0.5499999999999999,
+   "32 bits": 0.9333333333333332,
+   "128 bits": 0.9166666666666666,
+   "continuous": 0.7999999999999999
+  },
+  "saturation_share": {
+   "7 bits": 0.8066159844868339,
+   "32 bits": 0.43429973387143533,
+   "128 bits": 0.3810824527375258,
+   "continuous": 0.3336232331207629
+  },
+  "saturation_gain": {
+   "7 bits": 1.135378697450483,
+   "32 bits": 1.1394713112655148,
+   "128 bits": 1.1549952965818713,
+   "continuous": 1.123589501712151
+  },
+  "f1_reference": {
+   "G5": {
+    "7 bits": -0.16,
+    "32 bits": 0.11,
+    "128 bits": 0.04,
+    "continuous": 0.24
+   },
+   "game_G5": {
+    "7 bits": -0.25,
+    "128 bits": 0.48,
+    "continuous": 0.56
+   }
+  },
+  "interaction_I_S": {
+   "7 bits": -1.420000195503242,
+   "32 bits": 3.0599991480509416,
+   "128 bits": 1.6433338324228828
+  },
+  "drop": {
+   "7 bits": 18.716666102409363,
+   "32 bits": 23.196665445963546,
+   "128 bits": 21.780000130335488,
+   "continuous": 20.136666297912605
+  }
+ },
+ "may_claim": [
+  "the narrow-channel loss seen post hoc at temperature 0.5 does not replicate at temperature 0.1",
+  "part of the difference between SimCLR and the game at wide channels is the temperature"
+ ],
+ "never_claim": [
+  "a capacity law (four channels, three seeds)",
+  "that SimCLR and the game share a mechanism (they share a measured pattern)",
+  "anything about other backbones, datasets or the sign quantiser's alternatives"
+ ]
+}

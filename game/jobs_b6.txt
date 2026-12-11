@@ -1,0 +1,8 @@
+bigV65536_s0 --mode discrete --vocab 65536 --seed 0 {RECIPE}
+bigV8192_s0 --mode discrete --vocab 8192 --seed 0 {RECIPE}
+sigk5_s1 --mode continuous --msg_dim 5 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+sigk7_s1 --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+sigk11_s1 --mode continuous --msg_dim 11 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+sigk16_s1 --mode continuous --msg_dim 16 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+sigk32_s1 --mode continuous --msg_dim 32 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+sigk64_s1 --mode continuous --msg_dim 64 --quant sigmoid --balance 0.01 --balance_mode all --seed 1

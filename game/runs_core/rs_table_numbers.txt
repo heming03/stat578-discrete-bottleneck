@@ -1,0 +1,9 @@
+Derived numbers of block RS (from runs_core/rs_verdict.json; descriptive, two seeds, no interval)
+
+probe(restart) - probe(original), points: A2-A1 seed 0 0.51, seed 1 0.59; A4-A3 seed 0 1.05, seed 1 0.98; smallest 0.51, largest 1.05 (every contrast is positive: True)
+symbols in use at the end: parent seed 0 41, seed 1 40; every arm has the number of its parent: True
+births and deaths over the eight arms: largest births 0, largest deaths 0
+game accuracy over the eight arms: 0.178 to 0.192; effective vocabulary 38.2 to 39.9; InfoNCE bound 3.21 to 3.31 bit; Sender probe 66.66 to 67.77 %
+mean normalised Adam step of the rows of the unused symbols, epochs 50-59: 0.0031 to 0.0112; of the used symbols: 0.122 to 0.148
+mean gradient norm of the unused rows, epochs 50-59: 4.86e-08 to 1.69e-07
+median over the unused symbols of log10 of their mean probability at the end: -10.30 to -8.97

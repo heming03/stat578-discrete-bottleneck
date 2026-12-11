@@ -1,0 +1,62 @@
+{
+  "balance": 0.01,
+  "balance_mode": "all",
+  "bit_embed": "none",
+  "ckpt": "runs/cub_V128_FFr_s3/game.pt",
+  "classes": 10,
+  "dataset": "cifar10",
+  "emit": "argmax",
+  "head": "linear",
+  "mode": "discrete",
+  "msg_dim": 128,
+  "n_symbols": 1,
+  "quant": "none",
+  "receiver": {
+    "color_r2": 0.7422334551811218,
+    "eff_rank": 23.62824249267578,
+    "knn": 0.6762,
+    "knn_std": 0.6741,
+    "linear": {
+      "acc": 0.7343999743461609,
+      "ce": 0.7497768402099609,
+      "nats": 1.552808252784085,
+      "wd": 0.0001
+    },
+    "mlp": {
+      "acc": 0.7281000018119812,
+      "ce": 0.78371262550354,
+      "nats": 1.5188724674905059
+    }
+  },
+  "seed": 3,
+  "sender": {
+    "color_r2": 0.5513395071029663,
+    "eff_rank": 47.38020706176758,
+    "knn": 0.6425,
+    "knn_std": 0.6424,
+    "linear": {
+      "acc": 0.6708999872207642,
+      "ce": 0.9191126227378845,
+      "nats": 1.3834724702561614,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.6629999876022339,
+      "ce": 0.942302942276001,
+      "nats": 1.360282150718045
+    }
+  },
+  "symbol": {
+    "cap_nats": 2.302585092994046,
+    "exp_H": 35.01813111711271,
+    "lookup_acc": 0.4276999831199646,
+    "lookup_ce": 1.6162186861038208,
+    "nats": 0.6863664068902251,
+    "used": 36
+  },
+  "tau": 1.0,
+  "temperature": 0.1,
+  "untrained": false,
+  "views": "rgb",
+  "vocab": 128
+}

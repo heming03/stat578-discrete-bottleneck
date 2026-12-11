@@ -1,0 +1,10 @@
+embk5_s0 --mode continuous --msg_dim 5 --quant sigmoid --balance 0.01 --balance_mode all --bit_embed mlp --seed 0
+embk9_s0 --mode continuous --msg_dim 9 --quant sigmoid --balance 0.01 --balance_mode all --bit_embed mlp --seed 0
+embk3_s0 --mode continuous --msg_dim 3 --quant sigmoid --balance 0.01 --balance_mode all --bit_embed mlp --seed 0
+emblk5_s0 --mode continuous --msg_dim 5 --quant sigmoid --balance 0.01 --balance_mode all --bit_embed linear --seed 0
+embk16_s0 --mode continuous --msg_dim 16 --quant sigmoid --balance 0.01 --balance_mode all --bit_embed mlp --seed 0
+embk5_s1 --mode continuous --msg_dim 5 --quant sigmoid --balance 0.01 --balance_mode all --bit_embed mlp --seed 1
+embk9_s1 --mode continuous --msg_dim 9 --quant sigmoid --balance 0.01 --balance_mode all --bit_embed mlp --seed 1
+clipk9_s1 --mode continuous --msg_dim 9 --quant clip --seed 1
+quantk9_s1 --mode continuous --msg_dim 9 --quant sign --seed 1
+quantk3_s1 --mode continuous --msg_dim 3 --quant sign --seed 1

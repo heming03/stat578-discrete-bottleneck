@@ -1,0 +1,712 @@
+Sun Dec  6 07:19:28 PM UTC 2026  queue jobs_rs.txt: 10 jobs, epochs=100 fast=[--fast]
+Sun Dec  6 07:19:28 PM UTC 2026  start rs_V128_full_E50_parent_s0
+Sun Dec  6 07:19:29 PM UTC 2026  card: waiting until three checks 600 s apart find no outside process on it
+Sun Dec  6 07:39:34 PM UTC 2026  card: free in three checks, going on
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   15.4s  loss=4.2134  train_acc=0.058
+epoch   1   17.4s  loss=3.9128  train_acc=0.085
+epoch   2   17.8s  loss=3.7945  train_acc=0.096
+epoch   3   16.8s  loss=3.7032  train_acc=0.101
+epoch   4   19.5s  loss=3.6454  train_acc=0.108  | test_acc=0.121  rank_s=10.9 rank_r=10.5  A_V=0.634 A_phat=0.243 eta=0.50 exp_H=23.4 used=41 H_pol=1.84
+epoch   5   16.5s  loss=3.5669  train_acc=0.116
+epoch   6   16.8s  loss=3.5374  train_acc=0.117
+epoch   7   15.6s  loss=3.4917  train_acc=0.120
+epoch   8   17.6s  loss=3.4661  train_acc=0.122
+epoch   9   18.9s  loss=3.4485  train_acc=0.123  | test_acc=0.161  rank_s=16.4 rank_r=12.0  A_V=0.634 A_phat=0.258 eta=0.63 exp_H=30.1 used=41 H_pol=1.78
+epoch  10   16.6s  loss=3.4265  train_acc=0.125
+epoch  11   15.3s  loss=3.4098  train_acc=0.126
+epoch  12   16.8s  loss=3.4007  train_acc=0.126
+epoch  13   16.7s  loss=3.3817  train_acc=0.127
+epoch  14   15.5s  loss=3.3714  train_acc=0.130  | test_acc=0.176  rank_s=22.5 rank_r=11.8  A_V=0.634 A_phat=0.278 eta=0.63 exp_H=33.6 used=41 H_pol=1.68
+epoch  15   17.7s  loss=3.3361  train_acc=0.133
+epoch  16   17.6s  loss=3.3334  train_acc=0.133
+epoch  17   16.2s  loss=3.3327  train_acc=0.134
+epoch  18   16.1s  loss=3.3166  train_acc=0.132
+epoch  19   18.5s  loss=3.3183  train_acc=0.133  | test_acc=0.159  rank_s=27.6 rank_r=13.0  A_V=0.634 A_phat=0.284 eta=0.56 exp_H=35.4 used=41 H_pol=1.61
+epoch  20   17.2s  loss=3.3062  train_acc=0.134
+epoch  21   17.4s  loss=3.2993  train_acc=0.136
+epoch  22   17.9s  loss=3.2758  train_acc=0.138
+epoch  23   17.8s  loss=3.2675  train_acc=0.142
+epoch  24   18.8s  loss=3.2624  train_acc=0.140  | test_acc=0.168  rank_s=30.2 rank_r=13.9  A_V=0.634 A_phat=0.269 eta=0.62 exp_H=32.6 used=41 H_pol=1.58
+epoch  25   16.7s  loss=3.2582  train_acc=0.141
+epoch  26   17.7s  loss=3.2523  train_acc=0.142
+epoch  27   17.7s  loss=3.2379  train_acc=0.141
+epoch  28   15.8s  loss=3.2347  train_acc=0.140
+epoch  29   19.0s  loss=3.2291  train_acc=0.144  | test_acc=0.180  rank_s=37.7 rank_r=14.8  A_V=0.634 A_phat=0.277 eta=0.65 exp_H=33.1 used=41 H_pol=1.53
+epoch  30   17.6s  loss=3.2162  train_acc=0.142
+epoch  31   16.3s  loss=3.2158  train_acc=0.144
+epoch  32   16.9s  loss=3.2181  train_acc=0.145
+epoch  33   17.5s  loss=3.2139  train_acc=0.144
+epoch  34   18.8s  loss=3.2058  train_acc=0.144  | test_acc=0.172  rank_s=42.3 rank_r=16.3  A_V=0.634 A_phat=0.276 eta=0.62 exp_H=33.2 used=41 H_pol=1.52
+epoch  35   14.9s  loss=3.2014  train_acc=0.146
+epoch  36   17.7s  loss=3.1907  train_acc=0.146
+epoch  37   17.7s  loss=3.1907  train_acc=0.147
+epoch  38   16.3s  loss=3.1997  train_acc=0.145
+epoch  39   14.6s  loss=3.1858  train_acc=0.146  | test_acc=0.179  rank_s=44.6 rank_r=17.1  A_V=0.634 A_phat=0.282 eta=0.64 exp_H=34.7 used=41 H_pol=1.52
+epoch  40   16.4s  loss=3.1835  train_acc=0.147
+epoch  41   17.4s  loss=3.1751  train_acc=0.146
+epoch  42   17.6s  loss=3.1748  train_acc=0.145
+epoch  43   14.3s  loss=3.1677  train_acc=0.147
+epoch  44   18.9s  loss=3.1639  train_acc=0.148  | test_acc=0.183  rank_s=44.8 rank_r=18.1  A_V=0.634 A_phat=0.281 eta=0.65 exp_H=34.9 used=41 H_pol=1.49
+epoch  45   17.5s  loss=3.1575  train_acc=0.148
+epoch  46   14.8s  loss=3.1567  train_acc=0.150
+epoch  47   16.4s  loss=3.1602  train_acc=0.147
+epoch  48   17.1s  loss=3.1597  train_acc=0.147
+epoch  49   19.1s  loss=3.1463  train_acc=0.148  | test_acc=0.195  rank_s=47.1 rank_r=19.0  A_V=0.634 A_phat=0.289 eta=0.68 exp_H=36.6 used=41 H_pol=1.49
+parent written after epoch 50: 41 symbols in use
+Sun Dec  6 07:53:57 PM UTC 2026  start rs_V128_full_E50_A1_s0
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:349: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.parent_load, map_location=device)
+started from parent_e50.pt at epoch 50
+epoch  50   19.5s  loss=3.1377  train_acc=0.148
+epoch  51   18.1s  loss=3.1413  train_acc=0.147
+epoch  52   17.8s  loss=3.1405  train_acc=0.149
+epoch  53   18.8s  loss=3.1215  train_acc=0.152
+epoch  54   21.3s  loss=3.1217  train_acc=0.151  | test_acc=0.182  rank_s=46.5 rank_r=19.9  A_V=0.634 A_phat=0.281 eta=0.65 exp_H=34.4 used=41 H_pol=1.48
+epoch  55   17.5s  loss=3.1283  train_acc=0.150
+epoch  56   18.4s  loss=3.1092  train_acc=0.152
+epoch  57   18.6s  loss=3.1152  train_acc=0.149
+epoch  58   16.5s  loss=3.1163  train_acc=0.151
+epoch  59   17.9s  loss=3.1146  train_acc=0.150  | test_acc=0.191  rank_s=48.1 rank_r=20.6  A_V=0.634 A_phat=0.281 eta=0.68 exp_H=34.6 used=41 H_pol=1.48
+epoch  60   18.7s  loss=3.1045  train_acc=0.151
+epoch  61   17.6s  loss=3.1095  train_acc=0.151
+epoch  62   18.3s  loss=3.1024  train_acc=0.152
+epoch  63   18.0s  loss=3.1003  train_acc=0.152
+epoch  64   21.1s  loss=3.1042  train_acc=0.151  | test_acc=0.191  rank_s=48.8 rank_r=21.6  A_V=0.634 A_phat=0.291 eta=0.66 exp_H=36.9 used=41 H_pol=1.48
+epoch  65   17.5s  loss=3.0923  train_acc=0.151
+epoch  66   15.3s  loss=3.0913  train_acc=0.151
+epoch  67   17.8s  loss=3.0884  train_acc=0.151
+epoch  68   19.0s  loss=3.0961  train_acc=0.151
+epoch  69   19.6s  loss=3.0913  train_acc=0.153  | test_acc=0.177  rank_s=48.9 rank_r=22.0  A_V=0.634 A_phat=0.270 eta=0.66 exp_H=33.0 used=41 H_pol=1.50
+epoch  70   18.6s  loss=3.0862  train_acc=0.152
+epoch  71   19.0s  loss=3.0863  train_acc=0.152
+epoch  72   18.8s  loss=3.0775  train_acc=0.153
+epoch  73   18.2s  loss=3.0791  train_acc=0.152
+epoch  74   21.2s  loss=3.0731  train_acc=0.151  | test_acc=0.182  rank_s=49.9 rank_r=22.6  A_V=0.634 A_phat=0.277 eta=0.66 exp_H=35.1 used=41 H_pol=1.47
+epoch  75   18.2s  loss=3.0805  train_acc=0.151
+epoch  76   18.0s  loss=3.0751  train_acc=0.152
+epoch  77   18.8s  loss=3.0638  train_acc=0.152
+epoch  78   19.1s  loss=3.0739  train_acc=0.151
+epoch  79   20.7s  loss=3.0706  train_acc=0.151  | test_acc=0.187  rank_s=50.3 rank_r=23.3  A_V=0.634 A_phat=0.284 eta=0.66 exp_H=34.5 used=41 H_pol=1.48
+epoch  80   18.7s  loss=3.0675  train_acc=0.150
+epoch  81   18.4s  loss=3.0725  train_acc=0.150
+epoch  82   18.3s  loss=3.0614  train_acc=0.152
+epoch  83   19.3s  loss=3.0630  train_acc=0.153
+epoch  84   21.3s  loss=3.0649  train_acc=0.152  | test_acc=0.180  rank_s=50.5 rank_r=23.5  A_V=0.634 A_phat=0.274 eta=0.66 exp_H=33.2 used=41 H_pol=1.47
+epoch  85   18.8s  loss=3.0662  train_acc=0.152
+epoch  86   19.0s  loss=3.0616  train_acc=0.151
+epoch  87   18.4s  loss=3.0580  train_acc=0.152
+epoch  88   19.0s  loss=3.0588  train_acc=0.152
+epoch  89   19.7s  loss=3.0500  train_acc=0.153  | test_acc=0.173  rank_s=51.0 rank_r=23.7  A_V=0.634 A_phat=0.277 eta=0.63 exp_H=34.1 used=41 H_pol=1.47
+epoch  90   18.9s  loss=3.0500  train_acc=0.152
+epoch  91   19.0s  loss=3.0534  train_acc=0.153
+epoch  92   18.3s  loss=3.0603  train_acc=0.153
+epoch  93   18.5s  loss=3.0539  train_acc=0.152
+epoch  94   20.9s  loss=3.0462  train_acc=0.152  | test_acc=0.191  rank_s=51.1 rank_r=23.8  A_V=0.634 A_phat=0.295 eta=0.65 exp_H=37.4 used=41 H_pol=1.48
+epoch  95   18.3s  loss=3.0441  train_acc=0.154
+epoch  96   18.7s  loss=3.0465  train_acc=0.156
+epoch  97   19.0s  loss=3.0402  train_acc=0.155
+epoch  98   19.1s  loss=3.0445  train_acc=0.156
+epoch  99   19.5s  loss=3.0460  train_acc=0.153  | test_acc=0.192  rank_s=50.5 rank_r=23.8  A_V=0.634 A_phat=0.302 eta=0.64 exp_H=39.4 used=41 H_pol=1.47
+saved runs/rs_V128_full_E50_A1_s0/game.pt
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+<server-home>/<root>/final_project/game/readouts.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 66.79%  mlp 66.13%  knn 63.50%  knn_std 63.55%  | erank 50.5  color_r2 0.552  | nats: linear 1.374  mlp 1.368
+receiver linear 73.16%  mlp 72.86%  knn 67.54%  knn_std 67.81%  | erank 23.8  color_r2 0.742  | nats: linear 1.541  mlp 1.526
+symbol   lookup acc 42.60%  nats 0.658 (cap 2.303)  exp_H 39.4  used 41
+wrote runs/rs_V128_full_E50_A1_s0/readouts.json
+Sun Dec  6 08:10:21 PM UTC 2026  start rs_V128_full_E50_A2_s0
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:349: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.parent_load, map_location=device)
+started from parent_e50.pt at epoch 50
+epoch  50   17.8s  loss=3.1974  train_acc=0.145
+epoch  51   17.3s  loss=3.1915  train_acc=0.145
+epoch  52   16.7s  loss=3.1925  train_acc=0.146
+epoch  53   16.3s  loss=3.1815  train_acc=0.146
+epoch  54   19.2s  loss=3.1856  train_acc=0.146  | test_acc=0.177  rank_s=43.3 rank_r=19.2  A_V=0.634 A_phat=0.284 eta=0.62 exp_H=36.0 used=41 H_pol=1.51
+epoch  55   18.8s  loss=3.1814  train_acc=0.148
+epoch  56   17.4s  loss=3.1735  train_acc=0.147
+epoch  57   18.8s  loss=3.1664  train_acc=0.148
+epoch  58   18.7s  loss=3.1664  train_acc=0.147
+epoch  59   20.4s  loss=3.1653  train_acc=0.146  | test_acc=0.176  rank_s=43.6 rank_r=20.3  A_V=0.634 A_phat=0.267 eta=0.66 exp_H=32.4 used=41 H_pol=1.48
+epoch  60   18.2s  loss=3.1548  train_acc=0.148
+epoch  61   18.3s  loss=3.1621  train_acc=0.148
+epoch  62   18.9s  loss=3.1619  train_acc=0.147
+epoch  63   17.0s  loss=3.1479  train_acc=0.148
+epoch  64   20.8s  loss=3.1622  train_acc=0.148  | test_acc=0.188  rank_s=45.4 rank_r=20.7  A_V=0.634 A_phat=0.275 eta=0.68 exp_H=33.9 used=41 H_pol=1.49
+epoch  65   18.4s  loss=3.1436  train_acc=0.148
+epoch  66   18.1s  loss=3.1468  train_acc=0.148
+card_guard: another user's process is on the card (seen twice, 20 s apart): stopping this run to give the card back
+Sun Dec  6 08:15:56 PM UTC 2026  rs_V128_full_E50_A2_s0 interrupted (exit 75): the card is shared now; it will resume from its last checkpoint
+Sun Dec  6 08:25:56 PM UTC 2026  card: waiting until three checks 600 s apart find no outside process on it
+Sun Dec  6 08:46:02 PM UTC 2026  card: free in three checks, going on
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:341: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(last_path, map_location=device)
+resumed from epoch 60
+epoch  60   19.2s  loss=3.1610  train_acc=0.148
+epoch  61   18.7s  loss=3.1670  train_acc=0.146
+epoch  62   16.3s  loss=3.1600  train_acc=0.147
+epoch  63   17.5s  loss=3.1506  train_acc=0.147
+epoch  64   21.6s  loss=3.1457  train_acc=0.147  | test_acc=0.177  rank_s=46.8 rank_r=21.6  A_V=0.634 A_phat=0.282 eta=0.63 exp_H=33.9 used=41 H_pol=1.50
+epoch  65   18.9s  loss=3.1495  train_acc=0.149
+epoch  66   18.8s  loss=3.1518  train_acc=0.148
+epoch  67   19.2s  loss=3.1399  train_acc=0.147
+epoch  68   18.1s  loss=3.1462  train_acc=0.147
+epoch  69   20.2s  loss=3.1363  train_acc=0.150  | test_acc=0.173  rank_s=44.8 rank_r=22.4  A_V=0.634 A_phat=0.271 eta=0.64 exp_H=33.4 used=41 H_pol=1.50
+epoch  70   18.8s  loss=3.1326  train_acc=0.150
+epoch  71   19.0s  loss=3.1340  train_acc=0.147
+epoch  72   18.7s  loss=3.1249  train_acc=0.148
+epoch  73   18.7s  loss=3.1287  train_acc=0.147
+epoch  74   20.8s  loss=3.1159  train_acc=0.149  | test_acc=0.170  rank_s=45.8 rank_r=22.9  A_V=0.634 A_phat=0.266 eta=0.64 exp_H=32.1 used=41 H_pol=1.48
+epoch  75   18.3s  loss=3.1136  train_acc=0.149
+epoch  76   19.1s  loss=3.1173  train_acc=0.149
+epoch  77   17.9s  loss=3.1059  train_acc=0.147
+epoch  78   18.8s  loss=3.1070  train_acc=0.149
+epoch  79   19.5s  loss=3.1070  train_acc=0.149  | test_acc=0.178  rank_s=47.9 rank_r=24.5  A_V=0.634 A_phat=0.276 eta=0.65 exp_H=33.3 used=41 H_pol=1.47
+epoch  80   18.7s  loss=3.1005  train_acc=0.151
+epoch  81   18.2s  loss=3.1033  train_acc=0.149
+epoch  82   15.7s  loss=3.1032  train_acc=0.148
+epoch  83   17.3s  loss=3.0831  train_acc=0.150
+epoch  84   21.3s  loss=3.0830  train_acc=0.150  | test_acc=0.175  rank_s=47.6 rank_r=26.7  A_V=0.634 A_phat=0.274 eta=0.64 exp_H=33.8 used=41 H_pol=1.48
+epoch  85   18.4s  loss=3.0773  train_acc=0.152
+epoch  86   16.3s  loss=3.0743  train_acc=0.151
+epoch  87   18.3s  loss=3.0695  train_acc=0.151
+epoch  88   18.6s  loss=3.0639  train_acc=0.152
+epoch  89   17.5s  loss=3.0614  train_acc=0.152  | test_acc=0.178  rank_s=48.4 rank_r=27.0  A_V=0.634 A_phat=0.269 eta=0.66 exp_H=32.5 used=41 H_pol=1.48
+epoch  90   18.8s  loss=3.0582  train_acc=0.153
+epoch  91   18.9s  loss=3.0551  train_acc=0.153
+epoch  92   18.0s  loss=3.0458  train_acc=0.154
+epoch  93   19.0s  loss=3.0588  train_acc=0.151
+epoch  94   20.9s  loss=3.0436  train_acc=0.155  | test_acc=0.184  rank_s=49.5 rank_r=27.5  A_V=0.634 A_phat=0.282 eta=0.65 exp_H=34.7 used=41 H_pol=1.48
+epoch  95   19.0s  loss=3.0425  train_acc=0.155
+epoch  96   17.0s  loss=3.0398  train_acc=0.154
+epoch  97   18.4s  loss=3.0337  train_acc=0.157
+epoch  98   18.8s  loss=3.0362  train_acc=0.157
+epoch  99   18.5s  loss=3.0302  train_acc=0.157  | test_acc=0.189  rank_s=49.3 rank_r=27.7  A_V=0.634 A_phat=0.302 eta=0.62 exp_H=39.3 used=41 H_pol=1.48
+saved runs/rs_V128_full_E50_A2_s0/game.pt
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+<server-home>/<root>/final_project/game/readouts.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 67.30%  mlp 66.95%  knn 64.84%  knn_std 63.77%  | erank 49.3  color_r2 0.550  | nats: linear 1.374  mlp 1.381
+receiver linear 74.13%  mlp 73.53%  knn 68.75%  knn_std 68.81%  | erank 27.7  color_r2 0.753  | nats: linear 1.560  mlp 1.536
+symbol   lookup acc 44.44%  nats 0.695 (cap 2.303)  exp_H 39.3  used 41
+wrote runs/rs_V128_full_E50_A2_s0/readouts.json
+Sun Dec  6 08:59:10 PM UTC 2026  start rs_V128_full_E50_A3_s0
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:349: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.parent_load, map_location=device)
+started from parent_e50.pt at epoch 50
+epoch 50: usage-balance weight 0.3
+epoch  50   19.4s  loss=4.1112  train_acc=0.145
+epoch  51   19.2s  loss=4.0940  train_acc=0.146
+epoch  52   15.8s  loss=4.0955  train_acc=0.146
+epoch  53   16.6s  loss=4.0829  train_acc=0.147
+epoch  54   20.4s  loss=4.0786  train_acc=0.147  | test_acc=0.179  rank_s=47.1 rank_r=20.1  A_V=0.634 A_phat=0.278 eta=0.64 exp_H=34.3 used=41 H_pol=1.56
+epoch  55   19.1s  loss=4.0905  train_acc=0.146
+epoch  56   17.1s  loss=4.0811  train_acc=0.146
+epoch  57   19.1s  loss=4.0677  train_acc=0.147
+epoch  58   18.4s  loss=4.0741  train_acc=0.145
+epoch  59   21.0s  loss=4.0703  train_acc=0.146  | test_acc=0.174  rank_s=48.2 rank_r=20.1  A_V=0.634 A_phat=0.277 eta=0.63 exp_H=33.7 used=41 H_pol=1.54
+epoch  60   19.0s  loss=4.0564  train_acc=0.146
+epoch  61   17.3s  loss=4.0580  train_acc=0.147
+epoch  62   18.2s  loss=4.0509  train_acc=0.146
+epoch  63   18.7s  loss=4.0511  train_acc=0.147
+epoch  64   20.6s  loss=4.0513  train_acc=0.147  | test_acc=0.184  rank_s=50.1 rank_r=21.6  A_V=0.634 A_phat=0.281 eta=0.66 exp_H=35.2 used=41 H_pol=1.53
+epoch  65   19.3s  loss=4.0526  train_acc=0.147
+epoch  66   18.5s  loss=4.0417  train_acc=0.148
+epoch  67   19.2s  loss=4.0430  train_acc=0.148
+epoch  68   19.0s  loss=4.0401  train_acc=0.148
+epoch  69   20.7s  loss=4.0333  train_acc=0.149  | test_acc=0.178  rank_s=50.1 rank_r=22.5  A_V=0.634 A_phat=0.274 eta=0.65 exp_H=33.8 used=41 H_pol=1.55
+epoch  70   16.9s  loss=4.0436  train_acc=0.148
+epoch  71   19.2s  loss=4.0251  train_acc=0.150
+epoch  72   16.9s  loss=4.0319  train_acc=0.149
+epoch  73   18.9s  loss=4.0345  train_acc=0.148
+epoch  74   21.1s  loss=4.0178  train_acc=0.148  | test_acc=0.176  rank_s=51.6 rank_r=23.0  A_V=0.634 A_phat=0.274 eta=0.64 exp_H=33.8 used=41 H_pol=1.54
+epoch  75   18.4s  loss=4.0295  train_acc=0.148
+epoch  76   18.8s  loss=4.0237  train_acc=0.148
+epoch  77   18.1s  loss=4.0130  train_acc=0.147
+epoch  78   18.7s  loss=4.0212  train_acc=0.148
+epoch  79   19.4s  loss=4.0228  train_acc=0.147  | test_acc=0.173  rank_s=51.4 rank_r=23.8  A_V=0.634 A_phat=0.274 eta=0.63 exp_H=33.3 used=41 H_pol=1.54
+epoch  80   17.5s  loss=4.0208  train_acc=0.149
+epoch  81   18.3s  loss=4.0067  train_acc=0.149
+epoch  82   16.8s  loss=4.0116  train_acc=0.149
+epoch  83   17.3s  loss=4.0051  train_acc=0.149
+epoch  84   20.0s  loss=4.0046  train_acc=0.150  | test_acc=0.173  rank_s=51.0 rank_r=23.8  A_V=0.634 A_phat=0.278 eta=0.62 exp_H=34.4 used=41 H_pol=1.54
+epoch  85   19.2s  loss=4.0037  train_acc=0.148
+epoch  86   18.3s  loss=4.0005  train_acc=0.149
+epoch  87   18.4s  loss=3.9952  train_acc=0.148
+epoch  88   18.2s  loss=4.0077  train_acc=0.147
+epoch  89   18.4s  loss=4.0074  train_acc=0.149  | test_acc=0.174  rank_s=51.5 rank_r=24.2  A_V=0.634 A_phat=0.285 eta=0.61 exp_H=35.7 used=41 H_pol=1.54
+epoch  90   17.6s  loss=3.9995  train_acc=0.148
+epoch  91   19.1s  loss=4.0002  train_acc=0.151
+epoch  92   19.0s  loss=3.9958  train_acc=0.151
+epoch  93   19.3s  loss=3.9931  train_acc=0.151
+epoch  94   21.6s  loss=3.9879  train_acc=0.150  | test_acc=0.178  rank_s=51.5 rank_r=24.3  A_V=0.634 A_phat=0.296 eta=0.60 exp_H=38.4 used=41 H_pol=1.54
+epoch  95   18.5s  loss=3.9862  train_acc=0.149
+epoch  96   17.2s  loss=3.9851  train_acc=0.152
+epoch  97   16.0s  loss=3.9768  train_acc=0.154
+epoch  98   17.7s  loss=3.9885  train_acc=0.150
+epoch  99   17.6s  loss=3.9798  train_acc=0.152  | test_acc=0.187  rank_s=50.7 rank_r=24.3  A_V=0.634 A_phat=0.303 eta=0.62 exp_H=39.9 used=41 H_pol=1.53
+saved runs/rs_V128_full_E50_A3_s0/game.pt
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+<server-home>/<root>/final_project/game/readouts.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 66.66%  mlp 66.19%  knn 63.42%  knn_std 63.34%  | erank 50.7  color_r2 0.558  | nats: linear 1.367  mlp 1.362
+receiver linear 73.10%  mlp 72.77%  knn 67.82%  knn_std 68.22%  | erank 24.3  color_r2 0.750  | nats: linear 1.544  mlp 1.520
+symbol   lookup acc 43.11%  nats 0.681 (cap 2.303)  exp_H 39.9  used 41
+wrote runs/rs_V128_full_E50_A3_s0/readouts.json
+Sun Dec  6 09:15:24 PM UTC 2026  start rs_V128_full_E50_A4_s0
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:349: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.parent_load, map_location=device)
+started from parent_e50.pt at epoch 50
+epoch 50: usage-balance weight 0.3
+epoch  50   19.1s  loss=4.1854  train_acc=0.138
+epoch  51   18.6s  loss=4.1525  train_acc=0.141
+epoch  52   19.0s  loss=4.1624  train_acc=0.141
+epoch  53   17.0s  loss=4.1447  train_acc=0.144
+epoch  54   20.4s  loss=4.1383  train_acc=0.144  | test_acc=0.160  rank_s=46.4 rank_r=18.6  A_V=0.634 A_phat=0.266 eta=0.60 exp_H=32.4 used=41 H_pol=1.60
+epoch  55   18.9s  loss=4.1460  train_acc=0.142
+epoch  56   18.6s  loss=4.1405  train_acc=0.142
+epoch  57   16.1s  loss=4.1274  train_acc=0.144
+epoch  58   18.3s  loss=4.1289  train_acc=0.143
+epoch  59   19.7s  loss=4.1283  train_acc=0.142  | test_acc=0.172  rank_s=49.1 rank_r=20.6  A_V=0.634 A_phat=0.266 eta=0.65 exp_H=31.2 used=41 H_pol=1.59
+epoch  60   15.8s  loss=4.1318  train_acc=0.141
+epoch  61   18.7s  loss=4.1252  train_acc=0.144
+epoch  62   14.2s  loss=4.1184  train_acc=0.143
+epoch  63   17.1s  loss=4.1084  train_acc=0.144
+epoch  64   15.7s  loss=4.1062  train_acc=0.144  | test_acc=0.175  rank_s=48.2 rank_r=20.5  A_V=0.634 A_phat=0.276 eta=0.63 exp_H=34.0 used=41 H_pol=1.54
+epoch  65   18.3s  loss=4.1024  train_acc=0.143
+epoch  66   18.0s  loss=4.0991  train_acc=0.144
+epoch  67   18.3s  loss=4.1013  train_acc=0.143
+epoch  68   18.1s  loss=4.0869  train_acc=0.145
+epoch  69   21.1s  loss=4.0740  train_acc=0.148  | test_acc=0.173  rank_s=48.2 rank_r=21.4  A_V=0.634 A_phat=0.261 eta=0.66 exp_H=31.5 used=41 H_pol=1.54
+epoch  70   16.2s  loss=4.0790  train_acc=0.145
+epoch  71   18.8s  loss=4.0679  train_acc=0.147
+epoch  72   18.5s  loss=4.0639  train_acc=0.146
+epoch  73   16.7s  loss=4.0676  train_acc=0.145
+epoch  74   20.1s  loss=4.0598  train_acc=0.147  | test_acc=0.164  rank_s=50.3 rank_r=23.4  A_V=0.634 A_phat=0.261 eta=0.63 exp_H=31.2 used=41 H_pol=1.54
+epoch  75   18.8s  loss=4.0628  train_acc=0.146
+epoch  76   18.5s  loss=4.0456  train_acc=0.148
+epoch  77   18.7s  loss=4.0375  train_acc=0.147
+epoch  78   18.9s  loss=4.0408  train_acc=0.149
+epoch  79   21.2s  loss=4.0352  train_acc=0.146  | test_acc=0.179  rank_s=49.9 rank_r=25.4  A_V=0.634 A_phat=0.272 eta=0.66 exp_H=33.5 used=41 H_pol=1.52
+epoch  80   17.5s  loss=4.0364  train_acc=0.147
+epoch  81   18.4s  loss=4.0335  train_acc=0.147
+epoch  82   17.6s  loss=4.0274  train_acc=0.148
+epoch  83   18.7s  loss=4.0242  train_acc=0.149
+epoch  84   19.1s  loss=4.0235  train_acc=0.148  | test_acc=0.179  rank_s=51.3 rank_r=25.6  A_V=0.634 A_phat=0.268 eta=0.67 exp_H=33.1 used=41 H_pol=1.53
+epoch  85   18.0s  loss=4.0194  train_acc=0.148
+epoch  86   17.9s  loss=4.0101  train_acc=0.150
+epoch  87   18.2s  loss=4.0037  train_acc=0.149
+epoch  88   17.7s  loss=4.0039  train_acc=0.151
+epoch  89   20.0s  loss=4.0029  train_acc=0.149  | test_acc=0.175  rank_s=51.7 rank_r=27.1  A_V=0.634 A_phat=0.276 eta=0.63 exp_H=34.5 used=41 H_pol=1.53
+epoch  90   18.5s  loss=3.9875  train_acc=0.152
+epoch  91   17.9s  loss=3.9901  train_acc=0.150
+epoch  92   16.6s  loss=3.9916  train_acc=0.150
+epoch  93   16.9s  loss=3.9816  train_acc=0.153
+epoch  94   20.8s  loss=3.9732  train_acc=0.152  | test_acc=0.181  rank_s=51.6 rank_r=27.5  A_V=0.634 A_phat=0.285 eta=0.63 exp_H=35.5 used=41 H_pol=1.53
+epoch  95   17.7s  loss=3.9721  train_acc=0.155
+epoch  96   18.7s  loss=3.9713  train_acc=0.156
+epoch  97   17.9s  loss=3.9663  train_acc=0.156
+epoch  98   18.5s  loss=3.9730  train_acc=0.154
+epoch  99   21.3s  loss=3.9696  train_acc=0.154  | test_acc=0.192  rank_s=51.4 rank_r=27.5  A_V=0.634 A_phat=0.303 eta=0.63 exp_H=39.9 used=41 H_pol=1.52
+saved runs/rs_V128_full_E50_A4_s0/game.pt
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+<server-home>/<root>/final_project/game/readouts.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 67.71%  mlp 67.41%  knn 64.79%  knn_std 64.15%  | erank 51.4  color_r2 0.547  | nats: linear 1.375  mlp 1.381
+receiver linear 73.34%  mlp 73.12%  knn 68.51%  knn_std 68.84%  | erank 27.5  color_r2 0.742  | nats: linear 1.551  mlp 1.525
+symbol   lookup acc 45.27%  nats 0.689 (cap 2.303)  exp_H 39.9  used 41
+wrote runs/rs_V128_full_E50_A4_s0/readouts.json
+Sun Dec  6 09:31:25 PM UTC 2026  start rs_V128_full_E50_parent_s1
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   15.6s  loss=4.1962  train_acc=0.060
+epoch   1   17.2s  loss=3.9216  train_acc=0.085
+epoch   2   17.6s  loss=3.8021  train_acc=0.094
+epoch   3   15.1s  loss=3.7257  train_acc=0.101
+epoch   4   19.5s  loss=3.6662  train_acc=0.104  | test_acc=0.152  rank_s=11.0 rank_r=8.7  A_V=0.634 A_phat=0.247 eta=0.62 exp_H=28.6 used=40 H_pol=1.92
+epoch   5   17.7s  loss=3.5880  train_acc=0.112
+epoch   6   15.4s  loss=3.5211  train_acc=0.118
+epoch   7   17.2s  loss=3.4904  train_acc=0.121
+epoch   8   14.8s  loss=3.4743  train_acc=0.119
+epoch   9   19.1s  loss=3.4448  train_acc=0.123  | test_acc=0.172  rank_s=17.7 rank_r=11.9  A_V=0.634 A_phat=0.266 eta=0.65 exp_H=32.1 used=40 H_pol=1.75
+epoch  10   15.5s  loss=3.4340  train_acc=0.122
+epoch  11   17.6s  loss=3.4121  train_acc=0.124
+epoch  12   18.1s  loss=3.3969  train_acc=0.125
+epoch  13   17.7s  loss=3.3906  train_acc=0.125
+epoch  14   18.4s  loss=3.3693  train_acc=0.127  | test_acc=0.153  rank_s=24.3 rank_r=12.9  A_V=0.634 A_phat=0.263 eta=0.58 exp_H=32.0 used=40 H_pol=1.70
+epoch  15   17.8s  loss=3.3557  train_acc=0.129
+epoch  16   17.9s  loss=3.3516  train_acc=0.129
+epoch  17   16.6s  loss=3.3440  train_acc=0.130
+epoch  18   17.8s  loss=3.3387  train_acc=0.131
+epoch  19   19.3s  loss=3.3230  train_acc=0.131  | test_acc=0.164  rank_s=29.9 rank_r=12.6  A_V=0.634 A_phat=0.279 eta=0.59 exp_H=34.3 used=40 H_pol=1.64
+epoch  20   17.8s  loss=3.3149  train_acc=0.133
+epoch  21   13.6s  loss=3.3019  train_acc=0.133
+epoch  22   17.8s  loss=3.3092  train_acc=0.133
+epoch  23   17.9s  loss=3.2960  train_acc=0.134
+epoch  24   18.0s  loss=3.2877  train_acc=0.136  | test_acc=0.168  rank_s=35.2 rank_r=12.7  A_V=0.634 A_phat=0.277 eta=0.61 exp_H=34.4 used=40 H_pol=1.56
+epoch  25   17.9s  loss=3.2908  train_acc=0.135
+epoch  26   17.8s  loss=3.2730  train_acc=0.137
+epoch  27   17.3s  loss=3.2615  train_acc=0.138
+epoch  28   15.2s  loss=3.2648  train_acc=0.136
+epoch  29   18.0s  loss=3.2654  train_acc=0.137  | test_acc=0.175  rank_s=35.8 rank_r=14.9  A_V=0.634 A_phat=0.269 eta=0.65 exp_H=32.0 used=40 H_pol=1.53
+epoch  30   17.7s  loss=3.2510  train_acc=0.139
+epoch  31   17.1s  loss=3.2479  train_acc=0.139
+epoch  32   17.7s  loss=3.2563  train_acc=0.136
+epoch  33   17.8s  loss=3.2463  train_acc=0.137
+epoch  34   19.1s  loss=3.2269  train_acc=0.139  | test_acc=0.176  rank_s=40.3 rank_r=15.9  A_V=0.634 A_phat=0.271 eta=0.65 exp_H=32.8 used=40 H_pol=1.49
+epoch  35   15.3s  loss=3.2215  train_acc=0.140
+epoch  36   17.2s  loss=3.2177  train_acc=0.140
+epoch  37   17.9s  loss=3.2219  train_acc=0.140
+epoch  38   17.1s  loss=3.2129  train_acc=0.142
+epoch  39   17.2s  loss=3.2051  train_acc=0.144  | test_acc=0.171  rank_s=42.6 rank_r=16.2  A_V=0.634 A_phat=0.268 eta=0.64 exp_H=31.4 used=40 H_pol=1.49
+epoch  40   17.9s  loss=3.2083  train_acc=0.141
+epoch  41   17.7s  loss=3.1917  train_acc=0.144
+epoch  42   14.2s  loss=3.1928  train_acc=0.144
+epoch  43   16.7s  loss=3.1785  train_acc=0.144
+epoch  44   18.9s  loss=3.1807  train_acc=0.143  | test_acc=0.174  rank_s=45.2 rank_r=17.5  A_V=0.634 A_phat=0.272 eta=0.64 exp_H=32.9 used=40 H_pol=1.52
+epoch  45   17.3s  loss=3.1906  train_acc=0.143
+epoch  46   17.2s  loss=3.1847  train_acc=0.145
+epoch  47   17.6s  loss=3.1852  train_acc=0.142
+epoch  48   16.6s  loss=3.1785  train_acc=0.145
+epoch  49   17.9s  loss=3.1755  train_acc=0.143  | test_acc=0.175  rank_s=46.5 rank_r=19.1  A_V=0.634 A_phat=0.267 eta=0.66 exp_H=32.4 used=40 H_pol=1.50
+parent written after epoch 50: 40 symbols in use
+Sun Dec  6 09:46:00 PM UTC 2026  start rs_V128_full_E50_A1_s1
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:349: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.parent_load, map_location=device)
+started from parent_e50.pt at epoch 50
+epoch  50   18.1s  loss=3.1649  train_acc=0.145
+epoch  51   18.7s  loss=3.1691  train_acc=0.145
+epoch  52   17.1s  loss=3.1694  train_acc=0.144
+epoch  53   17.8s  loss=3.1610  train_acc=0.144
+epoch  54   21.7s  loss=3.1564  train_acc=0.145  | test_acc=0.183  rank_s=47.4 rank_r=20.1  A_V=0.634 A_phat=0.276 eta=0.66 exp_H=34.4 used=40 H_pol=1.49
+epoch  55   18.9s  loss=3.1659  train_acc=0.145
+epoch  56   15.7s  loss=3.1623  train_acc=0.146
+epoch  57   18.6s  loss=3.1585  train_acc=0.146
+epoch  58   17.6s  loss=3.1513  train_acc=0.146
+epoch  59   20.2s  loss=3.1468  train_acc=0.147  | test_acc=0.184  rank_s=49.6 rank_r=21.3  A_V=0.634 A_phat=0.277 eta=0.67 exp_H=34.2 used=40 H_pol=1.50
+epoch  60   17.0s  loss=3.1511  train_acc=0.146
+epoch  61   18.2s  loss=3.1526  train_acc=0.143
+epoch  62   16.9s  loss=3.1442  train_acc=0.144
+epoch  63   16.9s  loss=3.1471  train_acc=0.144
+epoch  64   21.0s  loss=3.1396  train_acc=0.143  | test_acc=0.177  rank_s=51.8 rank_r=22.4  A_V=0.634 A_phat=0.280 eta=0.63 exp_H=34.8 used=40 H_pol=1.49
+epoch  65   15.3s  loss=3.1372  train_acc=0.144
+epoch  66   18.3s  loss=3.1385  train_acc=0.143
+epoch  67   18.3s  loss=3.1331  train_acc=0.145
+epoch  68   18.6s  loss=3.1293  train_acc=0.146
+epoch  69   19.6s  loss=3.1300  train_acc=0.143  | test_acc=0.181  rank_s=50.5 rank_r=23.3  A_V=0.634 A_phat=0.270 eta=0.67 exp_H=32.7 used=40 H_pol=1.48
+epoch  70   16.6s  loss=3.1366  train_acc=0.145
+epoch  71   18.1s  loss=3.1266  train_acc=0.144
+epoch  72   18.2s  loss=3.1256  train_acc=0.142
+epoch  73   18.0s  loss=3.1298  train_acc=0.143
+epoch  74   21.2s  loss=3.1225  train_acc=0.145  | test_acc=0.176  rank_s=51.6 rank_r=23.3  A_V=0.634 A_phat=0.274 eta=0.64 exp_H=33.7 used=40 H_pol=1.48
+epoch  75   18.8s  loss=3.1266  train_acc=0.144
+epoch  76   16.2s  loss=3.1167  train_acc=0.144
+epoch  77   17.9s  loss=3.1139  train_acc=0.146
+epoch  78   18.0s  loss=3.0995  train_acc=0.145
+epoch  79   21.3s  loss=3.1036  train_acc=0.146  | test_acc=0.169  rank_s=52.0 rank_r=23.9  A_V=0.634 A_phat=0.270 eta=0.63 exp_H=32.5 used=40 H_pol=1.48
+epoch  80   18.7s  loss=3.1176  train_acc=0.145
+epoch  81   18.8s  loss=3.1037  train_acc=0.145
+epoch  82   19.1s  loss=3.0944  train_acc=0.148
+epoch  83   18.0s  loss=3.1014  train_acc=0.146
+epoch  84   20.4s  loss=3.1058  train_acc=0.144  | test_acc=0.178  rank_s=52.3 rank_r=24.6  A_V=0.634 A_phat=0.278 eta=0.64 exp_H=35.3 used=40 H_pol=1.47
+epoch  85   18.9s  loss=3.1031  train_acc=0.145
+epoch  86   16.5s  loss=3.0972  train_acc=0.146
+epoch  87   18.6s  loss=3.0906  train_acc=0.146
+epoch  88   13.3s  loss=3.0895  train_acc=0.146
+epoch  89   20.0s  loss=3.0946  train_acc=0.146  | test_acc=0.176  rank_s=52.0 rank_r=25.0  A_V=0.634 A_phat=0.282 eta=0.62 exp_H=34.3 used=40 H_pol=1.48
+epoch  90   14.1s  loss=3.0904  train_acc=0.146
+epoch  91   16.6s  loss=3.0915  train_acc=0.147
+epoch  92   18.9s  loss=3.0833  train_acc=0.147
+epoch  93   18.4s  loss=3.0814  train_acc=0.148
+epoch  94   20.6s  loss=3.0816  train_acc=0.148  | test_acc=0.180  rank_s=52.2 rank_r=24.8  A_V=0.634 A_phat=0.286 eta=0.63 exp_H=36.6 used=40 H_pol=1.48
+epoch  95   19.0s  loss=3.0823  train_acc=0.149
+epoch  96   18.9s  loss=3.0840  train_acc=0.148
+epoch  97   18.7s  loss=3.0769  train_acc=0.149
+epoch  98   19.1s  loss=3.0768  train_acc=0.150
+epoch  99   21.4s  loss=3.0776  train_acc=0.149  | test_acc=0.180  rank_s=52.4 rank_r=24.9  A_V=0.634 A_phat=0.296 eta=0.61 exp_H=38.4 used=40 H_pol=1.48
+saved runs/rs_V128_full_E50_A1_s1/game.pt
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+<server-home>/<root>/final_project/game/readouts.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 67.18%  mlp 66.89%  knn 63.66%  knn_std 63.66%  | erank 52.4  color_r2 0.562  | nats: linear 1.385  mlp 1.375
+receiver linear 73.20%  mlp 72.81%  knn 67.78%  knn_std 68.17%  | erank 24.9  color_r2 0.748  | nats: linear 1.548  mlp 1.536
+symbol   lookup acc 44.24%  nats 0.668 (cap 2.303)  exp_H 38.4  used 40
+wrote runs/rs_V128_full_E50_A1_s1/readouts.json
+Sun Dec  6 10:02:02 PM UTC 2026  start rs_V128_full_E50_A2_s1
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:349: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.parent_load, map_location=device)
+started from parent_e50.pt at epoch 50
+epoch  50   17.5s  loss=3.2278  train_acc=0.141
+epoch  51   18.5s  loss=3.2212  train_acc=0.142
+epoch  52   18.3s  loss=3.2267  train_acc=0.141
+epoch  53   15.9s  loss=3.2109  train_acc=0.142
+epoch  54   21.5s  loss=3.2176  train_acc=0.142  | test_acc=0.176  rank_s=43.7 rank_r=19.2  A_V=0.634 A_phat=0.266 eta=0.66 exp_H=32.4 used=40 H_pol=1.49
+epoch  55   18.2s  loss=3.2144  train_acc=0.141
+epoch  56   16.9s  loss=3.2121  train_acc=0.141
+epoch  57   18.4s  loss=3.2128  train_acc=0.141
+epoch  58   18.5s  loss=3.2113  train_acc=0.141
+epoch  59   20.1s  loss=3.1966  train_acc=0.142  | test_acc=0.173  rank_s=47.3 rank_r=20.6  A_V=0.634 A_phat=0.273 eta=0.63 exp_H=33.5 used=40 H_pol=1.49
+epoch  60   18.1s  loss=3.2055  train_acc=0.142
+epoch  61   16.8s  loss=3.2021  train_acc=0.140
+epoch  62   17.5s  loss=3.2010  train_acc=0.142
+epoch  63   17.6s  loss=3.1957  train_acc=0.142
+epoch  64   20.5s  loss=3.1895  train_acc=0.143  | test_acc=0.167  rank_s=46.4 rank_r=21.1  A_V=0.634 A_phat=0.265 eta=0.63 exp_H=32.4 used=40 H_pol=1.51
+epoch  65   18.7s  loss=3.1777  train_acc=0.143
+epoch  66   18.3s  loss=3.1747  train_acc=0.145
+epoch  67   19.2s  loss=3.1667  train_acc=0.145
+epoch  68   18.9s  loss=3.1600  train_acc=0.146
+epoch  69   20.2s  loss=3.1665  train_acc=0.146  | test_acc=0.166  rank_s=46.1 rank_r=23.9  A_V=0.634 A_phat=0.266 eta=0.62 exp_H=31.6 used=40 H_pol=1.49
+epoch  70   18.3s  loss=3.1557  train_acc=0.146
+epoch  71   18.9s  loss=3.1539  train_acc=0.144
+epoch  72   18.9s  loss=3.1535  train_acc=0.145
+epoch  73   18.9s  loss=3.1535  train_acc=0.146
+epoch  74   20.1s  loss=3.1459  train_acc=0.146  | test_acc=0.174  rank_s=47.1 rank_r=23.8  A_V=0.634 A_phat=0.270 eta=0.65 exp_H=33.4 used=40 H_pol=1.48
+epoch  75   18.9s  loss=3.1564  train_acc=0.145
+epoch  76   17.9s  loss=3.1437  train_acc=0.145
+epoch  77   19.0s  loss=3.1441  train_acc=0.145
+epoch  78   19.1s  loss=3.1340  train_acc=0.143
+epoch  79   20.4s  loss=3.1326  train_acc=0.145  | test_acc=0.168  rank_s=48.1 rank_r=25.4  A_V=0.634 A_phat=0.273 eta=0.62 exp_H=33.3 used=40 H_pol=1.48
+epoch  80   18.6s  loss=3.1351  train_acc=0.144
+epoch  81   18.3s  loss=3.1245  train_acc=0.144
+epoch  82   18.5s  loss=3.1210  train_acc=0.144
+epoch  83   18.8s  loss=3.1227  train_acc=0.144
+epoch  84   21.4s  loss=3.1218  train_acc=0.144  | test_acc=0.176  rank_s=46.3 rank_r=26.6  A_V=0.634 A_phat=0.270 eta=0.65 exp_H=33.2 used=40 H_pol=1.48
+epoch  85   19.2s  loss=3.1090  train_acc=0.145
+epoch  86   19.6s  loss=3.1125  train_acc=0.143
+epoch  87   14.7s  loss=3.1024  train_acc=0.144
+epoch  88   15.4s  loss=3.1041  train_acc=0.146
+epoch  89   19.6s  loss=3.0932  train_acc=0.146  | test_acc=0.161  rank_s=47.4 rank_r=27.3  A_V=0.634 A_phat=0.269 eta=0.60 exp_H=32.0 used=40 H_pol=1.48
+epoch  90   18.8s  loss=3.0910  train_acc=0.147
+epoch  91   17.0s  loss=3.0911  train_acc=0.147
+epoch  92   17.4s  loss=3.0877  train_acc=0.147
+epoch  93   18.4s  loss=3.0855  train_acc=0.147
+epoch  94   21.2s  loss=3.0791  train_acc=0.146  | test_acc=0.172  rank_s=48.0 rank_r=27.6  A_V=0.634 A_phat=0.272 eta=0.63 exp_H=32.6 used=40 H_pol=1.48
+epoch  95   17.6s  loss=3.0764  train_acc=0.147
+epoch  96   14.6s  loss=3.0714  train_acc=0.148
+epoch  97   14.6s  loss=3.0616  train_acc=0.149
+epoch  98   12.2s  loss=3.0684  train_acc=0.149
+epoch  99   14.4s  loss=3.0569  train_acc=0.151  | test_acc=0.178  rank_s=47.6 rank_r=27.8  A_V=0.634 A_phat=0.295 eta=0.60 exp_H=38.2 used=40 H_pol=1.48
+saved runs/rs_V128_full_E50_A2_s1/game.pt
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+<server-home>/<root>/final_project/game/readouts.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 67.77%  mlp 67.73%  knn 64.91%  knn_std 64.22%  | erank 47.6  color_r2 0.543  | nats: linear 1.394  mlp 1.386
+receiver linear 74.13%  mlp 73.48%  knn 68.74%  knn_std 69.21%  | erank 27.8  color_r2 0.747  | nats: linear 1.567  mlp 1.557
+symbol   lookup acc 44.57%  nats 0.702 (cap 2.303)  exp_H 38.2  used 40
+wrote runs/rs_V128_full_E50_A2_s1/readouts.json
+Sun Dec  6 10:17:57 PM UTC 2026  start rs_V128_full_E50_A3_s1
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:349: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.parent_load, map_location=device)
+started from parent_e50.pt at epoch 50
+epoch 50: usage-balance weight 0.3
+epoch  50   18.1s  loss=4.1543  train_acc=0.141
+epoch  51   15.1s  loss=4.1532  train_acc=0.141
+epoch  52   17.3s  loss=4.1399  train_acc=0.141
+epoch  53   18.5s  loss=4.1413  train_acc=0.140
+epoch  54   19.8s  loss=4.1256  train_acc=0.143  | test_acc=0.169  rank_s=47.9 rank_r=19.1  A_V=0.634 A_phat=0.266 eta=0.63 exp_H=32.4 used=40 H_pol=1.54
+epoch  55   18.2s  loss=4.1365  train_acc=0.142
+epoch  56   17.7s  loss=4.1327  train_acc=0.140
+epoch  57   19.0s  loss=4.1271  train_acc=0.142
+epoch  58   19.0s  loss=4.1231  train_acc=0.143
+epoch  59   19.2s  loss=4.1161  train_acc=0.143  | test_acc=0.165  rank_s=51.6 rank_r=21.7  A_V=0.634 A_phat=0.259 eta=0.64 exp_H=30.1 used=40 H_pol=1.54
+epoch  60   12.5s  loss=4.1168  train_acc=0.141
+epoch  61   18.4s  loss=4.1215  train_acc=0.143
+epoch  62   19.1s  loss=4.1060  train_acc=0.143
+epoch  63   18.0s  loss=4.1096  train_acc=0.143
+epoch  64   21.0s  loss=4.0954  train_acc=0.144  | test_acc=0.168  rank_s=51.6 rank_r=22.2  A_V=0.634 A_phat=0.259 eta=0.65 exp_H=31.1 used=40 H_pol=1.53
+epoch  65   17.4s  loss=4.1008  train_acc=0.143
+epoch  66   18.2s  loss=4.1051  train_acc=0.140
+epoch  67   18.1s  loss=4.0919  train_acc=0.143
+epoch  68   18.9s  loss=4.0876  train_acc=0.142
+epoch  69   21.2s  loss=4.0834  train_acc=0.145  | test_acc=0.171  rank_s=51.7 rank_r=23.1  A_V=0.634 A_phat=0.269 eta=0.64 exp_H=32.1 used=40 H_pol=1.53
+epoch  70   18.9s  loss=4.0885  train_acc=0.143
+epoch  71   19.0s  loss=4.0800  train_acc=0.144
+epoch  72   18.2s  loss=4.0859  train_acc=0.142
+epoch  73   17.8s  loss=4.0839  train_acc=0.142
+epoch  74   20.7s  loss=4.0854  train_acc=0.141  | test_acc=0.166  rank_s=52.4 rank_r=23.5  A_V=0.634 A_phat=0.264 eta=0.63 exp_H=31.8 used=40 H_pol=1.53
+epoch  75   18.4s  loss=4.0819  train_acc=0.143
+epoch  76   15.7s  loss=4.0784  train_acc=0.142
+epoch  77   16.0s  loss=4.0781  train_acc=0.143
+epoch  78   17.6s  loss=4.0709  train_acc=0.144
+epoch  79   19.7s  loss=4.0634  train_acc=0.144  | test_acc=0.179  rank_s=52.8 rank_r=24.4  A_V=0.634 A_phat=0.273 eta=0.66 exp_H=34.0 used=40 H_pol=1.52
+epoch  80   17.7s  loss=4.0669  train_acc=0.146
+epoch  81   18.3s  loss=4.0590  train_acc=0.142
+epoch  82   18.7s  loss=4.0579  train_acc=0.144
+epoch  83   17.4s  loss=4.0600  train_acc=0.143
+epoch  84   21.1s  loss=4.0624  train_acc=0.144  | test_acc=0.171  rank_s=53.6 rank_r=24.8  A_V=0.634 A_phat=0.271 eta=0.63 exp_H=32.9 used=40 H_pol=1.53
+epoch  85   18.2s  loss=4.0596  train_acc=0.144
+epoch  86   16.8s  loss=4.0543  train_acc=0.144
+epoch  87   18.9s  loss=4.0545  train_acc=0.144
+epoch  88   17.2s  loss=4.0519  train_acc=0.143
+epoch  89   19.4s  loss=4.0551  train_acc=0.145  | test_acc=0.170  rank_s=53.5 rank_r=25.3  A_V=0.634 A_phat=0.270 eta=0.63 exp_H=33.8 used=40 H_pol=1.52
+epoch  90   15.6s  loss=4.0475  train_acc=0.143
+epoch  91   18.7s  loss=4.0467  train_acc=0.143
+epoch  92   18.8s  loss=4.0418  train_acc=0.144
+epoch  93   18.1s  loss=4.0391  train_acc=0.146
+epoch  94   21.1s  loss=4.0414  train_acc=0.148  | test_acc=0.174  rank_s=53.3 rank_r=25.2  A_V=0.634 A_phat=0.291 eta=0.60 exp_H=37.4 used=40 H_pol=1.52
+epoch  95   18.9s  loss=4.0365  train_acc=0.149
+epoch  96   18.9s  loss=4.0362  train_acc=0.147
+epoch  97   15.8s  loss=4.0343  train_acc=0.148
+epoch  98   18.1s  loss=4.0360  train_acc=0.148
+epoch  99   21.2s  loss=4.0332  train_acc=0.149  | test_acc=0.180  rank_s=53.3 rank_r=25.3  A_V=0.634 A_phat=0.297 eta=0.61 exp_H=38.9 used=40 H_pol=1.52
+saved runs/rs_V128_full_E50_A3_s1/game.pt
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+<server-home>/<root>/final_project/game/readouts.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 66.75%  mlp 66.43%  knn 62.87%  knn_std 63.24%  | erank 53.3  color_r2 0.569  | nats: linear 1.368  mlp 1.358
+receiver linear 73.07%  mlp 72.26%  knn 67.27%  knn_std 67.73%  | erank 25.3  color_r2 0.752  | nats: linear 1.540  mlp 1.529
+symbol   lookup acc 42.38%  nats 0.654 (cap 2.303)  exp_H 38.9  used 40
+wrote runs/rs_V128_full_E50_A3_s1/readouts.json
+Sun Dec  6 10:33:54 PM UTC 2026  start rs_V128_full_E50_A4_s1
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+<server-home>/<root>/final_project/game/train_game_rs.py:349: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.parent_load, map_location=device)
+started from parent_e50.pt at epoch 50
+epoch 50: usage-balance weight 0.3
+epoch  50   16.8s  loss=4.2180  train_acc=0.138
+epoch  51   16.4s  loss=4.2092  train_acc=0.137
+epoch  52   18.7s  loss=4.2065  train_acc=0.138
+epoch  53   17.9s  loss=4.1937  train_acc=0.136
+epoch  54   21.5s  loss=4.2008  train_acc=0.139  | test_acc=0.166  rank_s=46.8 rank_r=19.4  A_V=0.634 A_phat=0.265 eta=0.63 exp_H=30.5 used=40 H_pol=1.58
+epoch  55   18.2s  loss=4.1821  train_acc=0.140
+epoch  56   18.7s  loss=4.1908  train_acc=0.139
+epoch  57   16.2s  loss=4.1807  train_acc=0.139
+epoch  58   18.1s  loss=4.1905  train_acc=0.138
+epoch  59   20.2s  loss=4.1674  train_acc=0.141  | test_acc=0.173  rank_s=47.7 rank_r=19.8  A_V=0.634 A_phat=0.275 eta=0.63 exp_H=34.1 used=40 H_pol=1.54
+epoch  60   17.0s  loss=4.1734  train_acc=0.138
+epoch  61   18.6s  loss=4.1781  train_acc=0.139
+epoch  62   16.9s  loss=4.1637  train_acc=0.140
+epoch  63   17.6s  loss=4.1659  train_acc=0.140
+epoch  64   21.2s  loss=4.1584  train_acc=0.137  | test_acc=0.164  rank_s=49.8 rank_r=21.3  A_V=0.634 A_phat=0.262 eta=0.62 exp_H=30.9 used=40 H_pol=1.55
+epoch  65   18.7s  loss=4.1518  train_acc=0.140
+epoch  66   17.3s  loss=4.1537  train_acc=0.139
+epoch  67   18.9s  loss=4.1413  train_acc=0.140
+epoch  68   18.1s  loss=4.1509  train_acc=0.141
+epoch  69   18.0s  loss=4.1381  train_acc=0.140  | test_acc=0.170  rank_s=49.2 rank_r=22.7  A_V=0.634 A_phat=0.270 eta=0.63 exp_H=33.5 used=40 H_pol=1.54
+epoch  70   18.8s  loss=4.1422  train_acc=0.140
+epoch  71   18.7s  loss=4.1256  train_acc=0.142
+epoch  72   18.8s  loss=4.1294  train_acc=0.141
+epoch  73   16.5s  loss=4.1198  train_acc=0.141
+epoch  74   21.0s  loss=4.1169  train_acc=0.143  | test_acc=0.170  rank_s=49.8 rank_r=24.2  A_V=0.634 A_phat=0.266 eta=0.64 exp_H=31.4 used=40 H_pol=1.54
+epoch  75   18.2s  loss=4.1256  train_acc=0.139
+epoch  76   18.8s  loss=4.1110  train_acc=0.142
+epoch  77   18.8s  loss=4.1026  train_acc=0.143
+epoch  78   18.9s  loss=4.0927  train_acc=0.142
+epoch  79   18.5s  loss=4.0940  train_acc=0.140  | test_acc=0.161  rank_s=51.2 rank_r=25.0  A_V=0.634 A_phat=0.267 eta=0.60 exp_H=32.7 used=40 H_pol=1.53
+epoch  80   18.1s  loss=4.0902  train_acc=0.143
+epoch  81   18.3s  loss=4.0751  train_acc=0.143
+epoch  82   18.6s  loss=4.0846  train_acc=0.143
+epoch  83   18.2s  loss=4.0849  train_acc=0.142
+epoch  84   21.1s  loss=4.0816  train_acc=0.145  | test_acc=0.172  rank_s=51.8 rank_r=25.7  A_V=0.634 A_phat=0.264 eta=0.65 exp_H=32.5 used=40 H_pol=1.53
+epoch  85   15.9s  loss=4.0799  train_acc=0.144
+epoch  86   16.1s  loss=4.0712  train_acc=0.143
+epoch  87   18.6s  loss=4.0613  train_acc=0.145
+epoch  88   18.3s  loss=4.0549  train_acc=0.143
+epoch  89   21.2s  loss=4.0550  train_acc=0.144  | test_acc=0.171  rank_s=51.6 rank_r=26.9  A_V=0.634 A_phat=0.273 eta=0.63 exp_H=34.2 used=40 H_pol=1.53
+epoch  90   18.0s  loss=4.0502  train_acc=0.144
+epoch  91   18.2s  loss=4.0474  train_acc=0.145
+epoch  92   18.6s  loss=4.0377  train_acc=0.146
+epoch  93   16.6s  loss=4.0356  train_acc=0.148
+epoch  94   21.0s  loss=4.0255  train_acc=0.148  | test_acc=0.173  rank_s=52.5 rank_r=27.7  A_V=0.634 A_phat=0.275 eta=0.63 exp_H=34.3 used=40 H_pol=1.52
+epoch  95   18.5s  loss=4.0343  train_acc=0.145
+epoch  96   18.4s  loss=4.0372  train_acc=0.149
+epoch  97   18.6s  loss=4.0209  train_acc=0.150
+epoch  98   16.8s  loss=4.0250  train_acc=0.150
+epoch  99   21.0s  loss=4.0116  train_acc=0.152  | test_acc=0.181  rank_s=52.4 rank_r=27.8  A_V=0.634 A_phat=0.297 eta=0.61 exp_H=39.0 used=40 H_pol=1.52
+saved runs/rs_V128_full_E50_A4_s1/game.pt
+<python-env>/lib/python3.10/site-packages/torch/cuda/__init__.py:716: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+<server-home>/<root>/final_project/game/readouts.py:227: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 67.73%  mlp 66.40%  knn 63.66%  knn_std 63.46%  | erank 52.4  color_r2 0.552  | nats: linear 1.376  mlp 1.362
+receiver linear 73.56%  mlp 73.23%  knn 68.14%  knn_std 68.48%  | erank 27.8  color_r2 0.748  | nats: linear 1.559  mlp 1.546
+symbol   lookup acc 42.14%  nats 0.639 (cap 2.303)  exp_H 39.0  used 40
+wrote runs/rs_V128_full_E50_A4_s1/readouts.json
+Sun Dec  6 10:49:58 PM UTC 2026  queue done: jobs_rs.txt

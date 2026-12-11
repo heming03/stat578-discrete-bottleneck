@@ -1,0 +1,34 @@
+BLOCK F OF THE PRE-REGISTRATION (planted shared tag), applied mechanically
+
+F1  the word takes the shared tag (I_tag >= 0.8 b at b = 2, 4): REFUTED
+      b=2: I_tag 1.60 (needs 1.6)  b=4: I_tag 3.79 (needs 3.2)  b=6 (reported): I_tag 3.91 (needs 4.8)
+F2  class information of the word falls (b = 4: to at most 0.67 of its value): SUPPORTED
+      I_class 0.960 -> 0.165 bits, ratio 0.17
+F3  budget model I_class = eta0 (H - I_tag), V = 128: SUPPORTED
+      eta0 0.183;  b=2: observed 0.734 predicted 0.639 (H 5.09, I_tag 1.60) ok  b=4: observed 0.165 predicted 0.133 (H 4.51, I_tag 3.79) ok  b=6: observed 0.005 predicted 0.070 (H 4.29, I_tag 3.91) ok
+F4  placebo: an unshared tag takes no bits: SUPPORTED
+      unshared b = 4: I_tag 0.002, I_class 0.951 (no tag: 0.960)
+F5  the narrow channel's probe drops more than the continuous channel's: SUPPORTED
+      seed 0: drop V128 36.1, drop cont 1.1  seed 1: drop V128 30.9, drop cont 2.2
+F6  a wider channel loses a smaller share: SUPPORTED
+      relative loss of I_class at b = 4: V128 0.83, V2048 0.34
+F7  probe follows I_class across cells: SUPPORTED
+      Spearman(I_class, probe) 0.98 (needs >= 0.85), Spearman(H, probe) 0.74 over 8 cells
+
+F1 refuted: the word did not take the shared tag, so F2-F7 are void
+
+Cells (seed means: probe %, tag probe %, H, I_tag, I_class, eta; bits):
+  V128 b=0             n=5  probe  67.1  tag probe   -    H  5.24  I_tag  0.00  I_class 0.960  eta 0.183
+  V2048 b=0            n=2  probe  70.0  tag probe   -    H  7.78  I_tag  0.00  I_class 1.453  eta 0.187
+  cont b=0             n=2  probe  78.5  tag probe   -    H   -    I_tag  0.00  I_class   -    eta   -  
+  V128 b=2             n=2  probe  54.5  tag probe 100.0  H  5.09  I_tag  1.60  I_class 0.734  eta 0.144
+  V128 b=4             n=2  probe  33.8  tag probe 100.0  H  4.51  I_tag  3.79  I_class 0.165  eta 0.036
+  V128 b=6             n=2  probe  13.7  tag probe 100.0  H  4.29  I_tag  3.91  I_class 0.005  eta 0.001
+  cont b=4             n=2  probe  76.8  tag probe 100.0  H   -    I_tag   -    I_class   -    eta   -  
+  cont b=6             n=2  probe  73.8  tag probe 100.0  H   -    I_tag   -    I_class   -    eta   -  
+  V2048 b=4            n=2  probe  54.9  tag probe 100.0  H  7.73  I_tag  3.49  I_class 0.954  eta 0.123
+  V2048 b=6            n=2  probe  42.4  tag probe 100.0  H  7.67  I_tag  4.87  I_class 0.524  eta 0.068
+  V128 b=4 unshared    n=2  probe  67.0  tag probe   6.3  H  5.17  I_tag  0.00  I_class 0.951  eta 0.184
+
+May claim: nothing from block F beyond the descriptive cells
+Never claim: a new principle (feature suppression by easy shared features is Chen, Luo and Li 2021; InfoMin is Tian et al. 2020); an exact mutual information (plug-in estimates with a shuffled baseline); a causal word -> backbone path from the probe-I_class association

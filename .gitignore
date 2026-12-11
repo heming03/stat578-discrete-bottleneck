@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.pyc
+# LaTeX build files (the sources and the compiled PDFs are kept)
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# model checkpoints and datasets are not stored in the repository
+*.pt
+data/
+
+/game/runs_core/stability/xt_raw.npz
+/report/paper/*.log
+/report/superseded/*.log
+
+# output of `bash reproduce_figures.sh key`
+/reproduced/
+# Python environments and caches
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/

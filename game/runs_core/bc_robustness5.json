@@ -1,0 +1,275 @@
+{
+ "dS": {
+  "mean_r": 0.617581874480266,
+  "mean_g": 0.5909800824509637,
+  "mean_b": 0.6658173977313745,
+  "brightness": 0.5784030063196047,
+  "contrast": 0.6083767912472351,
+  "saturation": 0.9178343573266082,
+  "edges": 0.23922526637267771,
+  "top_minus_bottom": 0.054898773926130684,
+  "left_minus_right": 0.019955263974865883
+ },
+ "channels": {
+  "V128": {
+   "n_full": 5,
+   "n_crop": 5,
+   "delta_bits": {
+    "mean_r": -0.3154008408299341,
+    "mean_g": -0.39976988831227955,
+    "mean_b": -0.1682912496412194,
+    "brightness": -0.4498960549223444,
+    "contrast": -0.31992357178926384,
+    "saturation": 0.9699895633184928,
+    "edges": -0.17952783932493166,
+    "top_minus_bottom": -0.6881131802333906,
+    "left_minus_right": -0.13558035582629432
+   },
+   "rho": 0.3666666666666667,
+   "rho_seed_bootstrap_95": [
+    0.26666666666666666,
+    0.3666666666666667
+   ],
+   "rho_permutation_p_two_sided": 0.33695,
+   "rho_leave_one_out": {
+    "min": 0.09523809523809526,
+    "max": 0.7619047619047621,
+    "most_influential_dropped": "saturation",
+    "values": {
+     "mean_r": 0.3571428571428572,
+     "mean_g": 0.3571428571428572,
+     "mean_b": 0.261904761904762,
+     "brightness": 0.3571428571428572,
+     "contrast": 0.3571428571428572,
+     "saturation": 0.09523809523809526,
+     "edges": 0.5000000000000001,
+     "top_minus_bottom": 0.261904761904762,
+     "left_minus_right": 0.7619047619047621
+    }
+   },
+   "rho_pearson": 0.5426068292188773,
+   "rho_accuracy_change": 0.5,
+   "saturation_share": 1.0,
+   "saturation_share_bootstrap_95": [
+    1.0,
+    1.0
+   ],
+   "sum_positive_change_bits": 0.9699895633184928,
+   "share_stable": false,
+   "group_mean_change": {
+    "colour": -0.11388200702942473,
+    "layout": -0.33440712512820553
+   },
+   "group_colour_minus_layout": 0.22052511809878078,
+   "colour_group_all_positive": false
+  },
+  "V2048": {
+   "n_full": 5,
+   "n_crop": 5,
+   "delta_bits": {
+    "mean_r": -0.08739081705453533,
+    "mean_g": -0.16243558434464261,
+    "mean_b": 0.07698039762903797,
+    "brightness": -0.21263185108319899,
+    "contrast": -0.06295414615874062,
+    "saturation": 1.0009252006164167,
+    "edges": -0.21527666908122756,
+    "top_minus_bottom": -0.7227663429175697,
+    "left_minus_right": -0.10549787286450546
+   },
+   "rho": 0.8166666666666667,
+   "rho_seed_bootstrap_95": [
+    0.6666666666666667,
+    0.9
+   ],
+   "rho_permutation_p_two_sided": 0.0105,
+   "rho_leave_one_out": {
+    "min": 0.7380952380952381,
+    "max": 0.9761904761904763,
+    "most_influential_dropped": "mean_b",
+    "values": {
+     "mean_r": 0.7619047619047621,
+     "mean_g": 0.8333333333333335,
+     "mean_b": 0.7380952380952381,
+     "brightness": 0.8333333333333335,
+     "contrast": 0.7619047619047621,
+     "saturation": 0.7380952380952381,
+     "edges": 0.8333333333333335,
+     "top_minus_bottom": 0.8333333333333335,
+     "left_minus_right": 0.9761904761904763
+    }
+   },
+   "rho_pearson": 0.7279835598717155,
+   "rho_accuracy_change": 0.9666666666666667,
+   "saturation_share": 0.928583358547964,
+   "saturation_share_bootstrap_95": [
+    0.8613467878030258,
+    1.0
+   ],
+   "sum_positive_change_bits": 1.0779055982454546,
+   "share_stable": true,
+   "group_mean_change": {
+    "colour": 0.09208219993405618,
+    "layout": -0.3478469616211009
+   },
+   "group_colour_minus_layout": 0.4399291615551571,
+   "colour_group_all_positive": false
+  },
+  "7 bits": {
+   "n_full": 5,
+   "n_crop": 5,
+   "delta_bits": {
+    "mean_r": -0.27371864401540136,
+    "mean_g": -0.3544847925482918,
+    "mean_b": -0.12417866279775375,
+    "brightness": -0.3998401260268921,
+    "contrast": -0.11076092034273938,
+    "saturation": 0.926052708347679,
+    "edges": 0.10539788215129398,
+    "top_minus_bottom": -0.5906583168121956,
+    "left_minus_right": -0.17061590473640192
+   },
+   "rho": 0.4666666666666666,
+   "rho_seed_bootstrap_95": [
+    0.41666666666666663,
+    0.5
+   ],
+   "rho_permutation_p_two_sided": 0.20785,
+   "rho_leave_one_out": {
+    "min": 0.2380952380952381,
+    "max": 0.6666666666666669,
+    "most_influential_dropped": "saturation",
+    "values": {
+     "mean_r": 0.5476190476190477,
+     "mean_g": 0.4761904761904762,
+     "mean_b": 0.4047619047619048,
+     "brightness": 0.4761904761904762,
+     "contrast": 0.4523809523809524,
+     "saturation": 0.2380952380952381,
+     "edges": 0.6666666666666669,
+     "top_minus_bottom": 0.3333333333333334,
+     "left_minus_right": 0.5714285714285715
+    }
+   },
+   "rho_pearson": 0.5227292368717943,
+   "rho_accuracy_change": 0.6,
+   "saturation_share": 0.8978158691049788,
+   "saturation_share_bootstrap_95": [
+    0.8666773151944276,
+    0.9363563025242653
+   ],
+   "sum_positive_change_bits": 1.031450590498973,
+   "share_stable": true,
+   "group_mean_change": {
+    "colour": -0.05615507289723324,
+    "layout": -0.21862544646576784
+   },
+   "group_colour_minus_layout": 0.1624703735685346,
+   "colour_group_all_positive": false
+  },
+  "128 bits": {
+   "n_full": 5,
+   "n_crop": 5,
+   "delta_bits": {
+    "mean_r": 0.6205592720859985,
+    "mean_g": 0.5774405041888089,
+    "mean_b": 0.5912780906911097,
+    "brightness": 0.5456572847926378,
+    "contrast": 0.04592710699965874,
+    "saturation": 1.244961530902057,
+    "edges": 0.020195578725517804,
+    "top_minus_bottom": -0.7132385212580351,
+    "left_minus_right": -0.35702511388765623
+   },
+   "rho": 0.9166666666666666,
+   "rho_seed_bootstrap_95": [
+    0.8666666666666667,
+    0.9166666666666666
+   ],
+   "rho_permutation_p_two_sided": 0.0007,
+   "rho_leave_one_out": {
+    "min": 0.880952380952381,
+    "max": 0.9523809523809524,
+    "most_influential_dropped": "saturation",
+    "values": {
+     "mean_r": 0.9047619047619048,
+     "mean_g": 0.9285714285714287,
+     "mean_b": 0.9047619047619048,
+     "brightness": 0.9285714285714287,
+     "contrast": 0.9523809523809524,
+     "saturation": 0.880952380952381,
+     "edges": 0.880952380952381,
+     "top_minus_bottom": 0.9047619047619048,
+     "left_minus_right": 0.9047619047619048
+    }
+   },
+   "rho_pearson": 0.9279427360186511,
+   "rho_accuracy_change": 0.9166666666666666,
+   "saturation_share": 0.3414577392805354,
+   "saturation_share_bootstrap_95": [
+    0.3366422582406623,
+    0.34648952042726316
+   ],
+   "sum_positive_change_bits": 3.6460193683857884,
+   "share_stable": true,
+   "group_mean_change": {
+    "colour": 0.6043039649433785,
+    "layout": -0.35002268547339116
+   },
+   "group_colour_minus_layout": 0.9543266504167696,
+   "colour_group_all_positive": true
+  },
+  "continuous": {
+   "n_full": 5,
+   "n_crop": 5,
+   "delta_bits": {
+    "mean_r": 0.7102451288232379,
+    "mean_g": 0.6884019563024545,
+    "mean_b": 0.6264371403428017,
+    "brightness": 0.6528213599752322,
+    "contrast": 0.11353291951108091,
+    "saturation": 1.194516895418257,
+    "edges": 0.08590443979618845,
+    "top_minus_bottom": -0.4585188178817132,
+    "left_minus_right": -0.4369608269925905
+   },
+   "rho": 0.7999999999999999,
+   "rho_seed_bootstrap_95": [
+    0.7999999999999999,
+    0.8166666666666667
+   ],
+   "rho_permutation_p_two_sided": 0.0132,
+   "rho_leave_one_out": {
+    "min": 0.7142857142857144,
+    "max": 0.9047619047619048,
+    "most_influential_dropped": "saturation",
+    "values": {
+     "mean_r": 0.7857142857142858,
+     "mean_g": 0.8571428571428572,
+     "mean_b": 0.9047619047619048,
+     "brightness": 0.8571428571428572,
+     "contrast": 0.8333333333333335,
+     "saturation": 0.7142857142857144,
+     "edges": 0.7142857142857144,
+     "top_minus_bottom": 0.7380952380952381,
+     "left_minus_right": 0.7380952380952381
+    }
+   },
+   "rho_pearson": 0.9383101253064531,
+   "rho_accuracy_change": 0.7999999999999999,
+   "saturation_share": 0.29335904041544936,
+   "saturation_share_bootstrap_95": [
+    0.2904611460482271,
+    0.29635437758213234
+   ],
+   "sum_positive_change_bits": 4.071859840169253,
+   "share_stable": true,
+   "group_mean_change": {
+    "colour": 0.6643259000621774,
+    "layout": -0.2698584016927051
+   },
+   "group_colour_minus_layout": 0.9341843017548825,
+   "colour_group_all_positive": true
+  }
+ }
+}

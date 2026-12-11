@@ -1,0 +1,20 @@
+BLOCK BM OF THE PRE-REGISTRATION (the probability of the unused symbols at the push epoch), applied mechanically
+
+BM0: SUPPORTED  {"largest_l1": 12.0, "largest_symbol_set_difference": 0, "thresholds": [20, 1]}
+BM1: SUPPORTED  {"cell_means": {"5": -6.205168382738817, "10": -6.654217033478939, "25": -7.517479550390808, "50": -9.252585844858023}, "fall_5_to_50": 3.047, "strictly_decreasing": true, "separated": true, "threshold": 2.0, "per_run": {"5": [-6.287534388341827, -6.278153584416294, -5.858511084220817, -6.233175022243671, -6.3684678344714785], "10": [-6.543500335437868, -6.74949639107979, -6.554313153526077, -6.697157031175768, -6.726618256175191], "25": [-7.1233796641055935, -7.488366425641338, -7.488853746610049, -7.8427668494802
+BM2: REFUTED  {"auc": [0.417, 0.482, 0.398, 0.561, 0.543], "mean": 0.48, "min": 0.398, "thresholds": [0.85, 0.75]}
+BM3: REFUTED  {"m_crop": [-7.599, -7.577, -7.606], "m_full": [-7.123, -7.488, -7.489, -7.843, -7.644]}
+BM4: SUPPORTED  {"spearman": 0.894, "threshold": 0.8, "n": 28}
+BM5: REFUTED  {"c_star": -6.55, "fit_error_epoch10": 25.0, "cells": {"5": {"predicted": [79, 74, 88, 82, 64], "births": [58, 50, 44, 53, 49], "difference_of_means": 26.60000000000001}, "25": {"predicted": [7, 0, 1, 0, 2], "births": [0, 8, 13, 0, 2], "difference_of_means": -2.5999999999999996}, "50": {"predicted": [0, 0, 0, 0, 0], "births": [0, 0, 0, 0, 0], "difference_of_means": 0.0}}, "tolerance": 10.0}
+
+BM-D, per cell (means over runs): m = median over the unused symbols of log10 of the mean probability; best = the largest such value; margin = median over the unused symbols of the smallest logit
+gap to the top logit; births; AUC (mean over the runs where defined); n(c*) = symbols above the threshold fitted to the full pushes at epoch 10 (c* = -6.55)
+  full_p5    m   -6.21  best   -4.92  margin   7.57  births  50.8  AUC 0.523  n(c*)  77.4   unused  89.2
+  full_p10   m   -6.65  best   -5.44  margin   8.40  births  32.6  AUC 0.480  n(c*)  32.8   unused  89.2
+  full_p25   m   -7.52  best   -6.49  margin   9.17  births   4.6  AUC 0.399  n(c*)   2.0   unused  88.4
+  full_p50   m   -9.25  best   -8.37  margin  12.17  births   0.0  AUC   -    n(c*)   0.0   unused  88.0
+  crop_p5    m   -6.19  best   -5.09  margin   7.65  births  65.6  AUC 0.507  n(c*)  98.8   unused 105.4
+  crop_p25   m   -7.59  best   -6.81  margin   8.49  births  27.3  AUC 0.320  n(c*)   0.0   unused 103.7
+
+May claim: the probability that the Sender gives to a symbol it does not send falls by at least two orders of magnitude between epochs 5 and 50, in step with the shrinking reach of a push; the probability at the push does not rank well which unused symbols a push at epoch 10 brings into use; the larger reach of the push at epoch 25 under crop-and-flip does not go with a larger probability of its unused symbols in every run; across the 28 runs the number of births follows the median probability of the unused symbols; one threshold fitted to the pushes at epoch 10 does not predict the births of all of the pushes at epochs 5, 25 and 50 within 10 symbols
+Never claim: that the probability of the unused symbols causes the window to close: no run changed it (an intervention on the unused symbols' rows of the head would be the test); anything about the training views: the probabilities are measured on the 10,000 clean test images; anything beyond these 28 Senders, CIFAR-10, V = 128 and a push to weight 0.3; a mechanism

@@ -1,0 +1,15 @@
+# Block F1 (2026-11-21): the capacity profile of SimCLR with a quantised projection (train_simclr.py): the 128-d projection cut to k signs, 'sigmoid' backward pass (as in block H), temperature 0.5,
+# 100 epochs, shared encoder, MLP head, symmetric NT-Xent, full augmentation and crop-and-flip only, seeds 0-2, k = 32 and 128 (k = 7 and the continuous projection are block H / existing runs).
+# Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block F1") before the first run.  About 28 minutes each.
+simclrb32sig_s0 --seed 0 --temperature 0.5 --bits 32 --quant sigmoid
+simclrb32sig_crop_s0 --seed 0 --temperature 0.5 --bits 32 --quant sigmoid --aug crop
+simclrb128sig_s0 --seed 0 --temperature 0.5 --bits 128 --quant sigmoid
+simclrb128sig_crop_s0 --seed 0 --temperature 0.5 --bits 128 --quant sigmoid --aug crop
+simclrb32sig_s1 --seed 1 --temperature 0.5 --bits 32 --quant sigmoid
+simclrb32sig_crop_s1 --seed 1 --temperature 0.5 --bits 32 --quant sigmoid --aug crop
+simclrb128sig_s1 --seed 1 --temperature 0.5 --bits 128 --quant sigmoid
+simclrb128sig_crop_s1 --seed 1 --temperature 0.5 --bits 128 --quant sigmoid --aug crop
+simclrb32sig_s2 --seed 2 --temperature 0.5 --bits 32 --quant sigmoid
+simclrb32sig_crop_s2 --seed 2 --temperature 0.5 --bits 32 --quant sigmoid --aug crop
+simclrb128sig_s2 --seed 2 --temperature 0.5 --bits 128 --quant sigmoid
+simclrb128sig_crop_s2 --seed 2 --temperature 0.5 --bits 128 --quant sigmoid --aug crop

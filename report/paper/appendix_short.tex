@@ -1,0 +1,32 @@
+\appendix
+\section{Proofs and additional theoretical results}\label{app:proofs}
+\input{proofs_compact}
+\section{Checks on the empirical findings}\label{app:checks}
+\phantomsection\label{app:simclr}
+\textbf{Across methods.} At matched temperature the 7-bit SimCLR interaction was $\NFtwoISev$ points (three seeds). The positive interaction held at 32 and 128 bits. The CIFAR-100 contrast has a different sign on the raw scale and is limited by the untrained probe floor. Blocks F2 and K100 in the supplement give the seed-level results.
+
+\phantomsection\label{app:cb}
+\textbf{Codebook use and the restart.} Filling the codebook at weight 0.3 changed the primary interaction by $\NCBshrink$ percentage points (positive denotes a reduction, 95\% interval [$\NCBshrinkLo$, $\NCBshrinkHi$]). In the fixed two-parent RS pilot, the schedule was either continued or restarted at its peak at epoch 50. The final symbol set matched the parent's in every continuation. Table~\ref{tab:rs} records the endpoints for both balance weights. The intervention tests a late restart under full augmentation.
+
+\begin{table}[!htbp]
+\centering\footnotesize\input{tab_rs}
+\caption{RS pilot, two parents. Births count final clean-test symbols absent at epoch 50. The Adam step columns report mean normalised steps for unused and used rows in epochs 50--59. $\log_{10}p$ summarises the median log mean probability of unused symbols.}
+\label{tab:rs}
+\end{table}
+
+\phantomsection\label{app:st}
+\textbf{Stability and training history.} Blocks ST, LG and TV quantify partition changes and separate changes in symbol assignments from changes in symbol count. Blocks XT and XU measure decoding across checkpoints. The supplement has the reinitialisation and curriculum controls.
+
+\phantomsection\label{app:cifar}
+\textbf{Curriculum.} Blocks CU and CUb measure early-augmentation effects against constant-policy controls. Restarting the learning rate at the policy switch shrank both contrasts, with residual differences of \NCUbOne\ and \NCUbTwo\ points.
+
+\phantomsection\label{app:synth}
+\textbf{Known factors.} Block E6 measures competition between copied colour and class under known cross-view information. Blocks E8 and E9 intervene on initial readability and training order. E8b failed its manipulation check, and E9b supported a history effect in one direction. Block E14 compares two codebook-filling methods (Table~\ref{tab:e14}).
+
+\begin{table}[!htbp]
+\centering\small\input{tab_e14}
+\caption{Block E14, means over five seeds. The gap column gives backbone probe bits minus word class information.}
+\label{tab:e14}
+\end{table}
+
+\textbf{Supplement.} The \href{https://github.com/heming03/stat578-discrete-bottleneck/blob/main/report/paper/supplement.pdf}{supplement} (editable source: \href{https://github.com/heming03/stat578-discrete-bottleneck/blob/main/report/paper/supplement.tex}{supplement.tex}) has the full proofs and the tables and figures of every experiment block. The \href{https://github.com/heming03/stat578-discrete-bottleneck/blob/main/EXPERIMENT_REGISTRY.csv}{experiment register} indexes the runs behind each block.

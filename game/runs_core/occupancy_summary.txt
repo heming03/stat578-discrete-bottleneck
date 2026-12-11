@@ -1,0 +1,26 @@
+OCCUPANCY LEDGER of GPU 3 (reconstructed from metrics.csv times; one row per run in runs_core/occupancy_ledger.csv)
+runs: 349   process-runtime (sum of the per-process wall times): 167.60 h   device occupancy (union of the intervals, every moment counted once): 164.25 h   ratio 1.02
+first start 2026-11-05T05:04:41Z, last end 2026-11-23T00:05:27Z, wall-clock span 427.0 h, the device was occupied by this project in 38% of it
+
+block                                             runs process_h occupancy_h
+earlier work (before 2026-11-19)                   191     91.89     91.89
+DR dose-response (2026-11-21)                       28     14.07     12.39
+F planted tag                                       16      7.53      7.53
+T tag replication                                   14      7.24      7.24
+G five-seed table                                   15      7.17      7.17
+L2 factorial ladder (2026-11-21)                    13      6.03      6.03
+F1 quantised SimCLR profile (2026-11-21)            12      5.53      5.53
+X heterogeneous parties                             12      5.36      5.36
+D1 crop-only seeds 2-4 (2026-11-19)                 11      4.92      4.92
+H SimCLR 7 bits                                      9      4.19      4.19
+L ladder                                             8      3.79      3.79
+SimCLR baselines (2026-11-19)                        6      2.72      2.72
+T9 clean tag against colour (2026-11-21)             4      1.87      1.87
+F2 temperature-matched SimCLR profile (2026-11-22)     6      3.50      1.82
+E colour-only policy                                 4      1.80      1.80
+TOTAL                                              349    167.60    164.25
+
+largest differences between the queue-log start and the reconstructed start (h; interrupted-and-resumed runs, runs started by hand, or runs of an earlier queue): msym2x65536_s1 +0.01, msym2x65536_s0 +0.01, bigV65536_s0 +0.01, V65536_bal0.1_s0 +0.01, bigV65536_s1 +0.01, V65536_bal0.03_s0 +0.01
+runs by the largest number of runs that were active at the same time during them (1/2/3/4/5+): 338/11/0/0/0
+no lock log yet
+no sampler record yet

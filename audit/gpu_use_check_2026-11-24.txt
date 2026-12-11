@@ -1,0 +1,84 @@
+GPU USE CHECK of the compute machine (read-only: nvidia-smi queries and /proc; nothing was started or stopped). Host, account and paths are masked.
+Rule of this project: exactly one GPU (physical GPU 3 of four); the other three cards belong to other work under the same account and are never touched.
+
+== check 1, 2026-11-24 06:08:49 UTC (the server clock agrees with this computer's within 2 seconds)
+PHYSICAL GPUs (index, MiB used / total, util %)
+  GPU 0:      0 /  46068 MiB  util   0%
+  GPU 1:      0 /  46068 MiB  util   0%
+  GPU 2:      0 /  46068 MiB  util   0%
+  GPU 3:   1503 /  46068 MiB  util  92%
+
+COMPUTE APPS (every process that has a CUDA context, any user)
+  pid 3492049 GPU 3   1494 MiB  OURS   | CUDA_VISIBLE_DEVICES=3 | <path>/game | python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --aug crop --mode discr
+
+OUR processes (cwd inside final_project): pid, state, elapsed, CUDA_VISIBLE_DEVICES, command
+  639248  Ss    1-04:14:39   CUDA_VISIBLE_DEVICES=3     bash gpu3_sampler.sh
+  2435828 Ss    2-20:33:50   CUDA_VISIBLE_DEVICES=3     bash chain_wave5.sh
+  3473579 S     27:25        CUDA_VISIBLE_DEVICES=3     bash queue.sh jobs_k100.txt
+  3492039 S     00:28        CUDA_VISIBLE_DEVICES=3     bash gpu_lock.sh c100_crop_V2048_s0:train nice -n 19 python train_game.py --epochs 100 --eval_every 
+  3492049 RNl   00:28        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492313 SNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492376 SNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492439 SNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492502 SNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492565 RNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492628 RNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492691 RNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492754 SNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492817 SNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492880 SNl   00:22        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3493083 S     00:00        CUDA_VISIBLE_DEVICES=3     sleep 30
+
+== check 2, 2026-11-24 06:31:28 UTC (after the start of block E9b; the CU smoke test and the E9b jobs wait for the shared lock on GPU 3)
+PHYSICAL GPUs (index, MiB used / total, util %)
+  GPU 0:      0 /  46068 MiB  util   0%
+  GPU 1:      0 /  46068 MiB  util   0%
+  GPU 2:      0 /  46068 MiB  util   0%
+  GPU 3:   2443 /  46068 MiB  util  62%
+
+COMPUTE APPS (every process that has a CUDA context, any user)
+  pid 3492049 GPU 3   2434 MiB  OURS   | CUDA_VISIBLE_DEVICES=3 | <path>/game | python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --aug crop --mode discr
+
+OUR processes (cwd inside final_project): pid, state, elapsed, CUDA_VISIBLE_DEVICES, command
+  639248  Ss    1-04:37:17   CUDA_VISIBLE_DEVICES=3     bash gpu3_sampler.sh
+  2435828 Ss    2-20:56:28   CUDA_VISIBLE_DEVICES=3     bash chain_wave5.sh
+  3473579 S     50:02        CUDA_VISIBLE_DEVICES=3     bash queue.sh jobs_k100.txt
+  3492039 S     23:06        CUDA_VISIBLE_DEVICES=3     bash gpu_lock.sh c100_crop_V2048_s0:train nice -n 19 python train_game.py --epochs 100 --eval_every 
+  3492049 SNl   23:06        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492313 SNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492376 SNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492439 RNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492502 RNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492565 SNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492628 SNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492691 SNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492754 SNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492817 SNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3492880 SNl   23:00        CUDA_VISIBLE_DEVICES=3     python train_game.py --epochs 100 --eval_every 5 --workers 10 --fast --resume --dataset cifar100 --a
+  3503890 Ss    05:37        CUDA_VISIBLE_DEVICES=3     bash tests_train_game_curr.sh
+  3503894 S     05:37        CUDA_VISIBLE_DEVICES=3     bash gpu_lock.sh cu_smoke:train nice -n 19 python train_game_curr.py --mode discrete --vocab 128 --e
+  3503902 S     05:37        CUDA_VISIBLE_DEVICES=3     flock -x 9
+  3504478 Ss    04:44        CUDA_VISIBLE_DEVICES=3     bash chain_synth9b.sh
+  3504482 S     04:44        CUDA_VISIBLE_DEVICES=3     bash queue_synth.sh jobs_s_e9b.txt
+  3504487 S     04:44        CUDA_VISIBLE_DEVICES=3     bash gpu_lock.sh syn9b_V16_SS_s70 nice -n 19 python train_synth_y.py --phases w6_colour_shared:3000,
+  3504495 S     04:44        CUDA_VISIBLE_DEVICES=3     flock -x 9
+  3507477 S     00:03        CUDA_VISIBLE_DEVICES=3     sleep 30
+
+== check 3, 2026-11-25 04:59:37 UTC (after SSL resumed from the <other-project> window; the CU queue runs on GPU 3 only; GPU 0 holds a process of another project that is not ours)
+PHYSICAL GPUs (index, MiB used / total, util %)
+  GPU 0:    315 /  46068 MiB  util   0%
+  GPU 1:      0 /  46068 MiB  util   0%
+  GPU 2:      0 /  46068 MiB  util   0%
+  GPU 3:   2595 /  46068 MiB  util  50%
+
+COMPUTE APPS (every process that has a CUDA context, any user)
+  pid 138136  GPU 0    306 MiB  other  | CUDA_VISIBLE_DEVICES=0 | <path>/abi-rq | <path>/python scripts/train_random_query.py --config configs/v2_downscale10_rq.yaml -
+  pid 140808  GPU 3   2586 MiB  OURS   | CUDA_VISIBLE_DEVICES=3 | <path>/game | python readouts.py --ckpt runs<path>/game.pt --workers 10
+
+OUR processes (cwd inside final_project): pid, state, elapsed, CUDA_VISIBLE_DEVICES, command
+  140775  Ss    00:24        CUDA_VISIBLE_DEVICES=3     bash gpu3_sampler.sh
+  140776  Ss    00:24        CUDA_VISIBLE_DEVICES=3     bash chain_cu.sh
+  140791  S     00:24        CUDA_VISIBLE_DEVICES=3     bash queue_curr.sh jobs_cu.txt
+  140798  S     00:24        CUDA_VISIBLE_DEVICES=3     bash gpu_lock.sh cu_V128_CF_s1:readouts nice -n 19 python readouts.py --ckpt runs<path>/game
+  140808  RNl   00:24        CUDA_VISIBLE_DEVICES=3     python readouts.py --ckpt runs<path>/game.pt --workers 10
+  140809  S     00:24        CUDA_VISIBLE_DEVICES=3     sleep 30

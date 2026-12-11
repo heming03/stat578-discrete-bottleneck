@@ -1,0 +1,24 @@
+{
+ "name": "opt_V128relaxed_full",
+ "runs": [
+  "opt_V128relaxed_full_s0",
+  "opt_V128relaxed_full_s1"
+ ],
+ "pairs": [
+  {
+   "a": "opt_V128relaxed_full_s0",
+   "b": "opt_V128relaxed_full_s1",
+   "ari": 0.027290767216051795,
+   "vi_bits": 9.593961275191727,
+   "matched_agreement": 0.1014,
+   "literal_agreement": 0.0079,
+   "receiver_ari": 0.030209665410326107,
+   "receiver_literal": 0.0075,
+   "cka": 0.8934534278930749,
+   "knn10_overlap": 0.49428001046180725,
+   "kmeans_k": 128,
+   "kmeans_ari": 0.23778196352425238,
+   "kmeans_retest_ari": 0.30149315609017974
+  }
+ ]
+}

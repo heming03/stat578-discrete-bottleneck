@@ -1,0 +1,65 @@
+POST HOC READING OF BLOCK E8 (exploratory unless marked; computed from the stored runs; seeds 40-44, paired; intervals 95%% t over five seeds)
+
+A. What the backbones can read when the game starts (probe bits, mean over the five seeds of s6 V = 8; the class factor has at most 2.585 bit, the colour 3.0)
+   init   Sender: class / colour Receiver: class / colour
+   none    0.17 /  2.60           0.21 /  2.53
+   cb      2.58 /  0.13           2.58 /  0.13
+   cs      2.58 /  0.13           0.21 /  2.53
+   cr      0.17 /  2.60           2.58 /  0.12
+   kb      0.35 /  3.00           0.31 /  3.00
+   ckb     2.58 /  3.00           2.58 /  3.00
+   (cb: the pretraining on the class takes the colour's readability from about 2.6 to about 0.1 bit: 'class readable' and 'colour unreadable' come together; ckb keeps both readable)
+
+B. The class factor's share of the word, phi_c, and the colour's, phi_colour: cell means and paired contrasts
+  s6, V = 8:  none 0.01/0.64  cb 0.49/0.11  cs 0.13/0.42  cr 0.02/0.53  kb 0.00/0.63  ckb 0.19/0.26   (phi_c/phi_colour)
+  s6, V = 16:  none 0.00/0.70  cb 0.50/0.11  cs 0.22/0.50  cr 0.14/0.49  kb 0.02/0.74  ckb 0.36/0.35   (phi_c/phi_colour)
+  s6, V = 64:  none 0.19/0.81  cb 0.66/0.35  ckb 0.41/0.56   (phi_c/phi_colour)
+  -- s6, V = 8: the effect of the class's readability with the colour still readable (ckb), and of erasing the colour as well (cb against ckb)
+  phi_c(ckb) - phi_c(none)                       +0.180 [+0.063, +0.297]   per seed +0.16 +0.21 +0.03 +0.25 +0.25
+  phi_c(cb) - phi_c(ckb)                         +0.299 [+0.215, +0.384]   per seed +0.23 +0.41 +0.31 +0.27 +0.29
+  phi_c(cb) - phi_c(none)   (EA1)                +0.479 [+0.336, +0.623]   per seed +0.39 +0.61 +0.33 +0.52 +0.54   [registered rule: needs >= +0.30]
+  -- s6, V = 16: the effect of the class's readability with the colour still readable (ckb), and of erasing the colour as well (cb against ckb)
+  phi_c(ckb) - phi_c(none)                       +0.358 [+0.195, +0.521]   per seed +0.22 +0.44 +0.41 +0.51 +0.22
+  phi_c(cb) - phi_c(ckb)                         +0.138 [-0.147, +0.424]   per seed +0.48 +0.14 -0.04 -0.10 +0.23
+  phi_c(cb) - phi_c(none)                        +0.496 [+0.329, +0.664]   per seed +0.69 +0.57 +0.36 +0.41 +0.45
+  -- s6, V = 64: the effect of the class's readability with the colour still readable (ckb), and of erasing the colour as well (cb against ckb)
+  phi_c(ckb) - phi_c(none)                       +0.222 [+0.093, +0.351]   per seed +0.19 +0.34 +0.18 +0.31 +0.09
+  phi_c(cb) - phi_c(ckb)                         +0.248 [+0.174, +0.323]   per seed +0.22 +0.27 +0.34 +0.24 +0.18
+  phi_c(cb) - phi_c(none)                        +0.470 [+0.300, +0.641]   per seed +0.40 +0.62 +0.52 +0.55 +0.27
+  -- s6, V = 8: one agent only, and the control
+  phi_c(cs) - phi_c(none)   (Sender reads the class) +0.121 [-0.027, +0.268]   per seed +0.27 +0.01 +0.12 +0.01 +0.21
+  phi_c(cr) - phi_c(none)   (Receiver reads the class) +0.015 [-0.041, +0.071]   per seed -0.01 +0.09 -0.01 +0.00 -0.00
+  phi_c(cr) - phi_c(cs)   (EA6)                  -0.106 [-0.293, +0.081]   per seed -0.28 +0.09 -0.12 -0.00 -0.21   [registered rule: needs >= +0.10]
+  phi_c(kb) - phi_c(none)   (colour readable: EA3 pools V = 8, 16) -0.005 [-0.013, +0.002]   per seed -0.01 -0.00 -0.01 +0.00 -0.00
+  -- s6, V = 16: one agent only, and the control
+  phi_c(cs) - phi_c(none)   (Sender reads the class) +0.216 [+0.062, +0.370]   per seed +0.20 +0.19 +0.41 +0.22 +0.06
+  phi_c(cr) - phi_c(none)   (Receiver reads the class) +0.132 [-0.082, +0.345]   per seed +0.01 +0.00 +0.00 +0.35 +0.29
+  phi_c(cr) - phi_c(cs)                          -0.084 [-0.403, +0.235]   per seed -0.18 -0.18 -0.41 +0.12 +0.23
+  phi_c(kb) - phi_c(none)   (colour readable: EA3 pools V = 8, 16) +0.016 [-0.012, +0.045]   per seed -0.00 +0.03 +0.00 +0.05 +0.00
+  -- the strict world st (the class is strictly the better factor; EA3's specificity was registered for s6 only)
+  st, V = 6: phi_c(cb) - phi_c(none)             +0.517 [+0.326, +0.707]   per seed +0.51 +0.30 +0.48 +0.73 +0.56
+  st, V = 6: phi_c(kb) - phi_c(none)   (the control) +0.025 [-0.062, +0.113]   per seed -0.00 -0.02 +0.15 -0.00 -0.00
+  st, V = 16: phi_c(cb) - phi_c(none)            +0.727 [+0.358, +1.097]   per seed +0.90 +0.80 +0.93 +0.21 +0.80
+  st, V = 16: phi_c(kb) - phi_c(none)   (the control) +0.169 [+0.068, +0.271]   per seed +0.16 +0.17 +0.31 +0.12 +0.10
+
+C. Do the two agents' readabilities add up?  superadditivity = [phi_c(cb) - phi_c(none)] - [phi_c(cs) - phi_c(none)] - [phi_c(cr) - phi_c(none)]  (0 = additive; > 0 = each agent's readability only helps when the other has it too)
+  s6, V = 8                                      +0.344 [+0.130, +0.557]   per seed +0.13 +0.51 +0.23 +0.51 +0.33
+  s6, V = 16                                     +0.149 [-0.192, +0.489]   per seed +0.48 +0.38 -0.05 -0.16 +0.10
+
+D. The information of the learned code about the shared factors, as a share of the best code of the same size (rho_obj); contrasts against the random initialisation
+  s6, V = 8:  none 0.666   cb 0.571 (-0.095)  cs 0.584 (-0.082)  cr 0.572 (-0.093)  kb 0.644 (-0.022)  ckb 0.485 (-0.181)
+  s6, V = 16:  none 0.535   cb 0.461 (-0.074)  cs 0.579 (+0.044)  cr 0.497 (-0.039)  kb 0.590 (+0.055)  ckb 0.547 (+0.012)
+  s6, V = 64:  none 0.551   cb 0.522 (-0.029)  ckb 0.520 (-0.032)
+  st, V = 6:  none 0.412   cb 0.529 (+0.117)  kb 0.377 (-0.035)
+  st, V = 16:  none 0.450   cb 0.727 (+0.277)  kb 0.433 (-0.017)
+  EA2   rho_obj(ckb) - rho_obj(none), s6 V = 16  +0.012 [-0.180, +0.204]   per seed +0.04 +0.08 +0.05 +0.15 -0.25   [registered rule: needs >= +0.15]
+  EA5b  rho_obj(cb) - rho_obj(none), st V = 6    +0.117 [-0.070, +0.304]   per seed +0.13 -0.09 +0.07 +0.33 +0.15   [registered rule: needs >= +0.15]
+  (not registered) rho_obj(cb) - rho_obj(none), st V = 16 +0.277 [+0.025, +0.529]   per seed +0.39 +0.34 +0.47 -0.06 +0.24
+  (not registered) rho_obj(ckb) - rho_obj(none), s6 V = 8 -0.181 [-0.303, -0.059]   per seed -0.03 -0.28 -0.17 -0.18 -0.26
+
+E. What is left of the Sender's class readability at the end of the game (probe bits; start of the game -> end)
+  s6, V = 8:  none 0.17 -> 0.26   cb 2.58 -> 2.53   cs 2.58 -> 1.00   cr 0.17 -> 0.46   kb 0.35 -> 0.26   ckb 2.58 -> 1.92
+  s6, V = 16:  none 0.17 -> 0.39   cb 2.58 -> 2.53   cs 2.58 -> 1.86   cr 0.17 -> 1.12   kb 0.33 -> 0.97   ckb 2.58 -> 2.46
+  st, V = 6:  none 0.17 -> 0.40   cb 2.58 -> 2.48   kb 0.34 -> 0.48
+
+What these tables do not show: a mechanism of the word's choice, or anything outside this synthetic world (a small CNN, five factors, 6,000 steps).

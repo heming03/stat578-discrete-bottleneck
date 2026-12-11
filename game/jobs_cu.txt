@@ -1,0 +1,14 @@
+# Block CU (2026-11-24): does the order of the augmentation policies matter for a narrow channel on CIFAR-10?  train_game_curr.py, 13 runs; registration in report/REPORT_NOTES.md
+cu_V128_FC_s0 --aug full --aug_to crop --aug_switch 50 --mode discrete --vocab 128 --seed 0 {RECIPE}
+cu_V128_CF_s0 --aug crop --aug_to full --aug_switch 50 --mode discrete --vocab 128 --seed 0 {RECIPE}
+cu_cont_FC_s0 --aug full --aug_to crop --aug_switch 50 --mode continuous --seed 0
+cu_V128_FC_s1 --aug full --aug_to crop --aug_switch 50 --mode discrete --vocab 128 --seed 1 {RECIPE}
+cu_V128_CF_s1 --aug crop --aug_to full --aug_switch 50 --mode discrete --vocab 128 --seed 1 {RECIPE}
+cu_cont_FC_s1 --aug full --aug_to crop --aug_switch 50 --mode continuous --seed 1
+cu_V128_FC_s2 --aug full --aug_to crop --aug_switch 50 --mode discrete --vocab 128 --seed 2 {RECIPE}
+cu_V128_CF_s2 --aug crop --aug_to full --aug_switch 50 --mode discrete --vocab 128 --seed 2 {RECIPE}
+cu_cont_FC_s2 --aug full --aug_to crop --aug_switch 50 --mode continuous --seed 2
+cu_V128_FC_s3 --aug full --aug_to crop --aug_switch 50 --mode discrete --vocab 128 --seed 3 {RECIPE}
+cu_V128_CF_s3 --aug crop --aug_to full --aug_switch 50 --mode discrete --vocab 128 --seed 3 {RECIPE}
+cu_V128_FC_s4 --aug full --aug_to crop --aug_switch 50 --mode discrete --vocab 128 --seed 4 {RECIPE}
+cu_V128_CF_s4 --aug crop --aug_to full --aug_switch 50 --mode discrete --vocab 128 --seed 4 {RECIPE}

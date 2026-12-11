@@ -1,0 +1,13 @@
+BLOCK BC ROBUSTNESS (exploratory; the pre-registered verdict is unchanged)
+
+channel     n f/c rho    seed-bootstrap 95%      Pearson / acc  perm. p leave-one-out [min, max]   most infl. sat. share   share 95%           sum of positive change (bits)
+V128        5/5   +0.37  [+0.27, +0.37]            +0.54 / +0.50   0.337   [+0.10, +0.76]                 saturati 1.00         [1.00, 1.00]        0.97  (below 1 bit: unstable)
+V2048       5/5   +0.82  [+0.67, +0.90]            +0.73 / +0.97   0.011   [+0.74, +0.98]                 mean_b   0.93         [0.86, 1.00]        1.08
+7 bits      5/5   +0.47  [+0.42, +0.50]            +0.52 / +0.60   0.208   [+0.24, +0.67]                 saturati 0.90         [0.87, 0.94]        1.03
+128 bits    5/5   +0.92  [+0.87, +0.92]            +0.93 / +0.92   0.001   [+0.88, +0.95]                 saturati 0.34         [0.34, 0.35]        3.65
+continuous  5/5   +0.80  [+0.80, +0.82]            +0.94 / +0.80   0.013   [+0.71, +0.90]                 saturati 0.29         [0.29, 0.30]        4.07
+
+group means of the change of probe bits (colour group of six, layout group of three): V128 colour -0.11 layout -0.33  V2048 colour +0.09 layout -0.35  7 bits colour -0.06 layout -0.22  128 bits colour +0.60 layout -0.35  continuous colour +0.66 layout -0.27
+colour group all positive: V128 False, V2048 False, 7 bits False, 128 bits True, continuous True
+
+Reading: see report/REPORT_NOTES.md (BC robustness). The nine attributes are correlated pixel statistics; the group means are the units of replication to quote, the rank correlation a summary.

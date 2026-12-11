@@ -1,0 +1,36 @@
+BLOCK E4 OF THE PRE-REGISTRATION (the exchange rate between the colour's information and the background's visibility), applied mechanically
+
+EX1  replication of the switch at eps=0: REFUTED  {"background_top_at_c050": 3, "colour_top_at_c012": 5}
+EX2  monotone in the contrast: SUPPORTED  {"largest_fall_of_f_with_lower_contrast": 0.0, "f": {"eps0": [0.4, 0.6, 1.0, 1.0, 1.0, 1.0, 1.0], "eps0.2": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "eps0.4": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}}
+EX3  monotone in the information: SUPPORTED  {"largest_rise_of_f_with_larger_eps": 0.0}
+EX4  information matters at fixed visibility (c=0.25): SUPPORTED  {"f_eps0": 1.0, "f_eps04": 0.0, "difference": 1.0}
+EX5  visibility matters at fixed information (eps=0.4): REFUTED  {"f_c005": 0.0, "f_c050": 0.0, "difference": 0.0}
+EX6  early commitment (step 300 = step 6,000): SUPPORTED  {"fraction_same": 0.981, "n_runs": 105}
+EX8  data-level product against information-only and visibility-only: SUPPORTED  {"agreement_of_105_runs": {"information": 52, "visibility": 44, "data-level product": 54}}
+EX7  estimates of c_50 and of the exchange-rate slope: ESTIMATES  {"c50": {"0.0": 0.4183300132670377, "0.2": 0.05, "0.4": 0.05}, "R50": {"0.0": 19.879745341859678, "0.2": 0.28399932009828494, "0.4": 0.28399932009828494}, "slope_logR50_on_loginfo_ratio": 2.161, "reference_c50_equal_weights": {"0.0": 0.2455, "0.2": 0.1565, "0.4": 0.0939}, "c50_ci95": {"0.0": [0.3085105577926171, 0.5], "0.2": [0.05, 0.05], "0.4": [0.05, 0.05]}, "slope_ci95": [1.85083684126863, 2.341942260320663]}
+
+cells (colour-top / background-top of 5 seeds, mean phi_colour, mean game accuracy):
+  eps0 c0.5        colour 2  bg 3  phi_colour 0.20  acc 0.022
+  eps0 c0.35       colour 3  bg 2  phi_colour 0.29  acc 0.024
+  eps0 c0.25       colour 5  bg 0  phi_colour 0.48  acc 0.028
+  eps0 c0.18       colour 5  bg 0  phi_colour 0.55  acc 0.029
+  eps0 c0.12       colour 5  bg 0  phi_colour 0.45  acc 0.025
+  eps0 c0.08       colour 5  bg 0  phi_colour 0.48  acc 0.028
+  eps0 c0.05       colour 5  bg 0  phi_colour 0.48  acc 0.027
+  eps0.2 c0.5      colour 0  bg 5  phi_colour 0.00  acc 0.018
+  eps0.2 c0.35     colour 0  bg 5  phi_colour 0.00  acc 0.019
+  eps0.2 c0.25     colour 0  bg 5  phi_colour 0.00  acc 0.017
+  eps0.2 c0.18     colour 0  bg 1  phi_colour 0.00  acc 0.019
+  eps0.2 c0.12     colour 0  bg 0  phi_colour 0.00  acc 0.019
+  eps0.2 c0.08     colour 0  bg 0  phi_colour 0.00  acc 0.018
+  eps0.2 c0.05     colour 0  bg 0  phi_colour 0.00  acc 0.019
+  eps0.4 c0.5      colour 0  bg 5  phi_colour 0.00  acc 0.019
+  eps0.4 c0.35     colour 0  bg 5  phi_colour 0.00  acc 0.019
+  eps0.4 c0.25     colour 0  bg 2  phi_colour 0.00  acc 0.019
+  eps0.4 c0.18     colour 0  bg 1  phi_colour 0.00  acc 0.018
+  eps0.4 c0.12     colour 0  bg 0  phi_colour 0.00  acc 0.020
+  eps0.4 c0.08     colour 0  bg 0  phi_colour 0.00  acc 0.019
+  eps0.4 c0.05     colour 0  bg 0  phi_colour 0.00  acc 0.019
+
+May claim: the word's factor is committed within the first 300 steps in at least 90% of the runs; the equal-weights product of information and pixel-variance share names the factor better than either alone at V = 4
+Never claim: that the information and the visibility of a factor are the only determinants; anything about natural images from this world alone; a new principle (feature suppression, simplicity bias and the order of learning in linear self-supervised models are known)

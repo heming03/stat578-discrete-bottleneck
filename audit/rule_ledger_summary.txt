@@ -1,0 +1,54 @@
+Pre-registered rules that have been applied (read from the gates' verdict files)
+
+BC5 (five seeds of BC)             3 supported
+BC (capacity dependence)           3 supported
+BM (probability of the unused symbols at the push epoch) 3 supported, 3 refuted, 1 descriptive
+B (frozen-backbone attributes)     3 refuted, 1 supported
+BT (timing of the usage-balance weight) 6 supported, 4 refuted, 1 descriptive
+BW (window of a late balance push) 4 supported, 2 refuted, 1 descriptive
+CB (codebook use and the CIFAR interaction) 4 supported, 2 refuted, 1 descriptive
+CU (augmentation curriculum on CIFAR-10) 2 supported, 1 refuted, 1 descriptive
+CUb (CU with the learning rate restarted) 5 supported, 1 refuted, 1 descriptive
+DR (dose-response on CIFAR)        4 supported, 1 refuted, 1 descriptive
+E (eta and the crop)               4 supported, 1 refuted
+F1 (quantised SimCLR profile)      3 refuted, 1 descriptive
+F2 (temperature-matched SimCLR profile) 3 refuted, 2 supported, 1 descriptive
+first gate (HA, HB)                1 supported, 1 capacity-like, 1 unresolved
+X (heterogeneous parties)          4 supported
+K100 (CIFAR-100 interaction)       1 refuted, 1 not claimed, 1 descriptive
+L2 (factorial ladder)              3 supported
+L (ladder from SimCLR)             1 supported, 1 refuted
+LG (longitudinal: code stability and what a switch rewrites) 8 supported
+MQ (matched quality)               1 matched, 1 refuted, 1 supported
+OPT (optimisation diagnostics)     2 refuted, 1 supported, 1 descriptive
+RS (learning-rate restart under the strong balance weight) 3 supported, 2 refuted, 1 descriptive
+S (intervention on the views)      5 supported
+H (SimCLR 7 bits)                  3 supported
+E10 (revival of unused symbols)    8 supported, 1 refuted, 1 descriptive
+E10b (the competitors-first ceiling of the word) 8 supported, 3 refuted, 1 void, 1 descriptive
+E11 (the price of readability)     5 supported, 3 refuted, 1 descriptive
+E12 (how the codebook is filled)   8 supported, 4 refuted, 4 void, 1 descriptive
+E13 (g with a hard-to-read competitor) 3 supported, 1 refuted, 1 descriptive
+E14 (two fillings: the backbone against the word) 5 supported, 1 refuted, 1 descriptive
+E2 (visibility, second world)      4 refuted, 2 supported, 1 descriptive
+E3 (shared class factor, duration) 6 refuted, 2 supported, 1 descriptive
+E4 (exchange rate colour information vs background visibility) 5 supported, 2 refuted, 1 estimates
+E5 (class factor positive control) 4 supported, 1 refuted, 1 descriptive
+E6 (interaction in a world with a takeable class factor) 6 supported, 1 descriptive
+E7 (what sets the capacity edge)   6 incomplete, 1 refuted, 1 void, 1 descriptive
+E7b (E7 on extended grids)         4 incomplete, 2 supported, 2 refuted, 1 descriptive
+E8 (guided initialisation: accessibility as a cause) 5 supported, 3 refuted, 1 descriptive
+E8b (readability dose-response)    3 void, 1 refuted, 1 descriptive
+E9 (curriculum reversal and resets) 5 supported, 3 refuted, 1 descriptive
+E9b (curriculum with a restarted learning rate) 5 supported, 2 refuted, 1 descriptive
+E1 (synthetic world)               6 refuted, 4 supported, 1 supplementary
+T (tag replication)                7 supported, 1 partial
+T9 (clean tag against colour)      2 refuted, 1 void, 1 descriptive
+F (planted tag)                    6 void (prerequisite refuted), 1 refuted
+TV (tie-breaking and the vocabulary) 5 refuted, 2 supported, 1 descriptive
+XT (cross-time play)               3 supported, 3 refuted, 1 descriptive
+XU (cross-time play under filled codebooks) 6 supported, 1 descriptive
+R (relaxed checkpoints)            1 refuted, 1 supported
+
+TOTAL 319 rules: 167 supported, 87 refuted, 32 descriptive, 10 void, 10 incomplete, 6 void (prerequisite refuted), 1 capacity-like, 1 unresolved, 1 not claimed, 1 matched, 1 estimates, 1 supplementary, 1 partial
+Of the 255 rules that made a prediction (supported, refuted or partial), 167 were supported (65%), 87 refuted, 1 partial.

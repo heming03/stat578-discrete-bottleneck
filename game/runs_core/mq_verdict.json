@@ -1,0 +1,70 @@
+{
+ "cells": {
+  "hard V=2048": {
+   "colour": 0.4964455696145471,
+   "layout": 0.5233345984565448,
+   "class": 70.20199775695801,
+   "n": 5
+  },
+  "hard V=128": {
+   "colour": 0.4736426077813383,
+   "layout": 0.4758274753778995,
+   "class": 67.18199849128723,
+   "n": 5
+  },
+  "relaxed V=4": {
+   "colour": 0.6152204801946413,
+   "layout": 0.7361668064616216,
+   "class": 69.63500082492828,
+   "n": 2
+  },
+  "relaxed V=32": {
+   "colour": 0.6837877273191818,
+   "layout": 0.8537037343260099,
+   "class": 74.27499890327454,
+   "n": 2
+  },
+  "relaxed V=128": {
+   "colour": 0.6912219497085905,
+   "layout": 0.8550666968340976,
+   "class": 75.90499818325043,
+   "n": 2
+  },
+  "relaxed V=512": {
+   "colour": 0.7327822953817982,
+   "layout": 0.9234584356634329,
+   "class": 77.06999778747559,
+   "n": 2
+  },
+  "relaxed V=2048": {
+   "colour": 0.7379858096322471,
+   "layout": 0.9680624228024537,
+   "class": 77.07499861717224,
+   "n": 2
+  }
+ },
+ "MQ0": {
+  "status": "MATCHED",
+  "class_probe_hard": 70.20199775695801,
+  "class_probe_relaxed": 69.63500082492828,
+  "difference": 0.5669969320297241
+ },
+ "MQ1": {
+  "status": "REFUTED",
+  "hard": 0.4964455696145471,
+  "relaxed": 0.6152204801946413,
+  "difference": -0.11877491058009415
+ },
+ "MQ2": {
+  "status": "SUPPORTED",
+  "hard": 0.5233345984565448,
+  "relaxed": 0.7361668064616216,
+  "difference": -0.21283220800507674
+ },
+ "may_claim": [],
+ "never_claim": [
+  "that matched class accuracy means matched information (it does not)",
+  "that fewer retained attributes is better or worse (retention and invariance are both reported)",
+  "one matched pair is a law"
+ ]
+}

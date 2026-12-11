@@ -1,0 +1,25 @@
+BLOCK S OF THE PRE-REGISTRATION (word-sensitivity profile), applied mechanically
+
+probed runs per cell: V128 full 5, V128 crop 5, V128 color 2, cont full 5, cont crop 5, cont color 2
+
+SP1  the word moves for what was left shareable (crop-only: colour > geometry in >= 4 of 5 seeds; colour-only: geometry > colour in both): SUPPORTED
+      crop_seeds_colour_gt_geometry 5  colour_seeds_geometry_gt_colour 2
+SP2  double dissociation: (R_C/R_G) crop-only >= 2 x colour-only: SUPPORTED
+      ratio_crop 2.379  ratio_color 0.403
+SP3  randomising a family makes the word insensitive to it: SUPPORTED
+      R_C_crop_gt_full True  R_G_color_gt_full True  R_C 0.761, 0.223  R_G 0.595, 0.504
+SP4  continuous channel, features: (D_C/D_G) crop-only > colour-only: SUPPORTED
+      ratio_crop 3.853  ratio_color 0.150
+SP5  the clean probe loses accuracy under the family left shareable: SUPPORTED
+      crop_colour_loss_at_least_twice_geometry True  color_geometry_loss_at_least_twice_colour True  crop 0.100, 0.012  color 0.002, 0.018
+
+Cells (family means; R word change rate, D relative feature change, L class accuracy lost; C colour, G geometry):
+  V128 full   R_C 0.223 R_G 0.504 | D_C 0.121 D_G 0.341 | L_C 0.005 L_G 0.076
+  V128 crop   R_C 0.761 R_G 0.320 | D_C 0.706 D_G 0.150 | L_C 0.100 L_G 0.012
+  V128 color  R_C 0.240 R_G 0.595 | D_C 0.095 D_G 0.405 | L_C 0.002 L_G 0.018
+  cont full   R_C - R_G - | D_C 0.104 D_G 0.315 | L_C 0.005 L_G 0.084
+  cont crop   R_C - R_G - | D_C 0.672 D_G 0.174 | L_C 0.152 L_G 0.024
+  cont color  R_C - R_G - | D_C 0.082 D_G 0.549 | L_C 0.008 L_G 0.107
+
+May claim: double dissociation: the word of a crop-only model moves for colour, that of a colour-only model for geometry: what it is invariant to is what the augmentation randomised; randomising a family is what makes the word insensitive to it (against full augmentation); the same dissociation holds for the continuous channel's features; the class information a clean probe reads breaks under the family that was left shareable
+Never claim: a new principle (augmentation invariance is the premise of contrastive learning); that an unchanged word proves the information is absent from the features

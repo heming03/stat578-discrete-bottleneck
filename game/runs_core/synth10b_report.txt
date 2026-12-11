@@ -1,0 +1,32 @@
+BLOCK E10b OF THE PRE-REGISTRATION (is the class's share of the word the ceiling g of a code that keeps the competitors exactly?), applied mechanically
+
+E10b-0  manipulation check: REFUTED  {"d4_V72_R": {"pass": true, "kV": 1.0}, "d4_V96_R": {"pass": true, "kV": 1.0}, "d4_V160_R": {"pass": true, "kV": 1.0}, "d4_V192_R": {"pass": true, "kV": 1.0}, "d0_V8_R": {"pass": true, "kV": 1.0}, "d0_V12_R": {"pass": true, "kV": 1.0}, "d0_V24_R": {"pass": true, "kV": 1.0}, "d4_V96_P": {"pass": false, "kV": 0.86875}, "d4_V192_P": {"pass": true, "kV": 0.9958333333333332}, "d0_V8_P": {"pass": true, "kV": 0.925}}
+E10b-1  R d4 V72: class share <= 0.06: SUPPORTED  {"mean": 0.048, "ci95": [0.016, 0.081], "threshold": 0.06}
+E10b-2  R d4 V96: within 0.06 of g: SUPPORTED  {"mean": 0.186, "ci95": [0.135, 0.236], "prediction": 0.129, "error": 0.057}
+E10b-3  R d4 V160: within 0.06 of g: SUPPORTED  {"mean": 0.441, "ci95": [0.428, 0.455], "prediction": 0.437, "error": 0.004}
+E10b-4  R d4 V192: within 0.06 of g: SUPPORTED  {"mean": 0.541, "ci95": [0.526, 0.557], "prediction": 0.538, "error": 0.004}
+E10b-5  B d4 V96, V192: used codebook below 72 and no class: SUPPORTED  {"cells": {"96": {"share": 0.003729577723238603, "k": 26.6}, "192": {"share": 0.005556448615225582, "k": 36.2}}}
+E10b-6  P d4 V96, V192: within 0.06 of g: VOID  {"why": "the manipulation check failed in d4_V96_P"}
+E10b-7  R d0 V12: within 0.06 of g: SUPPORTED  {"mean": 0.137, "ci95": [0.093, 0.181], "prediction": 0.193, "error": -0.057}
+E10b-8  R d0 V24: within 0.06 of g: REFUTED  {"mean": 0.495, "ci95": [0.447, 0.544], "prediction": 0.613, "error": -0.118}
+E10b-9  all d4 runs: mean |share - g(k used)| <= 0.03: SUPPORTED  {"mean_abs_error": 0.023, "max_abs_error": 0.122, "runs": 40, "threshold": 0.03}
+E10b-10 d0 V8: class bits R - B >= 0.3: SUPPORTED  {"mean": 0.681, "ci95": [0.519, 0.842], "threshold": 0.3}
+E10b-11 d0 V8: class bits P - B >= 0.3: REFUTED  {"mean": 0.331, "ci95": [-0.434, 1.096], "threshold": 0.3}
+
+E10b-D  every cell (means over the five seeds): share = exact class share of the word, mi_frac = the permutation-corrected value of eval.json, g(V), g(k) = the ceiling at the symbols used, |err| = mean |share - g(k)|, B = class probe bits of the Sender backbone
+  d4_V72_R     share 0.048 [0.028 0.053 0.038 0.092 0.031]  mi_frac 0.049  g(V) 0.000  g(k) 0.000 |err| 0.048  k   72.0 k/V 1.00  colour 0.87 pos 0.98  B  0.88  rho_obj 0.975  revived 95
+  d4_V96_R     share 0.186 [0.197 0.172 0.251 0.154 0.154]  mi_frac 0.184  g(V) 0.129  g(k) 0.129 |err| 0.057  k   96.0 k/V 1.00  colour 0.86 pos 0.99  B  1.60  rho_obj 0.973  revived 153
+  d4_V160_R    share 0.441 [0.438 0.426 0.455 0.439 0.450]  mi_frac 0.435  g(V) 0.437  g(k) 0.437 |err| 0.009  k  160.0 k/V 1.00  colour 0.94 pos 0.99  B  2.35  rho_obj 0.994  revived 319
+  d4_V192_R    share 0.541 [0.528 0.544 0.542 0.533 0.560]  mi_frac 0.533  g(V) 0.538  g(k) 0.538 |err| 0.010  k  192.0 k/V 1.00  colour 0.92 pos 1.00  B  2.42  rho_obj 0.979  revived 415
+  d0_V8_R      share 0.023 [0.070 0.016 0.012 0.003 0.014]  mi_frac 0.023  g(V) 0.000  g(k) 0.000 |err| 0.023  k    8.0 k/V 1.00  colour 0.79 pos 0.00  B  0.97  rho_obj 0.867  revived 3
+  d0_V12_R     share 0.137 [0.184 0.106 0.165 0.116 0.111]  mi_frac 0.136  g(V) 0.193  g(k) 0.193 |err| 0.057  k   12.0 k/V 1.00  colour 0.80 pos 0.00  B  1.80  rho_obj 0.840  revived 7
+  d0_V24_R     share 0.495 [0.481 0.560 0.463 0.472 0.501]  mi_frac 0.495  g(V) 0.613  g(k) 0.613 |err| 0.118  k   24.0 k/V 1.00  colour 0.85 pos 0.01  B  2.55  rho_obj 0.877  revived 38
+  d4_V96_B     share 0.004 [0.002 0.005 0.004 0.004 0.003]  mi_frac 0.004  g(V) 0.129  g(k) 0.000 |err| 0.004  k   26.6 k/V 0.28  colour 0.41 pos 0.94  B  0.09  rho_obj 0.674  revived 0
+  d4_V192_B    share 0.006 [0.005 0.006 0.005 0.007 0.004]  mi_frac 0.006  g(V) 0.538  g(k) 0.000 |err| 0.006  k   36.2 k/V 0.19  colour 0.52 pos 0.97  B  0.09  rho_obj 0.638  revived 0
+  d0_V8_B      share 0.006 [0.001 0.003 0.009 0.007 0.008]  mi_frac 0.006  g(V) 0.000  g(k) 0.000 |err| 0.006  k    5.8 k/V 0.72  colour 0.63 pos 0.01  B  0.28  rho_obj 0.655  revived 0
+  d4_V96_P     share 0.097 [0.157 0.019 0.144 0.162 0.006]  mi_frac 0.097  g(V) 0.129  g(k) 0.070 |err| 0.028  k   83.4 k/V 0.87  colour 0.84 pos 0.98  B  0.79  rho_obj 0.931  revived 0
+  d4_V192_P    share 0.515 [0.523 0.499 0.506 0.522 0.523]  mi_frac 0.505  g(V) 0.538  g(k) 0.535 |err| 0.021  k  191.2 k/V 1.00  colour 0.85 pos 0.99  B  1.96  rho_obj 0.965  revived 0
+  d0_V8_P      share 0.020 [0.089 0.005 0.000 0.000 0.006]  mi_frac 0.020  g(V) 0.000  g(k) 0.000 |err| 0.020  k    7.4 k/V 0.93  colour 0.76 pos 0.01  B  0.62  rho_obj 0.800  revived 0
+
+May claim: in the synthetic world d4, with the codebook filled by the revival, the class's share of the word is within 0.06 of g, the most that a code of that size can give the class while keeping colour and position exactly (no fitted parameter), at V = 96, 160 and 192, and it is at most 0.06 at V = 72, the number of competitor states; none of these sizes had been run; with the standard recipe the used codebook stays below the 72 competitor states at V = 96 and 192, and the class stays out of the word although V is above 72; over all 40 d4 runs of the block, g of the number of symbols that a run uses predicts its class share with a mean absolute error of 0.023; in d0 the prediction misses at V = 24: observed - predicted = -0.118 (the colour share, the premise of g, is 0.85); the rise of the Sender's class bits at d0 V = 8 under the revival (the failed control of E10) appears again with new seeds; the stronger usage-balance weight does not give it
+Never claim: that the verdict of E10-5, or the E10 attribution rule that it switched on, changes; a capacity law beyond these two synthetic worlds, recipes and vocabulary sizes; anything about CIFAR-10 or natural images; that g explains why the competitors come first; that g bounds codes that do not keep the competitors (it is the ceiling of those that do); that the revival or the stronger usage-balance weight is a good training method; a theorem about learned codes

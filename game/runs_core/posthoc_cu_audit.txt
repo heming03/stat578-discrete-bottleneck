@@ -1,0 +1,65 @@
+INDEPENDENT AUDIT OF BLOCK CU (computed from the stored files with code that does not import cu_gate.py)
+
+A. Provenance: recorded arguments of the 13 curriculum runs
+   every run has the augmentation fields, seed and epochs of jobs_cu.txt and the same recipe as the constant-policy run of its first half (same seed) in 22 shared argument fields; reference runs record not quant, n_symbols, views, tag_bits (older runs predate these arguments; their defaults reproduce the older behaviour)
+
+B. metrics.csv: epochs 0..99 once each, finite loss, learning rate equal to the reference at every epoch
+   13 runs checked
+
+C. The switch in the training log (queue_cu.log), one line per training run, registered direction
+   13 runs, each with exactly one switch line at epoch 50 in the registered direction; started twice in the log: cu_V128_CF_s1 (the second start ran the read-outs only, after the timing window of 11-24)
+
+D. The switch in the data: training accuracy of the game, mean of epochs 47-49 against 50-52 (the constant-policy run of the same seed beside it)
+   run                 47-49    50-52     jump | constant run      47-49    50-52     jump
+   cu_V128_FC_s0       0.137    0.144   +0.007 | V128_s0           0.137    0.137   -0.000
+   cu_V128_FC_s1       0.137    0.146   +0.008 | V128_s1           0.150    0.152   +0.001
+   cu_V128_FC_s2       0.140    0.147   +0.007 | V128_s2           0.133    0.133   +0.001
+   cu_V128_FC_s3       0.141    0.148   +0.007 | V128_s3           0.141    0.142   +0.001
+   cu_V128_FC_s4       0.150    0.159   +0.009 | V128_s4           0.153    0.154   +0.001
+   cu_V128_CF_s0       0.086    0.048   -0.038 | crop_V128_s0      0.088    0.086   -0.002
+   cu_V128_CF_s1       0.104    0.053   -0.051 | crop_V128_s1      0.100    0.098   -0.002
+   cu_V128_CF_s2       0.109    0.054   -0.055 | crop_V128_s2      0.100    0.099   -0.001
+   cu_V128_CF_s3       0.096    0.051   -0.045 | crop_V128_s3      0.086    0.085   -0.001
+   cu_V128_CF_s4       0.103    0.055   -0.048 | crop_V128_s4      0.103    0.101   -0.002
+   cu_cont_FC_s0       0.954    0.977   +0.023 | cont_s0           0.954    0.955   +0.001
+   cu_cont_FC_s1       0.952    0.977   +0.025 | cont_s1           0.952    0.955   +0.004
+   cu_cont_FC_s2       0.953    0.978   +0.025 | cont_s2           0.953    0.955   +0.002
+   range of the constant runs' jumps: V = 128 [-0.0025, +0.0014], continuous [+0.0003, +0.0036]; a curriculum run passes when its jump lies outside this range, and each cell must have one sign (full -> crop up, crop -> full down)
+
+E. The first half against the constant policy it copies (same seed, epochs 0-49): largest |loss difference| and the difference at epochs 0, 10, 49; and, as the opposite check, against the OTHER constant policy
+   cu_V128_FC_s0    same policy: max 0.0186  at 0/10/49: 0.00246 0.0031 0.0034 | other policy: mean 0.142
+   cu_V128_FC_s1    same policy: max 0.0777  at 0/10/49: 0.00296 0.0546 0.0711 | other policy: mean 0.172
+   cu_V128_FC_s2    same policy: max 0.0650  at 0/10/49: 0.00053 0.0349 0.0533 | other policy: mean 0.150
+   cu_V128_FC_s3    same policy: max 0.0000  at 0/10/49: 0.00000 0.0000 0.0000 | other policy: mean 0.138
+   cu_V128_FC_s4    same policy: max 0.0333  at 0/10/49: 0.00066 0.0122 0.0099 | other policy: mean 0.146
+   cu_V128_CF_s0    same policy: max 0.1152  at 0/10/49: 0.03173 0.1093 0.0498 | other policy: mean 0.142
+   cu_V128_CF_s1    same policy: max 0.0446  at 0/10/49: 0.00224 0.0164 0.0007 | other policy: mean 0.142
+   cu_V128_CF_s2    same policy: max 0.0930  at 0/10/49: 0.01006 0.0227 0.0290 | other policy: mean 0.196
+   cu_V128_CF_s3    same policy: max 0.0855  at 0/10/49: 0.03910 0.0372 0.0596 | other policy: mean 0.133
+   cu_V128_CF_s4    same policy: max 0.0000  at 0/10/49: 0.00000 0.0000 0.0000 | other policy: mean 0.150
+   cu_cont_FC_s0    same policy: max 0.0168  at 0/10/49: 0.01280 0.0007 0.0013 | other policy: mean 0.487
+   cu_cont_FC_s1    same policy: max 0.0110  at 0/10/49: 0.01064 0.0014 0.0018 | other policy: mean 0.490
+   cu_cont_FC_s2    same policy: max 0.0098  at 0/10/49: 0.00148 0.0041 0.0003 | other policy: mean 0.500
+   cu_V128_FC   mean difference to its same-seed constant run 0.0255 (largest 0.0583); median difference between two SEEDS of that constant policy 0.0568
+   cu_V128_CF   mean difference to its same-seed constant run 0.0288 (largest 0.0564); median difference between two SEEDS of that constant policy 0.0702
+   cu_cont_FC   mean difference to its same-seed constant run 0.0026 (largest 0.0030); median difference between two SEEDS of that constant policy 0.0087
+   (two runs, FC seed 3 and CF seed 4, are identical to their constant run to 5 decimals over all 50 epochs: same initialisation and data stream; the other differences are GPU nondeterminism, which the hard message amplifies:
+    for the one-word channel the same-seed trajectories can differ as much as two seeds, so pairing by seed is partial for V = 128; the continuous channel stays close)
+
+F. The registered rules, recomputed from readouts.json
+   CU1  mean +14.462 [+13.281, +15.643]  per seed +13.77 +13.26 +14.95 +15.65 +14.68  -> SUPPORTED   (stored: +14.462 SUPPORTED)
+   CU2  mean +18.324 [+15.273, +21.375]  per seed +19.88 +19.39 +16.07 +20.92 +15.36  -> SUPPORTED   (stored: +18.324 SUPPORTED)
+   CU3  mean -0.293 [-0.356, -0.230]  per seed -0.282 -0.322 -0.275  -> REFUTED   (stored: -0.293 REFUTED)
+   cell means (%% linear probe): V = 128  FF 67.10  FC 51.92  CF 48.77  CC 37.46   continuous  FF 78.41  FC 74.32  CC 61.01   untrained 43.24
+
+G. POST HOC (not registered): what the registered contrasts can and cannot say
+   CU1 and CU2 compare a curriculum with a CONSTANT policy: FC has 50 epochs of the full policy and CC none, FF has 100 and CF 50.  They show that the final policy does not determine the probe; they do not separate the ORDER of the
+   two policies from the DOSE (how many epochs of each).  The contrast that holds the dose fixed is FC against CF (50 + 50 epochs each):
+   V = 128  FC - CF  +3.15 [-0.03, +6.33]   per seed +4.75 +3.56 +0.11 +6.28 +1.04
+   V = 128  midpoint of the two constant policies 52.28; FC - midpoint -0.36, CF - midpoint -3.50 (per seed FC -0.68 -1.29 -0.50 +0.51 +0.18; CF -5.43 -4.84 -0.61 -5.78 -0.86)
+   share of the FF - CC gap that a full first half keeps: V = 128 0.48 0.46 0.48 0.52 0.51 (seeds 0-4), continuous 0.76 0.78 0.76 (seeds 0-2); 0.5 is what a probe proportional to the number of full-policy epochs would give
+   (the continuous message has no CF cell, so its order contrast at a fixed dose cannot be formed)
+   the game's own test accuracy at epoch 99 (V = 128, mean of five seeds): FF 0.180  FC 0.179  CF 0.100  CC 0.098   (chance among the candidates of the test game is far below all four)
+   V = 128 cells within 3 points of the untrained probe or below it: CC
+
+AUDIT RESULT: every check passed

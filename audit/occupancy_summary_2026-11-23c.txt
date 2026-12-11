@@ -1,0 +1,35 @@
+OCCUPANCY LEDGER of GPU 3 (reconstructed from metrics.csv times; one row per run in runs_core/occupancy_ledger.csv)
+runs: 999   process-runtime (sum of the per-process wall times): 210.57 h   device occupancy (union of the intervals, every moment counted once): 176.45 h   ratio 1.19
+first start 2026-11-05T05:04:42Z, last end 2026-11-23T11:17:53Z, wall-clock span 438.2 h, the device was occupied by this project in 40% of it
+
+block                                             runs process_h occupancy_h
+earlier work (before 2026-11-19)                   191     91.89     91.89
+DR dose-response (2026-11-21)                       32     17.25     12.99
+F planted tag                                       16      7.53      7.53
+L2 factorial ladder (2026-11-21)                    13      6.03      6.03
+F2 temperature-matched SimCLR profile (2026-11-22)    21     12.74      5.68
+F1 quantised SimCLR profile (2026-11-21)            12      5.53      5.53
+X heterogeneous parties                             12      5.36      5.36
+D1 crop-only seeds 2-4 (2026-11-19)                 11      4.92      4.92
+T tag replication                                   14      7.24      4.30
+G five-seed table                                   15      7.17      3.87
+L ladder                                             8      3.79      3.79
+E1 synthetic world (2026-11-21)                    132      6.84      3.63
+SimCLR baselines (2026-11-19)                        6      2.72      2.72
+E8 initialisation interventions (2026-11-23)       103      4.20      2.68
+H SimCLR 7 bits                                      9      4.19      2.44
+OPT optimisation diagnostics (2026-11-21)            3      3.82      1.98
+T9 clean tag against colour (2026-11-21)             4      1.87      1.87
+E colour-only policy                                 4      1.80      1.80
+E4 synthetic world (2026-11-21)                    105      3.38      1.75
+E3 synthetic world (2026-11-21)                     50      3.05      1.71
+E6 synthetic world (2026-11-22)                     70      3.24      1.12
+E5 synthetic world (2026-11-21)                     60      1.90      1.10
+E2 synthetic world (2026-11-21)                     64      2.07      1.06
+E7 pilot (2026-11-23)                               44      2.04      0.70
+TOTAL                                              999    210.57    176.45
+
+largest differences between the queue-log start and the reconstructed start (h; interrupted-and-resumed runs, runs started by hand, or runs of an earlier queue): syn8_st_V6_kb_s40 +1.29, syn8_s6_V8_none_s41 +1.29, syn8_st_V16_cb_s40 +1.27, opt_cont_crop_s0 +0.05, opt_V128_full_s0 +0.04, opt_cont_full_s0 +0.02
+runs by the largest number of runs that were active at the same time during them (1/2/3/4/5+): 358/491/145/5/0
+lock log: 111 locked commands, 8.87 h held in total, longest wait 77.2 min, overlapping holders 0 (must be 0), first 2026-11-23T02:24:03Z, last 2026-11-23T11:18:00Z
+sampler: 1125 samples from 2026-11-23T01:54:11Z to 2026-11-23T11:18:25Z (9.4 h); utilisation > 0 in 99% of the samples; number of compute processes (0/1/2/3/4+): 1/29/598/477/20; reconstructed union of the runs inside the window: 9.14 h

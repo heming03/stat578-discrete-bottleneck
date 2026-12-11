@@ -1,0 +1,31 @@
+{
+  "arch": "small",
+  "balance": 0.01,
+  "balance_mode": "all",
+  "batch_size": 128,
+  "bg_contrast": 0.1,
+  "colour_eps": null,
+  "cond": "w5_class_only",
+  "device": "cuda",
+  "dyn_steps": "300,1000,2500",
+  "emit": "argmax",
+  "eps": {
+    "bg": 0.3,
+    "colour": 1.0,
+    "pos": 1.0,
+    "scale": 0.3,
+    "shape": 0.0
+  },
+  "lr": 0.001,
+  "mode": "discrete",
+  "msg_dim": 128,
+  "out": "runs_synth/syn5_V4_c10_s12",
+  "quant": "none",
+  "seed": 12,
+  "steps": 6000,
+  "tau": 1.0,
+  "temperature": 0.1,
+  "vocab": 4,
+  "warmup": 300,
+  "wd": 0.01
+}

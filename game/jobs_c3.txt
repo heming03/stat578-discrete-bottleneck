@@ -1,0 +1,18 @@
+# Block D (stretch, decide after Block C): SimCLR with its projection cut to k bits, the three backward passes of the game's bit messages.
+# temperature 0.5, two seeds.  Names: simclrb<k><sign|sig|clip>_s<seed>
+simclrb8sign_s0 --seed 0 --temperature 0.5 --bits 8 --quant sign
+simclrb8sign_s1 --seed 1 --temperature 0.5 --bits 8 --quant sign
+simclrb8sig_s0 --seed 0 --temperature 0.5 --bits 8 --quant sigmoid
+simclrb8sig_s1 --seed 1 --temperature 0.5 --bits 8 --quant sigmoid
+simclrb16sign_s0 --seed 0 --temperature 0.5 --bits 16 --quant sign
+simclrb16sign_s1 --seed 1 --temperature 0.5 --bits 16 --quant sign
+simclrb16sig_s0 --seed 0 --temperature 0.5 --bits 16 --quant sigmoid
+simclrb16sig_s1 --seed 1 --temperature 0.5 --bits 16 --quant sigmoid
+simclrb32sign_s0 --seed 0 --temperature 0.5 --bits 32 --quant sign
+simclrb32sign_s1 --seed 1 --temperature 0.5 --bits 32 --quant sign
+simclrb32sig_s0 --seed 0 --temperature 0.5 --bits 32 --quant sigmoid
+simclrb32sig_s1 --seed 1 --temperature 0.5 --bits 32 --quant sigmoid
+simclrb64sign_s0 --seed 0 --temperature 0.5 --bits 64 --quant sign
+simclrb64sign_s1 --seed 1 --temperature 0.5 --bits 64 --quant sign
+simclrb64sig_s0 --seed 0 --temperature 0.5 --bits 64 --quant sigmoid
+simclrb64sig_s1 --seed 1 --temperature 0.5 --bits 64 --quant sigmoid

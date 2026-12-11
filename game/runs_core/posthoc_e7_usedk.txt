@@ -1,0 +1,37 @@
+POST HOC, EXPLORATORY: class bits against the number of symbols used (blocks E7 + E7b, S cells; level 1.29 bit; 5 seeds per cell)
+
+A. Per world
+  d0   colour 8 (position redrawn)                                    runs  35, above the level  22 | k below: max    8, k above: min    8 | best cut on k:  1 errors (any cut in (8, 10]) | best cut on V:  2 errors (any cut in (16, 32])
+  d1   colour 8 (position eps .8)                                     runs  50, above the level  38 | k below: max    9, k above: min    9 | best cut on k:  1 errors (any cut in (8, 9]) | best cut on V:  2 errors (any cut in (8, 16])
+  d2   colour 8 (position eps .5)                                     runs  50, above the level  34 | k below: max    9, k above: min    9 | best cut on k:  1 errors (any cut in (8, 10]) | best cut on V:  3 errors (any cut in (16, 32])
+  d3   colour x position 72 (position eps .2)                         runs  30, above the level  14 | k below: max   89, k above: min   86 | best cut on k:  1 errors (any cut in (61, 86]) | best cut on V:  1 errors (any cut in (256, 512])
+  d4   colour x position 72 (position copied)                         runs  25, above the level  13 | k below: max   72, k above: min   88 | best cut on k:  0 errors (any cut in (72, 88]) | best cut on V:  2 errors (any cut in (256, 512])
+  inv  colour 8; size and background copied (hardly readable at init) runs  50, above the level  12 | k below: max  558, k above: min   51 | best cut on k: 10 errors (any cut in (152, 156]) | best cut on V: 11 errors (any cut in (1024, 2048] (also at 8192))
+
+   cell means (k used, class bits B)
+   d0   V4: k 4 B 0.23  V8: k 5 B 0.22  V16: k 8 B 1.00  V32: k 11 B 1.87  V64: k 13 B 2.05  V128: k 23 B 2.53  V256: k 36 B 2.58
+   d1   V4: k 4 B 0.25  V8: k 6 B 0.26  V16: k 9 B 1.38  V32: k 10 B 1.58  V64: k 14 B 2.09  V128: k 22 B 2.52  V256: k 38 B 2.58  V512: k 68 B 2.58  V1024: k 129 B 2.58  V2048: k 229 B 2.57
+   d2   V4: k 4 B 0.21  V8: k 6 B 0.23  V16: k 8 B 0.86  V32: k 10 B 1.36  V64: k 14 B 2.15  V128: k 24 B 2.54  V256: k 37 B 2.58  V512: k 67 B 2.58  V1024: k 124 B 2.58  V2048: k 232 B 2.58
+   d3   V64: k 29 B 0.19  V128: k 37 B 0.22  V256: k 56 B 0.29  V512: k 89 B 1.39  V1024: k 145 B 2.19  V2048: k 259 B 2.48
+   d4   V128: k 29 B 0.11  V256: k 42 B 0.08  V512: k 81 B 1.13  V1024: k 227 B 2.22  V2048: k 377 B 2.30
+   inv  V16: k 9 B 0.36  V32: k 10 B 0.49  V64: k 12 B 0.55  V128: k 20 B 0.71  V256: k 29 B 0.75  V512: k 51 B 0.86  V1024: k 90 B 1.32  V2048: k 162 B 1.85  V4096: k 310 B 0.92  V8192: k 524 B 1.47
+
+B. Inside the cells (same world, same V; seeds differ)
+  all cells              n  240   within-cell corr(k, B) +0.02   corr(k / cell mean - 1, B) +0.31   slope of B per 10% more symbols +0.104 bit
+  all cells without inv  n  190   within-cell corr(k, B) +0.26   corr(k / cell mean - 1, B) +0.67   slope of B per 10% more symbols +0.150 bit
+
+  cells with runs on both sides of the level: 12; ordered by k (every run above uses at least as many symbols as every run below): 8
+    d0 V16: above k [8, 10], below k [7, 8, 8]
+    d1 V16: above k [9, 9, 10, 11], below k [8]
+    d1 V32: above k [9, 11, 11, 12], below k [9]
+    d2 V16: above k [9], below k [6, 7, 8, 9]
+    d2 V32: above k [10, 12, 13], below k [6, 8]
+    d3 V512: above k [86, 88, 88, 95], below k [89]  (not ordered)
+    d4 V512: above k [88, 91, 99], below k [53, 72]
+    inv V512: above k [51, 52], below k [50, 51, 51]
+    inv V1024: above k [88, 91], below k [87, 91, 91]  (not ordered)
+    inv V2048: above k [156, 162, 167, 171], below k [152]
+    inv V4096: above k [311], below k [292, 311, 314, 322]  (not ordered)
+    inv V8192: above k [466, 523, 540], below k [535, 558]  (not ordered)
+
+Not identified: whether more symbols admit the class or a class-reading run keeps more symbols alive (block E10 intervenes on k).

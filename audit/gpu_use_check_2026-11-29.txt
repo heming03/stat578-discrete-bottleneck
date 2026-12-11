@@ -1,0 +1,37 @@
+== before tv_export (block TV)
+server UTC: 2026-11-29T05:10:12Z
+PHYSICAL GPUs (index, MiB used / total, utilisation)
+  GPU 0:   3209 / 46068 MiB  util   9%
+  GPU 1:   4581 / 46068 MiB  util  17%
+  GPU 2:      0 / 46068 MiB  util   0%
+  GPU 3:      0 / 46068 MiB  util   0%
+COMPUTE APPS (every process with a CUDA context; command line and environment are read only for ours)
+  pid 3337537 GPU 0  3200 MiB  not ours
+  pid 3337538 GPU 1  4572 MiB  not ours
+OUR processes (working directory inside the project)
+== while tv_export runs
+server UTC: 2026-11-29T05:11:15Z
+PHYSICAL GPUs (index, MiB used / total, utilisation)
+  GPU 0:   3209 / 46068 MiB  util  19%
+  GPU 1:   4581 / 46068 MiB  util  17%
+  GPU 2:      0 / 46068 MiB  util   0%
+  GPU 3:   2071 / 46068 MiB  util  62%
+COMPUTE APPS (every process with a CUDA context; command line and environment are read only for ours)
+  pid 3337537 GPU 0  3200 MiB  not ours
+  pid 3337538 GPU 1  4572 MiB  not ours
+  pid 3402551 GPU 3  2062 MiB  OURS  CUDA_VISIBLE_DEVICES=3  | python tv_export.py 
+OUR processes (working directory inside the project)
+  3402538 S          00:53  CUDA_VISIBLE_DEVICES=3  | bash -c bash gpu_lock.sh tv_export nice -n 19 python tv_export.py > tv_export.log 2>&1; echo "$(date -u +%FT%T
+  3402542 S          00:53  CUDA_VISIBLE_DEVICES=3  | bash gpu_lock.sh tv_export nice -n 19 python tv_export.py 
+  3402551 RNl        00:53  CUDA_VISIBLE_DEVICES=3  | python tv_export.py 
+== before tv_export_marginals (post hoc)
+server UTC: 2026-11-29T05:15:02Z
+PHYSICAL GPUs (index, MiB used / total, utilisation)
+  GPU 0:   3209 / 46068 MiB  util  23%
+  GPU 1:   4581 / 46068 MiB  util  24%
+  GPU 2:      0 / 46068 MiB  util   0%
+  GPU 3:      0 / 46068 MiB  util   0%
+COMPUTE APPS (every process with a CUDA context; command line and environment are read only for ours)
+  pid 3337537 GPU 0  3200 MiB  not ours
+  pid 3337538 GPU 1  4572 MiB  not ours
+OUR processes (working directory inside the project)

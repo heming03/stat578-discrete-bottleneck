@@ -1,0 +1,73 @@
+POST HOC (after block E10b): I(M; b) in bits; 'stored' = I_opt of the prediction files (a lower bound); 'g code' = the competitor-keeping code that attains g; 'balanced' = most balanced partition
+of the copied states; 'Lloyd' = Lloyd iteration over all states started from the g code / from the balanced partition; upper bound log2 V.  Class share = exact I(M; class)/log2 6 of each code.
+
+  d0 V=8    g=0.000  stored 3.0000  g code 3.0000 (class 0.000) -> Lloyd 3.0000 (class 0.000); balanced 3.0000 (class 0.822) -> Lloyd 3.0000 (class 0.822)  upper 3.0000  best lower bound 3.0000  g code short of it by 0.0000
+  d0 V=12   g=0.193  stored 3.5850  g code 3.5000 (class 0.193) -> Lloyd 3.5000 (class 0.193); balanced 3.5850 (class 1.000) -> Lloyd 3.5850 (class 1.000)  upper 3.5850  best lower bound 3.5850  g code short of it by 0.0850
+  d0 V=16   g=0.387  stored 4.0000  g code 4.0000 (class 0.387) -> Lloyd 4.0000 (class 0.387); balanced 4.0000 (class 0.911) -> Lloyd 4.0000 (class 0.911)  upper 4.0000  best lower bound 4.0000  g code short of it by 0.0000
+  d0 V=24   g=0.613  stored 4.5850  g code 4.5850 (class 0.613) -> Lloyd 4.5850 (class 0.613); balanced 4.5850 (class 1.000) -> Lloyd 4.5850 (class 1.000)  upper 4.5850  best lower bound 4.5850  g code short of it by 0.0000
+  d0 V=32   g=0.742  stored 4.9183  g code 4.9183 (class 0.742) -> Lloyd 4.9183 (class 0.742); balanced 4.9183 (class 0.968) -> Lloyd 4.9183 (class 0.968)  upper 5.0000  best lower bound 4.9183  g code short of it by 0.0000
+  d4 V=64   g=0.000  stored 5.9749  g code -; balanced 5.9970 (class 0.977) -> Lloyd 5.9970 (class 0.977)  upper 6.0000  best lower bound 5.9970
+  d4 V=72   g=0.000  stored 6.1699  g code 6.1699 (class -0.000) -> Lloyd 6.1699 (class -0.000); balanced 6.1699 (class 1.000) -> Lloyd 6.1699 (class 1.000)  upper 6.1699  best lower bound 6.1699  g code short of it by 0.0000
+  d4 V=96   g=0.129  stored 6.5760  g code 6.5033 (class 0.129) -> Lloyd 6.5033 (class 0.129); balanced 6.5760 (class 1.000) -> Lloyd 6.5760 (class 1.000)  upper 6.5850  best lower bound 6.5760  g code short of it by 0.0728
+  d4 V=128  g=0.301  stored 6.9477  g code 6.9477 (class 0.301) -> Lloyd 6.9477 (class 0.301); balanced 6.9855 (class 0.987) -> Lloyd 6.9855 (class 0.987)  upper 7.0000  best lower bound 6.9855  g code short of it by 0.0378
+  d4 V=160  g=0.437  stored 7.2266  g code 7.2999 (class 0.437) -> Lloyd 7.2999 (class 0.437); balanced 7.2999 (class 0.996) -> Lloyd 7.2999 (class 0.996)  upper 7.3219  best lower bound 7.2999  g code short of it by 0.0000
+  d4 V=192  g=0.538  stored 7.5599  g code 7.5599 (class 0.538) -> Lloyd 7.5599 (class 0.538); balanced 7.5599 (class 1.000) -> Lloyd 7.5599 (class 1.000)  upper 7.5850  best lower bound 7.5599  g code short of it by 0.0000
+  d4 V=256  g=0.685  stored 7.8660  g code 7.9401 (class 0.685) -> Lloyd 7.9401 (class 0.685); balanced 7.9401 (class 0.996) -> Lloyd 7.9401 (class 0.996)  upper 8.0000  best lower bound 7.9401  g code short of it by 0.0000
+
+  rho_obj of the cells, restated against the best lower bound (the gate's rho_obj used 'stored'):
+    E10   d0_V16_B     rho_obj 0.587 -> 0.587
+    E10   d0_V16_P     rho_obj 0.791 -> 0.791
+    E10   d0_V16_R     rho_obj 0.836 -> 0.836
+    E10   d0_V32_B     rho_obj 0.559 -> 0.559
+    E10   d0_V32_R     rho_obj 0.918 -> 0.918
+    E10   d0_V8_B      rho_obj 0.688 -> 0.688
+    E10   d0_V8_R      rho_obj 0.834 -> 0.834
+    E10   d4_V128_B    rho_obj 0.647 -> 0.644
+    E10   d4_V128_R    rho_obj 0.977 -> 0.972
+    E10   d4_V256_B    rho_obj 0.650 -> 0.644
+    E10   d4_V256_P    rho_obj 0.977 -> 0.968
+    E10   d4_V256_R    rho_obj 0.992 -> 0.983
+    E10   d4_V64_B     rho_obj 0.680 -> 0.677
+    E10   d4_V64_R     rho_obj 0.975 -> 0.971
+    E10b  d0_V12_R     rho_obj 0.840 -> 0.840
+    E10b  d0_V24_R     rho_obj 0.877 -> 0.877
+    E10b  d0_V8_B      rho_obj 0.655 -> 0.655
+    E10b  d0_V8_P      rho_obj 0.800 -> 0.800
+    E10b  d0_V8_R      rho_obj 0.867 -> 0.867
+    E10b  d4_V160_R    rho_obj 0.994 -> 0.984
+    E10b  d4_V192_B    rho_obj 0.638 -> 0.638
+    E10b  d4_V192_P    rho_obj 0.965 -> 0.965
+    E10b  d4_V192_R    rho_obj 0.979 -> 0.979
+    E10b  d4_V72_R     rho_obj 0.975 -> 0.975
+    E10b  d4_V96_B     rho_obj 0.674 -> 0.674
+    E10b  d4_V96_P     rho_obj 0.931 -> 0.931
+    E10b  d4_V96_R     rho_obj 0.973 -> 0.973
+
+  (d) the floor of the optimal copied-factor codes, floor(V) = max(0, H* - log2 S_c)/log2 6 (H* = I of the most balanced partition), against g and the learned exact class share (mean over seeds)
+    E10   d0 V=8    B n=5  share 0.005   floor 0.000 [share - floor +0.005]   g 0.000   (floor = g)
+    E10   d0 V=8    R n=5  share 0.036   floor 0.000 [share - floor +0.036]   g 0.000   (floor = g)
+    E10   d0 V=16   B n=5  share 0.024   floor 0.387 [share - floor -0.363]   g 0.387   (floor = g)
+    E10   d0 V=16   P n=5  share 0.240   floor 0.387 [share - floor -0.147]   g 0.387   (floor = g)
+    E10   d0 V=16   R n=5  share 0.278   floor 0.387 [share - floor -0.109]   g 0.387   (floor = g)
+    E10   d0 V=32   B n=5  share 0.089   floor 0.742 [share - floor -0.654]   g 0.742   (floor = g)
+    E10   d0 V=32   R n=5  share 0.646   floor 0.742 [share - floor -0.096]   g 0.742   (floor = g)
+    E10   d4 V=64   B n=5  share 0.005   floor 0.000 [share - floor +0.005]   g 0.000   (floor = g)
+    E10   d4 V=64   R n=5  share 0.028   floor 0.000 [share - floor +0.028]   g 0.000   (floor = g)
+    E10   d4 V=128  B n=5  share 0.004   floor 0.315 [share - floor -0.311]   g 0.301
+    E10   d4 V=128  R n=5  share 0.309   floor 0.315 [share - floor -0.006]   g 0.301
+    E10   d4 V=256  B n=5  share 0.011   floor 0.685 [share - floor -0.674]   g 0.685   (floor = g)
+    E10   d4 V=256  P n=5  share 0.652   floor 0.685 [share - floor -0.032]   g 0.685   (floor = g)
+    E10   d4 V=256  R n=5  share 0.664   floor 0.685 [share - floor -0.021]   g 0.685   (floor = g)
+    E10b  d0 V=8    B n=5  share 0.006   floor 0.000 [share - floor +0.006]   g 0.000   (floor = g)
+    E10b  d0 V=8    P n=5  share 0.020   floor 0.000 [share - floor +0.020]   g 0.000   (floor = g)
+    E10b  d0 V=8    R n=5  share 0.023   floor 0.000 [share - floor +0.023]   g 0.000   (floor = g)
+    E10b  d0 V=12   R n=5  share 0.137   floor 0.226 [share - floor -0.090]   g 0.193
+    E10b  d0 V=24   R n=5  share 0.495   floor 0.613 [share - floor -0.118]   g 0.613   (floor = g)
+    E10b  d4 V=72   R n=5  share 0.048   floor 0.000 [share - floor +0.048]   g 0.000   (floor = g)
+    E10b  d4 V=96   B n=5  share 0.004   floor 0.157 [share - floor -0.153]   g 0.129
+    E10b  d4 V=96   P n=5  share 0.097   floor 0.157 [share - floor -0.060]   g 0.129
+    E10b  d4 V=96   R n=5  share 0.186   floor 0.157 [share - floor +0.028]   g 0.129
+    E10b  d4 V=160  R n=5  share 0.441   floor 0.437 [share - floor +0.004]   g 0.437   (floor = g)
+    E10b  d4 V=192  B n=5  share 0.006   floor 0.538 [share - floor -0.532]   g 0.538   (floor = g)
+    E10b  d4 V=192  P n=5  share 0.515   floor 0.538 [share - floor -0.023]   g 0.538   (floor = g)
+    E10b  d4 V=192  R n=5  share 0.541   floor 0.538 [share - floor +0.004]   g 0.538   (floor = g)

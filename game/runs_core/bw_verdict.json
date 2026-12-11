@@ -1,0 +1,329 @@
+{
+ "BW0": {
+  "status": "SUPPORTED",
+  "u_at_push": {
+   "10": [
+    36.0,
+    41.0,
+    38.0,
+    38.0,
+    41.0
+   ],
+   "25": [
+    43.0,
+    37.0,
+    36.0,
+    42.0,
+    40.0
+   ],
+   "50": [
+    37.0,
+    39.0,
+    42.0,
+    39.0,
+    43.0
+   ]
+  },
+  "threshold": 60.0
+ },
+ "BW1": {
+  "status": "SUPPORTED",
+  "mean": 32.6,
+  "ci95": [
+   21.57782764804521,
+   43.62217235195479
+  ],
+  "per_seed": [
+   47.0,
+   29.0,
+   33.0,
+   31.0,
+   23.0
+  ],
+  "threshold": 20.0
+ },
+ "BW2": {
+  "status": "REFUTED",
+  "mean": 4.6,
+  "ci95": [
+   -2.511169178290916,
+   11.711169178290916
+  ],
+  "per_seed": [
+   0.0,
+   8.0,
+   13.0,
+   0.0,
+   2.0
+  ],
+  "threshold": 20.0
+ },
+ "BW3": {
+  "status": "REFUTED",
+  "mean": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "per_seed": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "threshold": 20.0
+ },
+ "BW4": {
+  "status": "SUPPORTED",
+  "mean": 32.6,
+  "ci95": [
+   21.57782764804521,
+   43.62217235195479
+  ],
+  "threshold": 20.0,
+  "per_seed": [
+   47.0,
+   29.0,
+   33.0,
+   31.0,
+   23.0
+  ]
+ },
+ "BW5": {
+  "status": "SUPPORTED",
+  "largest_gap": {
+   "10": 0.0,
+   "25": 1.0,
+   "50": 0.0
+  },
+  "threshold": 3.0
+ },
+ "BW-D": {
+  "status": "DESCRIPTIVE",
+  "cells": {
+   "full_p10": {
+    "u_push": 38.8,
+    "u_push_seeds": [
+     36.0,
+     41.0,
+     38.0,
+     38.0,
+     41.0
+    ],
+    "u_after": 71.4,
+    "u_after_seeds": [
+     83.0,
+     70.0,
+     71.0,
+     69.0,
+     64.0
+    ],
+    "u_end": 71.4,
+    "u_end_seeds": [
+     83.0,
+     70.0,
+     71.0,
+     69.0,
+     64.0
+    ],
+    "probe": 66.94599866867065,
+    "probe_seeds": [
+     67.36999750137329,
+     67.1999990940094,
+     67.3799991607666,
+     66.15999937057495,
+     66.61999821662903
+    ],
+    "acc": 0.2812032585470085,
+    "acc_seeds": [
+     0.30852697649572647,
+     0.2786792200854701,
+     0.27988114316239315,
+     0.2769097222222222,
+     0.2620192307692308
+    ],
+    "births": [
+     47,
+     29,
+     33,
+     31,
+     23
+    ],
+    "deaths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "full_p25": {
+    "u_push": 39.6,
+    "u_push_seeds": [
+     43.0,
+     37.0,
+     36.0,
+     42.0,
+     40.0
+    ],
+    "u_after": 44.0,
+    "u_after_seeds": [
+     43.0,
+     45.0,
+     49.0,
+     42.0,
+     41.0
+    ],
+    "u_end": 44.2,
+    "u_end_seeds": [
+     43.0,
+     45.0,
+     49.0,
+     42.0,
+     42.0
+    ],
+    "probe": 66.60599827766418,
+    "probe_seeds": [
+     66.62999987602234,
+     66.86999797821045,
+     66.3599967956543,
+     66.61999821662903,
+     66.54999852180481
+    ],
+    "acc": 0.2001602564102564,
+    "acc_seeds": [
+     0.19557959401709402,
+     0.199352297008547,
+     0.21731436965811965,
+     0.1928752670940171,
+     0.19567975427350429
+    ],
+    "births": [
+     0,
+     8,
+     13,
+     0,
+     2
+    ],
+    "deaths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "full_p50": {
+    "u_push": 40.0,
+    "u_push_seeds": [
+     37.0,
+     39.0,
+     42.0,
+     39.0,
+     43.0
+    ],
+    "u_after": 40.0,
+    "u_after_seeds": [
+     37.0,
+     39.0,
+     42.0,
+     39.0,
+     43.0
+    ],
+    "u_end": 40.0,
+    "u_end_seeds": [
+     37.0,
+     39.0,
+     42.0,
+     39.0,
+     43.0
+    ],
+    "probe": 67.15199828147888,
+    "probe_seeds": [
+     66.78999662399292,
+     67.3200011253357,
+     67.23999977111816,
+     67.50999689102173,
+     66.8999969959259
+    ],
+    "acc": 0.18657852564102564,
+    "acc_seeds": [
+     0.17735042735042736,
+     0.18139022435897437,
+     0.19103899572649571,
+     0.1870659722222222,
+     0.19604700854700854
+    ],
+    "births": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "deaths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "crop_p25": {
+    "u_push": 24.333333333333332,
+    "u_push_seeds": [
+     23.0,
+     25.0,
+     25.0
+    ],
+    "u_after": 51.666666666666664,
+    "u_after_seeds": [
+     56.0,
+     52.0,
+     47.0
+    ],
+    "u_end": 51.666666666666664,
+    "u_end_seeds": [
+     56.0,
+     52.0,
+     47.0
+    ],
+    "probe": 36.443331837654114,
+    "probe_seeds": [
+     36.04999780654907,
+     36.78999841213226,
+     36.489999294281006
+    ],
+    "acc": 0.22403623575498577,
+    "acc_seeds": [
+     0.2436565170940171,
+     0.22542735042735043,
+     0.20302483974358973
+    ],
+    "births": [
+     33,
+     27,
+     22
+    ],
+    "deaths": [
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "may_claim": [
+  "a push of weight 0.3 at epoch 10 still brings at least 20 new symbols into use on average (full augmentation)",
+  "a push at epoch 25, 50 brings fewer than 20 new symbols into use on average (full augmentation)",
+  "later pushes reach fewer symbols: the push at epoch 10 brings at least 20 more new symbols than the push at epoch 50",
+  "after a push the count is constant again within ten epochs (within 3 symbols of its final value in every run)"
+ ],
+ "never_claim": [
+  "that a push changes only the symbols in use: while 0.3 applies, the backbone's gradient changes too",
+  "that the end of the window is a property of the epoch rather than of the learning-rate phase or of the training so far",
+  "anything beyond CIFAR-10, one word of V = 128, this recipe, 100 epochs and a push to weight 0.3",
+  "a mechanism"
+ ]
+}

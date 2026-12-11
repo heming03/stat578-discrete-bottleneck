@@ -1,0 +1,21 @@
+# Block CB (2026-11-27): is the CIFAR-10 interaction a matter of how many symbols the word uses?  train_game.py with the usage-balance weight 0.3 / 0.1; 20 runs; registration in report/REPORT_NOTES.md
+cb_V128_full_b0.3_s0 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 0
+cb_V128_crop_b0.3_s0 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 0
+cb_V128_full_b0.1_s0 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 0
+cb_V128_crop_b0.1_s0 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 0
+cb_V128_full_b0.3_s1 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 1
+cb_V128_crop_b0.3_s1 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 1
+cb_V128_full_b0.1_s1 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 1
+cb_V128_crop_b0.1_s1 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 1
+cb_V128_full_b0.3_s2 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 2
+cb_V128_crop_b0.3_s2 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 2
+cb_V128_full_b0.1_s2 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 2
+cb_V128_crop_b0.1_s2 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 2
+cb_V128_full_b0.3_s3 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 3
+cb_V128_crop_b0.3_s3 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 3
+cb_V128_full_b0.1_s3 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 3
+cb_V128_crop_b0.1_s3 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 3
+cb_V128_full_b0.3_s4 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 4
+cb_V128_crop_b0.3_s4 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.3 --balance_mode all --seed 4
+cb_V128_full_b0.1_s4 --aug full --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 4
+cb_V128_crop_b0.1_s4 --aug crop --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.1 --balance_mode all --seed 4

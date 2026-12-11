@@ -1,0 +1,63 @@
+POST HOC readouts of block CB (descriptive; the registered measure is the Sender's linear probe)
+
+(a) the interaction I(w) = (full_w - crop_w) - (cont - crop_cont), points, per readout [95% t over the five seeds]; last column I(0.01) - I(0.3)
+  sender linear (registered)  I(0.01) +12.28 [+11.06, +13.51]  I(0.1) +12.38 [+11.67, +13.09]  I(0.3) +11.92 [+11.49, +12.35]  shrink  +0.36 [-0.88, +1.60]
+  sender MLP                  I(0.01) +13.53 [+12.75, +14.32]  I(0.1) +12.57 [+11.13, +14.01]  I(0.3) +12.43 [+12.03, +12.84]  shrink  +1.10 [+0.38, +1.82]
+  sender kNN                  I(0.01) +10.07 [+8.29, +11.84]  I(0.1)  +7.81 [+7.01, +8.60]  I(0.3)  +6.88 [+5.73, +8.03]  shrink  +3.18 [+1.20, +5.16]
+  receiver linear             I(0.01) +10.01 [+8.78, +11.24]  I(0.1)  +6.29 [+5.19, +7.39]  I(0.3)  +6.04 [+5.63, +6.44]  shrink  +3.97 [+2.65, +5.29]
+  receiver MLP                I(0.01)  +9.92 [+7.84, +12.01]  I(0.1)  +6.09 [+5.11, +7.07]  I(0.3)  +5.86 [+4.80, +6.92]  shrink  +4.06 [+2.88, +5.25]
+  receiver kNN                I(0.01) +10.23 [+8.33, +12.13]  I(0.1)  +6.85 [+6.44, +7.26]  I(0.3)  +6.83 [+5.90, +7.76]  shrink  +3.40 [+0.65, +6.15]
+
+(b) cell means (crop and full), with the untrained backbones
+  sender linear (registered)  untrained  43.24 | full 0.01  67.10 | crop 0.01  37.46 | full 0.1  69.46 | crop 0.1  39.72 | full 0.3  69.36 | crop 0.3  40.09 | full cont  78.40 | crop cont  61.05
+  sender MLP                  untrained  46.41 | full 0.01  66.63 | crop 0.01  36.53 | full 0.1  68.96 | crop 0.1  39.83 | full 0.3  68.87 | crop 0.3  39.87 | full cont  79.53 | crop cont  62.96
+  sender kNN                  untrained  34.34 | full 0.01  63.91 | crop 0.01  32.16 | full 0.1  67.50 | crop 0.1  38.01 | full 0.3  67.63 | crop 0.3  39.06 | full cont  78.22 | crop cont  56.54
+  receiver linear             untrained  43.31 | full 0.01  73.50 | crop 0.01  46.49 | full 0.1  74.68 | crop 0.1  51.39 | full 0.3  74.94 | crop 0.3  51.90 | full cont  78.46 | crop cont  61.46
+  receiver MLP                untrained  46.28 | full 0.01  72.98 | crop 0.01  46.27 | full 0.1  74.47 | crop 0.1  51.60 | full 0.3  74.31 | crop 0.3  51.66 | full cont  79.95 | crop cont  63.16
+  receiver kNN                untrained  34.39 | full 0.01  67.71 | crop 0.01  36.35 | full 0.1  70.04 | crop 0.1  42.06 | full 0.3  70.26 | crop 0.3  42.31 | full cont  78.18 | crop cont  57.06
+  sender color_r2             untrained  0.972 | full 0.01  0.561 | crop 0.01  0.238 | full 0.1  0.562 | crop 0.1  0.488 | full 0.3  0.559 | crop 0.3  0.484 | full cont  0.767 | crop cont  0.932
+  receiver color_r2           untrained  0.972 | full 0.01  0.742 | crop 0.01  0.355 | full 0.1  0.740 | crop 0.1  0.729 | full 0.3  0.735 | crop 0.3  0.719 | full cont  0.769 | crop cont  0.935
+  sender eff_rank             untrained  2.904 | full 0.01 50.327 | crop 0.01 31.307 | full 0.1 72.914 | crop 0.1 88.114 | full 0.3 80.422 | crop 0.3 92.087 | full cont 61.318 | crop cont 79.434
+  symbol class nats           full 0.01  0.660 | crop 0.01  0.179 | full 0.1  0.909 | crop 0.1  0.312 | full 0.3  0.929 | crop 0.3  0.375
+  symbols used                full 0.01 39.400 | crop 0.01 22.600 | full 0.1 121.800 | crop 0.1 80.000 | full 0.3 128.000 | crop 0.3 124.400
+  symbol perplexity           full 0.01 37.962 | crop 0.01 22.129 | full 0.1 115.718 | crop 0.1 78.274 | full 0.3 123.361 | crop 0.3 121.395
+
+(c) crop-only at w = 0.3 minus w = 0.01, paired: sender linear (registered) +2.626 [+1.287, +3.965]; receiver linear +5.412 [+4.096, +6.728]; sender color_r2 +0.246 [+0.201, +0.291]; receiver color_r2 +0.364 [+0.316, +0.412]; symbol class nats +0.196 [+0.189, +0.204]; 
+    full at w = 0.3 minus w = 0.01, paired:      sender linear (registered) +2.264 [+1.407, +3.121]; receiver linear +1.440 [+0.862, +2.018]; sender color_r2 -0.003 [-0.015, +0.010]; receiver color_r2 -0.008 [-0.028, +0.012]; symbol class nats +0.269 [+0.241, +0.297]; 
+
+(e) derived numbers for the report: share of I(0.01) that remains at w = 0.3 (percent, point estimates) per readout; the Sender linear gap full - crop at w = 0.3; clean-test game accuracy (percent) at w = 0.3
+  sender linear (registered) 97%  sender MLP 92%  sender kNN 68%  receiver linear 60%  receiver MLP 59%  receiver kNN 67%  | min 59%
+  gap 29.3 points; game full 41.2, crop 43.1
+
+
+(d) trajectories: symbols used and game test accuracy at epochs 4, 9, 19, 49, 99 (0-based, where logged), and non-finite losses
+  V128_s0                rows 100  non-finite 0  used   38   38   38   38   38  test_acc 0.136 0.145 0.158 0.173 0.175  final loss 3.106
+  V128_s1                rows 100  non-finite 0  used   42   42   42   42   42  test_acc 0.137 0.171 0.145 0.191 0.189  final loss 3.044
+  V128_s2                rows 100  non-finite 0  used   35   35   35   35   35  test_acc 0.150 0.148 0.155 0.164 0.165  final loss 3.152
+  V128_s3                rows 100  non-finite 0  used   39   39   39   39   39  test_acc 0.146 0.169 0.173 0.173 0.175  final loss 3.090
+  V128_s4                rows 100  non-finite 0  used   43   43   43   43   43  test_acc 0.167 0.179 0.185 0.188 0.196  final loss 3.000
+  crop_V128_s0           rows 100  non-finite 0  used   21   21   21   21   21  test_acc 0.116 0.096 0.107 0.096 0.085  final loss 3.306
+  crop_V128_s1           rows 100  non-finite 0  used   24   24   24   24   24  test_acc 0.114 0.130 0.125 0.104 0.113  final loss 3.173
+  crop_V128_s2           rows 100  non-finite 0  used   23   23   23   23   23  test_acc 0.116 0.112 0.121 0.115 0.101  final loss 3.231
+  crop_V128_s3           rows 100  non-finite 0  used   21   21   21   21   21  test_acc 0.121 0.120 0.104 0.097 0.089  final loss 3.307
+  crop_V128_s4           rows 100  non-finite 0  used   24   24   24   24   24  test_acc 0.114 0.124 0.123 0.110 0.101  final loss 3.203
+  cb_V128_full_b0.1_s0   rows 100  non-finite 0  used  122  122  122  122  122  test_acc 0.289 0.281 0.363 0.370 0.403  final loss 2.389
+  cb_V128_full_b0.1_s1   rows 100  non-finite 0  used  120  121  121  121  121  test_acc 0.282 0.290 0.329 0.359 0.399  final loss 2.407
+  cb_V128_full_b0.1_s2   rows 100  non-finite 0  used  123  126  126  126  126  test_acc 0.300 0.291 0.336 0.373 0.414  final loss 2.364
+  cb_V128_full_b0.1_s3   rows 100  non-finite 0  used  119  120  120  120  120  test_acc 0.297 0.341 0.285 0.367 0.402  final loss 2.401
+  cb_V128_full_b0.1_s4   rows 100  non-finite 0  used  120  120  120  120  120  test_acc 0.271 0.361 0.340 0.364 0.401  final loss 2.394
+  cb_V128_crop_b0.1_s0   rows 100  non-finite 0  used   80   80   80   80   80  test_acc 0.319 0.324 0.306 0.292 0.306  final loss 2.383
+  cb_V128_crop_b0.1_s1   rows 100  non-finite 0  used   81   81   81   81   81  test_acc 0.325 0.327 0.299 0.294 0.311  final loss 2.354
+  cb_V128_crop_b0.1_s2   rows 100  non-finite 0  used   77   77   77   77   77  test_acc 0.316 0.309 0.305 0.284 0.298  final loss 2.440
+  cb_V128_crop_b0.1_s3   rows 100  non-finite 0  used   83   83   83   83   83  test_acc 0.320 0.346 0.311 0.294 0.314  final loss 2.335
+  cb_V128_crop_b0.1_s4   rows 100  non-finite 0  used   79   79   79   79   79  test_acc 0.340 0.326 0.292 0.280 0.306  final loss 2.394
+  cb_V128_full_b0.3_s0   rows 100  non-finite 0  used  127  128  128  128  128  test_acc 0.219 0.315 0.333 0.378 0.412  final loss 2.582
+  cb_V128_full_b0.3_s1   rows 100  non-finite 0  used  124  128  128  128  128  test_acc 0.268 0.347 0.360 0.379 0.412  final loss 2.584
+  cb_V128_full_b0.3_s2   rows 100  non-finite 0  used  125  128  128  128  128  test_acc 0.288 0.351 0.374 0.385 0.416  final loss 2.581
+  cb_V128_full_b0.3_s3   rows 100  non-finite 0  used  126  128  128  128  128  test_acc 0.327 0.331 0.359 0.383 0.410  final loss 2.598
+  cb_V128_full_b0.3_s4   rows 100  non-finite 0  used  126  128  128  128  128  test_acc 0.295 0.356 0.355 0.357 0.410  final loss 2.590
+  cb_V128_crop_b0.3_s0   rows 100  non-finite 0  used  123  124  124  124  124  test_acc 0.393 0.445 0.388 0.412 0.438  final loss 2.123
+  cb_V128_crop_b0.3_s1   rows 100  non-finite 0  used  123  123  123  123  123  test_acc 0.418 0.404 0.407 0.390 0.428  final loss 2.141
+  cb_V128_crop_b0.3_s2   rows 100  non-finite 0  used  125  125  125  125  125  test_acc 0.410 0.425 0.410 0.405 0.430  final loss 2.143
+  cb_V128_crop_b0.3_s3   rows 100  non-finite 0  used  125  126  126  126  126  test_acc 0.430 0.436 0.395 0.399 0.429  final loss 2.112
+  cb_V128_crop_b0.3_s4   rows 100  non-finite 0  used  124  124  124  124  124  test_acc 0.422 0.446 0.398 0.405 0.430  final loss 2.118

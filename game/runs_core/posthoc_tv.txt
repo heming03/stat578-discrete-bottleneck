@@ -1,0 +1,43 @@
+POST HOC, block TV
+(1) arm means: soft overlap (cross, self, unrelated) and winner kept (share, unrelated), each normalised to 0 = unrelated, 1 = unchanged
+  arm        pair     |  cross   self  unrel    SOFT |   kept  unrel    HARD
+  FFr        25-26    |  0.208  0.244  0.027   0.833 |  0.384  0.027   0.367
+  FFr        50-51    |  0.238  0.250  0.026   0.943 |  0.497  0.027   0.483
+  FFr        99-final |  0.251  0.252  0.027   0.995 |  0.805  0.027   0.800
+  CCr        25-26    |  0.211  0.289  0.045   0.679 |  0.323  0.045   0.290
+  CCr        50-51    |  0.249  0.288  0.045   0.840 |  0.377  0.045   0.348
+  CCr        99-final |  0.283  0.286  0.045   0.989 |  0.682  0.045   0.667
+  FCr        25-26    |  0.211  0.247  0.028   0.838 |  0.398  0.028   0.381
+  FCr        50-51    |  0.229  0.252  0.027   0.897 |  0.468  0.028   0.453
+  FCr        99-final |  0.248  0.251  0.027   0.988 |  0.737  0.027   0.729
+  CFr        25-26    |  0.202  0.289  0.047   0.642 |  0.286  0.044   0.253
+  CFr        50-51    |  0.157  0.287  0.046   0.459 |  0.195  0.045   0.156
+  CFr        99-final |  0.296  0.298  0.050   0.994 |  0.788  0.051   0.776
+  FF         25-26    |  0.199  0.242  0.026   0.801 |  0.371  0.026   0.354
+  FF         50-51    |  0.220  0.250  0.026   0.868 |  0.413  0.027   0.397
+  FF         99-final |  0.247  0.249  0.025   0.993 |  0.836  0.026   0.832
+  CC         25-26    |  0.211  0.283  0.044   0.697 |  0.336  0.045   0.305
+  CC         50-51    |  0.223  0.283  0.044   0.748 |  0.339  0.043   0.310
+  CC         99-final |  0.282  0.287  0.044   0.983 |  0.738  0.045   0.725
+  full_b0.3  25-26    |  0.113  0.131  0.008   0.853 |  0.392  0.009   0.387
+  full_b0.3  50-51    |  0.140  0.155  0.008   0.901 |  0.424  0.008   0.419
+  full_b0.3  99-final |  0.173  0.174  0.008   0.996 |  0.876  0.008   0.875
+  range over arms, 25-26: soft 0.64 to 0.85, hard 0.25 to 0.39
+  range over arms, 50-51: soft 0.46 to 0.94, hard 0.16 to 0.48
+  range over arms, 99-final: soft 0.98 to 1.00, hard 0.67 to 0.88
+(2) arm means of the runs' median gap between the two largest logits, and of the softmax's effective number of symbols
+  arm                      25                26                50                51                99             final
+  FFr            0.041 /  4.1       0.04 /  4.1     0.0041 /  4.0      0.012 /  4.0     0.0011 /  4.0    0.00099 /  4.0
+  CCr            0.016 /  3.5      0.014 /  3.5    0.00065 /  3.5     0.0057 /  3.5    0.00029 /  3.5    0.00024 /  3.5
+  FCr            0.041 /  4.1      0.036 /  4.0     0.0037 /  3.9      0.011 /  4.0    0.00071 /  4.0    0.00064 /  4.0
+  CFr            0.016 /  3.5      0.014 /  3.5    0.00069 /  3.5       0.01 /  3.5     0.0006 /  3.4    0.00055 /  3.4
+  FF             0.049 /  4.2      0.046 /  4.1      0.018 /  4.0      0.016 /  4.0    0.00063 /  4.0    0.00062 /  4.0
+  CC              0.02 /  3.5      0.018 /  3.5      0.007 /  3.5     0.0073 /  3.5    0.00018 /  3.5    0.00016 /  3.5
+  full_b0.3       0.15 /  7.7       0.14 /  7.6       0.08 /  6.4      0.075 /  6.5      0.028 /  5.7      0.027 /  5.8
+  epoch 25    median gap over arms 0.016 to 0.15 (weight 0.01 arms 0.016 to 0.049)
+  epoch 26    median gap over arms 0.014 to 0.14 (weight 0.01 arms 0.014 to 0.046)
+  epoch 50    median gap over arms 0.00065 to 0.08 (weight 0.01 arms 0.00065 to 0.018)
+  epoch 51    median gap over arms 0.0057 to 0.075 (weight 0.01 arms 0.0057 to 0.016)
+  epoch 99    median gap over arms 0.00018 to 0.028 (weight 0.01 arms 0.00018 to 0.0011)
+  epoch final median gap over arms 0.00016 to 0.027 (weight 0.01 arms 0.00016 to 0.00099)
+(3) synthetic base runs with a symbol new after step 1,000, by cell: syn12_d4c_B 2/5, syn12_d4x_B 2/5, syn12_e60_B 1/5, syn13_cs_V48_B 0/5, syn13_cs_V96_B 0/5, syn14_d4c_T12_B 1/5, syn14_d4c_T6_B 3/5

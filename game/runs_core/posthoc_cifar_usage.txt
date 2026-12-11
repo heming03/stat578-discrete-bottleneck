@@ -1,0 +1,31 @@
+POST HOC, EXPLORATORY: the number of symbols that the CIFAR-10 word uses, and the Sender's linear probe
+
+A. The headline cells (full policy against crop and flip only); used = distinct symbols on the test set
+  V = 4     full: used 4.0 [4 4 4 4 4] (first evaluation, epoch 4: 4.0 [4 4 4 4 4])
+            crop: used 3.8 [4 4 4 3 4] (first evaluation: 3.8 [4 4 4 3 4])
+            probe full 46.5 [51.2 45.7 44.7 45.7 45], crop 30.3 [30.6 28 28.8 35 29.1]
+  V = 128   full: used 39.4 [38 42 35 39 43] (first evaluation, epoch 4: 39.4 [38 42 35 39 43])
+            crop: used 22.6 [21 24 23 21 24] (first evaluation: 22.6 [21 24 23 21 24])
+            probe full 67.1 [67.3 67.3 67 67.3 66.6], crop 37.5 [38.4 38.2 36.1 37 37.6]
+  V = 2048  full: used 242.8 [239 239 247 244 245] (first evaluation, epoch 4: 231.2 [236 233 232 223 232])
+            crop: used 190.2 [190 185 191 190 195] (first evaluation: 187.0 [187 183 190 184 191])
+            probe full 70.2 [69.9 70 70.2 70.4 70.4], crop 41.4 [42.1 41.5 41.7 42 39.6]
+
+B. The same policy (full), the number of symbols used moved by the usage-balance weight (the balance loss is part of the recipe, so this changes the loss as well as the usage)
+  V = 128, full policy
+    balance 0.003 n=2  used 16.5 [14 19]                 probe 63.1 [62.3 63.8]
+    balance 0.01  n=5  used 39.4 [38 42 35 39 43]        probe 67.1 [67.3 67.3 67 67.3 66.6]
+    balance 0.03  n=2  used 72.0 [72 72]                 probe 68.0 [68.1 67.9]
+  V = 2048, full policy
+    balance 0.01  n=5  used 242.8 [239 239 247 244 245]  probe 70.2 [69.9 70 70.2 70.4 70.4]
+    balance 0.03  n=1  used 576.0 [576]                  probe 69.9 [69.9]
+    balance 0.1   n=2  used 1625.5 [1669 1582]           probe 70.8 [70.7 70.8]
+    balance 0.3   n=2  used 2012.0 [2009 2015]           probe 68.6 [69 68.1]
+
+C. Within-cell relation (headline cells, seeds): correlation of the probe with the symbols used
+  V = 4     full n=5  r = undefined (all seeds use the same number)
+  V = 4     crop n=5  r = -0.94
+  V = 128   full n=5  r = -0.31
+  V = 128   crop n=5  r = -0.01
+  V = 2048  full n=5  r = 0.76
+  V = 2048  crop n=5  r = -0.62

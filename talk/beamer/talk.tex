@@ -1,0 +1,525 @@
+% Talk for STAT 578 (Fall 2026), Heming Liu.  Beamer, Illinois theme (beamerthemeIllinoisTalk.sty).
+%   audience version:  pdflatex talk.tex                          -> talk.pdf          (no notes)
+%   script version:    python3 make_script.py                     -> talk_script.pdf   (each slide with its speaker notes; see build.sh)
+% The speaker script lives in notes_v2.json (gen_notes.py turns it into notes_gen.tex).
+% Pictures: make_imagenet_images.py (ImageNet photos, the paper part) and make_images.py (CIFAR-10, our part); charts: make_beamer_figs.py.
+\documentclass[aspectratio=169,11pt,t]{beamer}
+\usetheme{IllinoisTalk}
+\input{notes_gen.tex}
+\newcommand{\notetext}[1]{\csname notetext@#1\endcsname}
+\setbeameroption{hide notes}   % the speaker script is printed by make_script.py (talk_script.pdf), not by Beamer
+
+\title{What Does a Network Learn to See When It Can Say Only One Word?}
+\subtitle{A paper by Dess\`{\i}, Kharitonov \& Baroni (NeurIPS 2021), and a question it leaves open}
+\renewcommand{\talkdate}{November 18, 2026}
+
+% ---------------------------------------------------------------- drawing helpers: absolute page coordinates in cm, y pointing DOWN
+\newcommand{\ovstart}{\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},x=1cm,y=-1cm]}
+\newcommand{\ovend}{\end{tikzpicture}}
+\tikzset{
+  >={Stealth[length=2mm,width=1.7mm]},
+  pic/.style={inner sep=0pt,draw=ilstormC,line width=0.4pt},
+  picb/.style={inner sep=0pt,draw=ilorange,line width=1.8pt},
+  net/.style={fill=ilblue,text=white,rounded corners=2.5pt,inner sep=3pt,align=center,font=\fs{8.5}{10}\montsb,minimum height=0.95cm,minimum width=1.7cm},
+  token/.style={fill=ilorange,text=white,rounded corners=3pt,inner sep=3pt,align=center,font=\fs{11}{12}\montb,minimum height=0.75cm,minimum width=1.5cm},
+  lab/.style={font=\fs{7.5}{9}\sans,text=ilstorm,align=center},
+  labl/.style={font=\fs{7.5}{9}\sans,text=ilstorm,align=left,anchor=west},
+  arr/.style={->,line width=0.9pt,draw=ilblue},
+  arro/.style={->,line width=0.9pt,draw=ilorange},
+  pill/.style={fill=ilblue,text=white,rounded corners=6pt,inner xsep=7pt,inner ysep=2.5pt,font=\fs{7.5}{9}\montsb},
+  pillo/.style={fill=ilorange,text=white,rounded corners=6pt,inner xsep=7pt,inner ysep=2.5pt,font=\fs{7.5}{9}\montsb},
+  pillw/.style={draw=ilblue,line width=0.6pt,text=ilblue,rounded corners=6pt,inner xsep=7pt,inner ysep=2.5pt,font=\fs{7.5}{9}\montsb},
+  banner/.style={anchor=west,fill=ilblue,rounded corners=3pt,text=white,inner xsep=10pt,inner ysep=6pt,text width=13.7cm,align=left,font=\color{white}\fs{10.5}{13}\sans},
+  note/.style={anchor=west,fill=ilorangeT,rounded corners=2pt,inner xsep=9pt,inner ysep=5pt,text width=13.7cm,align=left,font=\fs{10}{12.5}\sans},
+}
+% a photo in a thin grey frame (\photo) or an orange one (\photob): \photo{x}{y}{width in cm}{file in inet/ (ImageNet) }
+\newcommand{\photo}[4]{\node[pic] at ({#1},{#2}) {\includegraphics[width=#3 cm]{inet/#4.jpg}};}
+\newcommand{\photob}[4]{\node[picb] at ({#1},{#2}) {\includegraphics[width=#3 cm]{inet/#4.jpg}};}
+% a vector of numbers drawn as five coloured squares (a continuous message)
+\newcommand{\vecbox}[2]{\foreach \cc [count=\ii from 0] in {ilarches,ilindustrial,ilblue!60,ilarches!60,ilindustrial!70}{\fill[\cc] ({#1-0.75+\ii*0.31},{#2-0.14}) rectangle ++(0.27,0.28);}}
+% a card with a big number on top and a short text below: \statcard{x}{y}{width}{height}{number}{text}
+\newcommand{\statcard}[6]{%
+  \node[anchor=north west,fill=ilblueT,rounded corners=2pt,minimum width=#3 cm,minimum height=#4 cm] at (#1,#2) {};
+  \fill[ilorange] (#1,#2) rectangle ++(0.09,#4);
+  \node[anchor=west,font=\fs{16}{18}\montb,text=ilblue] at ({#1+0.28},{#2+0.45}) {#5};
+  \node[anchor=north west,text width={(#3-0.55)*1cm},align=left,font=\fs{8.4}{10.2}\sans,inner sep=0pt] at ({#1+0.28},{#2+0.85}) {#6};}
+% one row of the "what makes the setup unusual" list: \ingrow{y}{height}{label}{text}
+\newcommand{\ingrow}[4]{%
+  \node[anchor=west,text width=2.9cm,align=left,font=\fs{8}{9.5}\montsb,text=ilstorm,inner sep=0pt] at (0.8,{#1+#2/2}) {#3};
+  \node[anchor=north west,fill=ilblueT,rounded corners=2pt,inner xsep=12pt,inner ysep=4pt,text width=6.5cm,minimum height=#2 cm,align=left,font=\fs{10.5}{13}\sans,text=black] at (3.9,#1) {#4};
+  \fill[ilorange] (3.9,#1) rectangle ++(0.09,#2);}
+\newcommand{\bul}{\textcolor{ilorange}{\rule{0.8ex}{0.8ex}}\hspace{0.5em}}
+
+\begin{document}
+% ================================================================ 1  title
+\begin{frame}[plain]
+\titlepage
+\ovstart
+  \foreach \ii/\f in {0/p_beagle,1/p_goldfinch,2/p_monarch,3/p_zebra,4/p_sports,5/p_speedboat,6/p_daisy,7/p_strawberry,8/p_airliner,9/p_train}{
+    \node[inner sep=0pt,draw=white,line width=0.5pt,anchor=west] at ({1.4+\ii*1.34},7.85) {\includegraphics[width=1.24cm]{inet/\f.jpg}};}
+  \node[anchor=south east,inner sep=0pt,font=\fs{8}{9}\sans,text=ilstormB] at (15.2,8.7) {\insertframenumber};
+\ovend
+\end{frame}
+\note{\notetext{title}}
+
+% ================================================================ 2  hook
+\section{Idea}
+\begin{frame}{Describe a picture with one word}
+\ovstart
+  \node[pill] at (2.55,2.0) {SENDER};
+  \photo{2.55}{3.7}{2.7}{h_sender}
+  \node[lab] at (2.55,5.35) {sees one picture};
+  \draw[arr] (4.1,3.7) -- (5.2,3.7);
+  \node[token,minimum width=2.2cm,minimum height=1.2cm,font=\fs{22}{24}\montb] at (6.55,3.7) {1137};
+  \node[lab] at (6.55,4.7) {\textbf{one} word\\out of 2,048};
+  \draw[arr] (7.9,3.7) -- (8.7,3.7);
+  \node[pillo] at (12.05,2.0) {RECEIVER};
+  \foreach \f [count=\n] in {c_goldfinch,c_sports,c_daisy,c_liner,c_shepherd,c_zebra,c_airliner,h_receiver,c_jay,c_strawberry,c_minivan,c_monarch,c_speedboat,c_eagle,c_convertible}{
+    \pgfmathtruncatemacro{\col}{mod(\n-1,5)}\pgfmathtruncatemacro{\row}{int((\n-1)/5)}
+    \ifnum\n=8
+      \photob{9.5+\col*1.2}{2.95+\row*1.2}{1.08}{\f}
+    \else
+      \photo{9.5+\col*1.2}{2.95+\row*1.2}{1.08}{\f}
+    \fi}
+  \node[lab] at (11.9,6.3) {\ldots\ 128 pictures in all, each in its own random view.\\Which one did the Sender see?};
+  \node[banner] at (0.8,7.55) {\textbf{No labels.} The only teacher is whether the Receiver finds the picture.\\[2pt]{\sansl\fs{9}{11}Dess\`{\i}, Kharitonov \& Baroni (NeurIPS 2021) trained two CNNs this way on ImageNet. Surprise: the Sender's vision ends up close to SimCLR's.}};
+\ovend
+\end{frame}
+\note{\notetext{hook}}
+
+% ================================================================ 3  the game
+\section{The paper}
+\begin{frame}{The referential game}
+\ovstart
+  \node[pill] at (2.0,2.05) {TARGET PICTURE};
+  \photo{2.0}{3.55}{2.1}{h_sender}
+  \node[lab] at (2.0,4.95) {one random\\view};
+  \draw[arr] (3.2,3.55) -- (4.0,3.55);
+  \node[net,minimum width=1.9cm,minimum height=1.15cm] (S) at (5.0,3.55) {Sender\\{\fs{7}{8}\sans a CNN}};
+  \draw[arr] (6.0,3.55) -- (6.95,3.55);
+  \node[token,minimum width=1.6cm,minimum height=0.85cm,font=\fs{13}{14}\montb] at (7.8,3.55) {1137};
+  \node[lab] at (7.8,2.75) {one word $m$\\out of $V$};
+  \draw[arr] (8.65,3.55) -- (9.55,3.55);
+  \node[net,minimum width=1.9cm,minimum height=1.15cm] (R) at (10.5,3.55) {Receiver\\{\fs{7}{8}\sans a CNN}};
+  \draw[arr] (11.5,3.55) -- (12.3,3.55);
+  \foreach \hh/\cc [count=\ii from 0] in {0.25/ilstormC,0.45/ilstormC,1.05/ilorange,0.35/ilstormC,0.3/ilstormC}{\fill[\cc] ({12.45+\ii*0.42},{4.15}) rectangle ++(0.32,-\hh);}
+  \node[lab] at (13.45,4.5) {cosine score of\\each candidate};
+  \node[lab,text=ilorange] at (14.2,2.55) {picks the\\highest};
+  \node[anchor=east,align=right,font=\fs{8.5}{10.5}\sans] at (5.9,6.3) {\textbf{128 candidates:}\\the target and 127 others\\from the batch, each in\\its own random view};
+  \foreach \f [count=\n] in {c_zebra,c_sports,h_receiver,c_jay,c_speedboat,c_daisy}{
+    \ifnum\n=3
+      \photob{6.7+\n*1.25}{6.3}{1.1}{\f}
+    \else
+      \photo{6.7+\n*1.25}{6.3}{1.1}{\f}
+    \fi}
+  \node[lab] at (14.85,6.3) {\ldots};
+  \draw[arr] (10.5,5.55) -- (R.south);
+  \node[font=\fs{8}{10}\montsb,text=ilblue,anchor=west] at (0.8,7.65) {Loss: cross-entropy of picking the target, the same family as SimCLR's InfoNCE.};
+  \node[labl,anchor=west] at (0.8,8.05) {Both CNNs start from scratch and see only pixels: 1.3M ImageNet photos, no labels, no pre-trained network.};
+\ovend
+\end{frame}
+\note{\notetext{game}}
+
+% ================================================================ 4  what makes the setup unusual
+\begin{frame}{What makes the setup unusual}
+\ovstart
+  \ingrow{2.1}{1.2}{THE EYES}{A CNN that starts from scratch: no pre-trained network, no labels.}
+  \ingrow{3.5}{1.2}{THE DATA}{1.3M ImageNet photos. The labels are never used.}
+  \ingrow{4.9}{1.2}{THE DISTRACTORS}{127 in every game, so the word has to say a lot.}
+  \ingrow{6.3}{1.2}{THE VIEWS}{Different random views for Sender and Receiver, so a pixel code is useless.}
+  \node[net,minimum width=1.5cm,minimum height=0.8cm] at (13.1,2.7) {CNN};
+  \node[lab,anchor=west,align=left] at (14.0,2.7) {random\\weights};
+  \foreach \f [count=\ii from 0] in {p_beagle,p_sports,p_goldfinch}{\node[pic] at ({12.55+\ii*1.0},4.1) {\includegraphics[width=0.9cm]{inet/\f.jpg}};}
+  \foreach \f [count=\ii from 0] in {c_zebra,h_receiver,c_daisy,c_jay}{\ifnum\ii=1 \node[picb] at ({12.55+\ii*0.75},5.5) {\includegraphics[width=0.62cm]{inet/\f.jpg}};\else \node[pic] at ({12.55+\ii*0.75},5.5) {\includegraphics[width=0.62cm]{inet/\f.jpg}};\fi}
+  \foreach \f [count=\ii from 0] in {h_v1,h_v2}{\node[pic] at ({12.9+\ii*1.15},6.9) {\includegraphics[width=0.95cm]{inet/\f.jpg}};}
+  \node[banner,minimum height=0.8cm,inner ysep=5pt,font=\color{white}\fs{9.5}{12}\sans] at (0.8,8.0) {\textbf{The paper asks two things.} Do the words work? What does the Sender's CNN learn to see?};
+\ovend
+\end{frame}
+\note{\notetext{prior}}
+
+% ================================================================ 5  two views, and the noise test
+\begin{frame}{Two random views of one picture}
+\ovstart
+  \node[pill,anchor=west] at (0.8,2.0) {ONE PHOTO, FOUR RANDOM VIEWS};
+  \foreach \f/\x/\y in {h_v1/1.95/3.35, h_v2/4.15/3.35, h_v3/1.95/5.55, h_v4/4.15/5.55}{\photo{\x}{\y}{2.0}{\f}}
+  \node[anchor=north west,text width=2.9cm,align=left,font=\fs{9}{11}\sans] at (5.5,2.55) {Random crop, colour change, blur: the recipe of SimCLR.\\[5pt]The Sender sees one view. The Receiver's candidates hold \textbf{another} view of the same picture.};
+  \node[pillo,anchor=west] at (9.2,2.0) {THE NOISE TEST};
+  \photo{10.0}{3.35}{1.55}{noise}
+  \node[lab] at (10.0,4.4) {random noise};
+  \node[anchor=north west,text width=3.9cm,align=left,font=\fs{9}{11}\sans] at (11.2,2.55) {Game accuracy on images like this, after training on real photos:};
+  \node[anchor=north west,inner sep=0pt] at (9.1,4.6) {\includegraphics[width=6.2cm]{figs/fig_noise.pdf}};
+  \node[banner,minimum height=0.8cm,inner ysep=5pt,font=\color{white}\fs{9.5}{12}\sans] at (0.8,8.0) {\textbf{Same pixels: a code about pixels wins.} Different views: the code must be about the object.};
+\ovend
+\end{frame}
+\note{\notetext{views}}
+
+% ================================================================ 6  SimCLR versus the game
+\begin{frame}{SimCLR with a word in the middle}
+\ovstart
+  \node[pillw,anchor=west] at (0.8,1.9) {SimCLR};
+  \photo{1.45}{2.85}{1.15}{h_sender}
+  \draw[arr] (2.1,2.85) -- (3.0,2.85);
+  \node[net,minimum width=1.6cm] at (3.9,2.85) {encoder};
+  \draw[arr] (4.7,2.85) -- (5.45,2.85);
+  \vecbox{6.25}{2.85}
+  \draw[<->,line width=0.9pt,draw=ilblue] (7.1,2.85) -- (8.9,2.85);
+  \node[lab,text=ilblue] at (8.0,2.5) {match within the batch};
+  \vecbox{9.75}{2.85}
+  \draw[arr] (11.3,2.85) -- (10.6,2.85);
+  \node[net,minimum width=1.6cm] at (12.1,2.85) {encoder};
+  \draw[arr] (13.55,2.85) -- (12.9,2.85);
+  \photo{14.2}{2.85}{1.15}{h_receiver}
+  \node[lab] at (8.0,3.5) {a continuous vector};
+  \node[pillo,anchor=west] at (0.8,4.0) {Referential game};
+  \photo{1.45}{4.95}{1.15}{h_sender}
+  \draw[arr] (2.1,4.95) -- (3.0,4.95);
+  \node[net,minimum width=1.6cm,draw=ilorange,line width=1.4pt] (SB) at (3.9,4.95) {Sender\\CNN};
+  \draw[arr] (4.7,4.95) -- (5.45,4.95);
+  \node[token,minimum width=1.4cm] at (6.25,4.95) {1137};
+  \draw[<->,line width=0.9pt,draw=ilblue] (7.1,4.95) -- (8.9,4.95);
+  \node[lab,text=ilblue] at (8.0,4.6) {match among 128};
+  \vecbox{9.75}{4.95}
+  \draw[arr] (11.3,4.95) -- (10.6,4.95);
+  \node[net,minimum width=1.6cm] at (12.1,4.95) {Receiver\\CNN};
+  \draw[arr] (13.55,4.95) -- (12.9,4.95);
+  \photo{14.2}{4.95}{1.15}{h_receiver}
+  \node[lab,text=ilorange] at (6.25,5.62) {\textbf{one} word};
+  \node[lab] at (9.75,5.62) {embedding};
+  \node[anchor=north,font=\fs{7.5}{9}\montsb,text=ilorange,align=center] at (3.9,5.6) {a vision network\\comes out};
+  \node[anchor=north west,fill=ilblueT,rounded corners=2pt,inner xsep=10pt,inner ysep=6pt,text width=6.7cm,minimum height=1.85cm,align=left,font=\fs{9.2}{11.6}\sans] at (0.8,6.45) {{\montsb\fs{7.5}{9}\color{ilblue}THE SAME}\\[3pt]\bul Two random views of one picture\\\bul A contrastive loss: find the match\\\bul Then: a linear probe on the network};
+  \node[anchor=north west,fill=ilorangeT,rounded corners=2pt,inner xsep=10pt,inner ysep=6pt,text width=6.7cm,minimum height=1.85cm,align=left,font=\fs{9.2}{11.6}\sans] at (8.3,6.45) {{\montsb\fs{7.5}{9}\color{ilorange}WHAT CHANGES}\\[5pt]{\fs{11.5}{14}\bul\textbf{One word} between the two views, not a vector}};
+\ovend
+\end{frame}
+\note{\notetext{simclr}}
+
+% ================================================================ 7  Gumbel-Softmax
+\begin{frame}{A word has no gradient}
+\ovstart
+  \def\logits{2.4,1.1,0.3,0.0,-0.4,-0.9,-1.3,-1.8}
+  \def\soft{0.246,0.190,0.129,0.107,0.083,0.094,0.088,0.062}
+  \node[font=\fs{8.5}{10}\montsb,text=ilblue] at (2.75,2.15) {Sender's scores};
+  \node[font=\fs{8.5}{10}\montsb,text=ilblue] at (8.0,2.15) {Training: a soft vector};
+  \node[font=\fs{8.5}{10}\montsb,text=ilorange] at (13.1,2.15) {Test: one hard word};
+  \draw[ilstormB,line width=0.5pt] (0.95,4.2) -- (4.65,4.2);
+  \foreach \val [count=\ii from 0] in \logits {\fill[ilblue] ({1.05+\ii*0.45},4.2) rectangle ++(0.34,{-0.52*\val});}
+  \draw[ilstormB,line width=0.5pt] (6.2,5.6) -- (9.8,5.6);
+  \foreach \val [count=\ii from 0] in \soft {\fill[ilarches] ({6.3+\ii*0.45},5.6) rectangle ++(0.34,{-3.0*\val});}
+  \draw[ilstormB,line width=0.5pt] (11.3,5.6) -- (14.9,5.6);
+  \foreach \val [count=\ii from 0] in {1,0,0,0,0,0,0,0}{\ifnum\ii=0 \fill[ilorange] ({11.4+\ii*0.45},5.6) rectangle ++(0.34,-3.0);\fi}
+  \foreach \ii in {1,...,8}{\node[font=\fs{6}{7}\sans,text=ilstorm] at ({0.95+0.45*\ii-0.28},5.8) {\ii};
+                           \node[font=\fs{6}{7}\sans,text=ilstorm] at ({6.2+0.45*\ii-0.28},5.8) {\ii};
+                           \node[font=\fs{6}{7}\sans,text=ilstorm] at ({11.3+0.45*\ii-0.28},5.8) {\ii};}
+  \node[font=\fs{7}{8}\sans,text=ilstorm] at (4.95,5.8) {\ldots};  \node[font=\fs{7}{8}\sans,text=ilstorm] at (10.2,5.8) {\ldots};  \node[font=\fs{7}{8}\sans,text=ilstorm] at (15.2,5.8) {\ldots};
+  \node[lab] at (2.8,6.25) {one score per word (2,048 in the paper)};
+  \node[lab,text=black] at (8.0,6.25) {all 2,048 numbers reach the Receiver:\\\textbf{a continuous message}};
+  \node[lab,text=black] at (13.1,6.25) {exactly \textbf{one} word};
+  \draw[arr] (4.95,3.5) -- (6.05,3.5);
+  \node[lab,text=ilblue] at (5.5,2.95) {$+$ noise,\\softmax, $\tau=5$};
+  \draw[arr] (10.2,3.5) -- (11.1,3.5);
+  \node[lab,text=ilblue] at (10.65,3.1) {argmax};
+  \node[note] at (0.8,7.62) {An argmax has zero gradient, so the paper trains with the soft vector (Gumbel-Softmax). \textbf{As far as we can tell, the channel is narrow only at test time.}};
+  \fill[ilorange] (0.8,7.25) rectangle ++(0.09,0.74);
+\ovend
+\end{frame}
+\note{\notetext{gumbel}}
+
+% ================================================================ 8  a word is a group of pictures
+\begin{frame}{A word is a group of pictures}
+\ovstart
+  \node[pill,anchor=west] at (0.8,2.0) {4 WORDS};
+  \foreach \x/\y/\w/\p/\q/\r in {
+      0.8/2.3/17/p_beagle/p_shepherd/p_husky,
+      4.2/2.3/802/p_speedboat/p_schooner/p_liner,
+      0.8/4.4/255/p_sports/p_convertible/p_minivan,
+      4.2/4.4/1930/p_goldfinch/p_jay/p_eagle}{
+    \node[anchor=north west,draw=ilstormC,line width=0.5pt,rounded corners=2pt,minimum width=3.3cm,minimum height=1.95cm] at (\x,\y) {};
+    \node[token,anchor=north west,minimum width=0.9cm,minimum height=0.5cm,font=\fs{8.5}{9}\montb] at ({\x+0.12},{\y+0.1}) {\w};
+    \foreach \f [count=\ii from 0] in {\p,\q,\r}{\node[pic,anchor=north west] at ({\x+0.12+\ii*1.0},{\y+0.75}) {\includegraphics[width=0.94cm]{inet/\f.jpg}};}}
+  \draw[arro] (7.6,4.3) -- (8.3,4.3);
+  \node[pillo,anchor=west] at (8.4,2.0) {2,048 WORDS};
+  \foreach \ii/\w/\p/\txt in {0/4/p_beagle/beagles, 1/55/p_shepherd/shepherds, 2/291/p_husky/huskies, 3/612/p_goldfinch/goldfinches, 4/1038/p_jay/blue jays, 5/77/p_sports/sports cars, 6/1402/p_convertible/convertibles, 7/906/p_speedboat/speedboats, 8/1801/p_schooner/schooners}{
+    \pgfmathtruncatemacro{\col}{mod(\ii,3)}\pgfmathtruncatemacro{\row}{int(\ii/3)}
+    \pgfmathsetmacro{\bx}{8.4+\col*2.3}\pgfmathsetmacro{\by}{2.3+\row*1.45}
+    \node[anchor=north west,draw=ilstormC,line width=0.5pt,rounded corners=2pt,minimum width=2.15cm,minimum height=1.3cm] at (\bx,\by) {};
+    \node[pic,anchor=north west] at ({\bx+0.1},{\by+0.1}) {\includegraphics[width=0.8cm]{inet/\p.jpg}};
+    \node[token,anchor=north west,minimum width=0.7cm,minimum height=0.4cm,font=\fs{7}{8}\montb] at ({\bx+1.05},{\by+0.1}) {\w};
+    \node[anchor=north west,font=\fs{7}{8}\sans,text=ilstorm,inner sep=0pt] at ({\bx+0.12},{\by+0.98}) {\txt};}
+  \node[labl,anchor=east,align=right] at (15.2,6.85) {Schematic: groups drawn by hand for illustration.};
+  \node[banner] at (0.8,7.75) {\textbf{One of $V$ words = one of $V$ groups.} The Receiver can only tell groups apart.\\[2pt]{\sansl\fs{9}{11}In the paper the words partly follow ImageNet categories (``birds on branches'', ``dogs indoors'').}};
+\ovend
+\end{frame}
+\note{\notetext{groups}}
+
+% ================================================================ 9  results: the game and the words
+\begin{frame}{The game works}
+\ovstart
+  \statcard{0.8}{2.0}{6.1}{1.95}{81.5\%}{game accuracy with 128 candidates (chance 0.8\%), on ImageNet validation photos}
+  \statcard{0.8}{4.05}{6.1}{1.95}{72.0\%}{on new categories: kinds of pictures that were never in the training set}
+  \statcard{0.8}{6.1}{6.1}{1.95}{2,042}{of the 2,048 words are used on the validation photos}
+  \node[anchor=west,font=\fs{9}{11}\montsb,text=ilblue] at (7.5,2.1) {Game accuracy with 128 candidates};
+  \node[anchor=north west,inner sep=0pt] at (7.5,2.4) {\includegraphics[width=7.6cm]{figs/fig_game_acc.pdf}};
+  \node[anchor=north west,fill=ilorangeT,rounded corners=2pt,inner xsep=9pt,inner ysep=6pt,text width=6.7cm,align=left,font=\fs{9.5}{12}\sans] at (7.5,6.1) {\textbf{The Receiver learns about the target only through this one word.}};
+  \fill[ilorange] (7.5,6.1) rectangle ++(0.09,1.15);
+\ovend
+\end{frame}
+\note{\notetext{words}}
+
+% ================================================================ 10  results: the vision system
+\begin{frame}{A vision system appears on the side}
+\ovstart
+  \node[anchor=north west,inner sep=0pt] at (0.8,2.15) {\includegraphics[width=9.0cm]{figs/fig_paper.pdf}};
+  \statcard{10.1}{2.0}{5.1}{1.95}{59.0\%}{linear probe on the frozen Sender, ImageNet. SimCLR 60.6\%, with labels 76.5\%}
+  \statcard{10.1}{4.1}{5.1}{1.95}{1 to 2}{points below SimCLR on all four benchmarks}
+  \statcard{10.1}{6.2}{5.1}{1.95}{no labels}{the Sender only ever played the word game}
+\ovend
+\end{frame}
+\note{\notetext{eyes}}
+
+% ================================================================ 11  the gap
+\section{Our question}
+\begin{frame}{What the paper leaves open}
+\ovstart
+  \node[anchor=north west,inner sep=0pt] at (0.8,1.9) {\includegraphics[width=7.8cm]{figs/fig_ceiling.pdf}};
+  \foreach \y/\n/\txt in {
+     2.45/1/{\textbf{Plenty of words.} 2,048 for 128 candidates; the smallest vocabulary tried was 512.},
+     3.95/2/{\textbf{Soft in training} (as far as we can tell): the Receiver gets a continuous vector, not a word.},
+     5.45/3/{\textbf{So we cannot tell:} is the vision result about communication, or is it just SimCLR with a wide channel?}}{
+    \node[circle,fill=ilorange,text=white,minimum size=0.62cm,inner sep=0pt,font=\fs{9}{10}\montb] at (9.15,\y) {\n};
+    \node[anchor=west,text width=5.3cm,align=left,font=\fs{9.5}{11.5}\sans] at (9.65,\y) {\txt};}
+  \node[banner] at (0.8,7.75) {\textbf{Our question.} With $V<N$ and a truly discrete message: what does the Sender's backbone \textcolor{ilorange}{\textbf{retain}}, and can a \textcolor{ilorange}{\textbf{linear reader}} get it?};
+\ovend
+\end{frame}
+\note{\notetext{gap}}
+
+% ================================================================ 12  our setting
+\begin{frame}{Our version: small and controllable}
+\ovstart
+  \node[pillo,anchor=west] at (0.8,2.05) {THE GAME};
+  \foreach \x/\y/\f in {1.45/3.15/c_airplane44,2.35/3.15/c_frog29,1.45/4.05/c_dog16,2.35/4.05/c_truck23}{\node[pic] at (\x,\y) {\includegraphics[width=0.82cm]{cifar/\f.png}};}
+  \node[lab] at (1.9,4.75) {CIFAR-10 images\\no labels};
+  \draw[arr] (3.15,3.6) -- (3.95,3.6);
+  \node[net,minimum width=2.0cm,minimum height=1.2cm] (S) at (5.1,3.6) {Sender};
+  \draw[arr] (6.15,3.6) -- (6.95,3.6);
+  \node[token,minimum width=2.7cm,minimum height=0.9cm,font=\fs{9.5}{11}\montb] at (8.35,3.6) {$V$ = 4 to 2,048};
+  \node[lab] at (8.35,4.5) {a truly hard word,\\also during training};
+  \draw[arr] (9.75,3.6) -- (10.5,3.6);
+  \node[net,minimum width=2.0cm,minimum height=1.2cm] at (11.6,3.6) {Receiver};
+  \draw[arr] (12.65,3.6) -- (13.3,3.6);
+  \node[lab,anchor=west,align=left] at (13.3,3.6) {picks 1 of\\$N=128$};
+  \node[lab,anchor=west,align=left] at (13.3,4.4) {5 seeds\\per $V$};
+  \node[pill,anchor=west] at (0.8,5.45) {HOW WE READ IT};
+  \node[net,minimum width=2.0cm,minimum height=1.0cm,draw=ilorange,line width=1.4pt] (SB) at (5.1,6.3) {Sender backbone\\{\fs{7}{8}\sans frozen}};
+  \draw[arro] (5.1,4.2) -- (5.1,5.8);
+  \draw[arr] (6.15,6.3) -- (7.0,6.3);
+  \node[draw=ilblue,line width=0.9pt,rounded corners=2.5pt,minimum width=2.4cm,minimum height=1.0cm,align=center,font=\fs{8.5}{10}\montsb,text=ilblue] at (8.25,6.3) {linear probe\\{\fs{7}{8}\sans CIFAR-10 labels}};
+  \draw[arr] (9.5,6.3) -- (10.3,6.3);
+  \node[font=\fs{8.5}{10}\montsb,text=ilblue,align=left,anchor=west] at (10.35,6.3) {accuracy of\\the backbone};
+  \fill[ilstormC] (2.2,7.8) rectangle (13.8,7.86);
+  \fill[ilstorm] (2.2,7.83) circle (0.1);  \fill[ilstorm] (13.8,7.83) circle (0.1);
+  \node[anchor=south,font=\fs{9}{10}\montb,text=ilstorm] at (2.2,7.52) {43.2\%};
+  \node[anchor=north,font=\fs{7.5}{9}\sans,text=ilstorm] at (2.2,7.98) {untrained network};
+  \node[anchor=south,font=\fs{9}{10}\montb,text=ilstorm] at (13.8,7.52) {78.4\%};
+  \node[anchor=north,font=\fs{7.5}{9}\sans,text=ilstorm,align=center] at (13.8,7.98) {continuous message\\(our control)};
+  \node[anchor=south,font=\fs{9.5}{11}\montsb,text=ilorange] at (8.0,7.42) {where will a discrete channel land?};
+\ovend
+\end{frame}
+\note{\notetext{setup}}
+
+% ================================================================ 13  finding 1
+\section{Findings}
+\begin{frame}{The vocabulary is a dial}{Our finding 1}
+\ovstart
+  \node[anchor=north west,inner sep=0pt] at (0.8,1.95) {\includegraphics[width=9.0cm]{figs/fig_sweep.pdf}};
+  \node[labl] at (0.8,7.78) {Small dots: single seeds (5 per $V$). Linear probe on the CIFAR-10 test images.};
+  \statcard{10.1}{2.0}{5.1}{1.95}{+15}{points from $V=10$ to $V=2048$, in all 5 seeds. Ten words could already name the ten classes}
+  \statcard{10.1}{4.1}{5.1}{1.95}{77\%}{of the gap between an untrained network and a continuous message is closed by 2,048 words}
+  \statcard{10.1}{6.2}{5.1}{1.95}{18\%}{game accuracy at $V=128$: the Receiver mostly loses, yet the backbone reaches 67\%}
+\ovend
+\end{frame}
+\note{\notetext{fone}}
+
+% ================================================================ 14  finding 2
+\begin{frame}{Words and bits at the same size}{Our finding 2}
+\ovstart
+  \node[anchor=north west,inner sep=0pt] at (0.8,1.95) {\includegraphics[width=9.6cm]{figs/fig_bits.pdf}};
+  \node[anchor=west,font=\fs{7.5}{9}\montsb,text=ilblue] at (10.75,2.05) {ONE WORD};
+  \foreach \ii in {0,...,4}{\ifnum\ii=2 \fill[ilorange] (10.75,{2.3+\ii*0.26}) rectangle ++(1.5,0.21);\else \draw[ilstormB,line width=0.5pt,fill=white] (10.75,{2.3+\ii*0.26}) rectangle ++(1.5,0.21);\fi}
+  \node[anchor=west,text width=2.6cm,align=left,font=\fs{8}{9.5}\sans] at (12.45,2.85) {one entry of a list\\of $V$ words ($\log_2 V$ bits)};
+  \node[anchor=west,font=\fs{7.5}{9}\montsb,text=ilorange] at (10.75,3.95) {$k$ BITS};
+  \foreach \b [count=\ii from 0] in {1,0,1,1,0,1,0,0}{\ifnum\b=1 \node[fill=ilorange,text=white,minimum size=0.42cm,inner sep=0pt,font=\fs{8}{9}\montsb] at ({10.97+\ii*0.47},4.4) {1};\else \node[draw=ilorange,line width=0.6pt,fill=white,text=ilorange,minimum size=0.42cm,inner sep=0pt,font=\fs{8}{9}\montsb] at ({10.97+\ii*0.47},4.4) {0};\fi}
+  \node[anchor=west,font=\fs{8}{9.5}\sans] at (10.75,4.88) {$k$ yes/no answers: $k$ bits};
+  \node[anchor=north west,text width=4.5cm,align=left,font=\fs{8.6}{10.6}\sans] at (10.75,5.25) {\bul\textbf{Same size, same recipe.} A word is ahead up to 11 bits. At 16 bits the bits are ahead.\\[3pt]\bul Forcing the Sender to use more words did not help.\\[3pt]\bul\textbf{Why: open.} We keep working on it.};
+  \node[labl] at (0.8,7.9) {Words up to $V=2048$: 5 seeds per point. Bits and larger $V$: 2 seeds. All runs: 100 epochs.};
+\ovend
+\end{frame}
+\note{\notetext{ftwo}}
+
+% ================================================================ 15  take-aways
+\section{Wrap-up}
+\begin{frame}{Take-aways}
+\ovstart
+  \foreach \y/\n/\idea/\obs in {
+     1.95/1/{The paper}/{A word game with no labels grows a vision system \textbf{close to SimCLR's} (59.0\% against 60.6\% on ImageNet), if the two networks see different views.},
+     3.55/2/{The dial}/{Narrow the vocabulary and the vision gets worse: \textbf{70.2\% at 2,048 words, 46.5\% at 4} (untrained 43.2\%, continuous message 78.4\%).},
+     5.15/3/{The format}/{A word is ahead at small sizes, but \textbf{at 16 bits the bits pull ahead} (100 epochs). Why is still open.}}{
+    \node[circle,fill=ilorange,text=white,minimum size=0.7cm,inner sep=0pt,font=\fs{10}{11}\montb] at (1.15,{\y+0.7}) {\n};
+    \node[anchor=west,text width=4.2cm,align=left,font=\fs{12}{14}\montsb,text=ilblue] at (1.65,{\y+0.7}) {\idea};
+    \draw[arro] (5.7,{\y+0.7}) -- (6.5,{\y+0.7});
+    \node[anchor=north west,fill=ilblueT,rounded corners=2pt,inner xsep=9pt,inner ysep=5pt,text width=7.9cm,minimum height=1.3cm,align=left,font=\fs{9.8}{12}\sans] at (6.7,\y) {\obs};
+    \fill[ilorange] (6.7,\y) rectangle ++(0.09,1.3);}
+  \node[note] at (0.8,7.62) {\textbf{Limits.} CIFAR-10 only, a small network, one to five seeds, 100 epochs. \textbf{Next:} other datasets, longer training, and why the bits pull ahead.};
+  \fill[ilorange] (0.8,7.25) rectangle ++(0.09,0.74);
+\ovend
+\end{frame}
+\note{\notetext{wrap}}
+
+% ================================================================ 16  questions
+\begin{frame}[plain]
+\ovstart
+  \fill[ilblue] (0,0) rectangle (16,9);
+  \fill[ilorange] (0,0) rectangle (0.42,9);
+  \node[anchor=west,text=white,font=\fs{30}{34}\montb] at (1.4,1.9) {Questions?};
+  \node[anchor=west,text=ilorange,font=\fs{9}{11}\montsb] at (1.4,2.8) {BACKUP SLIDES FOLLOW};
+  \node[anchor=north west,text=white,text width=13.4cm,align=left,font=\fs{7}{8.8}\sans] at (1.4,3.5) {%
+    R.~Dess\`{\i}, E.~Kharitonov, M.~Baroni. Interpretable agent communication from scratch (with a generic visual processor emerging on the side). \emph{NeurIPS} 2021.\\[2pt]
+    T.~Chen, S.~Kornblith, M.~Norouzi, G.~Hinton. A simple framework for contrastive learning of visual representations. \emph{ICML} 2020.\\[2pt]
+    E.~Jang, S.~Gu, B.~Poole (2017); C.~Maddison, A.~Mnih, Y.~W.~Teh (2017). Gumbel-Softmax and the Concrete distribution. \emph{ICLR}.\\[2pt]
+    J.~Deng et al. ImageNet: a large-scale hierarchical image database. \emph{CVPR} 2009.\quad A.~Krizhevsky. Learning multiple layers of features from tiny images. 2009.};
+  \draw[ilstormB,line width=0.4pt] (1.4,7.35) -- (14.8,7.35);
+  \node[anchor=north west,text=ilstormC,text width=13.4cm,align=left,font=\fs{7.5}{9.5}\sans] at (1.4,7.55) {AI assistance was used for figures and language polishing. Images: ImageNet validation photos (Deng et al., 2009) and CIFAR-10 test images (Krizhevsky, 2009).};
+  \node[anchor=south east,inner sep=0pt,font=\fs{8}{9}\sans,text=ilstormB] at (15.2,8.7) {\insertframenumber};
+\ovend
+\end{frame}
+\note{\notetext{thanks}}
+
+% ================================================================ BACKUP
+\appendix
+\section{Backup}
+\begin{frame}{The paper's own ablations}{Backup}
+\ovstart
+  \node[anchor=north west,inner sep=0pt] at (0.8,2.0) {\includegraphics[width=14.4cm]{figs/fig_ablate.pdf}};
+  \node[note] at (0.8,7.9) {Appendix A.5 and A.6 of the paper. Vocabularies of 512 and more; the best is around 2,048. Trained with one distractor, the networks score 7.3\% on the same test.};
+  \fill[ilorange] (0.8,7.53) rectangle ++(0.09,0.74);
+\ovend
+\end{frame}
+\note{\notetext{b_ablate}}
+
+\begin{frame}{Retained, and accessible?}{Backup}
+\ovstart
+  \node[pic] at (1.7,4.55) {\includegraphics[width=1.7cm]{cifar/v_horse_sender.png}};
+  \node[lab] at (1.7,5.7) {a CIFAR-10 image};
+  \draw[arr] (2.65,4.55) -- (3.3,4.55);
+  \node[net,minimum width=2.4cm,minimum height=1.5cm,draw=ilorange,line width=1.4pt] at (4.6,4.55) {Sender backbone\\{\fs{7}{8}\sans frozen: 512 numbers}};
+  \node[anchor=west,font=\fs{6.5}{8}\montsb,text=ilstorm] at (12.15,1.9) {V = 4};
+  \node[anchor=west,font=\fs{6.5}{8}\montsb,text=ilstorm] at (13.95,1.9) {V = 2048};
+  \foreach \y/\nm/\desc/\tagt/\a/\b in {
+      2.75/{Linear probe}/{one linear layer}/{what a \textbf{simple} reader can get out}/{46.5\%}/{70.2\%},
+      4.55/{MLP probe}/{a small neural network}/{what a \textbf{flexible} reader can find}/{45.6\%}/{69.4\%},
+      6.35/{$k$-NN}/{vote of the nearest pictures}/{the \textbf{neighbourhood} structure}/{34.8\%}/{67.9\%}}{
+    \draw[arr] (5.85,4.55) .. controls (6.4,4.55) and (6.3,\y) .. (6.95,\y);
+    \node[anchor=west,draw=ilstormC,line width=0.5pt,rounded corners=2pt,minimum width=8.25cm,minimum height=1.5cm] at (7.0,\y) {};
+    \fill[ilorange] ({7.0},{\y-0.75}) rectangle ++(0.09,1.5);
+    \node[anchor=west,font=\fs{10.5}{12}\montsb,text=ilblue] at (7.3,{\y-0.4}) {\nm};
+    \node[anchor=west,font=\fs{8.5}{10}\sans] at (7.3,{\y+0.02}) {\desc};
+    \node[anchor=west,font=\fs{8.2}{10}\sans,text=ilorange] at (7.3,{\y+0.4}) {\tagt};
+    \node[anchor=west,font=\fs{12}{14}\montb,text=ilstorm] at (12.15,\y) {\a};
+    \node[anchor=west,font=\fs{12}{14}\montb,text=ilblue] at (13.95,\y) {\b};}
+  \node[banner] at (0.8,7.82) {\textbf{Retain} = how much class information is in the features. \textbf{Access} = how much a simple reader can get out of it.};
+\ovend
+\end{frame}
+\note{\notetext{b_readers}}
+
+\begin{frame}{Three explanations, three tests}{Backup}
+\ovstart
+  \foreach \x/\h in {1.05/EXPLANATION,4.35/IF IT WERE TRUE,7.7/TEST: MOVE ONE THING,10.75/RESULT}{\node[anchor=west,font=\fs{6.5}{8}\montsb,text=ilstorm] at (\x,1.85) {\h};}
+  \foreach \y/\a/\b/\c/\d in {
+     2.15/{\textbf{Class capacity}\\a symbol carries at most $\log C$ nats}/{the probe stops rising at $V=10$ (10 classes)}/{$V$ from 10 to 2,048}/{\textcolor{ilorange}{\textbf{Rejected.}} +15.2 points on average, in all 5 seeds},
+     3.95/{\textbf{Game difficulty}\\collisions cap the game at $A(V,N)$}/{the backbone follows $A(V,N)$, which depends on $V/N$}/{change $N$ at fixed $V$}/{\textcolor{ilorange}{\textbf{Rejected.}} Same backbone: error 0.8 points predicting from $V$, 2.8 from $V/N$},
+     5.75/{\textbf{Gradient directions}\\a $V$-way head sends back at most $V-1$}/{a message with as many directions behaves alike}/{continuous message of $V-1$ numbers}/{\textcolor{ilorange}{\textbf{Rejected.}} 71.1\% against 48.4\% at $V=4$ (same two seeds)}}{
+    \node[anchor=north west,fill=ilblueT,rounded corners=2pt,minimum width=14.4cm,minimum height=1.6cm] at (0.8,\y) {};
+    \fill[ilorange] (0.8,\y) rectangle ++(0.09,1.6);
+    \node[anchor=west,text width=3.1cm,align=left,font=\fs{9}{11}\sans] at (1.05,{\y+0.8}) {\a};
+    \node[anchor=west,text width=3.0cm,align=left,font=\fs{9}{11}\sans] at (4.35,{\y+0.8}) {\b};
+    \node[anchor=west,text width=2.8cm,align=left,font=\fs{9}{11}\sans] at (7.7,{\y+0.8}) {\c};
+    \node[anchor=west,text width=4.3cm,align=left,font=\fs{9}{11}\sans] at (10.75,{\y+0.8}) {\d};}
+\ovend
+\end{frame}
+\note{\notetext{b_accounts}}
+
+\begin{frame}{The ceiling and two bounds}{Backup}
+\ovstart
+  \node[anchor=north west,draw=ilstormC,line width=0.5pt,rounded corners=2pt,inner xsep=9pt,inner ysep=7pt,text width=8.7cm,align=left,font=\fs{9.5}{12}\sans] at (0.8,2.0) {\textbf{Collision ceiling.} One hard symbol, candidates i.i.d., symbol frequencies $p_v$:\\[4pt]
+    \centerline{$\mathrm{Acc}\;\le\;A(p,N)=\dfrac1N\sum_{v=1}^{V}\bigl[1-(1-p_v)^N\bigr]\;\le\;A(V,N)$}\par\vspace{4pt}
+    \textit{Proof idea.} Give the Receiver the Sender's private noise: the candidates' symbols are then i.i.d., and accuracy is the expected number of distinct symbols over $N$. Concavity: the uniform distribution is best.};
+  \node[anchor=north west,draw=ilstormC,line width=0.5pt,rounded corners=2pt,inner xsep=9pt,inner ysep=7pt,text width=8.7cm,align=left,font=\fs{9.5}{12}\sans] at (0.8,5.8) {\textbf{Information.} InfoNCE loss $L$, other view $X'$:\\ $\log N-L\;\le\;I(M;X')\;\le\;\log V$.\\[4pt]
+    \textbf{Gradient rank.} The softmax Jacobian annihilates the all-ones vector, so one step moves the backbone along at most $V-1$ directions.};
+  \node[anchor=north,font=\fs{7.5}{9}\montsb,text=ilstorm] at (13.2,2.05) {CEILING FOR $N=128$};
+  \foreach \v/\a [count=\ii from 0] in {4/3.1,10/7.8,32/24.6,128/63.4,512/88.6,2048/97.0}{
+    \node[anchor=west,font=\fs{10}{12}\montsb,text=ilblue] at (10.9,{2.75+\ii*0.62}) {$V=\v$};
+    \node[anchor=east,font=\fs{10}{12}\montb,text=ilorange] at (15.2,{2.75+\ii*0.62}) {\a\%};
+    \draw[ilstormC,line width=0.4pt] (10.9,{3.05+\ii*0.62}) -- (15.2,{3.05+\ii*0.62});}
+\ovend
+\end{frame}
+\note{\notetext{b_ceiling}}
+
+\begin{frame}{Making the bottleneck real}{Backup}
+\ovstart
+  \foreach \x/\ttl/\bignum/\txt/\col in {
+     0.8/{Gumbel-sampled straight-through}/{9}/{symbols used of 2,048 after 10 epochs. The Receiver reaches the ceiling for 9 symbols (7\%): collapse.}/ilstorm,
+     5.65/{Relaxed Gumbel-Softmax (the paper, as we read it)}/{80\%$\to$30\%}/{accuracy in training through the soft message, then with hard symbols: the message leaks.}/ilstorm,
+     10.5/{Ours: argmax forward, softmax Jacobian backward, balance loss}/{303}/{symbols used. 68.1\% accuracy with hard symbols after 20 epochs. Used for every $V$.}/ilorange}{
+    \node[anchor=north west,draw=ilstormC,line width=0.5pt,rounded corners=2pt,minimum width=4.7cm,minimum height=4.9cm] at (\x,2.1) {};
+    \fill[\col] (\x,2.1) rectangle ++(4.7,0.09);
+    \node[anchor=north west,text width=4.3cm,align=left,font=\fs{9}{11}\montsb,text=ilblue] at ({\x+0.2},2.35) {\ttl};
+    \node[anchor=north west,font=\fs{22}{24}\montb,text=\col] at ({\x+0.2},3.55) {\bignum};
+    \node[anchor=north west,text width=4.3cm,align=left,font=\fs{9}{11.5}\sans] at ({\x+0.2},4.6) {\txt};}
+  \node[note] at (0.8,7.75) {The balance loss is the load-balancing loss of mixture-of-experts routers: $V\sum_v f_vP_v$ with weight 0.01. One run per recipe at $V=2048$.};
+  \fill[ilorange] (0.8,7.38) rectangle ++(0.09,0.74);
+\ovend
+\end{frame}
+\note{\notetext{b_recipe}}
+
+\begin{frame}{More bits: up to 128}{Backup}
+\ovstart
+  \node[anchor=north west,inner sep=0pt] at (0.8,1.95) {\includegraphics[width=8.8cm]{figs/fig_bits_full.pdf}};
+  \statcard{10.1}{2.0}{5.1}{1.65}{77.3\%}{at 32 bits (the continuous message: 78.4\%)}
+  \statcard{10.1}{3.75}{5.1}{1.65}{78.3\%}{at 64 bits}
+  \statcard{10.1}{5.5}{5.1}{1.65}{78.6\%}{at 128 bits}
+  \node[note] at (0.8,7.9) {Two seeds per point, 100 epochs. With 200 epochs (one run each) 65,536 words catch up with 16 bits: 72.9\% against 72.5\%. 32 bits was not run at 200 epochs.};
+  \fill[ilorange] (0.8,7.53) rectangle ++(0.09,0.74);
+\ovend
+\end{frame}
+\note{\notetext{b_bits}}
+
+\begin{frame}{The gradient estimator matters too}{Backup}
+\ovstart
+  \node[anchor=west,font=\fs{7}{8}\montsb,text=ilstorm] at (0.8,1.9) {LINEAR PROBE OF THE SENDER, $k$ BITS, SAME RECIPE EXCEPT THE BACKWARD PASS (MEAN OF TWO SEEDS)};
+  \foreach \x/\h in {5.3/IDENTITY,8.6/CLIPPED IDENTITY,12.0/SOFTMAX JACOBIAN}{\node[anchor=west,font=\fs{7.5}{9}\montsb,text=ilblue] at (\x,2.5) {\h};}
+  \foreach \y/\k/\a/\b/\c in {3.0/{$k=3$}/{37.6\%}/{--}/{52.9\%}, 4.3/{$k=9$}/{54.1\%}/{64.5\%}/{67.2\%}, 5.6/{$k=128$}/{69.7\%}/{79.2\%}/{78.6\%}}{
+    \node[anchor=north west,fill=ilblueT,rounded corners=2pt,minimum width=14.4cm,minimum height=1.1cm] at (0.8,\y) {};
+    \node[anchor=west,font=\fs{12}{14}\montsb,text=ilblue] at (1.1,{\y+0.55}) {\k};
+    \node[anchor=west,font=\fs{15}{17}\montb,text=ilstorm] at (5.3,{\y+0.55}) {\a};
+    \node[anchor=west,font=\fs{15}{17}\montb,text=ilindustrial] at (8.6,{\y+0.55}) {\b};
+    \node[anchor=west,font=\fs{15}{17}\montb,text=ilorange] at (12.0,{\y+0.55}) {\c};}
+  \node[note] at (0.8,7.75) {A gradient that vanishes far from the threshold is enough. The balance loss changes 0.1 points, the backward pass 9. Why the identity gradient makes the bits redundant: untested.};
+  \fill[ilorange] (0.8,7.38) rectangle ++(0.09,0.74);
+\ovend
+\end{frame}
+\note{\notetext{b_gradient}}
+
+\begin{frame}{Augmentation sets what is learned}{Backup}
+\ovstart
+  \node[anchor=west,font=\fs{7.5}{9}\montsb,text=ilblue] at (0.8,2.1) {FULL AUGMENTATION};
+  \foreach \ii/\f in {0/v_car_full1,1/v_car_full2,2/v_car_full3,3/v_car_full4}{\node[pic] at ({1.45+\ii*1.35},3.0) {\includegraphics[width=1.22cm]{cifar/\f.png}};}
+  \node[labl] at (0.8,3.82) {colours differ between the two views};
+  \node[anchor=west,font=\fs{7.5}{9}\montsb,text=ilorange] at (0.8,4.55) {CROP AND FLIP ONLY};
+  \foreach \ii/\f in {0/v_car_crop1,1/v_car_crop2,2/v_car_crop3,3/v_car_crop4}{\node[pic] at ({1.45+\ii*1.35},5.45) {\includegraphics[width=1.22cm]{cifar/\f.png}};}
+  \node[labl] at (0.8,6.27) {both views share their colours};
+  \node[anchor=north west,inner sep=0pt] at (7.7,1.9) {\includegraphics[width=7.2cm]{figs/fig_aug.pdf}};
+  \node[labl] at (7.7,6.92) {Two seeds per point.};
+  \node[note] at (0.8,7.62) {\textbf{$-17$ to $-29$ points} at every channel; symbols end at or below an untrained network. Of four predictions written down in advance, \textbf{three failed}.};
+  \fill[ilorange] (0.8,7.25) rectangle ++(0.09,0.74);
+\ovend
+\end{frame}
+\note{\notetext{b_aug}}
+\end{document}

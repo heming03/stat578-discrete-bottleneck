@@ -1,0 +1,48 @@
+POST HOC READINGS OF BLOCK E2 (exploratory; the registered rules are in synth2_gate.py)
+
+(1) the factor with the largest share in the word, by seed (seeds 0-4), and mean shares
+  V=4 c=1.0   top: bg(1.00) bg(1.00) bg(1.00) bg(1.00) bg(1.00) mean phi colour 0.00  background 1.00  position -0.00  shape 0.00   game acc 0.019
+  V=4 c=0.5   top: bg(1.00) bg(1.00) bg(1.00) bg(1.00) bg(1.00) mean phi colour 0.00  background 1.00  position -0.00  shape 0.00   game acc 0.019
+  V=4 c=0.25  top: col(0.46) col(0.43) col(0.44) col(0.47) col(0.56) mean phi colour 0.47  background 0.00  position 0.02  shape 0.00   game acc 0.029
+  V=4 c=0.1   top: col(0.46) col(0.44) col(0.66) col(0.50) col(0.48) mean phi colour 0.51  background 0.01  position 0.03  shape 0.00   game acc 0.028
+  V=4 c=0.05  top: col(0.53) col(0.45) col(0.48) col(0.46) col(0.50) mean phi colour 0.48  background 0.00  position 0.01  shape 0.00   game acc 0.028
+  V=8 c=1.0   top: bg(1.00) col(0.52) col(0.73) col(0.43) col(0.91) mean phi colour 0.52  background 0.24  position 0.09  shape 0.00   game acc 0.040
+  V=8 c=0.5   top: col(0.65) col(0.88) col(0.77) col(0.81) col(0.55) mean phi colour 0.73  background 0.07  position 0.03  shape 0.00   game acc 0.047
+  V=8 c=0.25  top: col(0.96) col(0.91) col(0.96) col(0.74) col(0.65) mean phi colour 0.85  background 0.00  position 0.00  shape 0.00   game acc 0.054
+  V=8 c=0.1   top: col(0.95) col(0.94) col(0.77) col(0.66) col(0.68) mean phi colour 0.80  background 0.00  position 0.04  shape 0.00   game acc 0.053
+  V=8 c=0.05  top: col(0.71) col(0.76) col(0.79) col(1.00) col(0.69) mean phi colour 0.79  background 0.00  position 0.03  shape 0.00   game acc 0.052
+
+(2) number of seeds (of 5) in which each factor has the largest share in the word, at several steps
+  V=4 c=1.0   step 300: bg 5 | step 1000: bg 5 | step 2500: bg 5 | step 6000: bg 5
+  V=4 c=0.5   step 300: bg 5 | step 1000: bg 5 | step 2500: bg 5 | step 6000: bg 5
+  V=4 c=0.25  step 300: colour 5 | step 1000: colour 5 | step 2500: colour 5 | step 6000: colour 5
+  V=4 c=0.1   step 300: colour 5 | step 1000: colour 5 | step 2500: colour 5 | step 6000: colour 5
+  V=4 c=0.05  step 300: colour 5 | step 1000: colour 5 | step 2500: colour 5 | step 6000: colour 5
+  V=8 c=1.0   step 300: bg 3, colour 2 | step 1000: colour 3, bg 2 | step 2500: colour 3, bg 2 | step 6000: colour 4, bg 1
+  V=8 c=0.5   step 300: colour 5 | step 1000: colour 5 | step 2500: colour 5 | step 6000: colour 5
+  V=8 c=0.25  step 300: colour 5 | step 1000: colour 5 | step 2500: colour 5 | step 6000: colour 5
+  V=8 c=0.1   step 300: colour 5 | step 1000: colour 5 | step 2500: colour 5 | step 6000: colour 5
+  V=8 c=0.05  step 300: colour 5 | step 1000: colour 5 | step 2500: colour 5 | step 6000: colour 5
+
+(3) agreement of the predictors with the observed top factor (cells V in {4, 8}, five seeds each)
+  c=1.0   n=10  information 4  visibility 6  P1 product 6  P2 variance x agreement 6
+  c=0.5   n=10  information 5  visibility 5  P1 product 5  P2 variance x agreement 5
+  c=0.25  n=10  information 10  visibility 0  P1 product 2  P2 variance x agreement 0
+  c=0.1   n=10  information 10  visibility 0  P1 product 8  P2 variance x agreement 6
+  c=0.05  n=10  information 10  visibility 0  P1 product 8  P2 variance x agreement 8
+  total  n=50  information 39  visibility 11  P1 product 29  P2 variance x agreement 25
+
+(4) POST HOC data-level predictor: cross-view information x share of the pixel variance (independent of the network and of the seed); agreement with the observed top factor
+  V=4 c=1.0   pixel shares colour 0.008 bg 0.876 (ratio 113.6); product winner bg     (top/second 16.43)  agreement of 5: information 0  visibility 5  data-level product 5
+  V=4 c=0.5   pixel shares colour 0.025 bg 0.713 (ratio  28.4); product winner bg     (top/second 4.11)  agreement of 5: information 0  visibility 5  data-level product 5
+  V=4 c=0.25  pixel shares colour 0.058 bg 0.408 (ratio   7.1); product winner bg     (top/second 1.03)  agreement of 5: information 5  visibility 0  data-level product 0
+  V=4 c=0.1   pixel shares colour 0.090 bg 0.102 (ratio   1.1); product winner colour (top/second 6.09)  agreement of 5: information 5  visibility 0  data-level product 5
+  V=4 c=0.05  pixel shares colour 0.098 bg 0.028 (ratio   0.3); product winner colour (top/second 24.34)  agreement of 5: information 5  visibility 5  data-level product 5
+  V=8 c=1.0   pixel shares colour 0.008 bg 0.876 (ratio 113.6); product winner bg     (top/second 16.43)  agreement of 5: information 4  visibility 1  data-level product 1
+  V=8 c=0.5   pixel shares colour 0.025 bg 0.713 (ratio  28.4); product winner bg     (top/second 4.11)  agreement of 5: information 5  visibility 0  data-level product 0
+  V=8 c=0.25  pixel shares colour 0.058 bg 0.408 (ratio   7.1); product winner bg     (top/second 1.03)  agreement of 5: information 5  visibility 0  data-level product 0
+  V=8 c=0.1   pixel shares colour 0.090 bg 0.102 (ratio   1.1); product winner colour (top/second 6.09)  agreement of 5: information 5  visibility 0  data-level product 5
+  V=8 c=0.05  pixel shares colour 0.098 bg 0.028 (ratio   0.3); product winner colour (top/second 24.34)  agreement of 5: information 5  visibility 5  data-level product 5
+  total V=4 (25 runs): information 15  visibility 15  data-level product 20
+  total V=8 (25 runs): information 24  visibility 6  data-level product 11
+  W2 colour shared, c = 1: data-level product bg 0.105, colour 0.023 (predicted winner bg); observed top factor in the six runs (V = 4: 3 seeds, V = 8: 3 seeds): col col bg col col col

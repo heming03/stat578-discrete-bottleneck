@@ -1,0 +1,6 @@
+# Everything above plus torch: the figures of the synthetic worlds and of the theory, and the tests of the game (CPU is enough).
+# Retraining needs a GPU, torchvision and the Mini-Project 1 code as well (README.md, 'Retraining').
+# The runs behind the report used Python 3.10, torch 2.5.1 (CUDA 12.1) and torchvision 0.20.1.
+-r requirements.txt
+torch
+torchvision

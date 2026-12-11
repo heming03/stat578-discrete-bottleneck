@@ -1,0 +1,24 @@
+POST HOC (after block E10b): per run, the exact class share of the word against g(k) of the symbols it uses; colour = the colour share, the premise of g (1 = kept exactly)
+
+  d0  B V=8    n=5  above g(k): 5  mean(share - g(k)) +0.006  mean|share - g(k)| 0.006  colour 0.632 (min 0.515)  pos 0.008  seeds share-g: +0.001 +0.003 +0.009 +0.007 +0.008
+  d0  P V=8    n=5  above g(k): 5  mean(share - g(k)) +0.020  mean|share - g(k)| 0.020  colour 0.759 (min 0.598)  pos 0.007  seeds share-g: +0.089 +0.005 +0.000 +0.000 +0.006
+  d0  R V=8    n=5  above g(k): 5  mean(share - g(k)) +0.023  mean|share - g(k)| 0.023  colour 0.788 (min 0.661)  pos 0.003  seeds share-g: +0.070 +0.016 +0.012 +0.003 +0.014
+  d0  R V=12   n=5  above g(k): 0  mean(share - g(k)) -0.057  mean|share - g(k)| 0.057  colour 0.798 (min 0.734)  pos 0.005  seeds share-g: -0.009 -0.087 -0.029 -0.077 -0.082
+  d0  R V=24   n=5  above g(k): 0  mean(share - g(k)) -0.118  mean|share - g(k)| 0.118  colour 0.851 (min 0.824)  pos 0.008  seeds share-g: -0.132 -0.053 -0.150 -0.142 -0.112
+  d4  B V=96   n=5  above g(k): 5  mean(share - g(k)) +0.004  mean|share - g(k)| 0.004  colour 0.406 (min 0.361)  pos 0.938  seeds share-g: +0.002 +0.005 +0.004 +0.004 +0.003
+  d4  B V=192  n=5  above g(k): 5  mean(share - g(k)) +0.006  mean|share - g(k)| 0.006  colour 0.523 (min 0.447)  pos 0.966  seeds share-g: +0.005 +0.006 +0.005 +0.007 +0.004
+  d4  P V=96   n=5  above g(k): 5  mean(share - g(k)) +0.028  mean|share - g(k)| 0.028  colour 0.836 (min 0.808)  pos 0.978  seeds share-g: +0.033 +0.014 +0.031 +0.054 +0.006
+  d4  P V=192  n=5  above g(k): 0  mean(share - g(k)) -0.021  mean|share - g(k)| 0.021  colour 0.848 (min 0.838)  pos 0.989  seeds share-g: -0.012 -0.029 -0.032 -0.015 -0.014
+  d4  R V=72   n=5  above g(k): 5  mean(share - g(k)) +0.048  mean|share - g(k)| 0.048  colour 0.866 (min 0.799)  pos 0.983  seeds share-g: +0.028 +0.053 +0.038 +0.092 +0.031
+  d4  R V=96   n=5  above g(k): 5  mean(share - g(k)) +0.057  mean|share - g(k)| 0.057  colour 0.858 (min 0.772)  pos 0.993  seeds share-g: +0.068 +0.043 +0.122 +0.025 +0.025
+  d4  R V=160  n=5  above g(k): 4  mean(share - g(k)) +0.004  mean|share - g(k)| 0.009  colour 0.941 (min 0.922)  pos 0.993  seeds share-g: +0.001 -0.012 +0.017 +0.002 +0.012
+  d4  R V=192  n=5  above g(k): 3  mean(share - g(k)) +0.004  mean|share - g(k)| 0.010  colour 0.917 (min 0.897)  pos 0.995  seeds share-g: -0.010 +0.006 +0.004 -0.005 +0.022
+
+  E10b-9 (registered: all d4 runs) split by the symbols used
+    all d4 runs                        n=40  mean |share - g(k)| 0.023  max 0.122
+    d4, k >= 72                        n=29  mean |share - g(k)| 0.029  max 0.122
+    d4, k < 72 (g = 0 by convention)   n=11  mean |share - g(k)| 0.005  max 0.007
+    d4, arms R and P                   n=30  mean |share - g(k)| 0.029  max 0.122
+    d4, arm B                          n=10  mean |share - g(k)| 0.005  max 0.007
+    correlation of share with g(k) over the 29 d4 runs with k >= 72: 0.993
+  exact share minus mi_frac over the 65 runs: mean +0.0020, largest |difference| 0.0121

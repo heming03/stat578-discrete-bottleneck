@@ -1,0 +1,34 @@
+# Block DR (2026-11-21): dose-response of the augmentation on CIFAR-10, the Sender linear probe of the continuous channel and of one word V = 128 (the recipe of the main sweep).
+# jit<s>: colour augmentation scaled by s (jit1 = full, jit0 = crop only); cs<m>: random resized crop restricted to scales m..1 (cs0.2 = full, cs1 = no crop = 'color').  Pre-registered before the first run.
+dose_jit0.5_cont_s0 --aug jit0.5 --mode continuous --seed 0
+dose_jit0.5_V128_s0 --aug jit0.5 --mode discrete --vocab 128 --seed 0 {RECIPE}
+dose_jit0.5_cont_s1 --aug jit0.5 --mode continuous --seed 1
+dose_jit0.5_V128_s1 --aug jit0.5 --mode discrete --vocab 128 --seed 1 {RECIPE}
+dose_jit0.5_cont_s2 --aug jit0.5 --mode continuous --seed 2
+dose_jit0.5_V128_s2 --aug jit0.5 --mode discrete --vocab 128 --seed 2 {RECIPE}
+dose_cs0.5_cont_s0 --aug cs0.5 --mode continuous --seed 0
+dose_cs0.5_V128_s0 --aug cs0.5 --mode discrete --vocab 128 --seed 0 {RECIPE}
+dose_cs0.5_cont_s1 --aug cs0.5 --mode continuous --seed 1
+dose_cs0.5_V128_s1 --aug cs0.5 --mode discrete --vocab 128 --seed 1 {RECIPE}
+dose_cs0.5_cont_s2 --aug cs0.5 --mode continuous --seed 2
+dose_cs0.5_V128_s2 --aug cs0.5 --mode discrete --vocab 128 --seed 2 {RECIPE}
+dose_jit0.25_cont_s0 --aug jit0.25 --mode continuous --seed 0
+dose_jit0.25_V128_s0 --aug jit0.25 --mode discrete --vocab 128 --seed 0 {RECIPE}
+dose_jit0.25_cont_s1 --aug jit0.25 --mode continuous --seed 1
+dose_jit0.25_V128_s1 --aug jit0.25 --mode discrete --vocab 128 --seed 1 {RECIPE}
+dose_jit0.25_cont_s2 --aug jit0.25 --mode continuous --seed 2
+dose_jit0.25_V128_s2 --aug jit0.25 --mode discrete --vocab 128 --seed 2 {RECIPE}
+dose_cs0.8_cont_s0 --aug cs0.8 --mode continuous --seed 0
+dose_cs0.8_V128_s0 --aug cs0.8 --mode discrete --vocab 128 --seed 0 {RECIPE}
+dose_cs0.8_cont_s1 --aug cs0.8 --mode continuous --seed 1
+dose_cs0.8_V128_s1 --aug cs0.8 --mode discrete --vocab 128 --seed 1 {RECIPE}
+dose_cs0.8_cont_s2 --aug cs0.8 --mode continuous --seed 2
+dose_cs0.8_V128_s2 --aug cs0.8 --mode discrete --vocab 128 --seed 2 {RECIPE}
+dose_jit2_cont_s0 --aug jit2 --mode continuous --seed 0
+dose_jit2_V128_s0 --aug jit2 --mode discrete --vocab 128 --seed 0 {RECIPE}
+dose_jit2_cont_s1 --aug jit2 --mode continuous --seed 1
+dose_jit2_V128_s1 --aug jit2 --mode discrete --vocab 128 --seed 1 {RECIPE}
+dose_jit2_cont_s2 --aug jit2 --mode continuous --seed 2
+dose_jit2_V128_s2 --aug jit2 --mode discrete --vocab 128 --seed 2 {RECIPE}
+color_cont_s2 --aug color --mode continuous --seed 2
+color_V128_s2 --aug color --mode discrete --vocab 128 {RECIPE} --seed 2

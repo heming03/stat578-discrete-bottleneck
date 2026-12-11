@@ -1,0 +1,10 @@
+\begin{tabular}{l rrrrr rrrrr rr}\toprule
+ & \multicolumn{5}{c}{full augmentation} & \multicolumn{5}{c}{crop and flip only} & \multicolumn{2}{c}{crop $-$ full} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}\cmidrule(lr){12-13}
+channel & lin. & $k$-NN & col. & game & voc. & lin. & $k$-NN & col. & game & voc. & lin. & col. \\\midrule
+$V=4$ & 48.4 & 37.3 & 0.47 & 2.5 & 4 & 29.3 & 23.1 & 0.24 & 2.2 & 4 & -19.2 & -0.23 \\
+$V=128$ & 67.3 & 64.0 & 0.56 & 18.2 & 39 & 38.3 & 32.6 & 0.24 & 9.9 & 22 & -29.0 & -0.32 \\
+$V=2048$ & 70.0 & 67.6 & 0.58 & 58.2 & 220 & 41.8 & 39.2 & 0.50 & 55.2 & 180 & -28.1 & -0.08 \\
+128 bits & 78.6 & 77.9 & 0.73 & 100.0 & -- & 58.4 & 53.5 & 0.91 & 100.0 & -- & -20.3 & +0.18 \\
+continuous & 78.5 & 78.2 & 0.77 & 100.0 & -- & 61.0 & 56.4 & 0.93 & 100.0 & -- & -17.5 & +0.16 \\
+\bottomrule\end{tabular}

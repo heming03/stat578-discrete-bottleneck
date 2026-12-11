@@ -1,0 +1,46 @@
+BLOCK E12 OF THE PRE-REGISTRATION (does the way the codebook is filled change what the word and the backbone say about the class?), applied mechanically
+
+E12-0R: SUPPORTED  {"cells": {"d4c": {"perplexity_base": 30.041131055160907, "perplexity_arm": 123.74491314235021, "needed": 64.32673518585459, "pass": true}, "d4x": {"perplexity_base": 28.201947490413694, "perplexity_arm": 119.42821926013724, "needed": 63.1312658687689, "pass": true}, "e60": {"perplexity_base": 5.166452855585931, "perplexity_arm": 7.03918970906158, "needed": 6.1581943561308545, "pass": true}}}
+E12-0I: REFUTED  {"cells": {"d4c": {"perplexity_base": 30.041131055160907, "perplexity_arm": 33.82758706478696, "needed": 64.32673518585459, "pass": false}, "d4x": {"perplexity_base": 28.201947490413694, "perplexity_arm": 34.92226830778768, "needed": 63.1312658687689, "pass": false}, "e60": {"perplexity_base": 5.166452855585931, "perplexity_arm": 4.867470879093638, "needed": 6.1581943561308545, "pass": false}}}
+E12-0P3: SUPPORTED  {"cells": {"d4c": {"perplexity_base": 30.041131055160907, "perplexity_arm": 116.72791084623293, "needed": 64.32673518585459, "pass": true}, "d4x": {"perplexity_base": 28.201947490413694, "perplexity_arm": 94.13086282704367, "needed": 63.1312658687689, "pass": true}, "e60": {"perplexity_base": 5.166452855585931, "perplexity_arm": 6.547642323041802, "needed": 6.1581943561308545, "pass": true}}}
+E12-1R: SUPPORTED  {"mean": 2.054, "ci95": [1.704, 2.403], "threshold": 0.5}
+E12-1I: VOID  {"why": "the arm failed the manipulation in cell d4c"}
+E12-1P3: REFUTED  {"mean": 0.414, "ci95": [0.023, 0.806], "threshold": 0.5}
+E12-2R: SUPPORTED  {"mean_abs_gap": 0.022}
+E12-2I: VOID  {"why": "the arm failed the manipulation in cell d4c"}
+E12-2P3: SUPPORTED  {"mean_abs_gap": 0.075}
+E12-3R: REFUTED  {"mean": 0.17, "ci95": [0.057, 0.283], "threshold": 0.15}
+E12-3I: VOID  {"why": "the arm failed the manipulation in cell d4x"}
+E12-3P3: SUPPORTED  {"mean": 0.028, "ci95": [-0.038, 0.093], "threshold": 0.15}
+E12-4R: SUPPORTED  {"mean": 0.49, "ci95": [0.01, 0.97], "threshold": 0.25}
+E12-4I: VOID  {"why": "the arm failed the manipulation in cell e60"}
+E12-4P3: SUPPORTED  {"mean": 0.526, "ci95": [0.109, 0.944], "threshold": 0.25}
+E12-5: REFUTED  {"mean": -0.036, "ci95": [-0.114, 0.041], "threshold": 0.15}
+
+manipulation (mean perplexity: base -> arm, needed):
+  d4c_R      30.0 ->  123.7 (needed   64.3) pass
+  d4c_I      30.0 ->   33.8 (needed   64.3) FAIL
+  d4c_P3     30.0 ->  116.7 (needed   64.3) pass
+  d4x_R      28.2 ->  119.4 (needed   63.1) pass
+  d4x_I      28.2 ->   34.9 (needed   63.1) FAIL
+  d4x_P3     28.2 ->   94.1 (needed   63.1) pass
+  e60_R       5.2 ->    7.0 (needed    6.2) pass
+  e60_I       5.2 ->    4.9 (needed    6.2) FAIL
+  e60_P3      5.2 ->    6.5 (needed    6.2) pass
+E12-D  every cell (means over the five seeds)
+  d4c_B    used   31.4 perplexity   30.0 H 4.91  I_class 0.01 phi_c 0.004 (g 0.000) colour 0.478  class bits 0.17  I_b 4.67  game 0.2143
+  d4c_R    used  128.0 perplexity  123.7 H 6.95  I_class 0.82 phi_c 0.317 (g 0.301) colour 0.904  class bits 2.22  I_b 6.81  game 0.6100
+  d4c_I    used   35.6 perplexity   33.8 H 5.08  I_class 0.01 phi_c 0.006 (g 0.000) colour 0.513  class bits 0.13  I_b 4.80  game 0.2301
+  d4c_P3   used  127.4 perplexity  116.7 H 6.87  I_class 0.58 phi_c 0.223 (g 0.298) colour 0.904  class bits 0.58  I_b 6.63  game 0.5579
+  d4x_B    used   29.2 perplexity   28.2 H 4.81  I_class 0.01 phi_c 0.004 (g 0.000) colour 0.440  class bits 0.09  I_b 4.45  game 0.1993
+  d4x_R    used  127.0 perplexity  119.4 H 6.90  I_class 0.04 phi_c 0.017 (g 0.296) colour 0.999  class bits 0.26  I_b 6.27  game 0.5338
+  d4x_I    used   37.4 perplexity   34.9 H 5.12  I_class 0.01 phi_c 0.005 (g 0.000) colour 0.550  class bits 0.11  I_b 4.79  game 0.2447
+  d4x_P3   used  120.6 perplexity   94.1 H 6.56  I_class 0.11 phi_c 0.043 (g 0.261) colour 0.988  class bits 0.11  I_b 6.16  game 0.4571
+  e60_B    used    5.4 perplexity    5.2 H 2.36  I_class 2.02 phi_c 0.780 (g 0.000) colour 0.001  class bits 2.58  I_b 2.03  game 0.0364
+  e60_R    used    7.8 perplexity    7.0 H 2.81  I_class 2.51 phi_c 0.969 (g 0.000) colour 0.002  class bits 2.58  I_b 2.54  game 0.0506
+  e60_I    used    5.0 perplexity    4.9 H 2.27  I_class 2.06 phi_c 0.798 (g 0.000) colour 0.000  class bits 2.58  I_b 2.07  game 0.0364
+  e60_P3   used    7.8 perplexity    6.5 H 2.71  I_class 2.54 phi_c 0.983 (g 0.000) colour 0.002  class bits 2.58  I_b 2.55  game 0.0461
+  d4c runs, Spearman correlation of the class bits with: k 0.74, perplexity 0.77, I_class 0.78
+
+May claim: (secondary) at V = 8 the revival does not carry 0.15 bit more of the class than the strong balance weight; R raises the backbone's class bits where the class is shared, but also where it is not: its gain cannot be attributed to the word using the shared class; where the objective prefers the class at V = 8, filling the codebook with R raises the word's class information; where the objective prefers the class at V = 8, filling the codebook with P3 (secondary) raises the word's class information; the filled word's class share is within 0.08 of g for: R, P3
+Never claim: that the number of used symbols is the cause (every intervention changes more than the utilisation); that equal utilisation means equal semantics; anything beyond this synthetic world, these V and this recipe; anything about CIFAR-10 or natural images

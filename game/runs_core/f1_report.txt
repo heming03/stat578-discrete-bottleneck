@@ -1,0 +1,17 @@
+BLOCK F1 OF THE PRE-REGISTRATION (the capacity profile of SimCLR with a quantised projection), applied mechanically
+
+  7 bits full        62.88
+  7 bits crop        38.58
+  32 bits full       81.15
+  32 bits crop       57.34
+  128 bits full      84.16
+  128 bits crop      59.92
+  continuous full    84.70
+  continuous crop    62.82
+F1a  interaction falls with capacity: REFUTED  {"interaction": {"7 bits": 2.4200012286504133, "32 bits": 1.9433339436848982, "128 bits": 2.3666679859161306}, "drop": {"7 bits": 24.293332298596702, "32 bits": 23.816665013631187, "128 bits": 24.23999905586242, "continuous": 21.87333106994629}}
+F1b  the colour group is gained only by wide channels: REFUTED  {"colour_group_change": {"7 bits": 0.07305521561283516, "32 bits": 0.28908885295540704, "128 bits": 0.21881837564804654, "continuous": 0.38258818133344025}}
+F1c  rho(7 bits) < rho(128 bits), rho(128 bits) >= 0.6: REFUTED  {"rho": {"7 bits": 0.9166666666666666, "32 bits": 0.8333333333333333, "128 bits": 0.8833333333333333, "continuous": 0.8833333333333333}}
+F1d  descriptive: DESCRIPTIVE  {"rho_32": 0.833, "colour_group_change_32": 0.289, "per_seed_rho": {"7 bits": [0.9, 0.9666666666666667, 0.7], "32 bits": [0.8333333333333333, 0.8333333333333333, 0.8333333333333333], "128 bits": [0.8833333333333333, 0.8833333333333333, 0.8833333333333333], "continuous": [0.8833333333333333, 0.8833333333333333, 0.8833333333333333]}}
+
+May claim: the capacity-dependent selection of the game does not carry over to the quantised SimCLR cells measured here (Outcome D in part)
+Never claim: a capacity law (four channels, three seeds); that SimCLR and the game share a mechanism (they share a measured pattern); anything about other backbones, datasets or temperatures

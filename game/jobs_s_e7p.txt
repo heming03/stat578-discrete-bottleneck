@@ -1,0 +1,46 @@
+# Pilot of block E7 (2026-11-23): the E6 pair (u: colour drawn separately; s: colour copied) with the position also shared in both worlds (p0: copied; p2: redrawn with probability 0.2 in each view),
+# one word of V symbols or the continuous message at background contrast 0.05, pilot seeds 100 and 101.  Decides the grid of block E7 only.  Format: <name> <train_synth.py arguments>
+syn7p_p0_u_V8_c05_s100 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_u_V32_c05_s100 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 32 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_u_V128_c05_s100 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_u_V512_c05_s100 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 512 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_u_V2048_c05_s100 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 2048 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_u_cont_c05_s100 --cond w7_pos0_u --bg_contrast 0.05 --mode continuous --seed 100
+syn7p_p0_s_V8_c05_s100 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_s_V32_c05_s100 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 32 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_s_V128_c05_s100 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_s_V512_c05_s100 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 512 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_s_V2048_c05_s100 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 2048 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p0_s_cont_c05_s100 --cond w7_pos0_s --bg_contrast 0.05 --mode continuous --seed 100
+syn7p_p2_u_V8_c05_s100 --cond w7_pos2_u --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p2_u_V32_c05_s100 --cond w7_pos2_u --bg_contrast 0.05 --mode discrete --vocab 32 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p2_u_V128_c05_s100 --cond w7_pos2_u --bg_contrast 0.05 --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p2_u_V512_c05_s100 --cond w7_pos2_u --bg_contrast 0.05 --mode discrete --vocab 512 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p2_u_cont_c05_s100 --cond w7_pos2_u --bg_contrast 0.05 --mode continuous --seed 100
+syn7p_p2_s_V8_c05_s100 --cond w7_pos2_s --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p2_s_V32_c05_s100 --cond w7_pos2_s --bg_contrast 0.05 --mode discrete --vocab 32 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p2_s_V128_c05_s100 --cond w7_pos2_s --bg_contrast 0.05 --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p2_s_V512_c05_s100 --cond w7_pos2_s --bg_contrast 0.05 --mode discrete --vocab 512 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 100
+syn7p_p2_s_cont_c05_s100 --cond w7_pos2_s --bg_contrast 0.05 --mode continuous --seed 100
+syn7p_p0_u_V8_c05_s101 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_u_V32_c05_s101 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 32 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_u_V128_c05_s101 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_u_V512_c05_s101 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 512 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_u_V2048_c05_s101 --cond w7_pos0_u --bg_contrast 0.05 --mode discrete --vocab 2048 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_u_cont_c05_s101 --cond w7_pos0_u --bg_contrast 0.05 --mode continuous --seed 101
+syn7p_p0_s_V8_c05_s101 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_s_V32_c05_s101 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 32 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_s_V128_c05_s101 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_s_V512_c05_s101 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 512 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_s_V2048_c05_s101 --cond w7_pos0_s --bg_contrast 0.05 --mode discrete --vocab 2048 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p0_s_cont_c05_s101 --cond w7_pos0_s --bg_contrast 0.05 --mode continuous --seed 101
+syn7p_p2_u_V8_c05_s101 --cond w7_pos2_u --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p2_u_V32_c05_s101 --cond w7_pos2_u --bg_contrast 0.05 --mode discrete --vocab 32 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p2_u_V128_c05_s101 --cond w7_pos2_u --bg_contrast 0.05 --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p2_u_V512_c05_s101 --cond w7_pos2_u --bg_contrast 0.05 --mode discrete --vocab 512 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p2_u_cont_c05_s101 --cond w7_pos2_u --bg_contrast 0.05 --mode continuous --seed 101
+syn7p_p2_s_V8_c05_s101 --cond w7_pos2_s --bg_contrast 0.05 --mode discrete --vocab 8 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p2_s_V32_c05_s101 --cond w7_pos2_s --bg_contrast 0.05 --mode discrete --vocab 32 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p2_s_V128_c05_s101 --cond w7_pos2_s --bg_contrast 0.05 --mode discrete --vocab 128 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p2_s_V512_c05_s101 --cond w7_pos2_s --bg_contrast 0.05 --mode discrete --vocab 512 --emit argmax --tau 1 --balance 0.01 --balance_mode all --seed 101
+syn7p_p2_s_cont_c05_s101 --cond w7_pos2_s --bg_contrast 0.05 --mode continuous --seed 101

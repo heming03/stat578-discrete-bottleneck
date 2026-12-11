@@ -1,0 +1,10 @@
+crop_cont_s0 --aug crop --mode continuous --seed 0
+crop_V4_s0 --aug crop --mode discrete --vocab 4 --seed 0 {RECIPE}
+crop_V2048_s0 --aug crop --mode discrete --vocab 2048 --seed 0 {RECIPE}
+crop_V128_s0 --aug crop --mode discrete --vocab 128 --seed 0 {RECIPE}
+crop_sigk128_s0 --aug crop --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+crop_cont_s1 --aug crop --mode continuous --seed 1
+crop_V4_s1 --aug crop --mode discrete --vocab 4 --seed 1 {RECIPE}
+crop_V2048_s1 --aug crop --mode discrete --vocab 2048 --seed 1 {RECIPE}
+crop_V128_s1 --aug crop --mode discrete --vocab 128 --seed 1 {RECIPE}
+crop_sigk128_s1 --aug crop --mode continuous --msg_dim 128 --quant sigmoid --balance 0.01 --balance_mode all --seed 1

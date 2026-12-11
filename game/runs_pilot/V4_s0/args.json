@@ -1,0 +1,21 @@
+{
+  "batch_size": 128,
+  "ckpt_every": 10,
+  "data": "<server-home>/<root>/miniproject1/data",
+  "device": "cuda",
+  "epochs": 10,
+  "eval_every": 1,
+  "lr": 0.001,
+  "mode": "discrete",
+  "msg_dim": 128,
+  "n_cand": null,
+  "out": "runs_pilot/V4_s0",
+  "resume": false,
+  "seed": 0,
+  "tau": 5.0,
+  "temperature": 0.1,
+  "vocab": 4,
+  "warmup": 1,
+  "wd": 0.01,
+  "workers": 8
+}

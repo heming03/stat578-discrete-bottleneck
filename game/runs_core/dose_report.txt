@@ -1,0 +1,27 @@
+BLOCK DR OF THE PRE-REGISTRATION (dose-response of the augmentation), applied mechanically
+
+  colour 0.0 V128            37.57
+  colour 0.0 cont            61.01
+  colour 0.25 V128           47.86
+  colour 0.25 cont           75.71
+  colour 0.5 V128            61.58
+  colour 0.5 cont            78.06
+  colour 1.0 V128            67.20
+  colour 1.0 cont            78.41
+  crop 0.2 V128              67.20
+  crop 0.2 cont              78.41
+  crop 0.5 V128              56.87
+  crop 0.5 cont              74.71
+  crop 0.8 V128              42.09
+  crop 0.8 cont              68.87
+  crop 1.0 V128              24.77
+  crop 1.0 cont              52.87
+DR1  I(s) strictly decreasing in s, I(0) - I(0.5) >= 3: REFUTED  {"I": {"0.0": 12.236663699150078, "0.25": 16.646667321523026, "0.5": 5.276664098103829, "1.0": 0.0}}
+DR2  continuous channel degrades gracefully: SUPPORTED  {"p_cont": {"0.0": 61.00999712944031, "0.25": 75.70666670799255, "0.5": 78.0566652615865, "1.0": 78.4066657225291}}
+DR3  model-free colour sharing explains the narrow-channel drop: SUPPORTED  {"S_col": {"0.0": 0.8440230650165566, "0.25": 0.6621934409052447, "0.5": 0.44188900485337884, "1.0": 0.1808574800905479}, "spearman": 1.0, "drop_V128": {"0.0": 29.63333229223887, "0.25": 19.34666633605957, "0.5": 5.626664559046425, "1.0": 0.0}}
+DR4  crop axis: V = 128 falls with m, more than the continuous channel: SUPPORTED  {"p_V128": {"0.2": 67.20333099365234, "0.5": 56.86999758084615, "0.8": 42.08666582902273, "1.0": 24.773332476615906}, "fall_V128": 42.43, "fall_cont": 25.533}
+DR5  model-free layout sharing explains the crop axis: SUPPORTED  {"S_lay": {"0.2": 0.1769493039740906, "0.5": 0.33396412187288654, "0.8": 0.5350088155255845, "1.0": 0.7466429489016281}, "spearman": 1.0}
+DR6  twice the default colour strength: DESCRIPTIVE  {"jit2": {"V128": 69.64666247367859, "cont": 78.51000030835469}, "jit1": {"V128": 67.20333099365234, "cont": 78.4066657225291}}
+
+May claim: the narrow channel's probe falls as the crop is weakened, in step with the layout information that the two views share
+Never claim: a dose-response law (two channels, four levels, three seeds); that colour and layout are the only shared factors; a new principle (InfoMin's reverse-U and SimCLR's colour conjecture)

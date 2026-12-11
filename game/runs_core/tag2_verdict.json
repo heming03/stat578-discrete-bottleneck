@@ -1,0 +1,273 @@
+{
+ "T1": {
+  "status": "SUPPORTED",
+  "cells": {
+   "2": {
+    "I_tag": 1.5985794643801041,
+    "needed": 1.5
+   },
+   "4": {
+    "I_tag": 3.6732772547067207,
+    "needed": 3.0
+   }
+  }
+ },
+ "T2": {
+  "status": "SUPPORTED",
+  "ratio": 0.39170457016202304,
+  "I_class_b0": 0.9599110613027962,
+  "I_class_b4": 0.37600154966138316
+ },
+ "T3": {
+  "status": "PARTIAL",
+  "cells": {
+   "V128 b=2": {
+    "observed": 0.7166917143439098,
+    "predicted": 0.6336389510951758,
+    "eta0": 0.18315976857580005,
+    "H": 5.058067080149538,
+    "I_tag": 1.5985794643801041,
+    "pass": true
+   },
+   "V128 b=4": {
+    "observed": 0.37600154966138316,
+    "predicted": 0.2441861672565306,
+    "eta0": 0.18315976857580005,
+    "H": 5.006463953703204,
+    "I_tag": 3.6732772547067207,
+    "pass": false
+   },
+   "V2048 b=4": {
+    "observed": 0.9471768146740503,
+    "predicted": 0.7836831268246657,
+    "eta0": 0.1866736027800268,
+    "H": 7.709189143796875,
+    "I_tag": 3.5110426723423895,
+    "pass": true
+   },
+   "V2048 b=6": {
+    "observed": 0.5067676857185109,
+    "predicted": 0.4832021180532328,
+    "eta0": 0.1866736027800268,
+    "H": 7.5139981609542135,
+    "I_tag": 4.925511568007108,
+    "pass": true
+   }
+  }
+ },
+ "T4": {
+  "status": "SUPPORTED",
+  "I_tag": -0.0014559011443804025,
+  "I_class": 0.9687895343737162,
+  "I_class_b0": 0.9599110613027962
+ },
+ "T5": {
+  "status": "SUPPORTED",
+  "seeds": {
+   "2": {
+    "drop_V128": 30.969995260238647,
+    "drop_cont": 1.3499975204467773,
+    "ok": true
+   },
+   "3": {
+    "drop_V128": 25.509998202323914,
+    "drop_cont": 1.3700008392333984,
+    "ok": true
+   }
+  }
+ },
+ "T6": {
+  "status": "SUPPORTED",
+  "relative_loss_V128": 0.608295429837977,
+  "relative_loss_V2048": 0.34819788080384806
+ },
+ "T7": {
+  "status": "SUPPORTED",
+  "spearman_I_class": 0.9500000000000001,
+  "spearman_H": 0.7333333333333334,
+  "n_cells": 9
+ },
+ "T8": {
+  "status": "SUPPORTED",
+  "observed": 0.25265814965853084,
+  "predicted": 0.25477902626322074,
+  "eta0_crop": 0.05819676017417519,
+  "H": 4.3792231502273555,
+  "I_tag": 0.0013329463620390305,
+  "I_class_b0": 0.2599488650816123
+ },
+ "cells": {
+  "V128 b=0": {
+   "n": 5,
+   "probe": 67.09799766540527,
+   "tag_probe": null,
+   "H": 5.242526645059484,
+   "I_tag": 0.0,
+   "I_class": 0.9599110613027962,
+   "eta": 0.18315976857580005,
+   "probes": [
+    67.3200011253357,
+    67.28999614715576,
+    66.99999570846558,
+    67.25999712944031,
+    66.61999821662903
+   ]
+  },
+  "V2048 b=0": {
+   "n": 5,
+   "probe": 70.19199728965759,
+   "tag_probe": null,
+   "H": 7.784530344156257,
+   "I_tag": 0.0,
+   "I_class": 1.4531662091589626,
+   "eta": 0.1866736027800268,
+   "probes": [
+    69.92999911308289,
+    69.9899971485138,
+    70.19999623298645,
+    70.42999863624573,
+    70.4099953174591
+   ]
+  },
+  "cont b=0": {
+   "n": 5,
+   "probe": 78.39999914169312,
+   "tag_probe": null,
+   "H": null,
+   "I_tag": 0.0,
+   "I_class": null,
+   "eta": null,
+   "probes": [
+    78.4500002861023,
+    78.56000065803528,
+    78.2099962234497,
+    78.31000089645386,
+    78.46999764442444
+   ]
+  },
+  "crop V128 b=0": {
+   "n": 5,
+   "probe": 37.45999872684479,
+   "tag_probe": null,
+   "H": 4.465181182342892,
+   "I_tag": 0.0,
+   "I_class": 0.2599488650816123,
+   "eta": 0.05819676017417519,
+   "probes": [
+    38.419997692108154,
+    38.199999928474426,
+    36.08999848365784,
+    36.969998478889465,
+    37.619999051094055
+   ]
+  },
+  "V128 b=2": {
+   "n": 2,
+   "probe": 55.93999624252319,
+   "tag_probe": 100.0,
+   "H": 5.058067080149538,
+   "I_tag": 1.5985794643801041,
+   "I_class": 0.7166917143439098,
+   "eta": 0.1416761469231062,
+   "probes": [
+    53.63999605178833,
+    58.23999643325806
+   ]
+  },
+  "V128 b=4": {
+   "n": 2,
+   "probe": 38.88999968767166,
+   "tag_probe": 100.0,
+   "H": 5.006463953703204,
+   "I_tag": 3.6732772547067207,
+   "I_class": 0.37600154966138316,
+   "eta": 0.07489132977822423,
+   "probes": [
+    36.03000044822693,
+    41.749998927116394
+   ]
+  },
+  "V128 b=4 unshared": {
+   "n": 2,
+   "probe": 66.89499914646149,
+   "tag_probe": 6.405000016093254,
+   "H": 5.197374971861827,
+   "I_tag": -0.0014559011443804025,
+   "I_class": 0.9687895343737162,
+   "eta": 0.18640468056881254,
+   "probes": [
+    66.71000123023987,
+    67.0799970626831
+   ]
+  },
+  "cont b=4": {
+   "n": 2,
+   "probe": 76.8999993801117,
+   "tag_probe": 100.0,
+   "H": null,
+   "I_tag": null,
+   "I_class": null,
+   "eta": null,
+   "probes": [
+    76.85999870300293,
+    76.94000005722046
+   ]
+  },
+  "V2048 b=4": {
+   "n": 2,
+   "probe": 53.73999774456024,
+   "tag_probe": 100.0,
+   "H": 7.709189143796875,
+   "I_tag": 3.5110426723423895,
+   "I_class": 0.9471768146740503,
+   "eta": 0.12286506775160894,
+   "probes": [
+    53.54999899864197,
+    53.929996490478516
+   ]
+  },
+  "V2048 b=6": {
+   "n": 2,
+   "probe": 40.709999203681946,
+   "tag_probe": 100.0,
+   "H": 7.5139981609542135,
+   "I_tag": 4.925511568007108,
+   "I_class": 0.5067676857185109,
+   "eta": 0.0674387527989401,
+   "probes": [
+    40.50000011920929,
+    40.9199982881546
+   ]
+  },
+  "crop V128 b=2": {
+   "n": 2,
+   "probe": 37.824998795986176,
+   "tag_probe": 26.305000483989716,
+   "H": 4.3792231502273555,
+   "I_tag": 0.0013329463620390305,
+   "I_class": 0.25265814965853084,
+   "eta": 0.05767620768781166,
+   "probes": [
+    38.269999623298645,
+    37.379997968673706
+   ]
+  }
+ },
+ "tag_used": true,
+ "may_claim": [
+  "a shared nuisance code of b bits is taken into the word (confirmed on new seeds)",
+  "the class information of the word falls when a shared tag takes bits",
+  "the class information follows the budget model eta0 x (H - I_tag) at V = 128 and 2048 (partial)",
+  "an unshared tag in the same pixels takes no bits: it is the shared information, not the pixels",
+  "the narrow channel's backbone loses much more than the continuous channel's under the same tag",
+  "a wider channel loses a smaller share of its class information",
+  "the Sender probe follows the word's class information across tag bits, widths and augmentations (association)",
+  "the budget model holds with the augmentation's own exchange rate: the class information lost per tag bit scales with eta0"
+ ],
+ "never_claim": [
+  "a new principle (Chen, Luo and Li 2021; Tian et al. 2020)",
+  "an exact mutual information (plug-in estimates with a shuffled baseline)",
+  "that an easier game is excluded as the cause (the placebo does not make the game easier)",
+  "anything beyond CIFAR-10 and 2 to 6 bits of a synthetic tag"
+ ]
+}

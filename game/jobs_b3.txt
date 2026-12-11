@@ -1,0 +1,9 @@
+V128_bal0.003_s0 --mode discrete --vocab 128 --seed 0 --emit argmax --tau 1 --balance 0.003 --balance_mode all
+V128_bal0.003_s1 --mode discrete --vocab 128 --seed 1 --emit argmax --tau 1 --balance 0.003 --balance_mode all
+V128_bal0.03_s0 --mode discrete --vocab 128 --seed 0 --emit argmax --tau 1 --balance 0.03 --balance_mode all
+V128_bal0.03_s1 --mode discrete --vocab 128 --seed 1 --emit argmax --tau 1 --balance 0.03 --balance_mode all
+V2048_bal0.03_s0 --mode discrete --vocab 2048 --seed 0 --emit argmax --tau 1 --balance 0.03 --balance_mode all
+V4_e200_s0 --mode discrete --vocab 4 --seed 0 {RECIPE} --epochs 200
+V32_e200_s0 --mode discrete --vocab 32 --seed 0 {RECIPE} --epochs 200
+V512_e200_s0 --mode discrete --vocab 512 --seed 0 {RECIPE} --epochs 200
+cont_e200_s0 --mode continuous --seed 0 --epochs 200

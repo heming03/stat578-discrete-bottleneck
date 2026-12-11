@@ -1,0 +1,141 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=14mm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{textcomp}\usepackage{montserrat}\usepackage{sourcesanspro}
+\usepackage{graphicx,xcolor,array}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{ilblue}{HTML}{13294B}\definecolor{ilorange}{HTML}{FF5F05}\definecolor{ilstorm}{HTML}{707372}\definecolor{ilstormC}{HTML}{C6C7C6}
+\newcommand{\fs}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\montsb}{\fontfamily{Montserrat-LF}\fontseries{sb}\selectfont}
+\newcommand{\sans}{\fontfamily{SourceSansPro-LF}\selectfont}
+\input{notes_gen.tex}
+\newcommand{\notetext}[1]{\csname notetext@#1\endcsname}
+\pagestyle{empty}\setlength{\parindent}{0pt}\hyphenpenalty=10000\exhyphenpenalty=10000\raggedright
+\begin{document}
+
+{\montsb\color{ilblue}\fs{18}{22}Speaker script}\par\vskip 1mm{\sans\color{ilstorm}\fs{10}{13}What Does a Network Learn to See When It Can Say Only One Word? \enspace\textperiodcentered\enspace STAT 578 final project talk, November 18, 2026}\par\vskip 6mm
+{\sans\fs{11}{14.5}The spoken part is 2000 words, about \textbf{13.3 minutes} at 150 words per minute (a fast speaker needs less). Handout limit: 12 to 15 minutes plus questions. Stage directions are in grey italics. Slides after the questions slide are backups for the discussion: not spoken.\par}\vskip 4mm
+{\montsb\color{ilorange}\fs{8}{10}TIMING\par}\vskip 1mm\begingroup\sans\fs{10}{13}\renewcommand{\arraystretch}{1.2}\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{6.4cm}rrr@{}}
+\textbf{\#} & \textbf{slide} & \textbf{words} & \textbf{seconds} & \textbf{clock}\\\hline
+1 & Title page & 47 & 19 & 0:18\\
+2 & Describe a picture with one word & 143 & 57 & 1:16\\
+3 & The referential game & 143 & 57 & 2:13\\
+4 & What makes the setup unusual & 100 & 40 & 2:53\\
+5 & Two random views of one picture & 131 & 52 & 3:45\\
+6 & SimCLR with a word in the middle & 128 & 51 & 4:36\\
+7 & A word has no gradient & 125 & 50 & 5:26\\
+8 & A word is a group of pictures & 108 & 43 & 6:10\\
+9 & The game works & 87 & 35 & 6:44\\
+10 & A vision system appears on the side & 122 & 49 & 7:33\\
+11 & What the paper leaves open & 150 & 60 & 8:33\\
+12 & Our version: small and controllable & 147 & 59 & 9:32\\
+13 & The vocabulary is a dial & 173 & 69 & 10:41\\
+14 & Words and bits at the same size & 238 & 95 & 12:16\\
+15 & Take-aways & 151 & 60 & 13:17\\
+16 & Questions & 7 & 3 & 13:20\\
+17 & The paper's own ablations \textit{(backup)} & 102 & 41 & \\
+18 & Retained, and accessible? \textit{(backup)} & 160 & 64 & \\
+19 & Three explanations, three tests \textit{(backup)} & 199 & 80 & \\
+20 & The ceiling and two bounds \textit{(backup)} & 178 & 71 & \\
+21 & Making the bottleneck real \textit{(backup)} & 150 & 60 & \\
+22 & More bits: up to 128 \textit{(backup)} & 129 & 52 & \\
+23 & The gradient estimator matters too \textit{(backup)} & 111 & 44 & \\
+24 & Augmentation sets what is learned \textit{(backup)} & 146 & 58 & \\
+\end{tabular}\endgroup\par\vskip 5mm
+{\montsb\color{ilorange}\fs{8}{10}IF YOU ARE RUNNING LONG\par}\vskip 1mm{\sans\fs{10.5}{13.5}Slide 4 (what makes the setup unusual): read only the four labels (saves about 30 s). Slide 7 (Gumbel-Softmax): one sentence (saves about 35 s). Slide 8 (a word is a group): two sentences (saves about 25 s). Slide 12 (our version): skip the two reference points and say them on the next slide (saves about 20 s). Never cut the two results of the paper, the SimCLR comparison, the two findings, nor the sentence on slide 14 about the longer training.\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 1 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}Title page}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=1,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{title}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 2 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}Describe a picture with one word}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=2,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{hook}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 3 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}The referential game}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=3,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{game}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 4 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}What makes the setup unusual}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=4,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{prior}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 5 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}Two random views of one picture}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=5,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{views}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 6 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}SimCLR with a word in the middle}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=6,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{simclr}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 7 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}A word has no gradient}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=7,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{gumbel}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 8 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}A word is a group of pictures}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=8,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{groups}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 9 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}The game works}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=9,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{words}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 10 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}A vision system appears on the side}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=10,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{eyes}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 11 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}What the paper leaves open}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=11,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{gap}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 12 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}Our version: small and controllable}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=12,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{setup}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 13 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}The vocabulary is a dial}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=13,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{fone}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 14 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}Words and bits at the same size}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=14,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{ftwo}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 15 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}Take-aways}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=15,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{wrap}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}SLIDE 16 OF 16}\hfill{\sans\color{ilstorm}\fs{8}{10}Questions}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=16,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{thanks}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}BACKUP}\hfill{\sans\color{ilstorm}\fs{8}{10}The paper's own ablations}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=17,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{b_ablate}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}BACKUP}\hfill{\sans\color{ilstorm}\fs{8}{10}Retained, and accessible?}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=18,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{b_readers}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}BACKUP}\hfill{\sans\color{ilstorm}\fs{8}{10}Three explanations, three tests}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=19,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{b_accounts}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}BACKUP}\hfill{\sans\color{ilstorm}\fs{8}{10}The ceiling and two bounds}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=20,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{b_ceiling}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}BACKUP}\hfill{\sans\color{ilstorm}\fs{8}{10}Making the bottleneck real}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=21,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{b_recipe}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}BACKUP}\hfill{\sans\color{ilstorm}\fs{8}{10}More bits: up to 128}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=22,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{b_bits}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}BACKUP}\hfill{\sans\color{ilstorm}\fs{8}{10}The gradient estimator matters too}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=23,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{b_gradient}\par}
+\newpage
+{\montsb\color{ilorange}\fs{8}{10}BACKUP}\hfill{\sans\color{ilstorm}\fs{8}{10}Augmentation sets what is learned}\par\vskip 2mm
+\fcolorbox{ilstormC}{white}{\includegraphics[page=24,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax]{talk.pdf}}\par\vskip 5mm
+{\sans\fs{12.5}{16.5}\notetext{b_aug}\par}
+\end{document}

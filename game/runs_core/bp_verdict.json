@@ -1,0 +1,193 @@
+{
+ "n_runs": {
+  "V128 full": 5,
+  "V128 crop": 5,
+  "V128 color": 2,
+  "cont full": 5,
+  "cont crop": 5,
+  "cont color": 2
+ },
+ "table": {
+  "V128 full": {
+   "mean_r": 0.45832749539445494,
+   "mean_g": 0.5181241088764146,
+   "mean_b": 0.5751398660835133,
+   "brightness": 0.5482131959719967,
+   "contrast": 0.579983688652004,
+   "saturation": 0.1620672917096463,
+   "edges": 0.5111060816357165,
+   "top_minus_bottom": 0.7750792599469165,
+   "left_minus_right": 0.1412970845510656
+  },
+  "V128 crop": {
+   "mean_r": 0.14292665456452086,
+   "mean_g": 0.11835422056413503,
+   "mean_b": 0.4068486164422939,
+   "brightness": 0.0983171410496523,
+   "contrast": 0.26006011686274016,
+   "saturation": 1.1320568550281391,
+   "edges": 0.3315782423107848,
+   "top_minus_bottom": 0.0869660797135259,
+   "left_minus_right": 0.005716728724771271
+  },
+  "V128 color": {
+   "mean_r": 0.036040382957865054,
+   "mean_g": 0.07176977867461354,
+   "mean_b": 0.10849203023479304,
+   "brightness": 0.07288319435629936,
+   "contrast": 0.09151863246451529,
+   "saturation": 0.006248602270829594,
+   "edges": 0.14175020724129384,
+   "top_minus_bottom": 0.09911132253480656,
+   "left_minus_right": 0.006614753334516514
+  },
+  "cont full": {
+   "mean_r": 0.7849472460915925,
+   "mean_g": 0.7951545884029511,
+   "mean_b": 1.00492206843603,
+   "brightness": 0.835366195966486,
+   "contrast": 0.8566874699349614,
+   "saturation": 0.4686968797594565,
+   "edges": 0.893587568754398,
+   "top_minus_bottom": 1.3157601751420434,
+   "left_minus_right": 0.5749020828704304
+  },
+  "cont crop": {
+   "mean_r": 1.4951923749148304,
+   "mean_g": 1.4835565447054055,
+   "mean_b": 1.6313592087788318,
+   "brightness": 1.4881875559417181,
+   "contrast": 0.9702203894460423,
+   "saturation": 1.6632137751777136,
+   "edges": 0.9794920085505865,
+   "top_minus_bottom": 0.8572413572603301,
+   "left_minus_right": 0.13794125587783995
+  },
+  "cont color": {
+   "mean_r": 0.28755185317193166,
+   "mean_g": 0.3504078144352947,
+   "mean_b": 0.3998387239809814,
+   "brightness": 0.37297787162994994,
+   "contrast": 0.6757578860141724,
+   "saturation": 0.08414977781432195,
+   "edges": 0.9604536666861943,
+   "top_minus_bottom": 1.3623032981996952,
+   "left_minus_right": 0.05507000530185853
+  }
+ },
+ "words": {
+  "V128 full": {
+   "mean_r": 0.17537503998602105,
+   "mean_g": 0.21476624828404653,
+   "mean_b": 0.25138327133872396,
+   "brightness": 0.22253218611000128,
+   "contrast": 0.20457792696324173,
+   "saturation": 0.06729477041687092,
+   "edges": 0.18290167540843155,
+   "top_minus_bottom": 0.22430167442304655,
+   "left_minus_right": 0.0357639725983396
+  },
+  "V128 crop": {
+   "mean_r": 0.03578931934235813,
+   "mean_g": 0.029452625083413314,
+   "mean_b": 0.14565285718873214,
+   "brightness": 0.023963576788834394,
+   "contrast": 0.057093116070322414,
+   "saturation": 0.3199496990906617,
+   "edges": 0.01911264891434262,
+   "top_minus_bottom": 0.03594854948837402,
+   "left_minus_right": 0.003709660350099365
+  },
+  "V128 color": {
+   "mean_r": 0.010075595752118272,
+   "mean_g": 0.019597311651296252,
+   "mean_b": 0.038456209552114096,
+   "brightness": 0.02006679939882286,
+   "contrast": 0.0122552955051229,
+   "saturation": 0.0034752919200524168,
+   "edges": 0.010472204497590877,
+   "top_minus_bottom": 0.03446336014392577,
+   "left_minus_right": 0.0035597505044389108
+  }
+ },
+ "BP1": {
+  "status": "REFUTED",
+  "colour_bits_crop_vs_full": {
+   "V128": [
+    0.35976060075191363,
+    0.47364260778133843
+   ],
+   "cont": [
+    1.4552883081607573,
+    0.7909624080985795
+   ]
+  }
+ },
+ "BP2": {
+  "status": "REFUTED",
+  "layout_bits_colour_only_vs_full": {
+   "V128": [
+    0.08249209437020562,
+    0.4758274753778995
+   ],
+   "cont": [
+    0.7926089900625827,
+    0.9280832755889573
+   ]
+  }
+ },
+ "BP3": {
+  "status": "REFUTED",
+  "backbone_exceeds_word": [
+   27,
+   27
+  ],
+  "colour_change_backbone": -0.1138820070294248,
+  "colour_change_word": -0.08733804158909729
+ },
+ "BP4": {
+  "status": "SUPPORTED",
+  "channels": {
+   "V128": {
+    "loss_colour_classes": 0.2578000000000001,
+    "loss_shape_classes": 0.26315999999999995,
+    "loss_by_class": [
+     0.24540000000000012,
+     0.37960000000000005,
+     0.21500000000000005,
+     0.1959999999999999,
+     0.22779999999999995,
+     0.35980000000000006,
+     0.22320000000000007,
+     0.31719999999999987,
+     0.30480000000000007,
+     0.49639999999999995
+    ]
+   },
+   "cont": {
+    "loss_colour_classes": 0.1563333333333334,
+    "loss_shape_classes": 0.1653599999999999,
+    "loss_by_class": [
+     0.18200000000000016,
+     0.19020000000000004,
+     0.15719999999999995,
+     0.13379999999999992,
+     0.18759999999999977,
+     0.17580000000000007,
+     0.129,
+     0.1723999999999999,
+     0.15800000000000003,
+     0.2490000000000001
+    ]
+   }
+  }
+ },
+ "may_claim": [
+  "under crop-only the classes with a characteristic colour lose less accuracy than the classes defined by shape"
+ ],
+ "never_claim": [
+  "that more retained colour information means a better or worse representation",
+  "that linear-probe bits are the information in the features (a variational lower bound for one probe family)",
+  "a new principle"
+ ]
+}

@@ -1,0 +1,21 @@
+# Block CUb (2026-11-27): block CU with the learning rate restarted at the switch.  train_game_curr2.py, 20 runs; registration in report/REPORT_NOTES.md
+cub_V128_FCr_s0 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+cub_V128_CFr_s0 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+cub_V128_FFr_s0 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+cub_V128_CCr_s0 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 0 {RECIPE}
+cub_V128_FCr_s1 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+cub_V128_CFr_s1 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+cub_V128_FFr_s1 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+cub_V128_CCr_s1 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 1 {RECIPE}
+cub_V128_FCr_s2 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 2 {RECIPE}
+cub_V128_CFr_s2 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 2 {RECIPE}
+cub_V128_FFr_s2 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 2 {RECIPE}
+cub_V128_CCr_s2 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 2 {RECIPE}
+cub_V128_FCr_s3 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 3 {RECIPE}
+cub_V128_CFr_s3 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 3 {RECIPE}
+cub_V128_FFr_s3 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 3 {RECIPE}
+cub_V128_CCr_s3 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 3 {RECIPE}
+cub_V128_FCr_s4 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 4 {RECIPE}
+cub_V128_CFr_s4 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 4 {RECIPE}
+cub_V128_FFr_s4 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 4 {RECIPE}
+cub_V128_CCr_s4 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 4 {RECIPE}

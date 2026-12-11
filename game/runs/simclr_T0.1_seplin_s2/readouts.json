@@ -1,0 +1,53 @@
+{
+  "balance": 0.0,
+  "balance_mode": "bias",
+  "bit_embed": "none",
+  "ckpt": "runs/simclr_T0.1_seplin_s2/game.pt",
+  "classes": 10,
+  "dataset": "cifar10",
+  "emit": "sample",
+  "head": "linear",
+  "mode": "continuous",
+  "msg_dim": 128,
+  "n_symbols": 1,
+  "quant": "none",
+  "receiver": {
+    "color_r2": 0.749122142791748,
+    "eff_rank": 66.6317138671875,
+    "knn": 0.7846,
+    "knn_std": 0.785,
+    "linear": {
+      "acc": 0.785099983215332,
+      "ce": 0.607122540473938,
+      "nats": 1.695462552520108,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.801099956035614,
+      "ce": 0.5682801008224487,
+      "nats": 1.7343049921715972
+    }
+  },
+  "seed": 2,
+  "sender": {
+    "color_r2": 0.752151608467102,
+    "eff_rank": 68.14714050292969,
+    "knn": 0.7893,
+    "knn_std": 0.7914,
+    "linear": {
+      "acc": 0.7843999862670898,
+      "ce": 0.6120813488960266,
+      "nats": 1.6905037440980193,
+      "wd": 0.001
+    },
+    "mlp": {
+      "acc": 0.7985000014305115,
+      "ce": 0.5675638318061829,
+      "nats": 1.735021261187863
+    }
+  },
+  "tau": 5.0,
+  "temperature": 0.1,
+  "untrained": false,
+  "vocab": 4
+}

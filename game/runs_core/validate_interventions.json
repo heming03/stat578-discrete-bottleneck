@@ -1,0 +1,844 @@
+{
+ "steps": 200,
+ "lr": 0.00016,
+ "sets": {
+  "d4_V128": [
+   {
+    "run": "syn10_d4_V128_B_s90",
+    "V": 128,
+    "established": {
+     "used": 26,
+     "perplexity": 25.085898536169054,
+     "I_class": 0.010557026611361486,
+     "I_b": 4.31350643762317,
+     "sender_class_bits": 0.13090284351534276,
+     "game_acc": 0.1765625
+    },
+    "R": {
+     "used": 96,
+     "perplexity": 87.57377857739289,
+     "I_class": 0.22091166589018485,
+     "I_b": 5.85135093432204,
+     "sender_class_bits": 0.13090284351534276,
+     "game_acc": 0.159375,
+     "h_old_given_new": 0.09034297615973595,
+     "ari_old": 0.3481633529921556
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 26,
+     "dead": 102,
+     "revived": 102,
+     "probe_used_before": 26,
+     "clean_used_before": 26,
+     "probe_used_after": 98,
+     "clean_used_after": 96
+    },
+    "C": {
+     "used": 26,
+     "perplexity": 24.36772043335443,
+     "I_class": 0.013586485847735474,
+     "I_b": 4.506528315161302,
+     "sender_class_bits": 0.11077382207570885,
+     "game_acc": 0.1759765625,
+     "h_old_given_new": 0.19326784303100575,
+     "ari_old": 0.5986038479069502
+    },
+    "P": {
+     "used": 26,
+     "perplexity": 23.295318121001316,
+     "I_class": 0.007018311265330368,
+     "I_b": 4.433192746073582,
+     "sender_class_bits": 0.04637715423459143,
+     "game_acc": 0.160546875,
+     "h_old_given_new": 0.21411715592486835,
+     "ari_old": 0.5505110979580159
+    },
+    "RC": {
+     "used": 53,
+     "perplexity": 44.67503504260852,
+     "I_class": 0.036422419125294425,
+     "I_b": 5.366797411819201,
+     "sender_class_bits": 0.0,
+     "game_acc": 0.29375,
+     "h_old_given_new": 0.11519175586764852,
+     "ari_old": 0.5748559489994379
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.07745811065012029,
+     "used_before": 33,
+     "used_after": 128,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.18484898641358405,
+     "logit_std_after": 0.18484898699122773
+    }
+   },
+   {
+    "run": "syn10_d4_V128_B_s91",
+    "V": 128,
+    "established": {
+     "used": 27,
+     "perplexity": 26.37070154876153,
+     "I_class": 0.01470443052507342,
+     "I_b": 4.431873520861226,
+     "sender_class_bits": 0.03139815327504403,
+     "game_acc": 0.1822265625
+    },
+    "R": {
+     "used": 91,
+     "perplexity": 81.67837188321577,
+     "I_class": 0.20220030255044463,
+     "I_b": 5.98502139130746,
+     "sender_class_bits": 0.03139815327504403,
+     "game_acc": 0.18515625,
+     "h_old_given_new": 0.07588629516231314,
+     "ari_old": 0.40660139313020077
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 27,
+     "dead": 101,
+     "revived": 101,
+     "probe_used_before": 27,
+     "clean_used_before": 27,
+     "probe_used_after": 91,
+     "clean_used_after": 91
+    },
+    "C": {
+     "used": 27,
+     "perplexity": 25.33309080832385,
+     "I_class": 0.005468279675641341,
+     "I_b": 4.584593784494582,
+     "sender_class_bits": 0.01839764073102268,
+     "game_acc": 0.1673828125,
+     "h_old_given_new": 0.18668688476017026,
+     "ari_old": 0.6196498211431788
+    },
+    "P": {
+     "used": 26,
+     "perplexity": 24.00520691650125,
+     "I_class": 0.005502829931910647,
+     "I_b": 4.513539094830018,
+     "sender_class_bits": 0.0540991752583313,
+     "game_acc": 0.1759765625,
+     "h_old_given_new": 0.17990340415089076,
+     "ari_old": 0.6700633776811895
+    },
+    "RC": {
+     "used": 46,
+     "perplexity": 40.02865147159315,
+     "I_class": 0.02417452094130379,
+     "I_b": 5.180661289566016,
+     "sender_class_bits": 0.0,
+     "game_acc": 0.27734375,
+     "h_old_given_new": 0.13485234000079088,
+     "ari_old": 0.5944246734029167
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.0921562121388421,
+     "used_before": 51,
+     "used_after": 128,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.18295397987664558,
+     "logit_std_after": 0.18295397994805707
+    }
+   },
+   {
+    "run": "syn10_d4_V128_B_s92",
+    "V": 128,
+    "established": {
+     "used": 28,
+     "perplexity": 26.96743466308359,
+     "I_class": 0.011470933084106072,
+     "I_b": 4.529448047114586,
+     "sender_class_bits": 0.06362873394263957,
+     "game_acc": 0.1888671875
+    },
+    "R": {
+     "used": 92,
+     "perplexity": 80.77480841779739,
+     "I_class": 0.2082632311640129,
+     "I_b": 5.713297225971303,
+     "sender_class_bits": 0.06362873394263957,
+     "game_acc": 0.1525390625,
+     "h_old_given_new": 0.05114386208125603,
+     "ari_old": 0.4483462777829473
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 28,
+     "dead": 100,
+     "revived": 100,
+     "probe_used_before": 28,
+     "clean_used_before": 28,
+     "probe_used_after": 94,
+     "clean_used_after": 92
+    },
+    "C": {
+     "used": 28,
+     "perplexity": 24.77979588448173,
+     "I_class": 0.004380338795836103,
+     "I_b": 4.597046458719223,
+     "sender_class_bits": 0.06172643384144605,
+     "game_acc": 0.183984375,
+     "h_old_given_new": 0.12345978078814178,
+     "ari_old": 0.7654077729868526
+    },
+    "P": {
+     "used": 28,
+     "perplexity": 25.51477751215814,
+     "I_class": 0.005390063411483403,
+     "I_b": 4.517474553950866,
+     "sender_class_bits": 0.0882215650854179,
+     "game_acc": 0.16953125,
+     "h_old_given_new": 0.2203409104524881,
+     "ari_old": 0.5339912344209894
+    },
+    "RC": {
+     "used": 62,
+     "perplexity": 49.05489937600941,
+     "I_class": 0.06805662522364209,
+     "I_b": 5.414959401007786,
+     "sender_class_bits": 0.020367530014005375,
+     "game_acc": 0.273828125,
+     "h_old_given_new": 0.07787178576279156,
+     "ari_old": 0.6145549594116252
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.059924082735725,
+     "used_before": 54,
+     "used_after": 128,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.1729429627399171,
+     "logit_std_after": 0.17294296248328156
+    }
+   },
+   {
+    "run": "syn10_d4_V128_B_s93",
+    "V": 128,
+    "established": {
+     "used": 31,
+     "perplexity": 30.383570573380133,
+     "I_class": 0.007650371564192682,
+     "I_b": 4.676383221646934,
+     "sender_class_bits": 0.016285521795776692,
+     "game_acc": 0.2126953125
+    },
+    "R": {
+     "used": 93,
+     "perplexity": 86.88225294090306,
+     "I_class": 0.09056681037920278,
+     "I_b": 6.0851680796554115,
+     "sender_class_bits": 0.016285521795776692,
+     "game_acc": 0.176953125,
+     "h_old_given_new": 0.0576570427871596,
+     "ari_old": 0.4446315090628561
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 31,
+     "dead": 97,
+     "revived": 97,
+     "probe_used_before": 31,
+     "clean_used_before": 31,
+     "probe_used_after": 93,
+     "clean_used_after": 93
+    },
+    "C": {
+     "used": 31,
+     "perplexity": 28.04638487695315,
+     "I_class": 0.006218520255065307,
+     "I_b": 4.72187691003952,
+     "sender_class_bits": 0.016800437852459993,
+     "game_acc": 0.2119140625,
+     "h_old_given_new": 0.1573868388202993,
+     "ari_old": 0.6797474623399538
+    },
+    "P": {
+     "used": 31,
+     "perplexity": 28.373135689275433,
+     "I_class": 0.005371477542285952,
+     "I_b": 4.775143333631075,
+     "sender_class_bits": 0.022385058491277032,
+     "game_acc": 0.216796875,
+     "h_old_given_new": 0.15932899741040815,
+     "ari_old": 0.6509850015839507
+    },
+    "RC": {
+     "used": 60,
+     "perplexity": 50.172455071564954,
+     "I_class": 0.02750347181479995,
+     "I_b": 5.538016000999868,
+     "sender_class_bits": 0.01569338552885613,
+     "game_acc": 0.328515625,
+     "h_old_given_new": 0.09851208111034446,
+     "ari_old": 0.6056480875664044
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.08306654368382795,
+     "used_before": 56,
+     "used_after": 128,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.15322623093730686,
+     "logit_std_after": 0.15322623376114863
+    }
+   },
+   {
+    "run": "syn10_d4_V128_B_s94",
+    "V": 128,
+    "established": {
+     "used": 29,
+     "perplexity": 26.328630515658528,
+     "I_class": 0.008248416946142534,
+     "I_b": 4.533209570286799,
+     "sender_class_bits": 0.05349276443138917,
+     "game_acc": 0.1921875
+    },
+    "R": {
+     "used": 77,
+     "perplexity": 66.75069491726516,
+     "I_class": 0.1519207121474455,
+     "I_b": 5.755571054282836,
+     "sender_class_bits": 0.05349276443138917,
+     "game_acc": 0.1296875,
+     "h_old_given_new": 0.07338805328154163,
+     "ari_old": 0.4604012297686491
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 29,
+     "dead": 99,
+     "revived": 99,
+     "probe_used_before": 29,
+     "clean_used_before": 29,
+     "probe_used_after": 79,
+     "clean_used_after": 77
+    },
+    "C": {
+     "used": 29,
+     "perplexity": 25.31152792669448,
+     "I_class": 0.007055249636140459,
+     "I_b": 4.53448855390381,
+     "sender_class_bits": 0.025948539017154548,
+     "game_acc": 0.171875,
+     "h_old_given_new": 0.15498764832842227,
+     "ari_old": 0.6613161933283286
+    },
+    "P": {
+     "used": 29,
+     "perplexity": 26.55851320060953,
+     "I_class": 0.006769916769433948,
+     "I_b": 4.656366935162762,
+     "sender_class_bits": 0.03191943268980957,
+     "game_acc": 0.192578125,
+     "h_old_given_new": 0.1255833384617221,
+     "ari_old": 0.7141238325431722
+    },
+    "RC": {
+     "used": 56,
+     "perplexity": 48.345731677364114,
+     "I_class": 0.057334787442670176,
+     "I_b": 5.411577684895834,
+     "sender_class_bits": 0.03271829210306709,
+     "game_acc": 0.3087890625,
+     "h_old_given_new": 0.09348543953538527,
+     "ari_old": 0.5617407041445441
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.11364810801879703,
+     "used_before": 43,
+     "used_after": 128,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.16926668175732057,
+     "logit_std_after": 0.1692666826787339
+    }
+   }
+  ],
+  "e60_V8": [
+   {
+    "run": "syn11_e60_none_s100",
+    "V": 8,
+    "established": {
+     "used": 5,
+     "perplexity": 4.92911715969841,
+     "I_class": 1.9256875934194464,
+     "I_b": 1.9384214013026355,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.03359375
+    },
+    "R": {
+     "used": 8,
+     "perplexity": 7.126747603086012,
+     "I_class": 2.5285985404635207,
+     "I_b": 2.5326792433936145,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.03828125,
+     "h_old_given_new": 0.09303961227733523,
+     "ari_old": 0.6970827393692567
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 5,
+     "dead": 3,
+     "revived": 3,
+     "probe_used_before": 5,
+     "clean_used_before": 5,
+     "probe_used_after": 8,
+     "clean_used_after": 8
+    },
+    "C": {
+     "used": 5,
+     "perplexity": 4.724498457297507,
+     "I_class": 1.7920599001159,
+     "I_b": 1.7944584956864773,
+     "sender_class_bits": 2.5849624998039156,
+     "game_acc": 0.026953125,
+     "h_old_given_new": 0.3919106861889667,
+     "ari_old": 0.4847394303777336
+    },
+    "P": {
+     "used": 6,
+     "perplexity": 4.449750844243538,
+     "I_class": 1.7020989733787353,
+     "I_b": 1.7105807986305752,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.0263671875,
+     "h_old_given_new": 0.3801739277313531,
+     "ari_old": 0.5539325663464324
+    },
+    "RC": {
+     "used": 7,
+     "perplexity": 6.47958945295816,
+     "I_class": 2.3347983149944285,
+     "I_b": 2.3474479593953,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.04375,
+     "h_old_given_new": 0.2335040191361155,
+     "ari_old": 0.6022243756186159
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.1763368533870589,
+     "used_before": 6,
+     "used_after": 8,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.20277593719401865,
+     "logit_std_after": 0.20277594777919783
+    }
+   },
+   {
+    "run": "syn11_e60_none_s101",
+    "V": 8,
+    "established": {
+     "used": 5,
+     "perplexity": 4.394177271755976,
+     "I_class": 1.9190116367683667,
+     "I_b": 1.9224049519755937,
+     "sender_class_bits": 2.584962499574605,
+     "game_acc": 0.034765625
+    },
+    "R": {
+     "used": 8,
+     "perplexity": 6.94633269658167,
+     "I_class": 2.5849625007211556,
+     "I_b": 2.591089112663159,
+     "sender_class_bits": 2.584962499574605,
+     "game_acc": 0.0291015625,
+     "h_old_given_new": 0.07714024285259001,
+     "ari_old": 0.6605852404036595
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 5,
+     "dead": 3,
+     "revived": 3,
+     "probe_used_before": 5,
+     "clean_used_before": 5,
+     "probe_used_after": 8,
+     "clean_used_after": 8
+    },
+    "C": {
+     "used": 5,
+     "perplexity": 4.546074039752592,
+     "I_class": 1.8849553977827473,
+     "I_b": 1.885751372977266,
+     "sender_class_bits": 2.5849625003771908,
+     "game_acc": 0.0298828125,
+     "h_old_given_new": 0.24314884372988727,
+     "ari_old": 0.6387509309143801
+    },
+    "P": {
+     "used": 5,
+     "perplexity": 4.401790629229544,
+     "I_class": 1.862753991697482,
+     "I_b": 1.8669367537705206,
+     "sender_class_bits": 2.584962499345295,
+     "game_acc": 0.03046875,
+     "h_old_given_new": 0.39156341780744663,
+     "ari_old": 0.415163802347191
+    },
+    "RC": {
+     "used": 8,
+     "perplexity": 6.071035935309051,
+     "I_class": 2.315457706025304,
+     "I_b": 2.333660403945519,
+     "sender_class_bits": 2.5849618720226775,
+     "game_acc": 0.041796875,
+     "h_old_given_new": 0.2164876427107447,
+     "ari_old": 0.5560601872586668
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.11706705876910684,
+     "used_before": 7,
+     "used_after": 8,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.19427981112339276,
+     "logit_std_after": 0.19427979975017645
+    }
+   },
+   {
+    "run": "syn11_e60_none_s102",
+    "V": 8,
+    "established": {
+     "used": 5,
+     "perplexity": 4.790070595347975,
+     "I_class": 2.197651425849753,
+     "I_b": 2.2017607027086985,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.0359375
+    },
+    "R": {
+     "used": 7,
+     "perplexity": 6.443645095955332,
+     "I_class": 2.3659301331621285,
+     "I_b": 2.367240672875063,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.03125,
+     "h_old_given_new": 0.11296233741017493,
+     "ari_old": 0.6616721150215508
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 5,
+     "dead": 3,
+     "revived": 3,
+     "probe_used_before": 5,
+     "clean_used_before": 5,
+     "probe_used_after": 7,
+     "clean_used_after": 7
+    },
+    "C": {
+     "used": 5,
+     "perplexity": 4.919323995618245,
+     "I_class": 2.0474753240381873,
+     "I_b": 2.052202296832883,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.036328125,
+     "h_old_given_new": 0.15382579181861744,
+     "ari_old": 0.7443932594199567
+    },
+    "P": {
+     "used": 5,
+     "perplexity": 4.762203155904599,
+     "I_class": 2.251629167387823,
+     "I_b": 2.251629167387822,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.0384765625,
+     "h_old_given_new": 0.03158714024236104,
+     "ari_old": 0.9727577149627011
+    },
+    "RC": {
+     "used": 7,
+     "perplexity": 6.147165898263663,
+     "I_class": 2.177644937711267,
+     "I_b": 2.1911272099488794,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.0404296875,
+     "h_old_given_new": 0.2066031109518283,
+     "ari_old": 0.5834245566627116
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.26033699278733385,
+     "used_before": 7,
+     "used_after": 8,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.13808587551324344,
+     "logit_std_after": 0.13808587524730107
+    }
+   },
+   {
+    "run": "syn11_e60_none_s103",
+    "V": 8,
+    "established": {
+     "used": 5,
+     "perplexity": 4.7628288609159375,
+     "I_class": 1.8120886398703862,
+     "I_b": 1.8214872693589452,
+     "sender_class_bits": 2.584962500606501,
+     "game_acc": 0.032421875
+    },
+    "R": {
+     "used": 8,
+     "perplexity": 7.119148858344107,
+     "I_class": 2.404678473063571,
+     "I_b": 2.4121993556267967,
+     "sender_class_bits": 2.584962500606501,
+     "game_acc": 0.023046875,
+     "h_old_given_new": 0.15284638090276303,
+     "ari_old": 0.5866021779556773
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 5,
+     "dead": 3,
+     "revived": 3,
+     "probe_used_before": 5,
+     "clean_used_before": 5,
+     "probe_used_after": 8,
+     "clean_used_after": 8
+    },
+    "C": {
+     "used": 5,
+     "perplexity": 4.560906738510327,
+     "I_class": 1.9692305149377858,
+     "I_b": 1.9722064328874112,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.0359375,
+     "h_old_given_new": 0.28124373143337617,
+     "ari_old": 0.6760200550806351
+    },
+    "P": {
+     "used": 5,
+     "perplexity": 4.793381649056321,
+     "I_class": 2.0346081368783078,
+     "I_b": 2.036458166956983,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.030078125,
+     "h_old_given_new": 0.3731746685032339,
+     "ari_old": 0.4721005985129584
+    },
+    "RC": {
+     "used": 7,
+     "perplexity": 6.343086200676896,
+     "I_class": 2.4148414765212296,
+     "I_b": 2.424279922091115,
+     "sender_class_bits": 2.58496249968926,
+     "game_acc": 0.04375,
+     "h_old_given_new": 0.21947382262993453,
+     "ari_old": 0.6033427352578197
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.08898673546341533,
+     "used_before": 7,
+     "used_after": 8,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.1679870372086042,
+     "logit_std_after": 0.16798704405059048
+    }
+   },
+   {
+    "run": "syn11_e60_none_s104",
+    "V": 8,
+    "established": {
+     "used": 5,
+     "perplexity": 4.768495196303971,
+     "I_class": 1.9129605362004307,
+     "I_b": 1.9244860564746809,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.0322265625
+    },
+    "R": {
+     "used": 8,
+     "perplexity": 7.495321684571362,
+     "I_class": 2.4282029640631877,
+     "I_b": 2.4382829545006306,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.0328125,
+     "h_old_given_new": 0.011742232519720525,
+     "ari_old": 0.7303694495098527
+    },
+    "R_event": {
+     "step": 0,
+     "used_in_training": 5,
+     "dead": 3,
+     "revived": 3,
+     "probe_used_before": 5,
+     "clean_used_before": 5,
+     "probe_used_after": 8,
+     "clean_used_after": 8
+    },
+    "C": {
+     "used": 5,
+     "perplexity": 4.7276303114615965,
+     "I_class": 2.093029479668396,
+     "I_b": 2.0957727129142523,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.03671875,
+     "h_old_given_new": 0.24626797772152925,
+     "ari_old": 0.6408702712418304
+    },
+    "P": {
+     "used": 5,
+     "perplexity": 4.831577921356402,
+     "I_class": 2.143575899959777,
+     "I_b": 2.1455586313475834,
+     "sender_class_bits": 2.584962500721156,
+     "game_acc": 0.032421875,
+     "h_old_given_new": 0.18616768886435067,
+     "ari_old": 0.7630494294218474
+    },
+    "RC": {
+     "used": 8,
+     "perplexity": 6.627696018465477,
+     "I_class": 2.3089399567681625,
+     "I_b": 2.3149261001173365,
+     "sender_class_bits": 2.5849624750384375,
+     "game_acc": 0.03359375,
+     "h_old_given_new": 0.20677076174376316,
+     "ari_old": 0.5483183927694392
+    },
+    "proto": {
+     "probe": 1024,
+     "iters": 25,
+     "alpha": 0.2962000245809629,
+     "used_before": 5,
+     "used_after": 8,
+     "nearest_centre_agreement": 1.0,
+     "logit_std_before": 0.20121459102874345,
+     "logit_std_after": 0.20121460094213234
+    }
+   }
+  ]
+ },
+ "verdict": {
+  "R": {
+   "d4_V128": {
+    "U": true,
+    "U_each": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "S": true,
+    "d_h_old_given_new": 0.06968364589440126,
+    "d_I_class": 0.1642463086800829,
+    "d_I_b": 1.381197577601267
+   },
+   "e60_V8": {
+    "U": true,
+    "U_each": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "S": true,
+    "d_h_old_given_new": 0.08954616119251674,
+    "d_I_class": 0.5089945558730362,
+    "d_I_b": 0.506586191447742
+   }
+  },
+  "P": {
+   "d4_V128": {
+    "U": false,
+    "U_each": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "S": true,
+    "d_h_old_given_new": 0.01669696213446762,
+    "d_I_class": -0.0013312550579948734,
+    "d_I_b": -0.009763471734027007
+   },
+   "e60_V8": {
+    "U": false,
+    "U_each": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "S": true,
+    "d_h_old_given_new": 0.009253962451273707,
+    "d_I_class": 0.04158311055182171,
+    "d_I_b": 0.04215444135903894
+   }
+  },
+  "RC": {
+   "d4_V128": {
+    "U": false,
+    "U_each": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "S": true,
+    "d_h_old_given_new": -0.05917511869021573,
+    "d_I_class": 0.03535659006745835,
+    "d_I_b": 0.7934955531940535
+   },
+   "e60_V8": {
+    "U": true,
+    "U_each": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "S": true,
+    "d_h_old_given_new": -0.046711534743998126,
+    "d_I_class": 0.352986355095475,
+    "d_I_b": 0.362210056839972
+   }
+  },
+  "I": {
+   "d4_V128": {
+    "U": true,
+    "U_each": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "e60_V8": {
+    "U": true,
+    "U_each": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  }
+ }
+}

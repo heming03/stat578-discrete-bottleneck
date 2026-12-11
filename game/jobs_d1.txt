@@ -1,0 +1,16 @@
+# Block D1 (2026-11-19): the minimal falsifiable experiment, completed to five paired seeds.  Reuses every existing run.
+# Channel (continuous / narrow hard one-hot V=4, 128) x augmentation (full: seeds 0-4 exist; crop and flip only: seeds 0-1 exist).
+# New: crop-only seeds 2-4 for the three channels (9 runs), and a 7-bit softmax-Jacobian bit message under crop-only (seeds 0, 1),
+# which separates capacity (7 nominal bits, like V = 128) from format (bits against one-hot).  Full-augmentation partners sigk7_s0/s1 exist.
+# Same arguments as the existing crop arms (jobs_b8.txt).
+crop_sigk7_s0 --aug crop --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+crop_sigk7_s1 --aug crop --mode continuous --msg_dim 7 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+crop_V128_s2 --aug crop --mode discrete --vocab 128 --seed 2 {RECIPE}
+crop_V4_s2 --aug crop --mode discrete --vocab 4 --seed 2 {RECIPE}
+crop_cont_s2 --aug crop --mode continuous --seed 2
+crop_V128_s3 --aug crop --mode discrete --vocab 128 --seed 3 {RECIPE}
+crop_V4_s3 --aug crop --mode discrete --vocab 4 --seed 3 {RECIPE}
+crop_cont_s3 --aug crop --mode continuous --seed 3
+crop_V128_s4 --aug crop --mode discrete --vocab 128 --seed 4 {RECIPE}
+crop_V4_s4 --aug crop --mode discrete --vocab 4 --seed 4 {RECIPE}
+crop_cont_s4 --aug crop --mode continuous --seed 4

@@ -1,0 +1,15 @@
+# Block X (2026-11-20): heterogeneous parties.  --views lumchroma: the Sender sees the luminance of the image (a grayscale picture), the Receiver its colour
+# differences (R-Y, G-Y, B-Y); no weight sharing is possible.  --views lum: both agents see the luminance (control).  Crop-and-flip augmentation (independent
+# crops), seeds 0 and 1, the recipe of the main sweep.  Pre-registered in report/REPORT_NOTES.md ("Pre-registration, block X") before the first run.
+x_lumchroma_cont_s0 --views lumchroma --aug crop --mode continuous --seed 0
+x_lumchroma_V2048_s0 --views lumchroma --aug crop --mode discrete --vocab 2048 --seed 0 {RECIPE}
+x_lumchroma_V128_s0 --views lumchroma --aug crop --mode discrete --vocab 128 --seed 0 {RECIPE}
+x_lumchroma_sigk32_s0 --views lumchroma --aug crop --mode continuous --msg_dim 32 --quant sigmoid --balance 0.01 --balance_mode all --seed 0
+x_lum_cont_s0 --views lum --aug crop --mode continuous --seed 0
+x_lum_V2048_s0 --views lum --aug crop --mode discrete --vocab 2048 --seed 0 {RECIPE}
+x_lumchroma_cont_s1 --views lumchroma --aug crop --mode continuous --seed 1
+x_lumchroma_V2048_s1 --views lumchroma --aug crop --mode discrete --vocab 2048 --seed 1 {RECIPE}
+x_lumchroma_V128_s1 --views lumchroma --aug crop --mode discrete --vocab 128 --seed 1 {RECIPE}
+x_lumchroma_sigk32_s1 --views lumchroma --aug crop --mode continuous --msg_dim 32 --quant sigmoid --balance 0.01 --balance_mode all --seed 1
+x_lum_cont_s1 --views lum --aug crop --mode continuous --seed 1
+x_lum_V2048_s1 --views lum --aug crop --mode discrete --vocab 2048 --seed 1 {RECIPE}

@@ -1,0 +1,1713 @@
+Thu Nov 12 01:10:53 AM UTC 2026  queue jobs_b5.txt: 20 jobs, epochs=100 fast=[--fast]
+Thu Nov 12 01:10:53 AM UTC 2026  start sigk128_nobal_s0
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 78.63%  mlp 79.37%  knn 77.71%  knn_std 78.39%  | erank 66.4  color_r2 0.740  | nats: linear 1.706  mlp 1.717
+receiver linear 78.90%  mlp 79.46%  knn 78.22%  knn_std 78.40%  | erank 71.8  color_r2 0.736  | nats: linear 1.700  mlp 1.716
+wrote runs/sigk128_nobal_s0/readouts.json
+Thu Nov 12 01:11:24 AM UTC 2026  start sigk3_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   16.0s  loss=4.7666  train_acc=0.023
+epoch   1   16.5s  loss=4.4381  train_acc=0.028
+epoch   2   18.4s  loss=4.3961  train_acc=0.029
+epoch   3   14.5s  loss=4.3654  train_acc=0.031
+epoch   4   18.3s  loss=4.3512  train_acc=0.031  | test_acc=0.040  rank_s=4.6 rank_r=3.8  A_V=0.062 A_phat=0.055 eta=0.73 exp_H=5.7 used=7
+epoch   5   16.5s  loss=4.3167  train_acc=0.032
+epoch   6   13.8s  loss=4.2899  train_acc=0.033
+epoch   7   17.3s  loss=4.2818  train_acc=0.033
+epoch   8   14.5s  loss=4.2720  train_acc=0.032
+epoch   9   18.5s  loss=4.2568  train_acc=0.033  | test_acc=0.026  rank_s=5.2 rank_r=3.7  A_V=0.062 A_phat=0.054 eta=0.49 exp_H=5.9 used=7
+epoch  10   16.1s  loss=4.2516  train_acc=0.033
+epoch  11   17.0s  loss=4.2369  train_acc=0.034
+epoch  12   17.2s  loss=4.2305  train_acc=0.034
+epoch  13   15.9s  loss=4.2279  train_acc=0.033
+epoch  14   17.5s  loss=4.2195  train_acc=0.033  | test_acc=0.026  rank_s=5.4 rank_r=4.1  A_V=0.062 A_phat=0.053 eta=0.49 exp_H=5.5 used=8
+epoch  15   16.9s  loss=4.2265  train_acc=0.033
+epoch  16   15.9s  loss=4.2072  train_acc=0.033
+epoch  17   16.4s  loss=4.2095  train_acc=0.033
+epoch  18   16.7s  loss=4.2070  train_acc=0.033
+epoch  19   17.8s  loss=4.2093  train_acc=0.033  | test_acc=0.040  rank_s=5.7 rank_r=3.6  A_V=0.062 A_phat=0.053 eta=0.76 exp_H=6.0 used=7
+epoch  20   16.9s  loss=4.2093  train_acc=0.033
+epoch  21   17.4s  loss=4.1935  train_acc=0.033
+epoch  22   17.4s  loss=4.1982  train_acc=0.033
+epoch  23   17.5s  loss=4.1898  train_acc=0.035
+epoch  24   18.8s  loss=4.1882  train_acc=0.034  | test_acc=0.036  rank_s=5.8 rank_r=4.1  A_V=0.062 A_phat=0.054 eta=0.66 exp_H=5.7 used=7
+epoch  25   17.5s  loss=4.1876  train_acc=0.033
+epoch  26   16.9s  loss=4.1821  train_acc=0.033
+epoch  27   14.7s  loss=4.1797  train_acc=0.034
+epoch  28   17.7s  loss=4.1756  train_acc=0.034
+epoch  29   19.7s  loss=4.1710  train_acc=0.034  | test_acc=0.044  rank_s=5.6 rank_r=4.0  A_V=0.062 A_phat=0.051 eta=0.86 exp_H=5.7 used=7
+epoch  30   17.6s  loss=4.1771  train_acc=0.034
+epoch  31   13.6s  loss=4.1743  train_acc=0.034
+epoch  32   15.9s  loss=4.1668  train_acc=0.034
+epoch  33   16.2s  loss=4.1684  train_acc=0.034
+epoch  34   19.0s  loss=4.1616  train_acc=0.034  | test_acc=0.038  rank_s=5.8 rank_r=3.7  A_V=0.062 A_phat=0.052 eta=0.74 exp_H=5.1 used=7
+epoch  35   17.7s  loss=4.1538  train_acc=0.034
+epoch  36   15.1s  loss=4.1545  train_acc=0.035
+epoch  37   16.8s  loss=4.1525  train_acc=0.035
+epoch  38   18.4s  loss=4.1488  train_acc=0.035
+epoch  39   18.9s  loss=4.1508  train_acc=0.034  | test_acc=0.040  rank_s=5.7 rank_r=3.9  A_V=0.062 A_phat=0.053 eta=0.77 exp_H=6.0 used=8
+epoch  40   15.2s  loss=4.1457  train_acc=0.035
+epoch  41   16.8s  loss=4.1438  train_acc=0.035
+epoch  42   16.1s  loss=4.1349  train_acc=0.035
+epoch  43   17.7s  loss=4.1371  train_acc=0.035
+epoch  44   19.1s  loss=4.1319  train_acc=0.036  | test_acc=0.038  rank_s=5.7 rank_r=4.1  A_V=0.062 A_phat=0.052 eta=0.73 exp_H=5.4 used=7
+epoch  45   16.4s  loss=4.1361  train_acc=0.034
+epoch  46   18.2s  loss=4.1341  train_acc=0.035
+epoch  47   13.0s  loss=4.1302  train_acc=0.035
+epoch  48   17.9s  loss=4.1235  train_acc=0.035
+epoch  49   19.1s  loss=4.1257  train_acc=0.035  | test_acc=0.047  rank_s=5.7 rank_r=4.1  A_V=0.062 A_phat=0.049 eta=0.95 exp_H=5.9 used=7
+epoch  50   16.0s  loss=4.1203  train_acc=0.035
+epoch  51   17.3s  loss=4.1270  train_acc=0.034
+epoch  52   17.0s  loss=4.1168  train_acc=0.035
+epoch  53   16.7s  loss=4.1124  train_acc=0.035
+epoch  54   17.4s  loss=4.1070  train_acc=0.036  | test_acc=0.040  rank_s=5.6 rank_r=4.0  A_V=0.062 A_phat=0.053 eta=0.75 exp_H=5.3 used=8
+epoch  55   17.4s  loss=4.1086  train_acc=0.034
+epoch  56   17.1s  loss=4.1036  train_acc=0.035
+epoch  57   17.4s  loss=4.1063  train_acc=0.035
+epoch  58   17.6s  loss=4.1011  train_acc=0.035
+epoch  59   19.0s  loss=4.1014  train_acc=0.035  | test_acc=0.041  rank_s=5.4 rank_r=3.9  A_V=0.062 A_phat=0.051 eta=0.80 exp_H=5.8 used=7
+epoch  60   17.2s  loss=4.1039  train_acc=0.035
+epoch  61   16.1s  loss=4.0993  train_acc=0.035
+epoch  62   17.2s  loss=4.0925  train_acc=0.035
+epoch  63   11.1s  loss=4.0957  train_acc=0.035
+epoch  64   12.6s  loss=4.0956  train_acc=0.035  | test_acc=0.038  rank_s=5.6 rank_r=4.2  A_V=0.062 A_phat=0.051 eta=0.74 exp_H=5.6 used=7
+epoch  65   17.1s  loss=4.0855  train_acc=0.036
+epoch  66   17.2s  loss=4.0870  train_acc=0.035
+epoch  67   17.5s  loss=4.0879  train_acc=0.035
+epoch  68   17.4s  loss=4.0800  train_acc=0.035
+epoch  69   16.5s  loss=4.0826  train_acc=0.035  | test_acc=0.045  rank_s=5.7 rank_r=4.1  A_V=0.062 A_phat=0.053 eta=0.85 exp_H=5.9 used=7
+epoch  70   16.3s  loss=4.0820  train_acc=0.035
+epoch  71   17.7s  loss=4.0751  train_acc=0.035
+epoch  72   16.7s  loss=4.0772  train_acc=0.036
+epoch  73   18.0s  loss=4.0735  train_acc=0.035
+epoch  74   19.2s  loss=4.0727  train_acc=0.036  | test_acc=0.044  rank_s=5.5 rank_r=4.1  A_V=0.062 A_phat=0.053 eta=0.83 exp_H=5.2 used=8
+epoch  75   17.2s  loss=4.0707  train_acc=0.036
+epoch  76   11.4s  loss=4.0645  train_acc=0.036
+epoch  77   17.4s  loss=4.0752  train_acc=0.035
+epoch  78   17.3s  loss=4.0640  train_acc=0.035
+epoch  79   17.4s  loss=4.0667  train_acc=0.036  | test_acc=0.042  rank_s=5.6 rank_r=4.1  A_V=0.062 A_phat=0.052 eta=0.81 exp_H=5.4 used=7
+epoch  80   14.2s  loss=4.0612  train_acc=0.036
+epoch  81   12.4s  loss=4.0598  train_acc=0.036
+epoch  82   17.7s  loss=4.0597  train_acc=0.035
+epoch  83   17.8s  loss=4.0546  train_acc=0.035
+epoch  84   18.3s  loss=4.0582  train_acc=0.036  | test_acc=0.043  rank_s=5.6 rank_r=4.1  A_V=0.062 A_phat=0.052 eta=0.83 exp_H=5.8 used=7
+epoch  85   17.3s  loss=4.0562  train_acc=0.036
+epoch  86   15.5s  loss=4.0543  train_acc=0.035
+epoch  87   17.6s  loss=4.0511  train_acc=0.036
+epoch  88   17.4s  loss=4.0532  train_acc=0.035
+epoch  89   18.7s  loss=4.0495  train_acc=0.036  | test_acc=0.040  rank_s=5.6 rank_r=4.1  A_V=0.062 A_phat=0.052 eta=0.77 exp_H=5.8 used=7
+epoch  90   13.4s  loss=4.0496  train_acc=0.036
+epoch  91   15.4s  loss=4.0486  train_acc=0.036
+epoch  92   17.5s  loss=4.0458  train_acc=0.036
+epoch  93   16.6s  loss=4.0454  train_acc=0.036
+epoch  94   18.8s  loss=4.0414  train_acc=0.036  | test_acc=0.041  rank_s=5.6 rank_r=4.1  A_V=0.062 A_phat=0.052 eta=0.80 exp_H=5.8 used=7
+epoch  95   17.5s  loss=4.0457  train_acc=0.036
+epoch  96   14.3s  loss=4.0417  train_acc=0.037
+epoch  97   16.6s  loss=4.0404  train_acc=0.036
+epoch  98   17.1s  loss=4.0401  train_acc=0.037
+epoch  99   17.7s  loss=4.0432  train_acc=0.037  | test_acc=0.041  rank_s=5.5 rank_r=4.1  A_V=0.062 A_phat=0.052 eta=0.79 exp_H=6.0 used=7
+saved runs/sigk3_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 53.06%  mlp 51.99%  knn 43.62%  knn_std 46.96%  | erank 5.5  color_r2 0.368  | nats: linear 1.029  mlp 0.965
+receiver linear 64.22%  mlp 65.44%  knn 52.67%  knn_std 54.73%  | erank 4.1  color_r2 0.647  | nats: linear 1.327  mlp 1.340
+symbol   lookup acc 28.00%  nats 0.513 (cap 2.079)  exp_H 6.0  used 7
+wrote runs/sigk3_s0/readouts.json
+Thu Nov 12 01:40:03 AM UTC 2026  start sigk11_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   16.3s  loss=3.9549  train_acc=0.106
+epoch   1   16.2s  loss=3.4390  train_acc=0.180
+epoch   2   17.2s  loss=3.1907  train_acc=0.225
+epoch   3   14.0s  loss=3.0227  train_acc=0.250
+epoch   4   18.6s  loss=2.8914  train_acc=0.273  | test_acc=0.468  rank_s=14.2 rank_r=14.6  A_V=0.970 A_phat=0.882 eta=0.53 exp_H=760.6 used=1391
+epoch   5   14.6s  loss=2.7480  train_acc=0.302
+epoch   6   16.2s  loss=2.6515  train_acc=0.321
+epoch   7   17.1s  loss=2.5715  train_acc=0.335
+epoch   8   17.8s  loss=2.5180  train_acc=0.347
+epoch   9   18.6s  loss=2.4946  train_acc=0.350  | test_acc=0.509  rank_s=23.4 rank_r=15.1  A_V=0.970 A_phat=0.913 eta=0.56 exp_H=996.0 used=1604
+epoch  10   16.0s  loss=2.4855  train_acc=0.347
+epoch  11   15.5s  loss=2.4803  train_acc=0.349
+epoch  12   15.2s  loss=2.4646  train_acc=0.350
+epoch  13   16.9s  loss=2.4622  train_acc=0.352
+epoch  14   15.1s  loss=2.4391  train_acc=0.353  | test_acc=0.570  rank_s=23.1 rank_r=17.2  A_V=0.970 A_phat=0.934 eta=0.61 exp_H=1179.6 used=1659
+epoch  15   17.4s  loss=2.4213  train_acc=0.356
+epoch  16   16.4s  loss=2.4375  train_acc=0.350
+epoch  17   16.6s  loss=2.4200  train_acc=0.359
+epoch  18   16.8s  loss=2.4025  train_acc=0.360
+epoch  19   18.9s  loss=2.3855  train_acc=0.363  | test_acc=0.512  rank_s=21.1 rank_r=16.8  A_V=0.970 A_phat=0.924 eta=0.55 exp_H=1099.1 used=1654
+epoch  20   15.0s  loss=2.3875  train_acc=0.365
+epoch  21   15.4s  loss=2.3562  train_acc=0.374
+epoch  22   17.7s  loss=2.3663  train_acc=0.366
+epoch  23   17.6s  loss=2.3473  train_acc=0.366
+epoch  24   16.6s  loss=2.3392  train_acc=0.373  | test_acc=0.549  rank_s=20.9 rank_r=16.0  A_V=0.970 A_phat=0.916 eta=0.60 exp_H=1030.2 used=1643
+epoch  25   14.4s  loss=2.3339  train_acc=0.373
+epoch  26   16.1s  loss=2.3276  train_acc=0.377
+epoch  27   17.3s  loss=2.3139  train_acc=0.380
+epoch  28   15.9s  loss=2.3019  train_acc=0.383
+epoch  29   13.8s  loss=2.3082  train_acc=0.382  | test_acc=0.629  rank_s=20.8 rank_r=18.5  A_V=0.970 A_phat=0.935 eta=0.67 exp_H=1222.1 used=1725
+epoch  30   15.5s  loss=2.2826  train_acc=0.386
+epoch  31   12.9s  loss=2.2748  train_acc=0.389
+epoch  32   17.9s  loss=2.2558  train_acc=0.393
+epoch  33   17.9s  loss=2.2661  train_acc=0.390
+epoch  34   19.2s  loss=2.2365  train_acc=0.392  | test_acc=0.607  rank_s=19.9 rank_r=18.6  A_V=0.970 A_phat=0.924 eta=0.66 exp_H=1105.7 used=1698
+epoch  35   17.3s  loss=2.2261  train_acc=0.398
+epoch  36   16.4s  loss=2.2275  train_acc=0.397
+epoch  37   15.3s  loss=2.2241  train_acc=0.398
+epoch  38   16.7s  loss=2.2006  train_acc=0.404
+epoch  39   17.8s  loss=2.2007  train_acc=0.406  | test_acc=0.613  rank_s=20.1 rank_r=19.7  A_V=0.970 A_phat=0.927 eta=0.66 exp_H=1147.3 used=1724
+epoch  40   15.1s  loss=2.1892  train_acc=0.406
+epoch  41   17.7s  loss=2.1897  train_acc=0.406
+epoch  42   13.4s  loss=2.1708  train_acc=0.413
+epoch  43   15.6s  loss=2.1762  train_acc=0.410
+epoch  44   18.6s  loss=2.1575  train_acc=0.413  | test_acc=0.638  rank_s=20.3 rank_r=20.0  A_V=0.970 A_phat=0.941 eta=0.68 exp_H=1298.9 used=1783
+epoch  45   17.5s  loss=2.1644  train_acc=0.413
+epoch  46   15.3s  loss=2.1562  train_acc=0.415
+epoch  47   17.6s  loss=2.1334  train_acc=0.421
+epoch  48   17.5s  loss=2.1390  train_acc=0.417
+epoch  49   17.8s  loss=2.1237  train_acc=0.425  | test_acc=0.640  rank_s=20.0 rank_r=20.1  A_V=0.970 A_phat=0.935 eta=0.68 exp_H=1220.0 used=1753
+epoch  50   17.0s  loss=2.1165  train_acc=0.425
+epoch  51   15.4s  loss=2.1121  train_acc=0.425
+epoch  52   16.9s  loss=2.1005  train_acc=0.430
+epoch  53   15.7s  loss=2.1021  train_acc=0.427
+epoch  54   18.1s  loss=2.1050  train_acc=0.426  | test_acc=0.635  rank_s=19.9 rank_r=20.0  A_V=0.970 A_phat=0.933 eta=0.68 exp_H=1190.2 used=1753
+epoch  55   17.0s  loss=2.0931  train_acc=0.431
+epoch  56   17.7s  loss=2.0871  train_acc=0.432
+epoch  57   16.4s  loss=2.0712  train_acc=0.434
+epoch  58   17.8s  loss=2.0641  train_acc=0.438
+epoch  59   17.4s  loss=2.0522  train_acc=0.441  | test_acc=0.688  rank_s=20.3 rank_r=20.2  A_V=0.970 A_phat=0.936 eta=0.73 exp_H=1239.0 used=1773
+epoch  60   14.7s  loss=2.0456  train_acc=0.443
+epoch  61   16.1s  loss=2.0499  train_acc=0.439
+epoch  62   14.4s  loss=2.0316  train_acc=0.445
+epoch  63   16.5s  loss=2.0239  train_acc=0.449
+epoch  64   16.8s  loss=2.0213  train_acc=0.449  | test_acc=0.670  rank_s=20.3 rank_r=21.1  A_V=0.970 A_phat=0.934 eta=0.72 exp_H=1219.5 used=1771
+epoch  65   15.6s  loss=2.0186  train_acc=0.452
+epoch  66   17.2s  loss=2.0154  train_acc=0.452
+epoch  67   16.0s  loss=2.0220  train_acc=0.449
+epoch  68   17.4s  loss=2.0090  train_acc=0.452
+epoch  69   19.0s  loss=1.9928  train_acc=0.458  | test_acc=0.682  rank_s=20.1 rank_r=21.7  A_V=0.970 A_phat=0.943 eta=0.72 exp_H=1348.3 used=1828
+epoch  70   16.1s  loss=1.9810  train_acc=0.461
+epoch  71   15.6s  loss=1.9850  train_acc=0.457
+epoch  72   16.8s  loss=1.9761  train_acc=0.461
+epoch  73   16.7s  loss=1.9710  train_acc=0.460
+epoch  74   19.0s  loss=1.9724  train_acc=0.460  | test_acc=0.696  rank_s=20.5 rank_r=22.0  A_V=0.970 A_phat=0.943 eta=0.74 exp_H=1348.9 used=1827
+epoch  75   16.6s  loss=1.9651  train_acc=0.461
+epoch  76   16.8s  loss=1.9601  train_acc=0.462
+epoch  77   16.5s  loss=1.9567  train_acc=0.466
+epoch  78   16.5s  loss=1.9435  train_acc=0.469
+epoch  79   16.6s  loss=1.9510  train_acc=0.468  | test_acc=0.694  rank_s=20.5 rank_r=22.0  A_V=0.970 A_phat=0.941 eta=0.74 exp_H=1311.2 used=1799
+epoch  80   16.0s  loss=1.9346  train_acc=0.474
+epoch  81   16.6s  loss=1.9439  train_acc=0.469
+epoch  82   17.4s  loss=1.9298  train_acc=0.474
+epoch  83   17.9s  loss=1.9282  train_acc=0.473
+epoch  84   17.5s  loss=1.9303  train_acc=0.473  | test_acc=0.713  rank_s=20.5 rank_r=22.4  A_V=0.970 A_phat=0.945 eta=0.75 exp_H=1370.8 used=1825
+epoch  85   15.2s  loss=1.9186  train_acc=0.476
+epoch  86   12.9s  loss=1.9135  train_acc=0.477
+epoch  87   17.4s  loss=1.9131  train_acc=0.476
+epoch  88   18.1s  loss=1.9042  train_acc=0.481
+epoch  89   19.2s  loss=1.8942  train_acc=0.483  | test_acc=0.721  rank_s=20.4 rank_r=22.6  A_V=0.970 A_phat=0.948 eta=0.76 exp_H=1420.6 used=1834
+epoch  90   10.6s  loss=1.8867  train_acc=0.484
+epoch  91   13.5s  loss=1.8962  train_acc=0.483
+epoch  92   17.1s  loss=1.8862  train_acc=0.486
+epoch  93   12.4s  loss=1.8780  train_acc=0.488
+epoch  94   19.3s  loss=1.8679  train_acc=0.490  | test_acc=0.734  rank_s=20.6 rank_r=22.6  A_V=0.970 A_phat=0.948 eta=0.78 exp_H=1423.6 used=1859
+epoch  95   16.6s  loss=1.8599  train_acc=0.493
+epoch  96   16.7s  loss=1.8498  train_acc=0.495
+epoch  97   15.9s  loss=1.8417  train_acc=0.499
+epoch  98   15.7s  loss=1.8445  train_acc=0.499
+epoch  99   19.3s  loss=1.8385  train_acc=0.501  | test_acc=0.757  rank_s=20.5 rank_r=22.8  A_V=0.970 A_phat=0.952 eta=0.80 exp_H=1526.5 used=1933
+saved runs/sigk11_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 68.84%  mlp 69.86%  knn 55.33%  knn_std 66.47%  | erank 20.5  color_r2 0.631  | nats: linear 1.419  mlp 1.449
+receiver linear 73.78%  mlp 73.85%  knn 68.35%  knn_std 68.72%  | erank 22.8  color_r2 0.751  | nats: linear 1.563  mlp 1.546
+symbol   lookup acc 53.51%  nats 0.923 (cap 2.303)  exp_H 1526.0  used 1934
+wrote runs/sigk11_s0/readouts.json
+Thu Nov 12 02:08:15 AM UTC 2026  start sigk7_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   15.5s  loss=4.2868  train_acc=0.061
+epoch   1   13.0s  loss=3.8077  train_acc=0.107
+epoch   2   16.5s  loss=3.6274  train_acc=0.130
+epoch   3   15.7s  loss=3.5329  train_acc=0.141
+epoch   4   19.6s  loss=3.4739  train_acc=0.150  | test_acc=0.217  rank_s=12.8 rank_r=9.9  A_V=0.634 A_phat=0.495 eta=0.44 exp_H=81.7 used=124
+epoch   5   14.3s  loss=3.4259  train_acc=0.153
+epoch   6   15.1s  loss=3.4001  train_acc=0.152
+epoch   7   17.3s  loss=3.3697  train_acc=0.152
+epoch   8   17.6s  loss=3.3790  train_acc=0.152
+epoch   9   17.3s  loss=3.3396  train_acc=0.153  | test_acc=0.243  rank_s=12.2 rank_r=10.8  A_V=0.634 A_phat=0.515 eta=0.47 exp_H=86.3 used=125
+epoch  10   16.7s  loss=3.3241  train_acc=0.159
+epoch  11   16.3s  loss=3.3119  train_acc=0.158
+epoch  12   16.1s  loss=3.2972  train_acc=0.160
+epoch  13   17.2s  loss=3.2820  train_acc=0.163
+epoch  14   18.7s  loss=3.2774  train_acc=0.162  | test_acc=0.246  rank_s=12.5 rank_r=11.4  A_V=0.634 A_phat=0.488 eta=0.51 exp_H=80.2 used=124
+epoch  15   14.7s  loss=3.2640  train_acc=0.164
+epoch  16   16.8s  loss=3.2588  train_acc=0.165
+epoch  17   17.5s  loss=3.2310  train_acc=0.167
+epoch  18   17.7s  loss=3.2334  train_acc=0.165
+epoch  19   18.7s  loss=3.2162  train_acc=0.168  | test_acc=0.253  rank_s=13.2 rank_r=11.7  A_V=0.634 A_phat=0.540 eta=0.47 exp_H=95.8 used=123
+epoch  20   16.7s  loss=3.2148  train_acc=0.170
+epoch  21   14.3s  loss=3.1929  train_acc=0.171
+epoch  22   13.9s  loss=3.1879  train_acc=0.172
+epoch  23   13.3s  loss=3.1930  train_acc=0.173
+epoch  24   17.4s  loss=3.1753  train_acc=0.173  | test_acc=0.256  rank_s=12.5 rank_r=11.5  A_V=0.634 A_phat=0.514 eta=0.50 exp_H=86.9 used=125
+epoch  25   16.5s  loss=3.1686  train_acc=0.174
+epoch  26   16.9s  loss=3.1649  train_acc=0.176
+epoch  27   17.4s  loss=3.1499  train_acc=0.179
+epoch  28   14.6s  loss=3.1582  train_acc=0.178
+epoch  29   18.8s  loss=3.1384  train_acc=0.177  | test_acc=0.277  rank_s=12.7 rank_r=12.4  A_V=0.634 A_phat=0.530 eta=0.52 exp_H=93.1 used=124
+epoch  30   15.2s  loss=3.1265  train_acc=0.181
+epoch  31   15.8s  loss=3.1195  train_acc=0.181
+epoch  32   15.6s  loss=3.1271  train_acc=0.180
+epoch  33   17.7s  loss=3.1062  train_acc=0.182
+epoch  34   18.9s  loss=3.0994  train_acc=0.184  | test_acc=0.289  rank_s=12.6 rank_r=12.3  A_V=0.634 A_phat=0.529 eta=0.55 exp_H=92.2 used=125
+epoch  35   16.9s  loss=3.1048  train_acc=0.181
+epoch  36   16.6s  loss=3.0794  train_acc=0.186
+epoch  37   16.0s  loss=3.0859  train_acc=0.186
+epoch  38   16.4s  loss=3.0774  train_acc=0.184
+epoch  39   16.0s  loss=3.0558  train_acc=0.190  | test_acc=0.270  rank_s=12.1 rank_r=12.7  A_V=0.634 A_phat=0.520 eta=0.52 exp_H=89.9 used=126
+epoch  40   17.2s  loss=3.0665  train_acc=0.187
+epoch  41   16.1s  loss=3.0506  train_acc=0.189
+epoch  42   15.6s  loss=3.0482  train_acc=0.188
+epoch  43   17.6s  loss=3.0497  train_acc=0.189
+epoch  44   17.2s  loss=3.0499  train_acc=0.188  | test_acc=0.267  rank_s=12.2 rank_r=12.0  A_V=0.634 A_phat=0.519 eta=0.51 exp_H=89.6 used=124
+epoch  45   13.6s  loss=3.0443  train_acc=0.192
+epoch  46   15.3s  loss=3.0316  train_acc=0.191
+epoch  47   13.2s  loss=3.0350  train_acc=0.193
+epoch  48   17.5s  loss=3.0301  train_acc=0.193
+epoch  49   14.9s  loss=3.0363  train_acc=0.191  | test_acc=0.289  rank_s=12.3 rank_r=12.8  A_V=0.634 A_phat=0.547 eta=0.53 exp_H=97.9 used=125
+epoch  50   14.9s  loss=3.0143  train_acc=0.192
+epoch  51   14.5s  loss=3.0132  train_acc=0.194
+epoch  52   17.4s  loss=2.9969  train_acc=0.197
+epoch  53   15.1s  loss=2.9905  train_acc=0.198
+epoch  54   15.9s  loss=2.9868  train_acc=0.197  | test_acc=0.259  rank_s=12.5 rank_r=12.9  A_V=0.634 A_phat=0.525 eta=0.49 exp_H=91.1 used=123
+epoch  55   12.4s  loss=2.9929  train_acc=0.198
+epoch  56   17.3s  loss=2.9852  train_acc=0.198
+epoch  57   16.1s  loss=2.9733  train_acc=0.199
+epoch  58   16.3s  loss=2.9746  train_acc=0.200
+epoch  59   18.8s  loss=2.9738  train_acc=0.198  | test_acc=0.327  rank_s=12.5 rank_r=13.1  A_V=0.634 A_phat=0.559 eta=0.58 exp_H=102.0 used=125
+epoch  60   16.7s  loss=2.9579  train_acc=0.203
+epoch  61   16.4s  loss=2.9523  train_acc=0.201
+epoch  62   17.5s  loss=2.9534  train_acc=0.202
+epoch  63   17.5s  loss=2.9502  train_acc=0.204
+epoch  64   18.7s  loss=2.9544  train_acc=0.201  | test_acc=0.292  rank_s=12.8 rank_r=12.5  A_V=0.634 A_phat=0.503 eta=0.58 exp_H=84.5 used=125
+epoch  65   17.4s  loss=2.9437  train_acc=0.202
+epoch  66   16.8s  loss=2.9324  train_acc=0.206
+epoch  67   15.9s  loss=2.9250  train_acc=0.205
+epoch  68   14.1s  loss=2.9211  train_acc=0.207
+epoch  69   15.9s  loss=2.9276  train_acc=0.206  | test_acc=0.300  rank_s=12.7 rank_r=13.1  A_V=0.634 A_phat=0.554 eta=0.54 exp_H=100.1 used=125
+epoch  70   14.1s  loss=2.9207  train_acc=0.205
+epoch  71   12.5s  loss=2.9197  train_acc=0.207
+epoch  72   11.7s  loss=2.9089  train_acc=0.208
+epoch  73   17.3s  loss=2.8905  train_acc=0.210
+epoch  74   18.6s  loss=2.9094  train_acc=0.209  | test_acc=0.311  rank_s=12.6 rank_r=13.1  A_V=0.634 A_phat=0.534 eta=0.58 exp_H=93.6 used=125
+epoch  75   11.9s  loss=2.8861  train_acc=0.212
+epoch  76   13.8s  loss=2.8961  train_acc=0.210
+epoch  77   15.0s  loss=2.8748  train_acc=0.213
+epoch  78   17.3s  loss=2.8753  train_acc=0.212
+epoch  79   18.9s  loss=2.8779  train_acc=0.214  | test_acc=0.322  rank_s=12.7 rank_r=13.4  A_V=0.634 A_phat=0.561 eta=0.57 exp_H=102.4 used=125
+epoch  80   15.4s  loss=2.8705  train_acc=0.214
+epoch  81   17.3s  loss=2.8726  train_acc=0.214
+epoch  82   17.5s  loss=2.8564  train_acc=0.216
+epoch  83   17.2s  loss=2.8641  train_acc=0.213
+epoch  84   16.3s  loss=2.8567  train_acc=0.216  | test_acc=0.301  rank_s=12.7 rank_r=13.3  A_V=0.634 A_phat=0.543 eta=0.55 exp_H=96.8 used=126
+epoch  85   16.1s  loss=2.8411  train_acc=0.217
+epoch  86   15.6s  loss=2.8483  train_acc=0.216
+epoch  87   17.0s  loss=2.8303  train_acc=0.218
+epoch  88   17.6s  loss=2.8173  train_acc=0.221
+epoch  89   18.6s  loss=2.8090  train_acc=0.224  | test_acc=0.317  rank_s=12.6 rank_r=13.4  A_V=0.634 A_phat=0.561 eta=0.57 exp_H=102.7 used=126
+epoch  90   17.2s  loss=2.8106  train_acc=0.224
+epoch  91   17.4s  loss=2.7963  train_acc=0.225
+epoch  92   16.5s  loss=2.8014  train_acc=0.224
+epoch  93   17.1s  loss=2.7788  train_acc=0.226
+epoch  94   15.9s  loss=2.7670  train_acc=0.226  | test_acc=0.317  rank_s=12.6 rank_r=13.3  A_V=0.634 A_phat=0.572 eta=0.56 exp_H=106.1 used=126
+epoch  95   16.4s  loss=2.7481  train_acc=0.232
+epoch  96   16.9s  loss=2.7394  train_acc=0.233
+epoch  97   17.4s  loss=2.7329  train_acc=0.233
+epoch  98   13.2s  loss=2.7289  train_acc=0.235
+epoch  99   18.5s  loss=2.7202  train_acc=0.236  | test_acc=0.347  rank_s=12.7 rank_r=13.3  A_V=0.634 A_phat=0.597 eta=0.58 exp_H=114.7 used=126
+saved runs/sigk7_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 63.62%  mlp 63.49%  knn 48.12%  knn_std 58.73%  | erank 12.7  color_r2 0.603  | nats: linear 1.281  mlp 1.287
+receiver linear 70.94%  mlp 70.61%  knn 61.26%  knn_std 61.53%  | erank 13.3  color_r2 0.780  | nats: linear 1.492  mlp 1.468
+symbol   lookup acc 46.25%  nats 0.814 (cap 2.303)  exp_H 114.7  used 126
+wrote runs/sigk7_s0/readouts.json
+Thu Nov 12 02:36:02 AM UTC 2026  start sigk5_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   15.8s  loss=4.5896  train_acc=0.040
+epoch   1   17.2s  loss=4.1178  train_acc=0.062
+epoch   2   17.0s  loss=4.0042  train_acc=0.071
+epoch   3   17.4s  loss=3.9392  train_acc=0.076
+epoch   4   19.1s  loss=3.8983  train_acc=0.077  | test_acc=0.088  rank_s=8.1 rank_r=4.9  A_V=0.246 A_phat=0.183 eta=0.48 exp_H=20.3 used=30
+epoch   5   16.8s  loss=3.8564  train_acc=0.078
+epoch   6   17.1s  loss=3.8356  train_acc=0.081
+epoch   7   16.0s  loss=3.8168  train_acc=0.083
+epoch   8   16.3s  loss=3.7926  train_acc=0.084
+epoch   9   17.3s  loss=3.7899  train_acc=0.083  | test_acc=0.127  rank_s=9.2 rank_r=7.4  A_V=0.246 A_phat=0.212 eta=0.60 exp_H=24.9 used=31
+epoch  10   16.2s  loss=3.7636  train_acc=0.087
+epoch  11   16.0s  loss=3.7610  train_acc=0.083
+epoch  12   13.3s  loss=3.7494  train_acc=0.087
+epoch  13   12.5s  loss=3.7546  train_acc=0.085
+epoch  14   14.6s  loss=3.7413  train_acc=0.086  | test_acc=0.131  rank_s=9.4 rank_r=7.5  A_V=0.246 A_phat=0.217 eta=0.60 exp_H=24.9 used=31
+epoch  15   16.0s  loss=3.7281  train_acc=0.088
+epoch  16   17.3s  loss=3.7240  train_acc=0.088
+epoch  17   17.7s  loss=3.7141  train_acc=0.087
+epoch  18   15.4s  loss=3.7035  train_acc=0.091
+epoch  19   19.0s  loss=3.7057  train_acc=0.087  | test_acc=0.115  rank_s=9.4 rank_r=7.9  A_V=0.246 A_phat=0.216 eta=0.53 exp_H=24.5 used=31
+epoch  20   13.7s  loss=3.6953  train_acc=0.089
+epoch  21   15.9s  loss=3.6748  train_acc=0.092
+epoch  22   16.3s  loss=3.6828  train_acc=0.092
+epoch  23   17.5s  loss=3.6712  train_acc=0.093
+epoch  24   15.3s  loss=3.6741  train_acc=0.094  | test_acc=0.121  rank_s=8.8 rank_r=8.0  A_V=0.246 A_phat=0.209 eta=0.58 exp_H=23.4 used=30
+epoch  25   17.0s  loss=3.6563  train_acc=0.095
+epoch  26   17.1s  loss=3.6554  train_acc=0.093
+epoch  27   17.3s  loss=3.6402  train_acc=0.095
+epoch  28   14.6s  loss=3.6408  train_acc=0.095
+epoch  29   19.1s  loss=3.6485  train_acc=0.094  | test_acc=0.136  rank_s=9.0 rank_r=7.8  A_V=0.246 A_phat=0.212 eta=0.64 exp_H=24.5 used=31
+epoch  30   16.9s  loss=3.6433  train_acc=0.094
+epoch  31   16.3s  loss=3.6350  train_acc=0.096
+epoch  32   16.8s  loss=3.6264  train_acc=0.095
+epoch  33   17.4s  loss=3.6207  train_acc=0.094
+epoch  34   17.7s  loss=3.6173  train_acc=0.096  | test_acc=0.103  rank_s=8.1 rank_r=7.5  A_V=0.246 A_phat=0.210 eta=0.49 exp_H=23.4 used=31
+epoch  35   15.8s  loss=3.6022  train_acc=0.097
+epoch  36   15.6s  loss=3.6176  train_acc=0.095
+epoch  37   16.2s  loss=3.6002  train_acc=0.096
+epoch  38   16.6s  loss=3.5971  train_acc=0.097
+epoch  39   18.2s  loss=3.5996  train_acc=0.097  | test_acc=0.123  rank_s=8.7 rank_r=7.9  A_V=0.246 A_phat=0.214 eta=0.57 exp_H=24.9 used=31
+epoch  40   13.8s  loss=3.5894  train_acc=0.097
+epoch  41   17.5s  loss=3.5894  train_acc=0.098
+epoch  42   17.6s  loss=3.5774  train_acc=0.099
+epoch  43   17.6s  loss=3.5752  train_acc=0.098
+epoch  44   19.0s  loss=3.5756  train_acc=0.098  | test_acc=0.130  rank_s=8.1 rank_r=8.0  A_V=0.246 A_phat=0.215 eta=0.60 exp_H=24.4 used=31
+epoch  45   15.3s  loss=3.5694  train_acc=0.099
+epoch  46   17.2s  loss=3.5693  train_acc=0.098
+epoch  47   17.3s  loss=3.5687  train_acc=0.100
+epoch  48   17.8s  loss=3.5556  train_acc=0.101
+epoch  49   19.3s  loss=3.5511  train_acc=0.099  | test_acc=0.121  rank_s=8.9 rank_r=8.4  A_V=0.246 A_phat=0.210 eta=0.57 exp_H=23.7 used=31
+epoch  50   14.2s  loss=3.5456  train_acc=0.100
+epoch  51   17.0s  loss=3.5452  train_acc=0.099
+epoch  52   16.6s  loss=3.5306  train_acc=0.100
+epoch  53   10.9s  loss=3.5441  train_acc=0.100
+epoch  54   18.7s  loss=3.5348  train_acc=0.100  | test_acc=0.132  rank_s=8.7 rank_r=8.3  A_V=0.246 A_phat=0.217 eta=0.61 exp_H=24.9 used=31
+epoch  55   11.2s  loss=3.5303  train_acc=0.101
+epoch  56   15.9s  loss=3.5172  train_acc=0.102
+epoch  57   17.1s  loss=3.5346  train_acc=0.101
+epoch  58   17.5s  loss=3.5205  train_acc=0.103
+epoch  59   18.7s  loss=3.5131  train_acc=0.102  | test_acc=0.147  rank_s=8.9 rank_r=8.4  A_V=0.246 A_phat=0.214 eta=0.69 exp_H=25.1 used=31
+epoch  60   14.7s  loss=3.5137  train_acc=0.102
+epoch  61   17.6s  loss=3.5134  train_acc=0.102
+epoch  62   15.6s  loss=3.5052  train_acc=0.103
+epoch  63   15.5s  loss=3.5043  train_acc=0.101
+epoch  64   18.7s  loss=3.5133  train_acc=0.101  | test_acc=0.116  rank_s=8.6 rank_r=8.5  A_V=0.246 A_phat=0.201 eta=0.58 exp_H=21.1 used=31
+epoch  65   16.8s  loss=3.5079  train_acc=0.103
+epoch  66   15.7s  loss=3.4980  train_acc=0.102
+epoch  67   13.6s  loss=3.4949  train_acc=0.102
+epoch  68   16.0s  loss=3.4815  train_acc=0.103
+epoch  69   18.5s  loss=3.5001  train_acc=0.102  | test_acc=0.126  rank_s=8.7 rank_r=8.3  A_V=0.246 A_phat=0.211 eta=0.60 exp_H=24.3 used=31
+epoch  70   16.2s  loss=3.4903  train_acc=0.103
+epoch  71   16.0s  loss=3.4846  train_acc=0.104
+epoch  72   16.7s  loss=3.4866  train_acc=0.101
+epoch  73   17.4s  loss=3.4888  train_acc=0.102
+epoch  74   18.7s  loss=3.4587  train_acc=0.105  | test_acc=0.128  rank_s=8.8 rank_r=8.6  A_V=0.246 A_phat=0.217 eta=0.59 exp_H=25.1 used=30
+epoch  75   15.1s  loss=3.4694  train_acc=0.104
+epoch  76   16.5s  loss=3.4606  train_acc=0.104
+epoch  77   16.2s  loss=3.4618  train_acc=0.104
+epoch  78   17.6s  loss=3.4550  train_acc=0.105
+epoch  79   18.7s  loss=3.4537  train_acc=0.105  | test_acc=0.138  rank_s=8.7 rank_r=8.7  A_V=0.246 A_phat=0.217 eta=0.64 exp_H=24.6 used=31
+epoch  80   17.3s  loss=3.4546  train_acc=0.105
+epoch  81   17.3s  loss=3.4533  train_acc=0.105
+epoch  82   15.2s  loss=3.4475  train_acc=0.106
+epoch  83   15.1s  loss=3.4504  train_acc=0.105
+epoch  84   14.3s  loss=3.4372  train_acc=0.107  | test_acc=0.145  rank_s=8.9 rank_r=8.6  A_V=0.246 A_phat=0.220 eta=0.66 exp_H=26.7 used=31
+epoch  85   16.7s  loss=3.4390  train_acc=0.106
+epoch  86   10.9s  loss=3.4453  train_acc=0.105
+epoch  87   16.1s  loss=3.4268  train_acc=0.107
+epoch  88   16.9s  loss=3.4233  train_acc=0.106
+epoch  89   18.8s  loss=3.4250  train_acc=0.105  | test_acc=0.143  rank_s=8.8 rank_r=8.6  A_V=0.246 A_phat=0.223 eta=0.64 exp_H=27.0 used=30
+epoch  90   17.3s  loss=3.4137  train_acc=0.106
+epoch  91   15.8s  loss=3.4096  train_acc=0.107
+epoch  92   17.2s  loss=3.4082  train_acc=0.108
+epoch  93   14.7s  loss=3.3967  train_acc=0.107
+epoch  94   18.8s  loss=3.3864  train_acc=0.108  | test_acc=0.142  rank_s=8.8 rank_r=8.8  A_V=0.246 A_phat=0.219 eta=0.65 exp_H=26.3 used=30
+epoch  95   11.5s  loss=3.3782  train_acc=0.107
+epoch  96   14.0s  loss=3.3739  train_acc=0.108
+epoch  97   15.3s  loss=3.3591  train_acc=0.110
+epoch  98   17.5s  loss=3.3490  train_acc=0.111
+epoch  99   18.6s  loss=3.3526  train_acc=0.111  | test_acc=0.148  rank_s=8.8 rank_r=8.7  A_V=0.246 A_phat=0.229 eta=0.64 exp_H=28.8 used=30
+saved runs/sigk5_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 57.48%  mlp 56.62%  knn 44.63%  knn_std 52.54%  | erank 8.8  color_r2 0.567  | nats: linear 1.123  mlp 1.130
+receiver linear 67.46%  mlp 66.86%  knn 54.24%  knn_std 56.17%  | erank 8.7  color_r2 0.751  | nats: linear 1.393  mlp 1.386
+symbol   lookup acc 37.50%  nats 0.631 (cap 2.303)  exp_H 28.8  used 30
+wrote runs/sigk5_s0/readouts.json
+Thu Nov 12 03:04:05 AM UTC 2026  start sigk128_s1
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   18.0s  loss=3.4455  train_acc=0.209
+epoch   1   13.2s  loss=2.4463  train_acc=0.434
+epoch   2   16.4s  loss=2.0395  train_acc=0.548
+epoch   3   17.8s  loss=1.8169  train_acc=0.616
+epoch   4   18.0s  loss=1.6435  train_acc=0.664  | test_acc=0.991  rank_s=28.6 rank_r=25.3  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch   5   14.4s  loss=1.4778  train_acc=0.715
+epoch   6   14.0s  loss=1.3779  train_acc=0.744
+epoch   7   13.1s  loss=1.2993  train_acc=0.765
+epoch   8   17.9s  loss=1.2264  train_acc=0.786
+epoch   9   16.1s  loss=1.1751  train_acc=0.803  | test_acc=0.977  rank_s=34.6 rank_r=29.1  A_V=1.000 A_phat=0.994 eta=0.98 exp_H=10000.0 used=10000
+epoch  10   16.8s  loss=1.1296  train_acc=0.814
+epoch  11   16.8s  loss=1.0914  train_acc=0.825
+epoch  12   17.6s  loss=1.0557  train_acc=0.834
+epoch  13   17.2s  loss=1.0238  train_acc=0.841
+epoch  14   18.8s  loss=0.9944  train_acc=0.850  | test_acc=0.998  rank_s=37.9 rank_r=34.6  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  15   14.2s  loss=0.9619  train_acc=0.859
+epoch  16   17.0s  loss=0.9525  train_acc=0.859
+epoch  17   14.5s  loss=0.9214  train_acc=0.867
+epoch  18   15.8s  loss=0.8986  train_acc=0.870
+epoch  19   19.1s  loss=0.8837  train_acc=0.875  | test_acc=0.998  rank_s=41.9 rank_r=38.3  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  20   15.3s  loss=0.8739  train_acc=0.878
+epoch  21   16.5s  loss=0.8528  train_acc=0.882
+epoch  22   16.9s  loss=0.8313  train_acc=0.887
+epoch  23   12.3s  loss=0.8214  train_acc=0.888
+epoch  24   18.4s  loss=0.7996  train_acc=0.896  | test_acc=0.999  rank_s=45.3 rank_r=40.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  25   17.0s  loss=0.7955  train_acc=0.895
+epoch  26   15.4s  loss=0.7780  train_acc=0.897
+epoch  27   17.3s  loss=0.7635  train_acc=0.903
+epoch  28   16.4s  loss=0.7566  train_acc=0.903
+epoch  29   19.0s  loss=0.7556  train_acc=0.902  | test_acc=1.000  rank_s=48.6 rank_r=47.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  30   15.0s  loss=0.7363  train_acc=0.908
+epoch  31   16.5s  loss=0.7295  train_acc=0.909
+epoch  32   17.8s  loss=0.7141  train_acc=0.912
+epoch  33   14.8s  loss=0.7077  train_acc=0.913
+epoch  34   18.4s  loss=0.6998  train_acc=0.916  | test_acc=0.999  rank_s=52.5 rank_r=48.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  35   15.1s  loss=0.6873  train_acc=0.917
+epoch  36   15.7s  loss=0.6804  train_acc=0.919
+epoch  37   14.8s  loss=0.6789  train_acc=0.917
+epoch  38   14.6s  loss=0.6680  train_acc=0.921
+epoch  39   15.6s  loss=0.6615  train_acc=0.921  | test_acc=1.000  rank_s=55.1 rank_r=54.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  40   16.3s  loss=0.6527  train_acc=0.924
+epoch  41   13.8s  loss=0.6402  train_acc=0.927
+epoch  42   14.1s  loss=0.6386  train_acc=0.928
+epoch  43   16.9s  loss=0.6289  train_acc=0.929
+epoch  44   18.4s  loss=0.6288  train_acc=0.928  | test_acc=1.000  rank_s=58.9 rank_r=58.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  45   14.9s  loss=0.6237  train_acc=0.929
+epoch  46   13.0s  loss=0.6069  train_acc=0.932
+epoch  47   17.2s  loss=0.6142  train_acc=0.930
+epoch  48   18.0s  loss=0.5998  train_acc=0.933
+epoch  49   19.1s  loss=0.5961  train_acc=0.935  | test_acc=1.000  rank_s=60.2 rank_r=61.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  50   15.1s  loss=0.5908  train_acc=0.935
+epoch  51   12.2s  loss=0.5816  train_acc=0.938
+epoch  52   17.0s  loss=0.5783  train_acc=0.936
+epoch  53   17.9s  loss=0.5751  train_acc=0.938
+epoch  54   18.0s  loss=0.5635  train_acc=0.942  | test_acc=1.000  rank_s=61.9 rank_r=63.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  55   15.8s  loss=0.5643  train_acc=0.940
+epoch  56   15.3s  loss=0.5597  train_acc=0.941
+epoch  57   16.9s  loss=0.5530  train_acc=0.942
+epoch  58   11.8s  loss=0.5476  train_acc=0.943
+epoch  59   14.8s  loss=0.5468  train_acc=0.943  | test_acc=1.000  rank_s=62.6 rank_r=66.0  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  60   17.3s  loss=0.5391  train_acc=0.945
+epoch  61   16.6s  loss=0.5428  train_acc=0.943
+epoch  62   10.6s  loss=0.5286  train_acc=0.947
+epoch  63   17.0s  loss=0.5241  train_acc=0.947
+epoch  64   18.9s  loss=0.5249  train_acc=0.948  | test_acc=1.000  rank_s=63.2 rank_r=67.3  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  65   14.2s  loss=0.5174  train_acc=0.948
+epoch  66   15.0s  loss=0.5172  train_acc=0.948
+epoch  67   16.9s  loss=0.5158  train_acc=0.948
+epoch  68   17.5s  loss=0.5109  train_acc=0.950
+epoch  69   17.0s  loss=0.5107  train_acc=0.950  | test_acc=1.000  rank_s=64.1 rank_r=69.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  70   16.1s  loss=0.5026  train_acc=0.950
+epoch  71   16.0s  loss=0.5065  train_acc=0.950
+epoch  72   17.5s  loss=0.4982  train_acc=0.951
+epoch  73   17.6s  loss=0.4950  train_acc=0.952
+epoch  74   19.2s  loss=0.4916  train_acc=0.954  | test_acc=1.000  rank_s=65.1 rank_r=69.1  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  75   16.0s  loss=0.4874  train_acc=0.954
+epoch  76   14.1s  loss=0.4875  train_acc=0.953
+epoch  77   17.0s  loss=0.4840  train_acc=0.955
+epoch  78   17.6s  loss=0.4764  train_acc=0.955
+epoch  79   19.1s  loss=0.4807  train_acc=0.955  | test_acc=1.000  rank_s=66.8 rank_r=70.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  80   17.3s  loss=0.4775  train_acc=0.954
+epoch  81   16.1s  loss=0.4717  train_acc=0.956
+epoch  82   14.7s  loss=0.4772  train_acc=0.955
+epoch  83   16.1s  loss=0.4726  train_acc=0.957
+epoch  84   19.0s  loss=0.4724  train_acc=0.956  | test_acc=1.000  rank_s=66.1 rank_r=70.7  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  85   17.3s  loss=0.4670  train_acc=0.957
+epoch  86   16.0s  loss=0.4667  train_acc=0.956
+epoch  87   17.7s  loss=0.4657  train_acc=0.957
+epoch  88   17.4s  loss=0.4628  train_acc=0.957
+epoch  89   18.7s  loss=0.4661  train_acc=0.956  | test_acc=1.000  rank_s=67.8 rank_r=72.1  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  90   14.1s  loss=0.4633  train_acc=0.957
+epoch  91   14.4s  loss=0.4633  train_acc=0.957
+epoch  92   15.2s  loss=0.4600  train_acc=0.957
+epoch  93   16.3s  loss=0.4599  train_acc=0.958
+epoch  94   18.9s  loss=0.4610  train_acc=0.956  | test_acc=1.000  rank_s=67.4 rank_r=72.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  95   15.4s  loss=0.4583  train_acc=0.959
+epoch  96   16.5s  loss=0.4617  train_acc=0.958
+epoch  97   15.3s  loss=0.4577  train_acc=0.959
+epoch  98   17.4s  loss=0.4591  train_acc=0.959
+epoch  99   18.0s  loss=0.4596  train_acc=0.957  | test_acc=1.000  rank_s=67.9 rank_r=72.7  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+saved runs/sigk128_s1/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 78.65%  mlp 79.75%  knn 77.83%  knn_std 78.29%  | erank 67.9  color_r2 0.741  | nats: linear 1.704  mlp 1.726
+receiver linear 79.18%  mlp 79.54%  knn 77.99%  knn_std 78.11%  | erank 72.7  color_r2 0.731  | nats: linear 1.707  mlp 1.724
+wrote runs/sigk128_s1/readouts.json
+Thu Nov 12 03:31:56 AM UTC 2026  start quantk128_s1
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   17.2s  loss=3.4918  train_acc=0.198
+epoch   1   15.7s  loss=2.5775  train_acc=0.391
+epoch   2   17.4s  loss=2.2298  train_acc=0.479
+epoch   3   15.7s  loss=2.0316  train_acc=0.535
+epoch   4   17.0s  loss=1.8759  train_acc=0.582  | test_acc=0.922  rank_s=19.0 rank_r=20.3  A_V=1.000 A_phat=0.994 eta=0.93 exp_H=10000.0 used=10000
+epoch   5   12.2s  loss=1.7081  train_acc=0.633
+epoch   6   14.1s  loss=1.6065  train_acc=0.665
+epoch   7   17.3s  loss=1.5152  train_acc=0.693
+epoch   8   15.2s  loss=1.4556  train_acc=0.710
+epoch   9   18.4s  loss=1.4082  train_acc=0.726  | test_acc=0.972  rank_s=21.0 rank_r=19.1  A_V=1.000 A_phat=0.994 eta=0.98 exp_H=10000.0 used=10000
+epoch  10   16.7s  loss=1.3732  train_acc=0.739
+epoch  11   16.3s  loss=1.3300  train_acc=0.751
+epoch  12   17.2s  loss=1.2971  train_acc=0.760
+epoch  13   16.6s  loss=1.2714  train_acc=0.768
+epoch  14   17.7s  loss=1.2519  train_acc=0.773  | test_acc=0.972  rank_s=21.2 rank_r=25.6  A_V=1.000 A_phat=0.994 eta=0.98 exp_H=10000.0 used=10000
+epoch  15   17.4s  loss=1.2261  train_acc=0.782
+epoch  16   17.2s  loss=1.2112  train_acc=0.782
+epoch  17   15.7s  loss=1.1897  train_acc=0.789
+epoch  18   17.6s  loss=1.1691  train_acc=0.794
+epoch  19   19.1s  loss=1.1484  train_acc=0.799  | test_acc=0.986  rank_s=21.6 rank_r=30.7  A_V=1.000 A_phat=0.994 eta=0.99 exp_H=10000.0 used=10000
+epoch  20   16.1s  loss=1.1400  train_acc=0.801
+epoch  21   14.8s  loss=1.1219  train_acc=0.803
+epoch  22   14.9s  loss=1.0973  train_acc=0.810
+epoch  23   17.3s  loss=1.0865  train_acc=0.811
+epoch  24   13.9s  loss=1.0653  train_acc=0.817  | test_acc=0.990  rank_s=21.4 rank_r=39.7  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9998.6 used=9999
+epoch  25   13.0s  loss=1.0579  train_acc=0.817
+epoch  26   17.5s  loss=1.0329  train_acc=0.824
+epoch  27   12.6s  loss=1.0153  train_acc=0.828
+epoch  28   13.2s  loss=1.0075  train_acc=0.827
+epoch  29   16.4s  loss=1.0038  train_acc=0.827  | test_acc=0.997  rank_s=22.1 rank_r=48.1  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9998.6 used=9999
+epoch  30   13.8s  loss=0.9852  train_acc=0.832
+epoch  31   17.3s  loss=0.9771  train_acc=0.832
+epoch  32   17.5s  loss=0.9556  train_acc=0.836
+epoch  33   15.5s  loss=0.9517  train_acc=0.839
+epoch  34   13.7s  loss=0.9377  train_acc=0.842  | test_acc=0.994  rank_s=21.7 rank_r=61.6  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  35   14.2s  loss=0.9220  train_acc=0.844
+epoch  36   14.1s  loss=0.9163  train_acc=0.845
+epoch  37   17.5s  loss=0.9181  train_acc=0.844
+epoch  38   17.9s  loss=0.8989  train_acc=0.848
+epoch  39   19.0s  loss=0.8914  train_acc=0.851  | test_acc=0.998  rank_s=22.3 rank_r=68.3  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  40   16.0s  loss=0.8819  train_acc=0.852
+epoch  41   17.0s  loss=0.8742  train_acc=0.856
+epoch  42   16.9s  loss=0.8670  train_acc=0.855
+epoch  43   15.4s  loss=0.8578  train_acc=0.857
+epoch  44   19.1s  loss=0.8558  train_acc=0.858  | test_acc=0.998  rank_s=22.5 rank_r=72.8  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  45   11.5s  loss=0.8516  train_acc=0.859
+epoch  46   11.4s  loss=0.8346  train_acc=0.862
+epoch  47   11.4s  loss=0.8408  train_acc=0.863
+epoch  48   11.3s  loss=0.8286  train_acc=0.863
+epoch  49   13.6s  loss=0.8205  train_acc=0.867  | test_acc=0.999  rank_s=22.6 rank_r=76.7  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9996.7 used=9998
+epoch  50   16.4s  loss=0.8113  train_acc=0.867
+epoch  51   13.8s  loss=0.8024  train_acc=0.868
+epoch  52   16.6s  loss=0.7975  train_acc=0.871
+epoch  53   17.9s  loss=0.7921  train_acc=0.871
+epoch  54   19.2s  loss=0.7816  train_acc=0.874  | test_acc=0.999  rank_s=22.8 rank_r=79.0  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  55   16.0s  loss=0.7794  train_acc=0.874
+epoch  56   15.7s  loss=0.7756  train_acc=0.875
+epoch  57   17.5s  loss=0.7660  train_acc=0.878
+epoch  58   17.6s  loss=0.7599  train_acc=0.877
+epoch  59   18.6s  loss=0.7577  train_acc=0.879  | test_acc=0.999  rank_s=22.8 rank_r=80.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  60   17.0s  loss=0.7547  train_acc=0.881
+epoch  61   11.6s  loss=0.7530  train_acc=0.879
+epoch  62   15.7s  loss=0.7383  train_acc=0.885
+epoch  63   16.1s  loss=0.7364  train_acc=0.885
+epoch  64   15.2s  loss=0.7384  train_acc=0.885  | test_acc=1.000  rank_s=23.3 rank_r=81.0  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  65   13.1s  loss=0.7289  train_acc=0.886
+epoch  66   14.9s  loss=0.7257  train_acc=0.886
+epoch  67   16.2s  loss=0.7245  train_acc=0.888
+epoch  68   17.8s  loss=0.7199  train_acc=0.888
+epoch  69   18.0s  loss=0.7189  train_acc=0.888  | test_acc=1.000  rank_s=23.4 rank_r=81.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  70   16.1s  loss=0.7065  train_acc=0.890
+epoch  71   17.8s  loss=0.7168  train_acc=0.887
+epoch  72   14.7s  loss=0.7022  train_acc=0.892
+epoch  73   16.0s  loss=0.6964  train_acc=0.893
+epoch  74   17.1s  loss=0.6962  train_acc=0.894  | test_acc=1.000  rank_s=23.5 rank_r=81.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  75   15.7s  loss=0.6905  train_acc=0.895
+epoch  76   17.4s  loss=0.6874  train_acc=0.895
+epoch  77   17.3s  loss=0.6833  train_acc=0.896
+epoch  78   16.1s  loss=0.6779  train_acc=0.898
+epoch  79   19.1s  loss=0.6813  train_acc=0.896  | test_acc=1.000  rank_s=23.6 rank_r=83.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  80   17.7s  loss=0.6756  train_acc=0.897
+epoch  81   12.4s  loss=0.6712  train_acc=0.899
+epoch  82   13.4s  loss=0.6778  train_acc=0.896
+epoch  83   14.0s  loss=0.6699  train_acc=0.900
+epoch  84   18.6s  loss=0.6700  train_acc=0.898  | test_acc=1.000  rank_s=23.7 rank_r=83.2  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  85   14.9s  loss=0.6644  train_acc=0.900
+epoch  86   16.8s  loss=0.6625  train_acc=0.898
+epoch  87   17.5s  loss=0.6616  train_acc=0.900
+epoch  88   17.8s  loss=0.6618  train_acc=0.900
+epoch  89   19.0s  loss=0.6640  train_acc=0.898  | test_acc=1.000  rank_s=23.9 rank_r=83.7  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  90   14.2s  loss=0.6584  train_acc=0.901
+epoch  91   17.5s  loss=0.6587  train_acc=0.901
+epoch  92   16.7s  loss=0.6564  train_acc=0.901
+epoch  93   17.9s  loss=0.6554  train_acc=0.903
+epoch  94   19.1s  loss=0.6558  train_acc=0.902  | test_acc=1.000  rank_s=23.9 rank_r=84.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  95   17.2s  loss=0.6504  train_acc=0.903
+epoch  96   14.9s  loss=0.6597  train_acc=0.900
+epoch  97   14.4s  loss=0.6516  train_acc=0.904
+epoch  98   15.6s  loss=0.6580  train_acc=0.900
+epoch  99   18.5s  loss=0.6538  train_acc=0.902  | test_acc=1.000  rank_s=24.0 rank_r=84.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+saved runs/quantk128_s1/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 69.31%  mlp 69.31%  knn 68.61%  knn_std 68.69%  | erank 24.0  color_r2 0.595  | nats: linear 1.430  mlp 1.433
+receiver linear 71.89%  mlp 71.18%  knn 69.56%  knn_std 69.89%  | erank 84.5  color_r2 0.634  | nats: linear 1.515  mlp 1.494
+wrote runs/quantk128_s1/readouts.json
+Thu Nov 12 03:59:22 AM UTC 2026  start sigk32_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   11.8s  loss=3.6154  train_acc=0.169
+epoch   1   17.0s  loss=2.8283  train_acc=0.321
+epoch   2   15.4s  loss=2.4369  train_acc=0.414
+epoch   3   15.8s  loss=2.1906  train_acc=0.479
+epoch   4   14.5s  loss=2.0115  train_acc=0.531  | test_acc=0.945  rank_s=24.3 rank_r=21.0  A_V=1.000 A_phat=0.994 eta=0.95 exp_H=9847.9 used=9898
+epoch   5   14.3s  loss=1.8212  train_acc=0.582
+epoch   6   10.9s  loss=1.6970  train_acc=0.619
+epoch   7   17.3s  loss=1.6092  train_acc=0.643
+epoch   8   17.2s  loss=1.5430  train_acc=0.665
+epoch   9   18.0s  loss=1.4873  train_acc=0.684  | test_acc=0.975  rank_s=30.8 rank_r=28.4  A_V=1.000 A_phat=0.994 eta=0.98 exp_H=9946.9 used=9962
+epoch  10   17.1s  loss=1.4288  train_acc=0.701
+epoch  11   15.8s  loss=1.3875  train_acc=0.712
+epoch  12   15.5s  loss=1.3530  train_acc=0.721
+epoch  13   17.5s  loss=1.3094  train_acc=0.733
+epoch  14   19.3s  loss=1.2758  train_acc=0.746  | test_acc=0.965  rank_s=33.0 rank_r=30.7  A_V=1.000 A_phat=0.994 eta=0.97 exp_H=9939.2 used=9957
+epoch  15   17.3s  loss=1.2599  train_acc=0.748
+epoch  16   16.3s  loss=1.2258  train_acc=0.760
+epoch  17   11.8s  loss=1.1979  train_acc=0.767
+epoch  18   14.6s  loss=1.1733  train_acc=0.774
+epoch  19   17.0s  loss=1.1455  train_acc=0.781  | test_acc=0.985  rank_s=36.9 rank_r=33.0  A_V=1.000 A_phat=0.994 eta=0.99 exp_H=9953.8 used=9967
+epoch  20   17.3s  loss=1.1291  train_acc=0.785
+epoch  21   17.4s  loss=1.1132  train_acc=0.788
+epoch  22   15.7s  loss=1.0883  train_acc=0.796
+epoch  23   17.0s  loss=1.0709  train_acc=0.801
+epoch  24   16.6s  loss=1.0619  train_acc=0.805  | test_acc=0.982  rank_s=40.2 rank_r=37.5  A_V=1.000 A_phat=0.994 eta=0.99 exp_H=9933.2 used=9955
+epoch  25   16.4s  loss=1.0329  train_acc=0.812
+epoch  26   17.7s  loss=1.0234  train_acc=0.813
+epoch  27   16.7s  loss=1.0016  train_acc=0.819
+epoch  28   17.5s  loss=1.0009  train_acc=0.818
+epoch  29   18.6s  loss=0.9849  train_acc=0.824  | test_acc=0.984  rank_s=42.1 rank_r=43.2  A_V=1.000 A_phat=0.994 eta=0.99 exp_H=9968.5 used=9978
+epoch  30   16.3s  loss=0.9721  train_acc=0.827
+epoch  31   16.7s  loss=0.9628  train_acc=0.831
+epoch  32   17.6s  loss=0.9493  train_acc=0.833
+epoch  33   17.5s  loss=0.9452  train_acc=0.833
+epoch  34   18.2s  loss=0.9307  train_acc=0.837  | test_acc=0.995  rank_s=44.0 rank_r=44.0  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9958.2 used=9973
+epoch  35   17.1s  loss=0.9213  train_acc=0.839
+epoch  36   17.6s  loss=0.9028  train_acc=0.845
+epoch  37   16.5s  loss=0.8974  train_acc=0.845
+epoch  38   17.8s  loss=0.8883  train_acc=0.848
+epoch  39   16.4s  loss=0.8804  train_acc=0.850  | test_acc=0.991  rank_s=48.8 rank_r=47.9  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9953.8 used=9967
+epoch  40   15.2s  loss=0.8649  train_acc=0.854
+epoch  41   13.5s  loss=0.8645  train_acc=0.853
+epoch  42   17.7s  loss=0.8549  train_acc=0.857
+epoch  43   16.6s  loss=0.8432  train_acc=0.860
+epoch  44   18.7s  loss=0.8391  train_acc=0.859  | test_acc=0.997  rank_s=51.8 rank_r=50.7  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9970.4 used=9979
+epoch  45   14.5s  loss=0.8295  train_acc=0.863
+epoch  46   16.7s  loss=0.8224  train_acc=0.864
+epoch  47   18.0s  loss=0.8141  train_acc=0.868
+epoch  48   17.9s  loss=0.8077  train_acc=0.869
+epoch  49   19.1s  loss=0.8002  train_acc=0.868  | test_acc=0.997  rank_s=51.9 rank_r=54.1  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9959.9 used=9971
+epoch  50   15.7s  loss=0.7953  train_acc=0.871
+epoch  51   17.0s  loss=0.7852  train_acc=0.872
+epoch  52   17.3s  loss=0.7801  train_acc=0.874
+epoch  53   17.8s  loss=0.7814  train_acc=0.874
+epoch  54   19.4s  loss=0.7671  train_acc=0.877  | test_acc=0.998  rank_s=54.7 rank_r=55.1  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9965.4 used=9976
+epoch  55   13.8s  loss=0.7618  train_acc=0.878
+epoch  56   15.9s  loss=0.7557  train_acc=0.881
+epoch  57   15.9s  loss=0.7473  train_acc=0.881
+epoch  58   17.8s  loss=0.7470  train_acc=0.881
+epoch  59   19.0s  loss=0.7335  train_acc=0.884  | test_acc=0.998  rank_s=56.7 rank_r=57.4  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9970.4 used=9979
+epoch  60   12.5s  loss=0.7389  train_acc=0.884
+epoch  61   14.2s  loss=0.7164  train_acc=0.888
+epoch  62   16.7s  loss=0.7184  train_acc=0.887
+epoch  63   16.7s  loss=0.7158  train_acc=0.890
+epoch  64   19.2s  loss=0.7141  train_acc=0.889  | test_acc=0.999  rank_s=58.2 rank_r=58.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9955.6 used=9969
+epoch  65   17.7s  loss=0.7069  train_acc=0.891
+epoch  66   17.6s  loss=0.7041  train_acc=0.892
+epoch  67   15.8s  loss=0.6921  train_acc=0.894
+epoch  68   14.9s  loss=0.6830  train_acc=0.895
+epoch  69   19.3s  loss=0.6881  train_acc=0.894  | test_acc=0.998  rank_s=58.6 rank_r=59.0  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9968.0 used=9978
+epoch  70   17.0s  loss=0.6911  train_acc=0.895
+epoch  71   11.8s  loss=0.6844  train_acc=0.895
+epoch  72   13.4s  loss=0.6734  train_acc=0.898
+epoch  73   17.7s  loss=0.6683  train_acc=0.899
+epoch  74   18.6s  loss=0.6676  train_acc=0.898  | test_acc=0.999  rank_s=58.4 rank_r=60.7  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9970.4 used=9979
+epoch  75   17.4s  loss=0.6624  train_acc=0.901
+epoch  76   10.7s  loss=0.6649  train_acc=0.901
+epoch  77   16.2s  loss=0.6481  train_acc=0.904
+epoch  78   17.9s  loss=0.6544  train_acc=0.902
+epoch  79   19.3s  loss=0.6467  train_acc=0.903  | test_acc=0.999  rank_s=59.7 rank_r=61.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9958.0 used=9970
+epoch  80   15.9s  loss=0.6504  train_acc=0.904
+epoch  81   16.7s  loss=0.6468  train_acc=0.905
+epoch  82   15.5s  loss=0.6449  train_acc=0.903
+epoch  83   18.2s  loss=0.6420  train_acc=0.904
+epoch  84   17.3s  loss=0.6430  train_acc=0.904  | test_acc=0.999  rank_s=60.3 rank_r=61.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9958.2 used=9972
+epoch  85   16.4s  loss=0.6384  train_acc=0.905
+epoch  86   15.2s  loss=0.6362  train_acc=0.905
+epoch  87   16.7s  loss=0.6342  train_acc=0.907
+epoch  88   18.1s  loss=0.6365  train_acc=0.906
+epoch  89   18.7s  loss=0.6272  train_acc=0.907  | test_acc=0.999  rank_s=60.9 rank_r=62.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9963.0 used=9975
+epoch  90   15.2s  loss=0.6305  train_acc=0.907
+epoch  91   16.5s  loss=0.6288  train_acc=0.907
+epoch  92   16.8s  loss=0.6340  train_acc=0.906
+epoch  93   14.1s  loss=0.6230  train_acc=0.909
+epoch  94   19.3s  loss=0.6228  train_acc=0.910  | test_acc=0.999  rank_s=60.3 rank_r=62.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9962.1 used=9974
+epoch  95   15.4s  loss=0.6247  train_acc=0.908
+epoch  96   14.9s  loss=0.6204  train_acc=0.909
+epoch  97   17.6s  loss=0.6262  train_acc=0.908
+epoch  98   17.6s  loss=0.6190  train_acc=0.910
+epoch  99   16.7s  loss=0.6206  train_acc=0.910  | test_acc=0.999  rank_s=60.3 rank_r=62.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9963.5 used=9975
+saved runs/sigk32_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 77.54%  mlp 78.18%  knn 75.20%  knn_std 76.26%  | erank 60.3  color_r2 0.707  | nats: linear 1.659  mlp 1.662
+receiver linear 77.46%  mlp 78.31%  knn 76.12%  knn_std 76.16%  | erank 62.6  color_r2 0.710  | nats: linear 1.659  mlp 1.662
+wrote runs/sigk32_s0/readouts.json
+Thu Nov 12 04:27:32 AM UTC 2026  start sigk16_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   17.8s  loss=3.9050  train_acc=0.117
+epoch   1   11.4s  loss=3.2272  train_acc=0.228
+epoch   2   17.4s  loss=2.8951  train_acc=0.292
+epoch   3   17.7s  loss=2.6828  train_acc=0.339
+epoch   4   17.2s  loss=2.5024  train_acc=0.375  | test_acc=0.776  rank_s=19.3 rank_r=18.1  A_V=0.999 A_phat=0.985 eta=0.79 exp_H=5573.5 used=6685
+epoch   5   15.4s  loss=2.3000  train_acc=0.424
+epoch   6   13.7s  loss=2.1803  train_acc=0.453
+epoch   7   16.6s  loss=2.0923  train_acc=0.475
+epoch   8   16.6s  loss=2.0096  train_acc=0.496
+epoch   9   19.1s  loss=1.9332  train_acc=0.518  | test_acc=0.803  rank_s=23.5 rank_r=22.1  A_V=0.999 A_phat=0.985 eta=0.82 exp_H=5690.5 used=6827
+epoch  10   16.9s  loss=1.8867  train_acc=0.530
+epoch  11   17.7s  loss=1.8277  train_acc=0.548
+epoch  12   15.7s  loss=1.7758  train_acc=0.560
+epoch  13   16.8s  loss=1.7535  train_acc=0.571
+epoch  14   19.3s  loss=1.7215  train_acc=0.577  | test_acc=0.773  rank_s=28.7 rank_r=23.2  A_V=0.999 A_phat=0.988 eta=0.78 exp_H=6542.3 used=7456
+epoch  15   15.5s  loss=1.6992  train_acc=0.583
+epoch  16   15.8s  loss=1.6615  train_acc=0.594
+epoch  17   17.3s  loss=1.6477  train_acc=0.598
+epoch  18   16.9s  loss=1.6514  train_acc=0.596
+epoch  19   17.8s  loss=1.6387  train_acc=0.602  | test_acc=0.843  rank_s=34.9 rank_r=24.0  A_V=0.999 A_phat=0.989 eta=0.85 exp_H=6656.7 used=7542
+epoch  20   15.1s  loss=1.6424  train_acc=0.598
+epoch  21   17.4s  loss=1.6577  train_acc=0.591
+epoch  22   15.7s  loss=1.6392  train_acc=0.599
+epoch  23   15.1s  loss=1.6527  train_acc=0.593
+epoch  24   17.4s  loss=1.6424  train_acc=0.595  | test_acc=0.778  rank_s=34.9 rank_r=27.1  A_V=0.999 A_phat=0.989 eta=0.79 exp_H=6596.3 used=7460
+epoch  25   14.8s  loss=1.6459  train_acc=0.592
+epoch  26   15.7s  loss=1.6352  train_acc=0.596
+epoch  27   16.2s  loss=1.6311  train_acc=0.598
+epoch  28   17.0s  loss=1.6362  train_acc=0.594
+epoch  29   16.5s  loss=1.6304  train_acc=0.595  | test_acc=0.833  rank_s=32.2 rank_r=27.0  A_V=0.999 A_phat=0.988 eta=0.84 exp_H=6367.3 used=7347
+epoch  30   13.1s  loss=1.6362  train_acc=0.596
+epoch  31   16.2s  loss=1.6272  train_acc=0.598
+epoch  32   16.5s  loss=1.6139  train_acc=0.600
+epoch  33   17.8s  loss=1.6157  train_acc=0.599
+epoch  34   18.4s  loss=1.6053  train_acc=0.602  | test_acc=0.824  rank_s=31.6 rank_r=28.2  A_V=0.999 A_phat=0.987 eta=0.83 exp_H=6171.6 used=7157
+epoch  35   17.7s  loss=1.6136  train_acc=0.600
+epoch  36   15.4s  loss=1.6131  train_acc=0.600
+epoch  37   16.3s  loss=1.6028  train_acc=0.603
+epoch  38   17.7s  loss=1.5875  train_acc=0.605
+epoch  39   17.7s  loss=1.5993  train_acc=0.603  | test_acc=0.871  rank_s=30.3 rank_r=29.6  A_V=0.999 A_phat=0.990 eta=0.88 exp_H=7001.5 used=7761
+epoch  40   14.3s  loss=1.5884  train_acc=0.607
+epoch  41   16.5s  loss=1.5743  train_acc=0.609
+epoch  42   17.3s  loss=1.5806  train_acc=0.608
+epoch  43   17.2s  loss=1.5732  train_acc=0.611
+epoch  44   18.3s  loss=1.5767  train_acc=0.607  | test_acc=0.856  rank_s=29.9 rank_r=29.9  A_V=0.999 A_phat=0.989 eta=0.87 exp_H=6806.3 used=7647
+epoch  45   16.1s  loss=1.5584  train_acc=0.614
+epoch  46   15.0s  loss=1.5582  train_acc=0.617
+epoch  47   17.4s  loss=1.5672  train_acc=0.610
+epoch  48   17.4s  loss=1.5495  train_acc=0.615
+epoch  49   19.2s  loss=1.5420  train_acc=0.620  | test_acc=0.834  rank_s=28.7 rank_r=29.2  A_V=0.999 A_phat=0.988 eta=0.84 exp_H=6404.2 used=7375
+epoch  50   15.8s  loss=1.5350  train_acc=0.619
+epoch  51   14.2s  loss=1.5246  train_acc=0.623
+epoch  52   15.5s  loss=1.5161  train_acc=0.630
+epoch  53   17.4s  loss=1.5219  train_acc=0.628
+epoch  54   18.8s  loss=1.5205  train_acc=0.629  | test_acc=0.871  rank_s=29.0 rank_r=30.9  A_V=0.999 A_phat=0.989 eta=0.88 exp_H=6914.5 used=7753
+epoch  55   14.9s  loss=1.5121  train_acc=0.629
+epoch  56   16.0s  loss=1.5037  train_acc=0.631
+epoch  57   17.5s  loss=1.4986  train_acc=0.635
+epoch  58   17.0s  loss=1.4831  train_acc=0.639
+epoch  59   18.8s  loss=1.4772  train_acc=0.640  | test_acc=0.852  rank_s=28.6 rank_r=31.3  A_V=0.999 A_phat=0.989 eta=0.86 exp_H=6883.8 used=7707
+epoch  60   16.3s  loss=1.4906  train_acc=0.636
+epoch  61   16.8s  loss=1.4729  train_acc=0.639
+epoch  62   17.1s  loss=1.4763  train_acc=0.641
+epoch  63   16.7s  loss=1.4640  train_acc=0.644
+epoch  64   18.8s  loss=1.4481  train_acc=0.646  | test_acc=0.884  rank_s=28.9 rank_r=32.2  A_V=0.999 A_phat=0.989 eta=0.89 exp_H=6678.4 used=7551
+epoch  65   17.2s  loss=1.4528  train_acc=0.647
+epoch  66   17.1s  loss=1.4443  train_acc=0.650
+epoch  67   14.7s  loss=1.4404  train_acc=0.653
+epoch  68   17.5s  loss=1.4371  train_acc=0.653
+epoch  69   18.2s  loss=1.4285  train_acc=0.658  | test_acc=0.896  rank_s=29.3 rank_r=32.5  A_V=0.999 A_phat=0.989 eta=0.91 exp_H=6997.4 used=7771
+epoch  70   10.8s  loss=1.4354  train_acc=0.653
+epoch  71   10.7s  loss=1.4283  train_acc=0.653
+epoch  72   15.8s  loss=1.4096  train_acc=0.662
+epoch  73   16.0s  loss=1.3997  train_acc=0.663
+epoch  74   18.5s  loss=1.3989  train_acc=0.663  | test_acc=0.898  rank_s=29.3 rank_r=33.0  A_V=0.999 A_phat=0.989 eta=0.91 exp_H=6967.3 used=7779
+epoch  75   16.0s  loss=1.4035  train_acc=0.661
+epoch  76   15.8s  loss=1.3922  train_acc=0.666
+epoch  77   16.1s  loss=1.3887  train_acc=0.666
+epoch  78   12.0s  loss=1.3798  train_acc=0.670
+epoch  79   19.0s  loss=1.3684  train_acc=0.673  | test_acc=0.905  rank_s=29.3 rank_r=33.2  A_V=0.999 A_phat=0.990 eta=0.91 exp_H=7272.1 used=7972
+epoch  80   17.4s  loss=1.3767  train_acc=0.671
+epoch  81   17.7s  loss=1.3611  train_acc=0.675
+epoch  82   17.2s  loss=1.3492  train_acc=0.679
+epoch  83   17.6s  loss=1.3624  train_acc=0.675
+epoch  84   17.6s  loss=1.3540  train_acc=0.678  | test_acc=0.914  rank_s=29.3 rank_r=34.1  A_V=0.999 A_phat=0.990 eta=0.92 exp_H=7296.0 used=8005
+epoch  85   16.3s  loss=1.3547  train_acc=0.677
+epoch  86   15.8s  loss=1.3511  train_acc=0.679
+epoch  87   16.8s  loss=1.3319  train_acc=0.684
+epoch  88   14.7s  loss=1.3316  train_acc=0.683
+epoch  89   18.0s  loss=1.3310  train_acc=0.685  | test_acc=0.917  rank_s=29.3 rank_r=34.1  A_V=0.999 A_phat=0.990 eta=0.93 exp_H=7329.4 used=8044
+epoch  90   13.0s  loss=1.3265  train_acc=0.687
+epoch  91   12.3s  loss=1.3204  train_acc=0.687
+epoch  92   17.1s  loss=1.3154  train_acc=0.690
+epoch  93   17.7s  loss=1.3168  train_acc=0.690
+epoch  94   18.5s  loss=1.3071  train_acc=0.694  | test_acc=0.930  rank_s=29.3 rank_r=34.1  A_V=0.999 A_phat=0.991 eta=0.94 exp_H=7654.6 used=8268
+epoch  95   15.2s  loss=1.2973  train_acc=0.696
+epoch  96   17.4s  loss=1.3078  train_acc=0.692
+epoch  97   16.6s  loss=1.2948  train_acc=0.697
+epoch  98   17.0s  loss=1.2933  train_acc=0.699
+epoch  99   19.3s  loss=1.2870  train_acc=0.702  | test_acc=0.939  rank_s=29.3 rank_r=34.2  A_V=0.999 A_phat=0.991 eta=0.95 exp_H=7784.5 used=8348
+saved runs/sigk16_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 72.23%  mlp 73.21%  knn 61.53%  knn_std 70.50%  | erank 29.3  color_r2 0.666  | nats: linear 1.514  mlp 1.537
+receiver linear 74.54%  mlp 74.30%  knn 71.50%  knn_std 71.91%  | erank 34.2  color_r2 0.746  | nats: linear 1.589  mlp 1.581
+symbol   lookup acc 41.87%  nats 0.477 (cap 2.303)  exp_H 7778.7  used 8343
+wrote runs/sigk16_s0/readouts.json
+Thu Nov 12 04:55:39 AM UTC 2026  start sigk64_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   12.0s  loss=3.5379  train_acc=0.185
+epoch   1   16.9s  loss=2.5997  train_acc=0.386
+epoch   2   17.2s  loss=2.1914  train_acc=0.497
+epoch   3   17.6s  loss=1.9070  train_acc=0.575
+epoch   4   19.3s  loss=1.7539  train_acc=0.622  | test_acc=0.963  rank_s=26.3 rank_r=24.9  A_V=1.000 A_phat=0.994 eta=0.97 exp_H=9992.5 used=9995
+epoch   5   12.5s  loss=1.5856  train_acc=0.673
+epoch   6   15.6s  loss=1.4622  train_acc=0.710
+epoch   7   17.5s  loss=1.3736  train_acc=0.734
+epoch   8   17.6s  loss=1.3081  train_acc=0.756
+epoch   9   17.3s  loss=1.2722  train_acc=0.767  | test_acc=0.996  rank_s=33.4 rank_r=29.8  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9998.6 used=9999
+epoch  10   15.2s  loss=1.2212  train_acc=0.778
+epoch  11   16.2s  loss=1.1743  train_acc=0.793
+epoch  12   17.6s  loss=1.1277  train_acc=0.804
+epoch  13   17.8s  loss=1.1137  train_acc=0.807
+epoch  14   16.1s  loss=1.0757  train_acc=0.817  | test_acc=0.986  rank_s=36.7 rank_r=32.5  A_V=1.000 A_phat=0.994 eta=0.99 exp_H=9997.2 used=9998
+epoch  15   15.4s  loss=1.0498  train_acc=0.824
+epoch  16   16.7s  loss=1.0301  train_acc=0.829
+epoch  17   17.7s  loss=1.0056  train_acc=0.836
+epoch  18   16.9s  loss=0.9842  train_acc=0.841
+epoch  19   19.6s  loss=0.9722  train_acc=0.845  | test_acc=0.999  rank_s=40.4 rank_r=37.2  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  20   16.1s  loss=0.9525  train_acc=0.850
+epoch  21   13.6s  loss=0.9385  train_acc=0.853
+epoch  22   16.8s  loss=0.9092  train_acc=0.861
+epoch  23   17.6s  loss=0.8975  train_acc=0.862
+epoch  24   18.8s  loss=0.8841  train_acc=0.869  | test_acc=0.997  rank_s=43.9 rank_r=41.3  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9994.5 used=9996
+epoch  25   17.2s  loss=0.8678  train_acc=0.871
+epoch  26   15.7s  loss=0.8679  train_acc=0.870
+epoch  27   13.5s  loss=0.8521  train_acc=0.874
+epoch  28   14.0s  loss=0.8396  train_acc=0.877
+epoch  29   16.0s  loss=0.8246  train_acc=0.879  | test_acc=0.999  rank_s=47.8 rank_r=43.1  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+epoch  30   16.7s  loss=0.8046  train_acc=0.886
+epoch  31   16.1s  loss=0.8079  train_acc=0.885
+epoch  32   15.7s  loss=0.7853  train_acc=0.890
+epoch  33   17.5s  loss=0.7759  train_acc=0.893
+epoch  34   18.9s  loss=0.7793  train_acc=0.890  | test_acc=0.999  rank_s=48.7 rank_r=48.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  35   16.8s  loss=0.7610  train_acc=0.894
+epoch  36   16.0s  loss=0.7528  train_acc=0.895
+epoch  37   17.7s  loss=0.7436  train_acc=0.900
+epoch  38   17.0s  loss=0.7397  train_acc=0.897
+epoch  39   18.9s  loss=0.7266  train_acc=0.902  | test_acc=0.999  rank_s=52.0 rank_r=53.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  40   13.9s  loss=0.7169  train_acc=0.902
+epoch  41   15.4s  loss=0.7129  train_acc=0.905
+epoch  42   16.2s  loss=0.7085  train_acc=0.905
+epoch  43   14.8s  loss=0.6932  train_acc=0.910
+epoch  44   18.6s  loss=0.6898  train_acc=0.908  | test_acc=0.999  rank_s=54.7 rank_r=55.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9991.7 used=9995
+epoch  45   17.0s  loss=0.6758  train_acc=0.913
+epoch  46   16.7s  loss=0.6875  train_acc=0.909
+epoch  47   16.5s  loss=0.6709  train_acc=0.913
+epoch  48   17.9s  loss=0.6596  train_acc=0.916
+epoch  49   19.0s  loss=0.6565  train_acc=0.915  | test_acc=0.999  rank_s=55.6 rank_r=59.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  50   16.1s  loss=0.6502  train_acc=0.918
+epoch  51   14.9s  loss=0.6416  train_acc=0.918
+epoch  52   15.6s  loss=0.6470  train_acc=0.916
+epoch  53   17.5s  loss=0.6365  train_acc=0.919
+epoch  54   18.9s  loss=0.6213  train_acc=0.923  | test_acc=0.999  rank_s=59.2 rank_r=62.1  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+epoch  55   17.5s  loss=0.6219  train_acc=0.922
+epoch  56   16.5s  loss=0.6133  train_acc=0.926
+epoch  57   15.7s  loss=0.6157  train_acc=0.924
+epoch  58   16.1s  loss=0.6081  train_acc=0.926
+epoch  59   15.5s  loss=0.6015  train_acc=0.928  | test_acc=1.000  rank_s=59.3 rank_r=63.7  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+epoch  60   13.3s  loss=0.5938  train_acc=0.930
+epoch  61   17.2s  loss=0.5849  train_acc=0.931
+epoch  62   13.2s  loss=0.5878  train_acc=0.930
+epoch  63   17.1s  loss=0.5846  train_acc=0.930
+epoch  64   14.4s  loss=0.5761  train_acc=0.933  | test_acc=1.000  rank_s=60.8 rank_r=65.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9995.8 used=9997
+epoch  65   12.1s  loss=0.5703  train_acc=0.932
+epoch  66   16.5s  loss=0.5749  train_acc=0.931
+epoch  67   13.7s  loss=0.5684  train_acc=0.932
+epoch  68   18.0s  loss=0.5635  train_acc=0.935
+epoch  69   18.0s  loss=0.5680  train_acc=0.932  | test_acc=1.000  rank_s=60.4 rank_r=65.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  70   13.1s  loss=0.5498  train_acc=0.937
+epoch  71   16.3s  loss=0.5528  train_acc=0.937
+epoch  72   16.3s  loss=0.5458  train_acc=0.938
+epoch  73   16.0s  loss=0.5511  train_acc=0.934
+epoch  74   18.1s  loss=0.5401  train_acc=0.938  | test_acc=1.000  rank_s=62.5 rank_r=68.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+epoch  75   13.1s  loss=0.5310  train_acc=0.941
+epoch  76   17.2s  loss=0.5357  train_acc=0.939
+epoch  77   12.2s  loss=0.5308  train_acc=0.940
+epoch  78   11.1s  loss=0.5314  train_acc=0.939
+epoch  79   16.0s  loss=0.5287  train_acc=0.940  | test_acc=1.000  rank_s=62.5 rank_r=68.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  80   12.3s  loss=0.5270  train_acc=0.939
+epoch  81   16.6s  loss=0.5229  train_acc=0.941
+epoch  82   12.3s  loss=0.5210  train_acc=0.942
+epoch  83   12.7s  loss=0.5245  train_acc=0.940
+epoch  84   13.7s  loss=0.5153  train_acc=0.941  | test_acc=1.000  rank_s=63.5 rank_r=69.2  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9993.1 used=9995
+epoch  85   11.0s  loss=0.5176  train_acc=0.941
+epoch  86   13.5s  loss=0.5157  train_acc=0.942
+epoch  87   17.1s  loss=0.5135  train_acc=0.943
+epoch  88   16.9s  loss=0.5126  train_acc=0.944
+epoch  89   18.8s  loss=0.5135  train_acc=0.943  | test_acc=1.000  rank_s=63.2 rank_r=69.3  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+epoch  90   16.6s  loss=0.5097  train_acc=0.944
+epoch  91   17.4s  loss=0.5072  train_acc=0.943
+epoch  92   11.6s  loss=0.5071  train_acc=0.943
+epoch  93   15.3s  loss=0.5095  train_acc=0.945
+epoch  94   19.1s  loss=0.5069  train_acc=0.943  | test_acc=1.000  rank_s=64.1 rank_r=69.2  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  95   16.0s  loss=0.5022  train_acc=0.946
+epoch  96   15.8s  loss=0.5088  train_acc=0.943
+epoch  97   17.5s  loss=0.5044  train_acc=0.945
+epoch  98   17.6s  loss=0.5042  train_acc=0.945
+epoch  99   19.0s  loss=0.5055  train_acc=0.946  | test_acc=1.000  rank_s=63.5 rank_r=69.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+saved runs/sigk64_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 78.26%  mlp 79.20%  knn 77.11%  knn_std 77.47%  | erank 63.5  color_r2 0.724  | nats: linear 1.689  mlp 1.691
+receiver linear 78.26%  mlp 79.27%  knn 77.36%  knn_std 77.68%  | erank 69.4  color_r2 0.721  | nats: linear 1.690  mlp 1.696
+wrote runs/sigk64_s0/readouts.json
+Thu Nov 12 05:23:06 AM UTC 2026  start quantk128_bal_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   15.8s  loss=3.4934  train_acc=0.196
+epoch   1   17.5s  loss=2.6341  train_acc=0.376
+epoch   2   11.6s  loss=2.2468  train_acc=0.477
+epoch   3   17.8s  loss=2.0298  train_acc=0.541
+epoch   4   19.1s  loss=1.8686  train_acc=0.585  | test_acc=0.924  rank_s=19.3 rank_r=21.1  A_V=1.000 A_phat=0.994 eta=0.93 exp_H=10000.0 used=10000
+epoch   5   13.8s  loss=1.7028  train_acc=0.636
+epoch   6   16.5s  loss=1.5618  train_acc=0.680
+epoch   7   17.7s  loss=1.4802  train_acc=0.706
+epoch   8   17.6s  loss=1.4186  train_acc=0.727
+epoch   9   18.3s  loss=1.3679  train_acc=0.740  | test_acc=0.948  rank_s=21.8 rank_r=20.5  A_V=1.000 A_phat=0.994 eta=0.95 exp_H=10000.0 used=10000
+epoch  10   14.7s  loss=1.3307  train_acc=0.755
+epoch  11   13.6s  loss=1.2942  train_acc=0.767
+epoch  12   14.9s  loss=1.2653  train_acc=0.774
+epoch  13   12.5s  loss=1.2432  train_acc=0.780
+epoch  14   16.9s  loss=1.2139  train_acc=0.787  | test_acc=0.987  rank_s=22.1 rank_r=24.9  A_V=1.000 A_phat=0.994 eta=0.99 exp_H=10000.0 used=10000
+epoch  15   15.8s  loss=1.1934  train_acc=0.792
+epoch  16   14.5s  loss=1.1812  train_acc=0.798
+epoch  17   14.5s  loss=1.1599  train_acc=0.802
+epoch  18   11.3s  loss=1.1436  train_acc=0.807
+epoch  19   17.0s  loss=1.1287  train_acc=0.810  | test_acc=0.991  rank_s=22.3 rank_r=29.2  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9998.6 used=9999
+epoch  20   13.6s  loss=1.1126  train_acc=0.814
+epoch  21   13.1s  loss=1.0998  train_acc=0.817
+epoch  22   14.4s  loss=1.0772  train_acc=0.821
+epoch  23   15.6s  loss=1.0581  train_acc=0.826
+epoch  24   16.8s  loss=1.0503  train_acc=0.828  | test_acc=0.994  rank_s=22.9 rank_r=37.3  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  25   15.7s  loss=1.0314  train_acc=0.832
+epoch  26   15.4s  loss=1.0224  train_acc=0.833
+epoch  27   15.6s  loss=1.0112  train_acc=0.836
+epoch  28   14.3s  loss=0.9948  train_acc=0.840
+epoch  29   14.8s  loss=0.9803  train_acc=0.843  | test_acc=0.997  rank_s=23.3 rank_r=46.2  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  30   13.7s  loss=0.9647  train_acc=0.848
+epoch  31   14.6s  loss=0.9569  train_acc=0.847
+epoch  32   11.9s  loss=0.9486  train_acc=0.846
+epoch  33   14.2s  loss=0.9318  train_acc=0.852
+epoch  34   13.6s  loss=0.9179  train_acc=0.855  | test_acc=0.998  rank_s=23.3 rank_r=60.0  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  35   12.2s  loss=0.9038  train_acc=0.857
+epoch  36   14.5s  loss=0.9026  train_acc=0.857
+epoch  37   14.7s  loss=0.8935  train_acc=0.859
+epoch  38   15.5s  loss=0.8847  train_acc=0.861
+epoch  39   15.8s  loss=0.8768  train_acc=0.859  | test_acc=0.999  rank_s=23.5 rank_r=64.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  40   11.7s  loss=0.8653  train_acc=0.861
+epoch  41   14.9s  loss=0.8578  train_acc=0.867
+epoch  42   12.7s  loss=0.8489  train_acc=0.867
+epoch  43   17.5s  loss=0.8465  train_acc=0.868
+epoch  44   12.5s  loss=0.8342  train_acc=0.870  | test_acc=0.998  rank_s=23.6 rank_r=71.0  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  45   16.7s  loss=0.8318  train_acc=0.871
+epoch  46   16.3s  loss=0.8226  train_acc=0.873
+epoch  47   17.1s  loss=0.8103  train_acc=0.874
+epoch  48   17.7s  loss=0.7974  train_acc=0.879
+epoch  49   13.4s  loss=0.8007  train_acc=0.878  | test_acc=1.000  rank_s=23.9 rank_r=74.7  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  50   16.8s  loss=0.7970  train_acc=0.878
+epoch  51   15.0s  loss=0.7794  train_acc=0.882
+epoch  52   14.7s  loss=0.7824  train_acc=0.881
+epoch  53   18.0s  loss=0.7723  train_acc=0.883
+epoch  54   19.2s  loss=0.7676  train_acc=0.885  | test_acc=1.000  rank_s=24.2 rank_r=79.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  55   13.0s  loss=0.7569  train_acc=0.886
+epoch  56   14.8s  loss=0.7582  train_acc=0.887
+epoch  57   13.3s  loss=0.7460  train_acc=0.887
+epoch  58   15.7s  loss=0.7454  train_acc=0.889
+epoch  59   17.3s  loss=0.7413  train_acc=0.889  | test_acc=1.000  rank_s=24.1 rank_r=82.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  60   12.8s  loss=0.7342  train_acc=0.889
+epoch  61   11.6s  loss=0.7352  train_acc=0.893
+epoch  62   13.2s  loss=0.7239  train_acc=0.891
+epoch  63   16.6s  loss=0.7178  train_acc=0.896
+epoch  64   18.1s  loss=0.7149  train_acc=0.895  | test_acc=1.000  rank_s=24.3 rank_r=83.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  65   13.5s  loss=0.7053  train_acc=0.897
+epoch  66   15.8s  loss=0.7124  train_acc=0.895
+epoch  67   10.8s  loss=0.7023  train_acc=0.898
+epoch  68   16.7s  loss=0.7015  train_acc=0.898
+epoch  69   19.0s  loss=0.6947  train_acc=0.900  | test_acc=1.000  rank_s=24.5 rank_r=86.0  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  70   15.4s  loss=0.6861  train_acc=0.900
+epoch  71   16.4s  loss=0.6802  train_acc=0.902
+epoch  72   17.0s  loss=0.6848  train_acc=0.902
+epoch  73   13.9s  loss=0.6746  train_acc=0.904
+epoch  74   16.0s  loss=0.6755  train_acc=0.902  | test_acc=1.000  rank_s=24.9 rank_r=84.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  75   13.1s  loss=0.6744  train_acc=0.904
+epoch  76   13.2s  loss=0.6753  train_acc=0.904
+epoch  77   13.9s  loss=0.6664  train_acc=0.906
+epoch  78   14.3s  loss=0.6675  train_acc=0.904
+epoch  79   17.6s  loss=0.6596  train_acc=0.906  | test_acc=1.000  rank_s=25.0 rank_r=85.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+epoch  80   15.7s  loss=0.6539  train_acc=0.909
+epoch  81   15.2s  loss=0.6601  train_acc=0.906
+epoch  82   15.9s  loss=0.6512  train_acc=0.910
+epoch  83   14.5s  loss=0.6491  train_acc=0.909
+epoch  84   17.6s  loss=0.6459  train_acc=0.909  | test_acc=1.000  rank_s=25.0 rank_r=86.3  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  85   17.3s  loss=0.6447  train_acc=0.909
+epoch  86   14.2s  loss=0.6459  train_acc=0.909
+epoch  87   16.9s  loss=0.6449  train_acc=0.911
+epoch  88   17.3s  loss=0.6475  train_acc=0.908
+epoch  89   16.5s  loss=0.6468  train_acc=0.909  | test_acc=1.000  rank_s=25.1 rank_r=86.7  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+epoch  90   10.8s  loss=0.6356  train_acc=0.912
+epoch  91   12.5s  loss=0.6366  train_acc=0.911
+epoch  92   15.0s  loss=0.6442  train_acc=0.909
+epoch  93   14.5s  loss=0.6437  train_acc=0.910
+epoch  94   15.9s  loss=0.6450  train_acc=0.909  | test_acc=1.000  rank_s=25.1 rank_r=86.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  95   12.9s  loss=0.6348  train_acc=0.912
+epoch  96   14.7s  loss=0.6445  train_acc=0.909
+epoch  97   16.5s  loss=0.6318  train_acc=0.914
+epoch  98   16.2s  loss=0.6365  train_acc=0.910
+epoch  99   14.0s  loss=0.6295  train_acc=0.912  | test_acc=1.000  rank_s=25.1 rank_r=86.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9997.2 used=9998
+saved runs/quantk128_bal_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 69.92%  mlp 69.80%  knn 69.97%  knn_std 69.95%  | erank 25.1  color_r2 0.599  | nats: linear 1.449  mlp 1.446
+receiver linear 72.45%  mlp 72.03%  knn 70.58%  knn_std 70.89%  | erank 86.9  color_r2 0.643  | nats: linear 1.527  mlp 1.513
+wrote runs/quantk128_bal_s0/readouts.json
+Thu Nov 12 05:48:57 AM UTC 2026  start sigk9_s1
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   14.1s  loss=4.0020  train_acc=0.095
+epoch   1   15.4s  loss=3.5733  train_acc=0.153
+epoch   2   13.2s  loss=3.3514  train_acc=0.187
+epoch   3   14.2s  loss=3.2301  train_acc=0.202
+epoch   4   17.2s  loss=3.1202  train_acc=0.220  | test_acc=0.428  rank_s=15.2 rank_r=12.1  A_V=0.886 A_phat=0.795 eta=0.54 exp_H=321.7 used=466
+epoch   5   16.9s  loss=3.0330  train_acc=0.231
+epoch   6   13.2s  loss=2.9736  train_acc=0.239
+epoch   7   14.6s  loss=2.9689  train_acc=0.239
+epoch   8   11.5s  loss=2.9388  train_acc=0.239
+epoch   9   18.4s  loss=2.9279  train_acc=0.241  | test_acc=0.354  rank_s=16.5 rank_r=14.1  A_V=0.886 A_phat=0.793 eta=0.45 exp_H=317.7 used=474
+epoch  10   12.6s  loss=2.9115  train_acc=0.244
+epoch  11   13.2s  loss=2.9127  train_acc=0.242
+epoch  12   10.9s  loss=2.8939  train_acc=0.247
+epoch  13   11.1s  loss=2.8829  train_acc=0.246
+epoch  14   15.4s  loss=2.8659  train_acc=0.249  | test_acc=0.362  rank_s=16.7 rank_r=14.7  A_V=0.886 A_phat=0.798 eta=0.45 exp_H=331.8 used=476
+epoch  15   11.6s  loss=2.8581  train_acc=0.252
+epoch  16   12.4s  loss=2.8363  train_acc=0.255
+epoch  17   11.1s  loss=2.8430  train_acc=0.252
+epoch  18   12.0s  loss=2.8144  train_acc=0.257
+epoch  19   14.3s  loss=2.8152  train_acc=0.256  | test_acc=0.378  rank_s=16.9 rank_r=14.5  A_V=0.886 A_phat=0.785 eta=0.48 exp_H=316.8 used=482
+epoch  20   10.6s  loss=2.8092  train_acc=0.259
+epoch  21   14.4s  loss=2.7870  train_acc=0.263
+epoch  22   17.2s  loss=2.7720  train_acc=0.265
+epoch  23   15.1s  loss=2.7583  train_acc=0.267
+epoch  24   15.0s  loss=2.7550  train_acc=0.268  | test_acc=0.370  rank_s=16.8 rank_r=15.1  A_V=0.886 A_phat=0.777 eta=0.48 exp_H=300.1 used=477
+epoch  25   11.1s  loss=2.7579  train_acc=0.266
+epoch  26   11.3s  loss=2.7197  train_acc=0.272
+epoch  27   13.0s  loss=2.7148  train_acc=0.271
+epoch  28   12.8s  loss=2.7011  train_acc=0.273
+epoch  29   18.3s  loss=2.6989  train_acc=0.277  | test_acc=0.383  rank_s=16.4 rank_r=15.4  A_V=0.886 A_phat=0.803 eta=0.48 exp_H=335.7 used=482
+epoch  30   10.6s  loss=2.6957  train_acc=0.279
+epoch  31   11.5s  loss=2.6681  train_acc=0.284
+epoch  32   11.4s  loss=2.6729  train_acc=0.283
+epoch  33   15.0s  loss=2.6579  train_acc=0.287
+epoch  34   14.5s  loss=2.6515  train_acc=0.286  | test_acc=0.451  rank_s=16.1 rank_r=15.2  A_V=0.886 A_phat=0.813 eta=0.56 exp_H=349.7 used=489
+epoch  35   14.4s  loss=2.6569  train_acc=0.285
+epoch  36   16.0s  loss=2.6387  train_acc=0.288
+epoch  37   11.6s  loss=2.6293  train_acc=0.292
+epoch  38   12.0s  loss=2.6200  train_acc=0.290
+epoch  39   12.3s  loss=2.6084  train_acc=0.294  | test_acc=0.479  rank_s=16.8 rank_r=15.9  A_V=0.886 A_phat=0.815 eta=0.59 exp_H=359.5 used=495
+epoch  40   12.3s  loss=2.6058  train_acc=0.296
+epoch  41   16.0s  loss=2.5793  train_acc=0.297
+epoch  42   13.4s  loss=2.5948  train_acc=0.302
+epoch  43   15.0s  loss=2.5784  train_acc=0.303
+epoch  44   14.5s  loss=2.5753  train_acc=0.301  | test_acc=0.420  rank_s=16.5 rank_r=16.1  A_V=0.886 A_phat=0.798 eta=0.53 exp_H=331.4 used=486
+epoch  45   11.6s  loss=2.5639  train_acc=0.302
+epoch  46   12.5s  loss=2.5591  train_acc=0.300
+epoch  47   11.5s  loss=2.5382  train_acc=0.305
+epoch  48   13.4s  loss=2.5409  train_acc=0.306
+epoch  49   12.9s  loss=2.5302  train_acc=0.310  | test_acc=0.452  rank_s=16.6 rank_r=16.8  A_V=0.886 A_phat=0.811 eta=0.56 exp_H=350.7 used=489
+epoch  50   13.4s  loss=2.5220  train_acc=0.313
+epoch  51   10.6s  loss=2.5171  train_acc=0.309
+epoch  52   12.7s  loss=2.5175  train_acc=0.312
+epoch  53   16.3s  loss=2.5042  train_acc=0.311
+epoch  54   15.6s  loss=2.4985  train_acc=0.316  | test_acc=0.458  rank_s=16.4 rank_r=16.4  A_V=0.886 A_phat=0.822 eta=0.56 exp_H=368.7 used=495
+epoch  55   16.9s  loss=2.4762  train_acc=0.316
+epoch  56   15.7s  loss=2.4726  train_acc=0.318
+epoch  57   17.4s  loss=2.4798  train_acc=0.319
+epoch  58   15.4s  loss=2.4714  train_acc=0.323
+epoch  59   19.3s  loss=2.4674  train_acc=0.322  | test_acc=0.456  rank_s=16.3 rank_r=17.3  A_V=0.886 A_phat=0.799 eta=0.57 exp_H=342.1 used=498
+epoch  60   16.5s  loss=2.4552  train_acc=0.325
+epoch  61   13.5s  loss=2.4490  train_acc=0.326
+epoch  62   15.2s  loss=2.4405  train_acc=0.329
+epoch  63   15.5s  loss=2.4322  train_acc=0.330
+epoch  64   18.7s  loss=2.4264  train_acc=0.328  | test_acc=0.486  rank_s=16.6 rank_r=17.3  A_V=0.886 A_phat=0.834 eta=0.58 exp_H=389.0 used=496
+epoch  65   17.3s  loss=2.4268  train_acc=0.334
+epoch  66   11.9s  loss=2.4161  train_acc=0.333
+epoch  67   14.5s  loss=2.4033  train_acc=0.336
+epoch  68   17.6s  loss=2.4017  train_acc=0.336
+epoch  69   18.8s  loss=2.3944  train_acc=0.340  | test_acc=0.519  rank_s=16.8 rank_r=17.2  A_V=0.886 A_phat=0.828 eta=0.63 exp_H=382.8 used=499
+epoch  70   14.1s  loss=2.3956  train_acc=0.338
+epoch  71   15.9s  loss=2.3818  train_acc=0.340
+epoch  72   13.5s  loss=2.3816  train_acc=0.338
+epoch  73   12.6s  loss=2.3875  train_acc=0.339
+epoch  74   13.2s  loss=2.3674  train_acc=0.344  | test_acc=0.521  rank_s=17.1 rank_r=17.8  A_V=0.886 A_phat=0.831 eta=0.63 exp_H=387.7 used=502
+epoch  75   12.8s  loss=2.3613  train_acc=0.344
+epoch  76   13.1s  loss=2.3761  train_acc=0.342
+epoch  77   11.0s  loss=2.3528  train_acc=0.350
+epoch  78   13.2s  loss=2.3395  train_acc=0.348
+epoch  79   12.8s  loss=2.3535  train_acc=0.342  | test_acc=0.525  rank_s=17.1 rank_r=17.9  A_V=0.886 A_phat=0.838 eta=0.63 exp_H=395.1 used=498
+epoch  80   13.9s  loss=2.3267  train_acc=0.352
+epoch  81   12.4s  loss=2.3385  train_acc=0.348
+epoch  82   12.4s  loss=2.3224  train_acc=0.352
+epoch  83   14.0s  loss=2.3156  train_acc=0.355
+epoch  84   13.9s  loss=2.3191  train_acc=0.355  | test_acc=0.551  rank_s=17.0 rank_r=18.0  A_V=0.886 A_phat=0.843 eta=0.65 exp_H=409.9 used=500
+epoch  85   16.2s  loss=2.3092  train_acc=0.355
+epoch  86   17.2s  loss=2.3007  train_acc=0.360
+epoch  87   13.4s  loss=2.2931  train_acc=0.356
+epoch  88   12.4s  loss=2.2901  train_acc=0.360
+epoch  89   18.6s  loss=2.2809  train_acc=0.362  | test_acc=0.557  rank_s=17.0 rank_r=18.3  A_V=0.886 A_phat=0.845 eta=0.66 exp_H=415.6 used=510
+epoch  90   15.1s  loss=2.2669  train_acc=0.363
+epoch  91   11.7s  loss=2.2757  train_acc=0.365
+epoch  92   14.9s  loss=2.2368  train_acc=0.372
+epoch  93   12.6s  loss=2.2484  train_acc=0.370
+epoch  94   14.6s  loss=2.2354  train_acc=0.377  | test_acc=0.549  rank_s=17.1 rank_r=18.4  A_V=0.886 A_phat=0.847 eta=0.65 exp_H=421.0 used=505
+epoch  95   14.9s  loss=2.2261  train_acc=0.376
+epoch  96   12.9s  loss=2.2270  train_acc=0.379
+epoch  97   13.4s  loss=2.2044  train_acc=0.381
+epoch  98   17.4s  loss=2.1943  train_acc=0.386
+epoch  99   15.7s  loss=2.1781  train_acc=0.385  | test_acc=0.586  rank_s=17.1 rank_r=18.3  A_V=0.886 A_phat=0.860 eta=0.68 exp_H=446.8 used=507
+saved runs/sigk9_s1/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 67.35%  mlp 68.04%  knn 51.83%  knn_std 64.11%  | erank 17.1  color_r2 0.642  | nats: linear 1.381  mlp 1.396
+receiver linear 73.40%  mlp 73.41%  knn 66.25%  knn_std 66.48%  | erank 18.3  color_r2 0.778  | nats: linear 1.547  mlp 1.516
+symbol   lookup acc 51.96%  nats 0.926 (cap 2.303)  exp_H 446.9  used 507
+wrote runs/sigk9_s1/readouts.json
+Thu Nov 12 06:13:05 AM UTC 2026  start sigk3_s1
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   14.7s  loss=4.5423  train_acc=0.025
+epoch   1   14.4s  loss=4.4113  train_acc=0.029
+epoch   2   11.4s  loss=4.3711  train_acc=0.031
+epoch   3   13.6s  loss=4.3544  train_acc=0.032
+epoch   4   17.9s  loss=4.3401  train_acc=0.031  | test_acc=0.039  rank_s=4.6 rank_r=3.9  A_V=0.062 A_phat=0.054 eta=0.72 exp_H=5.8 used=7
+epoch   5   17.2s  loss=4.3140  train_acc=0.032
+epoch   6   17.0s  loss=4.2906  train_acc=0.033
+epoch   7   16.4s  loss=4.2678  train_acc=0.033
+epoch   8   16.0s  loss=4.2583  train_acc=0.033
+epoch   9   17.0s  loss=4.2501  train_acc=0.033  | test_acc=0.038  rank_s=5.0 rank_r=4.2  A_V=0.062 A_phat=0.054 eta=0.70 exp_H=6.0 used=7
+epoch  10   17.4s  loss=4.2355  train_acc=0.034
+epoch  11   17.4s  loss=4.2350  train_acc=0.033
+epoch  12   17.3s  loss=4.2296  train_acc=0.034
+epoch  13   16.5s  loss=4.2213  train_acc=0.034
+epoch  14   18.9s  loss=4.2189  train_acc=0.033  | test_acc=0.033  rank_s=4.8 rank_r=4.3  A_V=0.062 A_phat=0.054 eta=0.61 exp_H=5.1 used=7
+epoch  15   15.1s  loss=4.2114  train_acc=0.034
+epoch  16   16.2s  loss=4.2079  train_acc=0.034
+epoch  17   15.4s  loss=4.2004  train_acc=0.034
+epoch  18   17.3s  loss=4.1982  train_acc=0.033
+epoch  19   18.6s  loss=4.1926  train_acc=0.034  | test_acc=0.036  rank_s=5.1 rank_r=4.4  A_V=0.062 A_phat=0.053 eta=0.69 exp_H=5.6 used=7
+epoch  20   14.4s  loss=4.1923  train_acc=0.033
+epoch  21   15.5s  loss=4.1843  train_acc=0.034
+epoch  22   17.1s  loss=4.1893  train_acc=0.033
+epoch  23   17.0s  loss=4.1875  train_acc=0.034
+epoch  24   17.3s  loss=4.1844  train_acc=0.034  | test_acc=0.033  rank_s=5.4 rank_r=4.0  A_V=0.062 A_phat=0.052 eta=0.63 exp_H=4.8 used=7
+epoch  25   17.3s  loss=4.1683  train_acc=0.034
+epoch  26   15.6s  loss=4.1699  train_acc=0.034
+epoch  27   17.0s  loss=4.1782  train_acc=0.035
+epoch  28   15.7s  loss=4.1637  train_acc=0.034
+epoch  29   17.6s  loss=4.1676  train_acc=0.035  | test_acc=0.041  rank_s=5.7 rank_r=4.0  A_V=0.062 A_phat=0.052 eta=0.78 exp_H=5.7 used=7
+epoch  30   15.1s  loss=4.1690  train_acc=0.034
+epoch  31   11.7s  loss=4.1604  train_acc=0.034
+epoch  32   15.7s  loss=4.1584  train_acc=0.035
+epoch  33   16.0s  loss=4.1530  train_acc=0.034
+epoch  34   17.8s  loss=4.1547  train_acc=0.034  | test_acc=0.031  rank_s=5.7 rank_r=4.2  A_V=0.062 A_phat=0.053 eta=0.58 exp_H=5.7 used=7
+epoch  35   16.4s  loss=4.1587  train_acc=0.034
+epoch  36   13.8s  loss=4.1528  train_acc=0.035
+epoch  37   14.1s  loss=4.1482  train_acc=0.034
+epoch  38   15.4s  loss=4.1420  train_acc=0.036
+epoch  39   18.7s  loss=4.1451  train_acc=0.035  | test_acc=0.040  rank_s=5.5 rank_r=4.1  A_V=0.062 A_phat=0.052 eta=0.77 exp_H=5.6 used=7
+epoch  40   13.2s  loss=4.1413  train_acc=0.035
+epoch  41   16.6s  loss=4.1386  train_acc=0.034
+epoch  42   13.4s  loss=4.1334  train_acc=0.034
+epoch  43   13.1s  loss=4.1318  train_acc=0.034
+epoch  44   17.0s  loss=4.1301  train_acc=0.034  | test_acc=0.041  rank_s=5.6 rank_r=4.3  A_V=0.062 A_phat=0.052 eta=0.79 exp_H=5.6 used=7
+epoch  45   14.8s  loss=4.1274  train_acc=0.035
+epoch  46   13.2s  loss=4.1231  train_acc=0.035
+epoch  47   16.0s  loss=4.1218  train_acc=0.035
+epoch  48   10.8s  loss=4.1201  train_acc=0.035
+epoch  49   17.4s  loss=4.1192  train_acc=0.034  | test_acc=0.045  rank_s=5.3 rank_r=4.2  A_V=0.062 A_phat=0.051 eta=0.87 exp_H=5.4 used=7
+epoch  50   16.3s  loss=4.1183  train_acc=0.035
+epoch  51   15.4s  loss=4.1148  train_acc=0.035
+epoch  52   15.4s  loss=4.1076  train_acc=0.036
+epoch  53   17.7s  loss=4.1100  train_acc=0.035
+epoch  54   19.1s  loss=4.1099  train_acc=0.036  | test_acc=0.040  rank_s=5.4 rank_r=4.2  A_V=0.062 A_phat=0.051 eta=0.78 exp_H=5.1 used=7
+epoch  55   14.8s  loss=4.1044  train_acc=0.035
+epoch  56   14.2s  loss=4.1047  train_acc=0.035
+epoch  57   16.1s  loss=4.1033  train_acc=0.036
+epoch  58   17.0s  loss=4.1020  train_acc=0.035
+epoch  59   18.5s  loss=4.1005  train_acc=0.036  | test_acc=0.035  rank_s=5.3 rank_r=4.2  A_V=0.062 A_phat=0.052 eta=0.68 exp_H=5.3 used=7
+epoch  60   11.2s  loss=4.0997  train_acc=0.036
+epoch  61   16.6s  loss=4.0971  train_acc=0.036
+epoch  62   17.3s  loss=4.0895  train_acc=0.036
+epoch  63   17.5s  loss=4.0903  train_acc=0.035
+epoch  64   19.1s  loss=4.0817  train_acc=0.035  | test_acc=0.034  rank_s=5.7 rank_r=4.3  A_V=0.062 A_phat=0.052 eta=0.66 exp_H=5.3 used=7
+epoch  65   14.0s  loss=4.0927  train_acc=0.035
+epoch  66   11.7s  loss=4.0873  train_acc=0.035
+epoch  67   13.9s  loss=4.0827  train_acc=0.036
+epoch  68   17.5s  loss=4.0723  train_acc=0.036
+epoch  69   19.0s  loss=4.0798  train_acc=0.036  | test_acc=0.035  rank_s=5.4 rank_r=4.2  A_V=0.062 A_phat=0.051 eta=0.68 exp_H=5.1 used=7
+epoch  70   16.1s  loss=4.0784  train_acc=0.035
+epoch  71   17.5s  loss=4.0695  train_acc=0.036
+epoch  72   17.5s  loss=4.0727  train_acc=0.036
+epoch  73   17.9s  loss=4.0730  train_acc=0.036
+epoch  74   18.9s  loss=4.0663  train_acc=0.036  | test_acc=0.044  rank_s=5.6 rank_r=4.2  A_V=0.062 A_phat=0.052 eta=0.85 exp_H=5.5 used=7
+epoch  75   16.9s  loss=4.0665  train_acc=0.035
+epoch  76   11.5s  loss=4.0622  train_acc=0.036
+epoch  77   16.2s  loss=4.0664  train_acc=0.035
+epoch  78   17.6s  loss=4.0626  train_acc=0.036
+epoch  79   15.1s  loss=4.0590  train_acc=0.036  | test_acc=0.043  rank_s=5.6 rank_r=4.2  A_V=0.062 A_phat=0.052 eta=0.83 exp_H=5.9 used=7
+epoch  80   17.1s  loss=4.0494  train_acc=0.036
+epoch  81   14.8s  loss=4.0560  train_acc=0.036
+epoch  82   17.7s  loss=4.0531  train_acc=0.037
+epoch  83   17.7s  loss=4.0569  train_acc=0.036
+epoch  84   18.3s  loss=4.0514  train_acc=0.036  | test_acc=0.039  rank_s=5.6 rank_r=4.3  A_V=0.062 A_phat=0.052 eta=0.75 exp_H=4.9 used=8
+epoch  85   17.0s  loss=4.0513  train_acc=0.037
+epoch  86   16.7s  loss=4.0484  train_acc=0.035
+epoch  87   17.4s  loss=4.0494  train_acc=0.036
+epoch  88   16.4s  loss=4.0454  train_acc=0.037
+epoch  89   19.2s  loss=4.0431  train_acc=0.037  | test_acc=0.041  rank_s=5.6 rank_r=4.2  A_V=0.062 A_phat=0.051 eta=0.81 exp_H=5.3 used=7
+epoch  90   16.5s  loss=4.0414  train_acc=0.036
+epoch  91   14.0s  loss=4.0462  train_acc=0.036
+epoch  92   17.7s  loss=4.0339  train_acc=0.037
+epoch  93   14.7s  loss=4.0364  train_acc=0.037
+epoch  94   18.3s  loss=4.0381  train_acc=0.037  | test_acc=0.044  rank_s=5.6 rank_r=4.2  A_V=0.062 A_phat=0.051 eta=0.86 exp_H=5.8 used=8
+epoch  95   17.1s  loss=4.0356  train_acc=0.037
+epoch  96   16.7s  loss=4.0310  train_acc=0.037
+epoch  97   17.2s  loss=4.0276  train_acc=0.037
+epoch  98   15.4s  loss=4.0252  train_acc=0.038
+epoch  99   18.8s  loss=4.0248  train_acc=0.037  | test_acc=0.042  rank_s=5.6 rank_r=4.3  A_V=0.062 A_phat=0.050 eta=0.83 exp_H=5.9 used=7
+saved runs/sigk3_s1/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 52.83%  mlp 51.81%  knn 43.82%  knn_std 47.50%  | erank 5.6  color_r2 0.416  | nats: linear 1.024  mlp 1.011
+receiver linear 65.15%  mlp 65.51%  knn 53.22%  knn_std 54.72%  | erank 4.3  color_r2 0.611  | nats: linear 1.336  mlp 1.358
+symbol   lookup acc 29.16%  nats 0.534 (cap 2.079)  exp_H 5.9  used 7
+wrote runs/sigk3_s1/readouts.json
+Thu Nov 12 06:40:42 AM UTC 2026  start sigk128_nobal_s1
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   16.7s  loss=3.4136  train_acc=0.214
+epoch   1   17.3s  loss=2.4553  train_acc=0.428
+epoch   2   16.8s  loss=2.0335  train_acc=0.547
+epoch   3   15.6s  loss=1.8149  train_acc=0.612
+epoch   4   18.9s  loss=1.6301  train_acc=0.666  | test_acc=0.993  rank_s=28.0 rank_r=26.2  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch   5   14.9s  loss=1.4667  train_acc=0.714
+epoch   6   17.6s  loss=1.3680  train_acc=0.743
+epoch   7   11.7s  loss=1.2806  train_acc=0.768
+epoch   8   11.8s  loss=1.2133  train_acc=0.785
+epoch   9   18.7s  loss=1.1591  train_acc=0.801  | test_acc=0.983  rank_s=34.7 rank_r=26.4  A_V=1.000 A_phat=0.994 eta=0.99 exp_H=10000.0 used=10000
+epoch  10   15.6s  loss=1.1168  train_acc=0.812
+epoch  11   15.5s  loss=1.0743  train_acc=0.825
+epoch  12   16.3s  loss=1.0409  train_acc=0.832
+epoch  13   11.8s  loss=1.0081  train_acc=0.842
+epoch  14   17.0s  loss=0.9843  train_acc=0.848  | test_acc=0.998  rank_s=36.9 rank_r=34.6  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9998.6 used=9999
+epoch  15   12.4s  loss=0.9523  train_acc=0.857
+epoch  16   13.5s  loss=0.9401  train_acc=0.857
+epoch  17   17.0s  loss=0.9109  train_acc=0.866
+epoch  18   16.9s  loss=0.8894  train_acc=0.870
+epoch  19   18.4s  loss=0.8758  train_acc=0.874  | test_acc=0.999  rank_s=42.7 rank_r=38.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  20   16.8s  loss=0.8651  train_acc=0.877
+epoch  21   16.0s  loss=0.8434  train_acc=0.880
+epoch  22   14.3s  loss=0.8215  train_acc=0.885
+epoch  23   12.5s  loss=0.8083  train_acc=0.888
+epoch  24   16.4s  loss=0.7902  train_acc=0.894  | test_acc=0.999  rank_s=44.8 rank_r=39.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  25   13.9s  loss=0.7891  train_acc=0.893
+epoch  26   15.7s  loss=0.7664  train_acc=0.898
+epoch  27   13.5s  loss=0.7533  train_acc=0.901
+epoch  28   17.5s  loss=0.7471  train_acc=0.902
+epoch  29   19.1s  loss=0.7461  train_acc=0.903  | test_acc=1.000  rank_s=48.5 rank_r=46.3  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  30   15.3s  loss=0.7251  train_acc=0.908
+epoch  31   16.3s  loss=0.7196  train_acc=0.908
+epoch  32   17.2s  loss=0.7057  train_acc=0.910
+epoch  33   17.7s  loss=0.6971  train_acc=0.913
+epoch  34   16.3s  loss=0.6894  train_acc=0.915  | test_acc=0.999  rank_s=51.4 rank_r=50.0  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  35   15.4s  loss=0.6751  train_acc=0.917
+epoch  36   14.8s  loss=0.6681  train_acc=0.919
+epoch  37   14.7s  loss=0.6638  train_acc=0.920
+epoch  38   16.7s  loss=0.6541  train_acc=0.921
+epoch  39   17.9s  loss=0.6520  train_acc=0.922  | test_acc=1.000  rank_s=54.3 rank_r=54.2  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  40   16.7s  loss=0.6421  train_acc=0.923
+epoch  41   13.4s  loss=0.6289  train_acc=0.927
+epoch  42   15.7s  loss=0.6274  train_acc=0.927
+epoch  43   17.2s  loss=0.6213  train_acc=0.928
+epoch  44   16.3s  loss=0.6180  train_acc=0.929  | test_acc=1.000  rank_s=58.8 rank_r=57.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  45   15.6s  loss=0.6135  train_acc=0.929
+epoch  46   17.5s  loss=0.5937  train_acc=0.933
+epoch  47   16.7s  loss=0.6042  train_acc=0.930
+epoch  48   15.9s  loss=0.5892  train_acc=0.933
+epoch  49   18.1s  loss=0.5871  train_acc=0.933  | test_acc=1.000  rank_s=59.7 rank_r=62.2  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  50   15.9s  loss=0.5778  train_acc=0.936
+epoch  51   14.8s  loss=0.5699  train_acc=0.937
+epoch  52   16.6s  loss=0.5652  train_acc=0.937
+epoch  53   12.6s  loss=0.5644  train_acc=0.938
+epoch  54   12.5s  loss=0.5545  train_acc=0.940  | test_acc=1.000  rank_s=60.1 rank_r=63.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  55   17.0s  loss=0.5521  train_acc=0.941
+epoch  56   17.4s  loss=0.5493  train_acc=0.940
+epoch  57   17.4s  loss=0.5397  train_acc=0.943
+epoch  58   16.5s  loss=0.5353  train_acc=0.943
+epoch  59   17.2s  loss=0.5364  train_acc=0.942  | test_acc=1.000  rank_s=62.3 rank_r=65.1  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  60   16.6s  loss=0.5306  train_acc=0.944
+epoch  61   15.3s  loss=0.5330  train_acc=0.942
+epoch  62   17.5s  loss=0.5170  train_acc=0.946
+epoch  63   16.0s  loss=0.5152  train_acc=0.946
+epoch  64   16.7s  loss=0.5133  train_acc=0.946  | test_acc=1.000  rank_s=62.6 rank_r=66.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  65   13.3s  loss=0.5069  train_acc=0.948
+epoch  66   15.9s  loss=0.5046  train_acc=0.949
+epoch  67   15.8s  loss=0.5052  train_acc=0.947
+epoch  68   17.4s  loss=0.5006  train_acc=0.949
+epoch  69   18.6s  loss=0.4988  train_acc=0.950  | test_acc=1.000  rank_s=62.7 rank_r=68.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  70   17.6s  loss=0.4925  train_acc=0.951
+epoch  71   16.4s  loss=0.4958  train_acc=0.949
+epoch  72   15.0s  loss=0.4861  train_acc=0.952
+epoch  73   17.9s  loss=0.4844  train_acc=0.952
+epoch  74   19.3s  loss=0.4811  train_acc=0.953  | test_acc=1.000  rank_s=63.7 rank_r=69.0  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  75   17.6s  loss=0.4756  train_acc=0.954
+epoch  76   17.8s  loss=0.4759  train_acc=0.954
+epoch  77   17.0s  loss=0.4732  train_acc=0.954
+epoch  78   17.2s  loss=0.4679  train_acc=0.954
+epoch  79   18.1s  loss=0.4706  train_acc=0.955  | test_acc=1.000  rank_s=65.4 rank_r=70.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  80   16.9s  loss=0.4629  train_acc=0.956
+epoch  81   17.3s  loss=0.4636  train_acc=0.954
+epoch  82   17.9s  loss=0.4660  train_acc=0.953
+epoch  83   17.9s  loss=0.4612  train_acc=0.956
+epoch  84   18.2s  loss=0.4634  train_acc=0.955  | test_acc=1.000  rank_s=64.4 rank_r=70.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  85   17.3s  loss=0.4560  train_acc=0.956
+epoch  86   17.4s  loss=0.4551  train_acc=0.955
+epoch  87   17.5s  loss=0.4537  train_acc=0.957
+epoch  88   17.3s  loss=0.4533  train_acc=0.956
+epoch  89   17.9s  loss=0.4547  train_acc=0.955  | test_acc=1.000  rank_s=65.6 rank_r=72.1  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  90   16.3s  loss=0.4525  train_acc=0.957
+epoch  91   15.7s  loss=0.4526  train_acc=0.957
+epoch  92   17.0s  loss=0.4489  train_acc=0.956
+epoch  93   17.7s  loss=0.4475  train_acc=0.957
+epoch  94   18.8s  loss=0.4490  train_acc=0.958  | test_acc=1.000  rank_s=65.6 rank_r=72.2  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  95   15.3s  loss=0.4467  train_acc=0.957
+epoch  96   16.2s  loss=0.4510  train_acc=0.957
+epoch  97   17.2s  loss=0.4467  train_acc=0.958
+epoch  98   17.2s  loss=0.4494  train_acc=0.957
+epoch  99   18.2s  loss=0.4495  train_acc=0.957  | test_acc=1.000  rank_s=66.1 rank_r=72.1  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+saved runs/sigk128_nobal_s1/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 78.66%  mlp 79.56%  knn 77.70%  knn_std 78.42%  | erank 66.1  color_r2 0.731  | nats: linear 1.701  mlp 1.720
+receiver linear 78.61%  mlp 79.55%  knn 77.93%  knn_std 78.35%  | erank 72.1  color_r2 0.725  | nats: linear 1.704  mlp 1.719
+wrote runs/sigk128_nobal_s1/readouts.json
+Thu Nov 12 07:08:41 AM UTC 2026  start quantk128_bal_s1
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   18.1s  loss=3.4926  train_acc=0.197
+epoch   1   16.7s  loss=2.6107  train_acc=0.384
+epoch   2   16.3s  loss=2.2632  train_acc=0.475
+epoch   3   16.2s  loss=2.0351  train_acc=0.536
+epoch   4   19.0s  loss=1.8647  train_acc=0.586  | test_acc=0.927  rank_s=20.4 rank_r=21.2  A_V=1.000 A_phat=0.994 eta=0.93 exp_H=10000.0 used=10000
+epoch   5   15.0s  loss=1.6860  train_acc=0.644
+epoch   6   15.2s  loss=1.5752  train_acc=0.679
+epoch   7   16.0s  loss=1.4865  train_acc=0.709
+epoch   8   17.6s  loss=1.4189  train_acc=0.726
+epoch   9   19.1s  loss=1.3790  train_acc=0.742  | test_acc=0.960  rank_s=21.5 rank_r=20.0  A_V=1.000 A_phat=0.994 eta=0.97 exp_H=9998.6 used=9999
+epoch  10   16.0s  loss=1.3418  train_acc=0.753
+epoch  11   16.2s  loss=1.3010  train_acc=0.764
+epoch  12   16.9s  loss=1.2666  train_acc=0.773
+epoch  13   17.4s  loss=1.2440  train_acc=0.779
+epoch  14   19.3s  loss=1.2249  train_acc=0.786  | test_acc=0.921  rank_s=22.1 rank_r=25.7  A_V=1.000 A_phat=0.994 eta=0.93 exp_H=10000.0 used=10000
+epoch  15   16.3s  loss=1.1960  train_acc=0.793
+epoch  16   13.8s  loss=1.1848  train_acc=0.796
+epoch  17   16.5s  loss=1.1672  train_acc=0.802
+epoch  18   11.9s  loss=1.1419  train_acc=0.808
+epoch  19   19.0s  loss=1.1274  train_acc=0.812  | test_acc=0.996  rank_s=22.7 rank_r=28.1  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9997.2 used=9998
+epoch  20   17.8s  loss=1.1187  train_acc=0.814
+epoch  21   17.0s  loss=1.0985  train_acc=0.819
+epoch  22   15.5s  loss=1.0801  train_acc=0.822
+epoch  23   18.3s  loss=1.0655  train_acc=0.825
+epoch  24   18.6s  loss=1.0431  train_acc=0.831  | test_acc=0.995  rank_s=22.9 rank_r=35.8  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  25   17.3s  loss=1.0401  train_acc=0.829
+epoch  26   14.4s  loss=1.0169  train_acc=0.835
+epoch  27   17.6s  loss=0.9994  train_acc=0.842
+epoch  28   14.8s  loss=0.9899  train_acc=0.840
+epoch  29   18.8s  loss=0.9868  train_acc=0.840  | test_acc=0.995  rank_s=23.3 rank_r=44.2  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=10000.0 used=10000
+epoch  30   16.7s  loss=0.9710  train_acc=0.844
+epoch  31   15.5s  loss=0.9577  train_acc=0.844
+epoch  32   16.9s  loss=0.9400  train_acc=0.848
+epoch  33   17.9s  loss=0.9327  train_acc=0.850
+epoch  34   19.3s  loss=0.9208  train_acc=0.856  | test_acc=0.998  rank_s=23.3 rank_r=57.1  A_V=1.000 A_phat=0.994 eta=1.00 exp_H=9998.6 used=9999
+epoch  35   15.1s  loss=0.9060  train_acc=0.856
+epoch  36   17.4s  loss=0.8982  train_acc=0.857
+epoch  37   17.3s  loss=0.8975  train_acc=0.858
+epoch  38   17.9s  loss=0.8808  train_acc=0.861
+epoch  39   19.3s  loss=0.8767  train_acc=0.860  | test_acc=0.999  rank_s=23.7 rank_r=66.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  40   16.3s  loss=0.8617  train_acc=0.866
+epoch  41   18.0s  loss=0.8523  train_acc=0.867
+epoch  42   17.0s  loss=0.8480  train_acc=0.867
+epoch  43   18.2s  loss=0.8388  train_acc=0.869
+epoch  44   18.6s  loss=0.8361  train_acc=0.870  | test_acc=0.999  rank_s=23.9 rank_r=72.9  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  45   16.9s  loss=0.8274  train_acc=0.871
+epoch  46   17.7s  loss=0.8141  train_acc=0.874
+epoch  47   12.9s  loss=0.8214  train_acc=0.872
+epoch  48   18.1s  loss=0.8054  train_acc=0.876
+epoch  49   18.7s  loss=0.7992  train_acc=0.877  | test_acc=0.999  rank_s=24.2 rank_r=76.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  50   17.4s  loss=0.7912  train_acc=0.879
+epoch  51   17.1s  loss=0.7774  train_acc=0.882
+epoch  52   18.1s  loss=0.7764  train_acc=0.883
+epoch  53   18.2s  loss=0.7703  train_acc=0.882
+epoch  54   19.1s  loss=0.7583  train_acc=0.886  | test_acc=1.000  rank_s=24.3 rank_r=79.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  55   16.2s  loss=0.7559  train_acc=0.885
+epoch  56   14.9s  loss=0.7520  train_acc=0.887
+epoch  57   12.2s  loss=0.7455  train_acc=0.888
+epoch  58   15.1s  loss=0.7368  train_acc=0.890
+epoch  59   17.3s  loss=0.7374  train_acc=0.889  | test_acc=0.999  rank_s=24.2 rank_r=81.2  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  60   15.2s  loss=0.7300  train_acc=0.890
+epoch  61   14.5s  loss=0.7325  train_acc=0.891
+epoch  62   14.5s  loss=0.7144  train_acc=0.896
+epoch  63   14.9s  loss=0.7118  train_acc=0.896
+epoch  64   17.0s  loss=0.7119  train_acc=0.895  | test_acc=1.000  rank_s=24.7 rank_r=81.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  65   16.2s  loss=0.7036  train_acc=0.898
+epoch  66   10.7s  loss=0.7019  train_acc=0.898
+epoch  67   17.2s  loss=0.6985  train_acc=0.899
+epoch  68   17.6s  loss=0.6965  train_acc=0.899
+epoch  69   17.7s  loss=0.6921  train_acc=0.898  | test_acc=1.000  rank_s=25.0 rank_r=84.0  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=9998.6 used=9999
+epoch  70   11.4s  loss=0.6839  train_acc=0.901
+epoch  71   15.0s  loss=0.6904  train_acc=0.897
+epoch  72   16.6s  loss=0.6782  train_acc=0.901
+epoch  73   18.1s  loss=0.6759  train_acc=0.902
+epoch  74   19.2s  loss=0.6737  train_acc=0.903  | test_acc=1.000  rank_s=25.0 rank_r=83.8  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  75   16.1s  loss=0.6685  train_acc=0.906
+epoch  76   15.0s  loss=0.6650  train_acc=0.906
+epoch  77   16.6s  loss=0.6599  train_acc=0.906
+epoch  78   18.1s  loss=0.6547  train_acc=0.908
+epoch  79   19.3s  loss=0.6598  train_acc=0.904  | test_acc=1.000  rank_s=25.2 rank_r=84.4  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  80   14.0s  loss=0.6523  train_acc=0.907
+epoch  81   15.1s  loss=0.6507  train_acc=0.907
+epoch  82   16.5s  loss=0.6565  train_acc=0.906
+epoch  83   15.5s  loss=0.6470  train_acc=0.909
+epoch  84   19.3s  loss=0.6496  train_acc=0.908  | test_acc=1.000  rank_s=25.2 rank_r=84.6  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  85   17.8s  loss=0.6421  train_acc=0.911
+epoch  86   16.1s  loss=0.6397  train_acc=0.910
+epoch  87   16.6s  loss=0.6411  train_acc=0.910
+epoch  88   16.8s  loss=0.6397  train_acc=0.911
+epoch  89   18.5s  loss=0.6415  train_acc=0.909  | test_acc=1.000  rank_s=25.4 rank_r=85.1  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  90   17.6s  loss=0.6356  train_acc=0.911
+epoch  91   16.7s  loss=0.6366  train_acc=0.910
+epoch  92   15.6s  loss=0.6359  train_acc=0.910
+epoch  93   18.1s  loss=0.6334  train_acc=0.912
+epoch  94   18.7s  loss=0.6361  train_acc=0.911  | test_acc=1.000  rank_s=25.4 rank_r=85.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+epoch  95   17.5s  loss=0.6319  train_acc=0.911
+epoch  96   15.1s  loss=0.6376  train_acc=0.910
+epoch  97   15.9s  loss=0.6288  train_acc=0.913
+epoch  98   17.6s  loss=0.6364  train_acc=0.911
+epoch  99   19.3s  loss=0.6349  train_acc=0.911  | test_acc=1.000  rank_s=25.5 rank_r=85.5  A_V=1.000 A_phat=0.994 eta=1.01 exp_H=10000.0 used=10000
+saved runs/quantk128_bal_s1/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 69.99%  mlp 70.64%  knn 69.74%  knn_std 69.84%  | erank 25.5  color_r2 0.595  | nats: linear 1.449  mlp 1.455
+receiver linear 72.85%  mlp 72.17%  knn 70.80%  knn_std 71.34%  | erank 85.5  color_r2 0.659  | nats: linear 1.539  mlp 1.519
+wrote runs/quantk128_bal_s1/readouts.json
+Thu Nov 12 07:37:17 AM UTC 2026  start quantk3_s0
+device: cuda (NVIDIA A40)
+Files already downloaded and verified
+Files already downloaded and verified
+Files already downloaded and verified
+epoch   0   17.2s  loss=4.7395  train_acc=0.024
+epoch   1   15.0s  loss=4.4365  train_acc=0.028
+epoch   2   15.1s  loss=4.4209  train_acc=0.030
+epoch   3   16.6s  loss=4.3879  train_acc=0.031
+epoch   4   19.5s  loss=4.3595  train_acc=0.031  | test_acc=0.034  rank_s=2.8 rank_r=3.5  A_V=0.062 A_phat=0.047 eta=0.73 exp_H=5.3 used=7
+epoch   5   13.1s  loss=4.3230  train_acc=0.032
+epoch   6   16.0s  loss=4.2948  train_acc=0.033
+epoch   7   14.5s  loss=4.2709  train_acc=0.033
+epoch   8   16.0s  loss=4.2589  train_acc=0.034
+epoch   9   17.0s  loss=4.2461  train_acc=0.034  | test_acc=0.034  rank_s=3.3 rank_r=3.9  A_V=0.062 A_phat=0.047 eta=0.72 exp_H=5.5 used=6
+epoch  10   16.6s  loss=4.2285  train_acc=0.034
+epoch  11   14.5s  loss=4.2204  train_acc=0.035
+epoch  12   16.6s  loss=4.2107  train_acc=0.035
+epoch  13   17.6s  loss=4.2080  train_acc=0.034
+epoch  14   18.9s  loss=4.1959  train_acc=0.035  | test_acc=0.036  rank_s=3.3 rank_r=3.7  A_V=0.062 A_phat=0.047 eta=0.77 exp_H=5.6 used=6
+epoch  15   12.9s  loss=4.1892  train_acc=0.036
+epoch  16   15.9s  loss=4.1864  train_acc=0.035
+epoch  17   17.7s  loss=4.1829  train_acc=0.035
+epoch  18   17.4s  loss=4.1741  train_acc=0.035
+epoch  19   19.2s  loss=4.1671  train_acc=0.035  | test_acc=0.042  rank_s=3.4 rank_r=3.7  A_V=0.062 A_phat=0.047 eta=0.89 exp_H=5.1 used=6
+epoch  20   13.3s  loss=4.1633  train_acc=0.036
+epoch  21   12.9s  loss=4.1680  train_acc=0.036
+epoch  22   16.0s  loss=4.1601  train_acc=0.036
+epoch  23   16.7s  loss=4.1605  train_acc=0.036
+epoch  24   19.0s  loss=4.1500  train_acc=0.036  | test_acc=0.034  rank_s=3.5 rank_r=3.7  A_V=0.062 A_phat=0.047 eta=0.73 exp_H=5.8 used=6
+epoch  25   16.7s  loss=4.1470  train_acc=0.035
+epoch  26   12.5s  loss=4.1428  train_acc=0.035
+epoch  27   16.6s  loss=4.1356  train_acc=0.036
+epoch  28   17.4s  loss=4.1381  train_acc=0.036
+epoch  29   18.8s  loss=4.1321  train_acc=0.036  | test_acc=0.041  rank_s=3.6 rank_r=3.6  A_V=0.062 A_phat=0.047 eta=0.87 exp_H=5.6 used=6
+epoch  30   11.8s  loss=4.1319  train_acc=0.035
+epoch  31   15.9s  loss=4.1323  train_acc=0.036
+epoch  32   16.1s  loss=4.1214  train_acc=0.037
+epoch  33   17.5s  loss=4.1209  train_acc=0.035
+epoch  34   18.3s  loss=4.1201  train_acc=0.036  | test_acc=0.045  rank_s=3.4 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.96 exp_H=5.3 used=6
+epoch  35   16.1s  loss=4.1093  train_acc=0.036
+epoch  36   16.9s  loss=4.1101  train_acc=0.037
+epoch  37   17.7s  loss=4.1086  train_acc=0.037
+epoch  38   16.1s  loss=4.1050  train_acc=0.036
+epoch  39   17.5s  loss=4.0980  train_acc=0.036  | test_acc=0.040  rank_s=3.4 rank_r=3.7  A_V=0.062 A_phat=0.047 eta=0.86 exp_H=5.4 used=6
+epoch  40   16.8s  loss=4.1009  train_acc=0.037
+epoch  41   17.3s  loss=4.0998  train_acc=0.037
+epoch  42   17.6s  loss=4.0957  train_acc=0.037
+epoch  43   15.9s  loss=4.0951  train_acc=0.037
+epoch  44   18.8s  loss=4.0874  train_acc=0.037  | test_acc=0.040  rank_s=3.4 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.85 exp_H=5.6 used=6
+epoch  45   15.3s  loss=4.0862  train_acc=0.037
+epoch  46   17.2s  loss=4.0871  train_acc=0.037
+epoch  47   15.1s  loss=4.0894  train_acc=0.037
+epoch  48   17.3s  loss=4.0797  train_acc=0.037
+epoch  49   14.7s  loss=4.0762  train_acc=0.037  | test_acc=0.044  rank_s=3.5 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.93 exp_H=5.8 used=7
+epoch  50   17.4s  loss=4.0697  train_acc=0.036
+epoch  51   15.8s  loss=4.0773  train_acc=0.038
+epoch  52   15.9s  loss=4.0730  train_acc=0.037
+epoch  53   14.7s  loss=4.0737  train_acc=0.037
+epoch  54   18.2s  loss=4.0623  train_acc=0.038  | test_acc=0.045  rank_s=3.5 rank_r=3.6  A_V=0.062 A_phat=0.047 eta=0.96 exp_H=5.7 used=6
+epoch  55   16.9s  loss=4.0626  train_acc=0.037
+epoch  56   13.5s  loss=4.0604  train_acc=0.037
+epoch  57   16.9s  loss=4.0611  train_acc=0.038
+epoch  58   16.5s  loss=4.0535  train_acc=0.038
+epoch  59   14.0s  loss=4.0569  train_acc=0.038  | test_acc=0.046  rank_s=3.3 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.99 exp_H=5.5 used=6
+epoch  60   17.5s  loss=4.0552  train_acc=0.038
+epoch  61   16.3s  loss=4.0516  train_acc=0.038
+epoch  62   15.5s  loss=4.0495  train_acc=0.038
+epoch  63   16.4s  loss=4.0434  train_acc=0.038
+epoch  64   18.3s  loss=4.0389  train_acc=0.038  | test_acc=0.046  rank_s=3.4 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.99 exp_H=5.3 used=6
+epoch  65   17.3s  loss=4.0309  train_acc=0.038
+epoch  66   15.3s  loss=4.0427  train_acc=0.037
+epoch  67   16.9s  loss=4.0432  train_acc=0.038
+epoch  68   18.0s  loss=4.0351  train_acc=0.038
+epoch  69   19.1s  loss=4.0374  train_acc=0.039  | test_acc=0.045  rank_s=3.5 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.96 exp_H=5.7 used=6
+epoch  70   16.2s  loss=4.0340  train_acc=0.038
+epoch  71   17.1s  loss=4.0314  train_acc=0.038
+epoch  72   17.3s  loss=4.0336  train_acc=0.038
+epoch  73   17.9s  loss=4.0321  train_acc=0.037
+epoch  74   18.7s  loss=4.0280  train_acc=0.038  | test_acc=0.046  rank_s=3.4 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.98 exp_H=5.7 used=6
+epoch  75   13.5s  loss=4.0328  train_acc=0.038
+epoch  76   13.2s  loss=4.0222  train_acc=0.038
+epoch  77   11.1s  loss=4.0310  train_acc=0.038
+epoch  78   12.1s  loss=4.0179  train_acc=0.038
+epoch  79   18.0s  loss=4.0197  train_acc=0.038  | test_acc=0.046  rank_s=3.5 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.99 exp_H=5.6 used=6
+epoch  80   16.8s  loss=4.0301  train_acc=0.038
+epoch  81   11.9s  loss=4.0179  train_acc=0.037
+epoch  82   14.8s  loss=4.0195  train_acc=0.038
+epoch  83   17.8s  loss=4.0172  train_acc=0.038
+epoch  84   18.5s  loss=4.0126  train_acc=0.038  | test_acc=0.045  rank_s=3.4 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.95 exp_H=5.8 used=6
+epoch  85   14.5s  loss=4.0227  train_acc=0.038
+epoch  86   14.0s  loss=4.0155  train_acc=0.038
+epoch  87   14.1s  loss=4.0135  train_acc=0.038
+epoch  88   16.5s  loss=4.0161  train_acc=0.037
+epoch  89   18.7s  loss=4.0148  train_acc=0.038  | test_acc=0.046  rank_s=3.4 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.99 exp_H=5.6 used=6
+epoch  90   13.7s  loss=4.0097  train_acc=0.038
+epoch  91   15.8s  loss=4.0117  train_acc=0.039
+epoch  92   17.9s  loss=4.0084  train_acc=0.038
+epoch  93   18.1s  loss=4.0053  train_acc=0.038
+epoch  94   17.9s  loss=4.0117  train_acc=0.038  | test_acc=0.046  rank_s=3.4 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.99 exp_H=5.7 used=6
+epoch  95   14.3s  loss=4.0173  train_acc=0.038
+epoch  96   12.5s  loss=4.0077  train_acc=0.039
+epoch  97   13.4s  loss=4.0108  train_acc=0.038
+epoch  98   15.6s  loss=4.0121  train_acc=0.038
+epoch  99   15.2s  loss=4.0085  train_acc=0.039  | test_acc=0.046  rank_s=3.4 rank_r=3.8  A_V=0.062 A_phat=0.047 eta=0.99 exp_H=5.6 used=6
+saved runs/quantk3_s0/game.pt
+<server-home>/<root>/final_project/game/readouts.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(args.ckpt, map_location=device)
+Files already downloaded and verified
+Files already downloaded and verified
+sender   linear 37.54%  mlp 36.77%  knn 37.89%  knn_std 37.87%  | erank 3.4  color_r2 0.230  | nats: linear 0.706  mlp 0.687
+receiver linear 64.32%  mlp 65.21%  knn 51.95%  knn_std 54.33%  | erank 3.8  color_r2 0.632  | nats: linear 1.331  mlp 1.340
+symbol   lookup acc 29.74%  nats 0.572 (cap 2.079)  exp_H 5.6  used 6
+wrote runs/quantk3_s0/readouts.json
+Thu Nov 12 08:04:54 AM UTC 2026  queue done: jobs_b5.txt

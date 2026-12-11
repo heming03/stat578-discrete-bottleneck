@@ -1,0 +1,13 @@
+BLOCK T9 OF THE PRE-REGISTRATION (does a clean shared tag win against the shared colour under crop-only augmentation?), applied mechanically
+
+  crop V128 b=0              n=5 probe 37.5% tag probe - H 4.47 I_tag 0.00 I_class 0.260
+  crop V128 b=2 (block T)    n=2 probe 37.8% tag probe 26.3% H 4.38 I_tag 0.00 I_class 0.253
+  crop V128 b=4              n=2 probe 36.5% tag probe 6.2% H 4.52 I_tag 0.00 I_class 0.247
+  crop V128 b=6              n=2 probe 37.5% tag probe 1.5% H 4.35 I_tag -0.00 I_class 0.243
+T9a  the word takes the tag at b = 6: REFUTED  {"I_tag_b6": -0.003, "needed": 2.0}
+T9b  class information falls at b = 6: REFUTED  {"I_class_b6": 0.243, "no_tag": 0.26, "ratio": 0.935}
+T9c  budget model with the augmentation's own eta0: VOID  {"why": "the word did not take the tag at b = 6 (T9a), so the budget model is not tested", "cells": {"b=4": {"observed": 0.24748277940292868, "predicted": 0.2633738026131402, "H": 4.5243852022774504, "I_tag": 0.0003733471725249349, "pass": true}, "b=6": {"observed": 0.24317986305931277, "predicted": 0.2531991675362325, "H": 4.34668822046763, "I_tag": -0.0025523808049286167, "pa
+T9d  descriptive: DESCRIPTIVE  {"tag_probe": {"crop V128 b=2 (block T)": 26.305000483989716, "crop V128 b=4": 6.16999976336956, "crop V128 b=6": 1.4699999708682299}, "I_tag": {"crop V128 b=0": 0.0, "crop V128 b=2 (block T)": 0.0013329463620390305, "crop V128 b=4": 0.0003733471725249349, "crop V128 b=6": -0.0025523808049286167}}
+
+May claim: even 6 bits of a clean shared tag are not taken by the word under crop-only augmentation: the shared colour holds the capacity (what is shared decides, not how clean it is)
+Never claim: a new principle; that an easier game is excluded as the cause; anything beyond CIFAR-10, V = 128, crop-only, two seeds

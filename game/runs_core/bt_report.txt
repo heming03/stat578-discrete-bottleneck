@@ -1,0 +1,28 @@
+BLOCK BT OF THE PRE-REGISTRATION (when does the usage-balance pressure set the symbols in use?), applied mechanically
+
+BT0a: SUPPORTED  {"u5": {"full": [128.0, 127.0, 127.0, 126.0, 127.0], "crop": [121.0, 125.0, 125.0, 127.0, 125.0]}}
+BT0b: SUPPORTED  {"u5": {"full": [36.0, 41.0, 40.0, 38.0, 39.0], "crop": [23.0, 22.0, 26.0, 20.0, 22.0]}}
+BT1: SUPPORTED  {"cells": {"full": {"mean": 50.8, "ci95": [44.38406848317729, 57.21593151682271], "per_seed": [58.0, 50.0, 44.0, 53.0, 49.0], "ok": true}, "crop": {"mean": 65.6, "ci95": [51.42652647396183, 79.77347352603816], "per_seed": [68.0, 60.0, 51.0, 67.0, 82.0], "ok": true}}}
+BT2: REFUTED  {"mean_u100": {"full": 89.2, "crop": 88.2}, "threshold": 96.0}
+BT3: SUPPORTED  {"cells": {"full": {"mean": 0.9884149381891687, "ci95": [0.954008375911401, 1.0228215004669365], "per_seed": [0.9555555555555556, 0.9764705882352941, 1.0108695652173914, 1.0229885057471264, 0.9761904761904762], "ok": true}, "crop": {"mean": 1.002, "ci95": [0.99644710979, 1.00755289021], "per_seed": [1.01, 1.0, 1.0, 1.0, 1.0], "ok": true}}}
+BT4: REFUTED  {"cells": {"full": {"mean": 0.9884149381891687, "ci95": [0.954008375911401, 1.0228215004669365], "per_seed": [0.9555555555555556, 0.9764705882352941, 1.0108695652173914, 1.0229885057471264, 0.9761904761904762], "ok": false}, "crop": {"mean": 1.002, "ci95": [0.99644710979, 1.00755289021], "per_seed": [1.01, 1.0, 1.0, 1.0, 1.0], "ok": false}}}
+BT5: SUPPORTED  {"mean": 13.756, "ci95": [12.433, 15.079], "threshold": 5.0}
+BT6: SUPPORTED  {"mean": 11.84, "ci95": [10.338, 13.342], "threshold": 5.0}
+BT7: REFUTED  {"mean": -1.472, "ci95": [-3.538, 0.594], "threshold": 5.0}
+BT8: REFUTED  {"mean": 0.444, "ci95": [-1.611, 2.499], "threshold": 5.0}
+
+BT-D, cell means: symbols used after 5/10/25/50/100 epochs; probe (percent); the game's test accuracy; births and deaths from epoch 5 to the end
+  ep_full        used 127.0/126.0/125.8/126.0/126.0    probe 69.38  acc 0.4164  births [0, 1, 1, 2, 1] deaths [4, 3, 0, 0, 3]
+  ep_crop        used 124.6/124.8/124.8/124.8/124.8    probe 40.19  acc 0.4383  births [1, 0, 0, 0, 0] deaths [0, 0, 0, 0, 0]
+  lp_full        used 38.8/89.0/89.2/89.2/89.2         probe 68.01  acc 0.3274  births [58, 50, 44, 53, 49] deaths [2, 0, 0, 0, 0]
+  lp_crop        used 22.6/88.2/88.2/88.2/88.2         probe 36.90  acc 0.3429  births [68, 60, 51, 67, 82] deaths [0, 0, 0, 0, 0]
+  ref0.01_full   used -/-/-/-/39.4                     probe 67.10  acc 0.1798  
+  ref0.01_crop   used -/-/-/-/22.6                     probe 37.46  acc 0.0978  
+  ref0.3_full    used -/-/-/-/128.0                    probe 69.36  acc 0.4118  
+  ref0.3_crop    used -/-/-/-/124.4                    probe 40.09  acc 0.4307  
+  interaction ep    +11.84 [+10.34, +13.34]  per seed +10.90 +11.29 +11.42 +11.64 +13.95
+  interaction lp    +13.76 [+12.43, +15.08]  per seed +14.31 +12.59 +12.74 +14.06 +15.08
+  interaction 0.01  +12.28 [+11.06, +13.51]  per seed +11.56 +11.44 +13.71 +12.91 +11.80
+
+May claim: a 30 times stronger usage-balance weight applied after the warm-up brings at least 20 new symbols into use on average under both policies: the set in use after epoch 5 is not locked against a later penalty; symbols brought into use during the warm-up stay in use under the recipe's weight: under the same objective for the last 95 epochs the number in use depends on the history; with the codebook-usage pressure applied only during the warm-up, the interaction stays at least 5 points; with the codebook-usage pressure applied only after the warm-up, the interaction stays at least 5 points
+Never claim: that the timing arms change only the number of symbols in use: while the weight 0.3 applies, it also changes the gradient that the backbone receives; anything beyond CIFAR-10, one word of V = 128, this recipe, 100 epochs and a switch after the five warm-up epochs; that a lock-in, or its absence, holds for other penalties or later switches; anything about the continuous message or other alphabet sizes

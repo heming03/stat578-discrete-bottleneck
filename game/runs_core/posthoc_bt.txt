@@ -1,0 +1,21 @@
+POST HOC, block BT (descriptive)
+(1) symbols in use after 5/10/25/50/100 epochs, means over the five seeds; births and deaths from epoch 10 to the end (per seed)
+  EP full  127.0 / 126.0 / 125.8 / 126.0 / 126.0   rise 5->10 -1.0, change 10->100 +0.00   births from 10: [0, 1, 0, 1, 0]  deaths from 10: [1, 1, 0, 0, 0]
+  EP crop  124.6 / 124.8 / 124.8 / 124.8 / 124.8   rise 5->10 +0.2, change 10->100 +0.00   births from 10: [0, 0, 0, 0, 0]  deaths from 10: [0, 0, 0, 0, 0]
+  LP full  38.8 / 89.0 / 89.2 / 89.2 / 89.2   rise 5->10 +50.2, change 10->100 +0.20   births from 10: [0, 1, 0, 0, 0]  deaths from 10: [0, 0, 0, 0, 0]
+  LP crop  22.6 / 88.2 / 88.2 / 88.2 / 88.2   rise 5->10 +65.6, change 10->100 +0.00   births from 10: [0, 0, 0, 0, 0]  deaths from 10: [0, 0, 0, 0, 0]
+(2) weight histories: symbols in use (full / crop), probe (full / crop), interaction
+  0.01 throughout (recipe)             used  39.4 /  22.6   probe 67.10 / 37.46   interaction +12.28 [+11.06, +13.51]   game acc 0.180 / 0.098
+  0.01, then 0.3 from epoch 5 (LP)     used  89.2 /  88.2   probe 68.01 / 36.90   interaction +13.76 [+12.43, +15.08]   game acc 0.327 / 0.343
+  0.1 throughout (CB)                  used 121.8 /  80.0   probe 69.46 / 39.72   interaction +12.38 [+11.67, +13.09]   game acc 0.404 / 0.307
+  0.3, then 0.01 from epoch 5 (EP)     used 126.0 / 124.8   probe 69.38 / 40.19   interaction +11.84 [+10.34, +13.34]   game acc 0.416 / 0.438
+  0.3 throughout (CB)                  used 128.0 / 124.4   probe 69.36 / 40.09   interaction +11.92 [+11.49, +12.35]   game acc 0.412 / 0.431
+(3) probe differences (points), paired by seed (initialisation only), mean [95% t interval]
+  EP - recipe          full  +2.29 [+1.81, +2.77]
+  EP - recipe          crop  +2.73 [+0.77, +4.69]
+  EP - 0.3 throughout  full  +0.02 [-0.65, +0.70]
+  EP - 0.3 throughout  crop  +0.10 [-1.62, +1.83]
+  LP - recipe          full  +0.91 [-0.06, +1.88]
+  LP - recipe          crop  -0.56 [-2.29, +1.16]
+  LP - 0.3 throughout  full  -1.35 [-2.31, -0.40]
+  LP - 0.3 throughout  crop  -3.19 [-3.93, -2.45]

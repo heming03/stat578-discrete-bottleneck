@@ -1,0 +1,3799 @@
+{
+ "run": "lg_V128_CCr_s7",
+ "epochs": [
+  "0",
+  "4",
+  "10",
+  "25",
+  "26",
+  "40",
+  "49",
+  "50",
+  "51",
+  "52",
+  "55",
+  "60",
+  "75",
+  "76",
+  "90",
+  "98",
+  "99",
+  "final"
+ ],
+ "reference": "final",
+ "panel_sha256": {
+  "full": "2c5334c534b2c61a917123fb1fb5aa05b758ca2ab90b8c35464cee1a5b9ccc9e",
+  "crop": "13c06fccea1c4e257d81ba2b82f85c31616242163bb662ed22ae7fc7bee8361d"
+ },
+ "per_checkpoint": {
+  "0": {
+   "epoch": 0,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.008079594017094018,
+    "full": 0.007779113247863248,
+    "crop": 0.007912660256410256
+   },
+   "used": 5,
+   "entropy_bits": 0.5458103117834725,
+   "effective_vocabulary": 1.4598400555606752,
+   "memory_format_flip": 0.0001,
+   "used_channels_last": 5,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.80785,
+     "view_pair_agreement": 0.7490833333333334,
+     "view_ari": 0.12982654168392613
+    },
+    "crop": {
+     "agree_with_reference": 0.85855,
+     "view_pair_agreement": 0.8323333333333333,
+     "view_ari": 0.24840261824537138
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.03064572884959046,
+    "mean_r": 0.021839215972351084,
+    "mean_g": 0.01443798049299211,
+    "mean_b": 0.02524776990003536,
+    "brightness": 0.01691376456258781,
+    "contrast": 0.012040947886236846,
+    "saturation": 0.001052047837658411,
+    "edges": 0.00790187361232425,
+    "top_minus_bottom": 0.027509755228484766,
+    "left_minus_right": 0.0040081119528462515
+   },
+   "per_symbol": [
+    {
+     "symbol": 35,
+     "use": 0.0645,
+     "top_class": 8,
+     "purity": 0.2837209302325581,
+     "mi_contrib": 0.024606144284952714
+    },
+    {
+     "symbol": 41,
+     "use": 0.027,
+     "top_class": 2,
+     "purity": 0.2037037037037037,
+     "mi_contrib": 0.004477633906083646
+    },
+    {
+     "symbol": 97,
+     "use": 0.9063,
+     "top_class": 7,
+     "purity": 0.10702857773364229,
+     "mi_contrib": 0.001891659111441338
+    },
+    {
+     "symbol": 100,
+     "use": 0.0007,
+     "top_class": 0,
+     "purity": 0.2857142857142857,
+     "mi_contrib": 0.0007602012209808304
+    },
+    {
+     "symbol": 113,
+     "use": 0.0015,
+     "top_class": 2,
+     "purity": 0.4,
+     "mi_contrib": 0.001873533749350959
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.9063,
+    "agree_all": 0.0,
+    "decoded_symbols_in_use": 1
+   },
+   "probe": {
+    "linear_acc": 0.4244999885559082,
+    "wd": 0.001
+   },
+   "effective_rank": 2.707303285598755,
+   "total_variance": 149.32815383557653,
+   "metrics_csv": {}
+  },
+  "4": {
+   "epoch": 4,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.11745459401709402,
+    "full": 0.03365384615384615,
+    "crop": 0.09792334401709402
+   },
+   "used": 21,
+   "entropy_bits": 4.240674570974184,
+   "effective_vocabulary": 18.90471992828278,
+   "memory_format_flip": 0.0004,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.306775,
+     "view_pair_agreement": 0.22865,
+     "view_ari": 0.04377421348102781
+    },
+    "crop": {
+     "agree_with_reference": 0.6555,
+     "view_pair_agreement": 0.6378166666666667,
+     "view_ari": 0.44159869532527607
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.3215051183848743,
+    "mean_r": 0.09279050204520348,
+    "mean_g": 0.09897101517376232,
+    "mean_b": 0.30576346566644375,
+    "brightness": 0.07714151089999938,
+    "contrast": 0.18209630839438062,
+    "saturation": 0.5783621435154993,
+    "edges": 0.04246855350125941,
+    "top_minus_bottom": 0.061239894120698496,
+    "left_minus_right": 0.009958514322469633
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0308,
+     "top_class": 5,
+     "purity": 0.16883116883116883,
+     "mi_contrib": 0.0036234271195645503
+    },
+    {
+     "symbol": 24,
+     "use": 0.0417,
+     "top_class": 3,
+     "purity": 0.18225419664268586,
+     "mi_contrib": 0.006444807848551612
+    },
+    {
+     "symbol": 42,
+     "use": 0.0199,
+     "top_class": 7,
+     "purity": 0.21105527638190955,
+     "mi_contrib": 0.0025585130878720054
+    },
+    {
+     "symbol": 43,
+     "use": 0.0239,
+     "top_class": 1,
+     "purity": 0.22594142259414227,
+     "mi_contrib": 0.007774500898685739
+    },
+    {
+     "symbol": 48,
+     "use": 0.0757,
+     "top_class": 8,
+     "purity": 0.18626155878467635,
+     "mi_contrib": 0.013843028961117698
+    },
+    {
+     "symbol": 49,
+     "use": 0.0517,
+     "top_class": 3,
+     "purity": 0.1528046421663443,
+     "mi_contrib": 0.0015510357542363497
+    },
+    {
+     "symbol": 52,
+     "use": 0.0679,
+     "top_class": 2,
+     "purity": 0.23858615611192932,
+     "mi_contrib": 0.02799805369363308
+    },
+    {
+     "symbol": 53,
+     "use": 0.0543,
+     "top_class": 9,
+     "purity": 0.30939226519337015,
+     "mi_contrib": 0.030400651754070356
+    },
+    {
+     "symbol": 58,
+     "use": 0.0803,
+     "top_class": 5,
+     "purity": 0.15317559153175592,
+     "mi_contrib": 0.013827320431834525
+    },
+    {
+     "symbol": 61,
+     "use": 0.112,
+     "top_class": 6,
+     "purity": 0.2357142857142857,
+     "mi_contrib": 0.037657796882375943
+    },
+    {
+     "symbol": 70,
+     "use": 0.0171,
+     "top_class": 3,
+     "purity": 0.2046783625730994,
+     "mi_contrib": 0.005315876769330576
+    },
+    {
+     "symbol": 75,
+     "use": 0.0305,
+     "top_class": 2,
+     "purity": 0.16393442622950818,
+     "mi_contrib": 0.0049691949195896585
+    },
+    {
+     "symbol": 87,
+     "use": 0.032,
+     "top_class": 3,
+     "purity": 0.196875,
+     "mi_contrib": 0.011740818349438591
+    },
+    {
+     "symbol": 95,
+     "use": 0.0509,
+     "top_class": 1,
+     "purity": 0.12180746561886051,
+     "mi_contrib": 0.001160910333748942
+    },
+    {
+     "symbol": 96,
+     "use": 0.026,
+     "top_class": 6,
+     "purity": 0.25384615384615383,
+     "mi_contrib": 0.017172882347741412
+    },
+    {
+     "symbol": 97,
+     "use": 0.0445,
+     "top_class": 8,
+     "purity": 0.2157303370786517,
+     "mi_contrib": 0.022258183254520045
+    },
+    {
+     "symbol": 113,
+     "use": 0.0615,
+     "top_class": 0,
+     "purity": 0.2991869918699187,
+     "mi_contrib": 0.02462260772739516
+    },
+    {
+     "symbol": 115,
+     "use": 0.033,
+     "top_class": 8,
+     "purity": 0.2696969696969697,
+     "mi_contrib": 0.016721927110883644
+    },
+    {
+     "symbol": 116,
+     "use": 0.0397,
+     "top_class": 4,
+     "purity": 0.2695214105793451,
+     "mi_contrib": 0.02595866581786627
+    },
+    {
+     "symbol": 119,
+     "use": 0.049,
+     "top_class": 4,
+     "purity": 0.19387755102040816,
+     "mi_contrib": 0.021161368751303672
+    },
+    {
+     "symbol": 124,
+     "use": 0.0576,
+     "top_class": 8,
+     "purity": 0.2899305555555556,
+     "mi_contrib": 0.03790566206927969
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.5444,
+    "agree_all": 0.5444,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.41999998688697815,
+    "wd": 0.0001
+   },
+   "effective_rank": 10.876914978027344,
+   "total_variance": 527.1327011040007,
+   "metrics_csv": {}
+  },
+  "10": {
+   "epoch": 10,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.10750534188034189,
+    "full": 0.03248530982905983,
+    "crop": 0.09448450854700854
+   },
+   "used": 21,
+   "entropy_bits": 4.125877695898715,
+   "effective_vocabulary": 17.458741909783217,
+   "memory_format_flip": 0.0003,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.341125,
+     "view_pair_agreement": 0.2707833333333333,
+     "view_ari": 0.05930133764878355
+    },
+    "crop": {
+     "agree_with_reference": 0.706,
+     "view_pair_agreement": 0.6845833333333333,
+     "view_ari": 0.5123874469832908
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.3072777270109822,
+    "mean_r": 0.056350732063759096,
+    "mean_g": 0.05520212778994214,
+    "mean_b": 0.2366049371849413,
+    "brightness": 0.046409492586466726,
+    "contrast": 0.10402050312525786,
+    "saturation": 0.6806780162377416,
+    "edges": 0.022472431619392184,
+    "top_minus_bottom": 0.0580812416935797,
+    "left_minus_right": 0.009125527334979582
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0309,
+     "top_class": 3,
+     "purity": 0.1941747572815534,
+     "mi_contrib": 0.008566579761014772
+    },
+    {
+     "symbol": 24,
+     "use": 0.0234,
+     "top_class": 3,
+     "purity": 0.19230769230769232,
+     "mi_contrib": 0.006295554952096594
+    },
+    {
+     "symbol": 42,
+     "use": 0.029,
+     "top_class": 1,
+     "purity": 0.16896551724137931,
+     "mi_contrib": 0.0025970460946171657
+    },
+    {
+     "symbol": 43,
+     "use": 0.0178,
+     "top_class": 1,
+     "purity": 0.17415730337078653,
+     "mi_contrib": 0.005041264971212736
+    },
+    {
+     "symbol": 48,
+     "use": 0.1057,
+     "top_class": 1,
+     "purity": 0.1825922421948912,
+     "mi_contrib": 0.02378497487377516
+    },
+    {
+     "symbol": 49,
+     "use": 0.0306,
+     "top_class": 3,
+     "purity": 0.19607843137254902,
+     "mi_contrib": 0.0037202424112312946
+    },
+    {
+     "symbol": 52,
+     "use": 0.0564,
+     "top_class": 4,
+     "purity": 0.17907801418439717,
+     "mi_contrib": 0.008600504549474525
+    },
+    {
+     "symbol": 53,
+     "use": 0.0196,
+     "top_class": 9,
+     "purity": 0.3469387755102041,
+     "mi_contrib": 0.018418547517573994
+    },
+    {
+     "symbol": 58,
+     "use": 0.0567,
+     "top_class": 0,
+     "purity": 0.14285714285714285,
+     "mi_contrib": 0.003913035077678212
+    },
+    {
+     "symbol": 61,
+     "use": 0.0724,
+     "top_class": 6,
+     "purity": 0.27209944751381215,
+     "mi_contrib": 0.031683629445900446
+    },
+    {
+     "symbol": 70,
+     "use": 0.0879,
+     "top_class": 0,
+     "purity": 0.1956769055745165,
+     "mi_contrib": 0.008873962651855504
+    },
+    {
+     "symbol": 75,
+     "use": 0.0126,
+     "top_class": 8,
+     "purity": 0.21428571428571427,
+     "mi_contrib": 0.0027220617963728167
+    },
+    {
+     "symbol": 87,
+     "use": 0.1027,
+     "top_class": 6,
+     "purity": 0.21518987341772153,
+     "mi_contrib": 0.0489371009426736
+    },
+    {
+     "symbol": 95,
+     "use": 0.0772,
+     "top_class": 9,
+     "purity": 0.14248704663212436,
+     "mi_contrib": 0.00478979131832411
+    },
+    {
+     "symbol": 96,
+     "use": 0.0377,
+     "top_class": 7,
+     "purity": 0.29708222811671087,
+     "mi_contrib": 0.01676133691269414
+    },
+    {
+     "symbol": 97,
+     "use": 0.0652,
+     "top_class": 8,
+     "purity": 0.2469325153374233,
+     "mi_contrib": 0.032302778956999914
+    },
+    {
+     "symbol": 113,
+     "use": 0.0037,
+     "top_class": 1,
+     "purity": 0.3783783783783784,
+     "mi_contrib": 0.002182906186796801
+    },
+    {
+     "symbol": 115,
+     "use": 0.0259,
+     "top_class": 8,
+     "purity": 0.33204633204633205,
+     "mi_contrib": 0.017887846450176586
+    },
+    {
+     "symbol": 116,
+     "use": 0.0562,
+     "top_class": 4,
+     "purity": 0.27580071174377224,
+     "mi_contrib": 0.03922659123891691
+    },
+    {
+     "symbol": 119,
+     "use": 0.0505,
+     "top_class": 7,
+     "purity": 0.18217821782178217,
+     "mi_contrib": 0.013707173617651721
+    },
+    {
+     "symbol": 124,
+     "use": 0.0379,
+     "top_class": 8,
+     "purity": 0.2532981530343008,
+     "mi_contrib": 0.020717361075513106
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4477,
+    "agree_all": 0.4477,
+    "decoded_symbols_in_use": 20
+   },
+   "probe": {
+    "linear_acc": 0.41259998083114624,
+    "wd": 0.0001
+   },
+   "effective_rank": 16.94990348815918,
+   "total_variance": 174.8000576914663,
+   "metrics_csv": {
+    "test_acc": 0.10750534188034189,
+    "used": 21.0,
+    "exp_H": 17.458132307132484
+   }
+  },
+  "25": {
+   "epoch": 25,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.08997729700854701,
+    "full": 0.033687232905982904,
+    "crop": 0.08319978632478632
+   },
+   "used": 21,
+   "entropy_bits": 4.112869528506384,
+   "effective_vocabulary": 17.30203141936928,
+   "memory_format_flip": 0.0011,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.340875,
+     "view_pair_agreement": 0.25545,
+     "view_ari": 0.047809320259793904
+    },
+    "crop": {
+     "agree_with_reference": 0.72405,
+     "view_pair_agreement": 0.6981333333333333,
+     "view_ari": 0.5391289522383137
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.33876511089361766,
+    "mean_r": 0.06200899407112285,
+    "mean_g": 0.04976970614452512,
+    "mean_b": 0.19974784350985325,
+    "brightness": 0.039347840126340176,
+    "contrast": 0.08508980962536215,
+    "saturation": 0.4273807831511158,
+    "edges": 0.028411399848008334,
+    "top_minus_bottom": 0.04903426926967673,
+    "left_minus_right": 0.006515625375804938
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.066,
+     "top_class": 6,
+     "purity": 0.1712121212121212,
+     "mi_contrib": 0.009408223609454078
+    },
+    {
+     "symbol": 24,
+     "use": 0.05,
+     "top_class": 3,
+     "purity": 0.182,
+     "mi_contrib": 0.012768122903927356
+    },
+    {
+     "symbol": 42,
+     "use": 0.0474,
+     "top_class": 0,
+     "purity": 0.16455696202531644,
+     "mi_contrib": 0.007187174796185912
+    },
+    {
+     "symbol": 43,
+     "use": 0.02,
+     "top_class": 3,
+     "purity": 0.225,
+     "mi_contrib": 0.003084829870215008
+    },
+    {
+     "symbol": 48,
+     "use": 0.0324,
+     "top_class": 0,
+     "purity": 0.19135802469135801,
+     "mi_contrib": 0.008903218128153222
+    },
+    {
+     "symbol": 49,
+     "use": 0.024,
+     "top_class": 9,
+     "purity": 0.17083333333333334,
+     "mi_contrib": 0.0032322251618515
+    },
+    {
+     "symbol": 52,
+     "use": 0.036,
+     "top_class": 1,
+     "purity": 0.22777777777777777,
+     "mi_contrib": 0.015159289055565375
+    },
+    {
+     "symbol": 53,
+     "use": 0.0289,
+     "top_class": 1,
+     "purity": 0.24567474048442905,
+     "mi_contrib": 0.008040899195570037
+    },
+    {
+     "symbol": 58,
+     "use": 0.0436,
+     "top_class": 6,
+     "purity": 0.2981651376146789,
+     "mi_contrib": 0.02532503588808614
+    },
+    {
+     "symbol": 61,
+     "use": 0.0301,
+     "top_class": 6,
+     "purity": 0.2425249169435216,
+     "mi_contrib": 0.007402167717169861
+    },
+    {
+     "symbol": 70,
+     "use": 0.0111,
+     "top_class": 6,
+     "purity": 0.2072072072072072,
+     "mi_contrib": 0.003121909134752674
+    },
+    {
+     "symbol": 75,
+     "use": 0.1036,
+     "top_class": 8,
+     "purity": 0.22972972972972974,
+     "mi_contrib": 0.02715641646816236
+    },
+    {
+     "symbol": 87,
+     "use": 0.066,
+     "top_class": 9,
+     "purity": 0.30606060606060603,
+     "mi_contrib": 0.04275404015020833
+    },
+    {
+     "symbol": 95,
+     "use": 0.0069,
+     "top_class": 4,
+     "purity": 0.2318840579710145,
+     "mi_contrib": 0.002473183795757014
+    },
+    {
+     "symbol": 96,
+     "use": 0.0491,
+     "top_class": 5,
+     "purity": 0.19959266802443992,
+     "mi_contrib": 0.01159557318683039
+    },
+    {
+     "symbol": 97,
+     "use": 0.0318,
+     "top_class": 3,
+     "purity": 0.20440251572327045,
+     "mi_contrib": 0.009755289035145784
+    },
+    {
+     "symbol": 113,
+     "use": 0.0328,
+     "top_class": 0,
+     "purity": 0.24390243902439024,
+     "mi_contrib": 0.013131890926073784
+    },
+    {
+     "symbol": 115,
+     "use": 0.0635,
+     "top_class": 9,
+     "purity": 0.16377952755905512,
+     "mi_contrib": 0.007381509022680443
+    },
+    {
+     "symbol": 116,
+     "use": 0.1258,
+     "top_class": 4,
+     "purity": 0.2774244833068362,
+     "mi_contrib": 0.08058283699076478
+    },
+    {
+     "symbol": 119,
+     "use": 0.1061,
+     "top_class": 7,
+     "purity": 0.18567389255419417,
+     "mi_contrib": 0.03167330368763199
+    },
+    {
+     "symbol": 124,
+     "use": 0.0249,
+     "top_class": 0,
+     "purity": 0.39357429718875503,
+     "mi_contrib": 0.020600286001413178
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4161,
+    "agree_all": 0.4161,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.41200000047683716,
+    "wd": 0.0001
+   },
+   "effective_rank": 29.27091407775879,
+   "total_variance": 57.1992362141093,
+   "metrics_csv": {
+    "test_acc": 0.08984375,
+    "used": 21.0,
+    "exp_H": 17.295146194575167
+   }
+  },
+  "26": {
+   "epoch": 26,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.1084735576923077,
+    "full": 0.03375400641025641,
+    "crop": 0.09728899572649573
+   },
+   "used": 21,
+   "entropy_bits": 4.100672908951388,
+   "effective_vocabulary": 17.15637569621332,
+   "memory_format_flip": 0.0003,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.3654,
+     "view_pair_agreement": 0.2934166666666667,
+     "view_ari": 0.07642661962554133
+    },
+    "crop": {
+     "agree_with_reference": 0.72525,
+     "view_pair_agreement": 0.7021833333333333,
+     "view_ari": 0.5257732084022634
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.3547714084230312,
+    "mean_r": 0.06999386098294424,
+    "mean_g": 0.036295917781026206,
+    "mean_b": 0.21214517314083361,
+    "brightness": 0.02748051850375586,
+    "contrast": 0.06231111169767652,
+    "saturation": 0.4861177814550642,
+    "edges": 0.02775345991012038,
+    "top_minus_bottom": 0.04413423090485627,
+    "left_minus_right": 0.005335621658396305
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0277,
+     "top_class": 2,
+     "purity": 0.22743682310469315,
+     "mi_contrib": 0.011100227861065634
+    },
+    {
+     "symbol": 24,
+     "use": 0.0078,
+     "top_class": 7,
+     "purity": 0.24358974358974358,
+     "mi_contrib": 0.004876310746449058
+    },
+    {
+     "symbol": 42,
+     "use": 0.0284,
+     "top_class": 3,
+     "purity": 0.2007042253521127,
+     "mi_contrib": 0.0032547322811980832
+    },
+    {
+     "symbol": 43,
+     "use": 0.0223,
+     "top_class": 3,
+     "purity": 0.16143497757847533,
+     "mi_contrib": 0.0026346752120291954
+    },
+    {
+     "symbol": 48,
+     "use": 0.0904,
+     "top_class": 0,
+     "purity": 0.3030973451327434,
+     "mi_contrib": 0.057551312877852166
+    },
+    {
+     "symbol": 49,
+     "use": 0.1092,
+     "top_class": 1,
+     "purity": 0.19597069597069597,
+     "mi_contrib": 0.02778374662335529
+    },
+    {
+     "symbol": 52,
+     "use": 0.1052,
+     "top_class": 7,
+     "purity": 0.15779467680608364,
+     "mi_contrib": 0.008088618455754292
+    },
+    {
+     "symbol": 53,
+     "use": 0.0181,
+     "top_class": 6,
+     "purity": 0.3812154696132597,
+     "mi_contrib": 0.015392549605336946
+    },
+    {
+     "symbol": 58,
+     "use": 0.0356,
+     "top_class": 4,
+     "purity": 0.3089887640449438,
+     "mi_contrib": 0.023463039306857985
+    },
+    {
+     "symbol": 61,
+     "use": 0.0548,
+     "top_class": 6,
+     "purity": 0.2937956204379562,
+     "mi_contrib": 0.01999629655447798
+    },
+    {
+     "symbol": 70,
+     "use": 0.038,
+     "top_class": 6,
+     "purity": 0.22105263157894736,
+     "mi_contrib": 0.02254444347102599
+    },
+    {
+     "symbol": 75,
+     "use": 0.0793,
+     "top_class": 8,
+     "purity": 0.1677175283732661,
+     "mi_contrib": 0.010708054574588528
+    },
+    {
+     "symbol": 87,
+     "use": 0.0343,
+     "top_class": 9,
+     "purity": 0.358600583090379,
+     "mi_contrib": 0.035140490813993536
+    },
+    {
+     "symbol": 95,
+     "use": 0.014,
+     "top_class": 9,
+     "purity": 0.2571428571428571,
+     "mi_contrib": 0.0038495474960686493
+    },
+    {
+     "symbol": 96,
+     "use": 0.0503,
+     "top_class": 7,
+     "purity": 0.22465208747514911,
+     "mi_contrib": 0.01132367926783922
+    },
+    {
+     "symbol": 97,
+     "use": 0.0363,
+     "top_class": 6,
+     "purity": 0.19834710743801653,
+     "mi_contrib": 0.016564915139235047
+    },
+    {
+     "symbol": 113,
+     "use": 0.0129,
+     "top_class": 0,
+     "purity": 0.23255813953488372,
+     "mi_contrib": 0.0028041370209774294
+    },
+    {
+     "symbol": 115,
+     "use": 0.0329,
+     "top_class": 3,
+     "purity": 0.16109422492401215,
+     "mi_contrib": 0.004882798862132141
+    },
+    {
+     "symbol": 116,
+     "use": 0.0358,
+     "top_class": 4,
+     "purity": 0.30726256983240224,
+     "mi_contrib": 0.023549803812845226
+    },
+    {
+     "symbol": 119,
+     "use": 0.0904,
+     "top_class": 3,
+     "purity": 0.1836283185840708,
+     "mi_contrib": 0.03203199048948935
+    },
+    {
+     "symbol": 124,
+     "use": 0.0763,
+     "top_class": 8,
+     "purity": 0.254259501965924,
+     "mi_contrib": 0.030552754449899834
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4992,
+    "agree_all": 0.4992,
+    "decoded_symbols_in_use": 20
+   },
+   "probe": {
+    "linear_acc": 0.4071999788284302,
+    "wd": 0.001
+   },
+   "effective_rank": 27.909452438354492,
+   "total_variance": 60.09681266894587,
+   "metrics_csv": {}
+  },
+  "40": {
+   "epoch": 40,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.09715544871794872,
+    "full": 0.03211805555555555,
+    "crop": 0.08630475427350427
+   },
+   "used": 21,
+   "entropy_bits": 4.137700903793651,
+   "effective_vocabulary": 17.60240808093123,
+   "memory_format_flip": 0.0009,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.30785,
+     "view_pair_agreement": 0.21566666666666667,
+     "view_ari": 0.04045550468683737
+    },
+    "crop": {
+     "agree_with_reference": 0.697375,
+     "view_pair_agreement": 0.6661833333333333,
+     "view_ari": 0.4916153593481995
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.277794850600279,
+    "mean_r": 0.04678261015126,
+    "mean_g": 0.030148888767077244,
+    "mean_b": 0.18400795375275192,
+    "brightness": 0.02404647972411722,
+    "contrast": 0.04629574041668138,
+    "saturation": 0.350334545190819,
+    "edges": 0.01599457513973706,
+    "top_minus_bottom": 0.03959143245247591,
+    "left_minus_right": 0.0027063204086160185
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0558,
+     "top_class": 1,
+     "purity": 0.2132616487455197,
+     "mi_contrib": 0.014878007133414622
+    },
+    {
+     "symbol": 24,
+     "use": 0.0238,
+     "top_class": 8,
+     "purity": 0.2184873949579832,
+     "mi_contrib": 0.011397091320086938
+    },
+    {
+     "symbol": 42,
+     "use": 0.0223,
+     "top_class": 8,
+     "purity": 0.16143497757847533,
+     "mi_contrib": 0.0029198912696494486
+    },
+    {
+     "symbol": 43,
+     "use": 0.0506,
+     "top_class": 3,
+     "purity": 0.1857707509881423,
+     "mi_contrib": 0.008953875761051886
+    },
+    {
+     "symbol": 48,
+     "use": 0.0093,
+     "top_class": 5,
+     "purity": 0.15053763440860216,
+     "mi_contrib": 0.0009050997411258842
+    },
+    {
+     "symbol": 49,
+     "use": 0.0396,
+     "top_class": 5,
+     "purity": 0.23737373737373738,
+     "mi_contrib": 0.017094405289559706
+    },
+    {
+     "symbol": 52,
+     "use": 0.0343,
+     "top_class": 2,
+     "purity": 0.16034985422740525,
+     "mi_contrib": 0.005758530762719917
+    },
+    {
+     "symbol": 53,
+     "use": 0.0196,
+     "top_class": 2,
+     "purity": 0.21428571428571427,
+     "mi_contrib": 0.0026561648569097636
+    },
+    {
+     "symbol": 58,
+     "use": 0.0293,
+     "top_class": 9,
+     "purity": 0.24573378839590443,
+     "mi_contrib": 0.008756426433920498
+    },
+    {
+     "symbol": 61,
+     "use": 0.0422,
+     "top_class": 0,
+     "purity": 0.17061611374407584,
+     "mi_contrib": 0.0052729444191736904
+    },
+    {
+     "symbol": 70,
+     "use": 0.1126,
+     "top_class": 6,
+     "purity": 0.29573712255772644,
+     "mi_contrib": 0.07312605435665584
+    },
+    {
+     "symbol": 75,
+     "use": 0.0587,
+     "top_class": 0,
+     "purity": 0.28620102214650767,
+     "mi_contrib": 0.04020140674279041
+    },
+    {
+     "symbol": 87,
+     "use": 0.0294,
+     "top_class": 9,
+     "purity": 0.2755102040816326,
+     "mi_contrib": 0.018933843760715573
+    },
+    {
+     "symbol": 95,
+     "use": 0.0152,
+     "top_class": 7,
+     "purity": 0.18421052631578946,
+     "mi_contrib": 0.002375973761587918
+    },
+    {
+     "symbol": 96,
+     "use": 0.0391,
+     "top_class": 3,
+     "purity": 0.1867007672634271,
+     "mi_contrib": 0.004591200615747663
+    },
+    {
+     "symbol": 97,
+     "use": 0.0639,
+     "top_class": 5,
+     "purity": 0.1784037558685446,
+     "mi_contrib": 0.010779330585081267
+    },
+    {
+     "symbol": 113,
+     "use": 0.0236,
+     "top_class": 0,
+     "purity": 0.2754237288135593,
+     "mi_contrib": 0.010701799481304439
+    },
+    {
+     "symbol": 115,
+     "use": 0.114,
+     "top_class": 7,
+     "purity": 0.14035087719298245,
+     "mi_contrib": 0.004565886608575333
+    },
+    {
+     "symbol": 116,
+     "use": 0.0972,
+     "top_class": 4,
+     "purity": 0.16152263374485595,
+     "mi_contrib": 0.007170653415515289
+    },
+    {
+     "symbol": 119,
+     "use": 0.0555,
+     "top_class": 4,
+     "purity": 0.26126126126126126,
+     "mi_contrib": 0.026678674347043404
+    },
+    {
+     "symbol": 124,
+     "use": 0.064,
+     "top_class": 8,
+     "purity": 0.1953125,
+     "mi_contrib": 0.012909362214461564
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.3984,
+    "agree_all": 0.3984,
+    "decoded_symbols_in_use": 20
+   },
+   "probe": {
+    "linear_acc": 0.398499995470047,
+    "wd": 0.0001
+   },
+   "effective_rank": 31.024154663085938,
+   "total_variance": 57.88694685630789,
+   "metrics_csv": {
+    "test_acc": 0.09722222222222222,
+    "used": 21.0,
+    "exp_H": 17.599240696509803
+   }
+  },
+  "49": {
+   "epoch": 49,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.10069444444444445,
+    "full": 0.030048076923076924,
+    "crop": 0.09101228632478632
+   },
+   "used": 21,
+   "entropy_bits": 4.304084429517386,
+   "effective_vocabulary": 19.754157730907142,
+   "memory_format_flip": 0.0014,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.2528,
+     "view_pair_agreement": 0.2000166666666667,
+     "view_ari": 0.023451445262704748
+    },
+    "crop": {
+     "agree_with_reference": 0.590225,
+     "view_pair_agreement": 0.5549166666666667,
+     "view_ari": 0.30960575141917535
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.26459048784139744,
+    "mean_r": 0.042823465027239174,
+    "mean_g": 0.018465848110648136,
+    "mean_b": 0.1444991543319808,
+    "brightness": 0.013021937256058318,
+    "contrast": 0.04661906802444716,
+    "saturation": 0.3357431055672691,
+    "edges": 0.02484530606065011,
+    "top_minus_bottom": 0.034362305165288584,
+    "left_minus_right": 0.002118859737041099
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0509,
+     "top_class": 1,
+     "purity": 0.22789783889980353,
+     "mi_contrib": 0.009839103424228529
+    },
+    {
+     "symbol": 24,
+     "use": 0.0475,
+     "top_class": 8,
+     "purity": 0.25473684210526315,
+     "mi_contrib": 0.0292015299107815
+    },
+    {
+     "symbol": 42,
+     "use": 0.054,
+     "top_class": 3,
+     "purity": 0.1537037037037037,
+     "mi_contrib": 0.005348016838040932
+    },
+    {
+     "symbol": 43,
+     "use": 0.0589,
+     "top_class": 3,
+     "purity": 0.1765704584040747,
+     "mi_contrib": 0.013458923605592001
+    },
+    {
+     "symbol": 48,
+     "use": 0.0283,
+     "top_class": 1,
+     "purity": 0.17314487632508835,
+     "mi_contrib": 0.005272237372456514
+    },
+    {
+     "symbol": 49,
+     "use": 0.0699,
+     "top_class": 6,
+     "purity": 0.20600858369098712,
+     "mi_contrib": 0.029407501773522835
+    },
+    {
+     "symbol": 52,
+     "use": 0.0352,
+     "top_class": 6,
+     "purity": 0.26704545454545453,
+     "mi_contrib": 0.015114320439144185
+    },
+    {
+     "symbol": 53,
+     "use": 0.0303,
+     "top_class": 9,
+     "purity": 0.2145214521452145,
+     "mi_contrib": 0.004755635226095054
+    },
+    {
+     "symbol": 58,
+     "use": 0.0341,
+     "top_class": 9,
+     "purity": 0.2932551319648094,
+     "mi_contrib": 0.01887664490370771
+    },
+    {
+     "symbol": 61,
+     "use": 0.0752,
+     "top_class": 0,
+     "purity": 0.1875,
+     "mi_contrib": 0.007335849369395356
+    },
+    {
+     "symbol": 70,
+     "use": 0.0551,
+     "top_class": 6,
+     "purity": 0.29945553539019965,
+     "mi_contrib": 0.03685676754471396
+    },
+    {
+     "symbol": 75,
+     "use": 0.061,
+     "top_class": 8,
+     "purity": 0.20163934426229507,
+     "mi_contrib": 0.01649846646396855
+    },
+    {
+     "symbol": 87,
+     "use": 0.0573,
+     "top_class": 7,
+     "purity": 0.13787085514834205,
+     "mi_contrib": 0.0028070002388008255
+    },
+    {
+     "symbol": 95,
+     "use": 0.0332,
+     "top_class": 2,
+     "purity": 0.1716867469879518,
+     "mi_contrib": 0.003544716238231554
+    },
+    {
+     "symbol": 96,
+     "use": 0.0649,
+     "top_class": 7,
+     "purity": 0.15716486902927582,
+     "mi_contrib": 0.007168222332691178
+    },
+    {
+     "symbol": 97,
+     "use": 0.0624,
+     "top_class": 7,
+     "purity": 0.22435897435897437,
+     "mi_contrib": 0.012265408411917962
+    },
+    {
+     "symbol": 113,
+     "use": 0.0102,
+     "top_class": 0,
+     "purity": 0.19607843137254902,
+     "mi_contrib": 0.0015280033672092574
+    },
+    {
+     "symbol": 115,
+     "use": 0.0386,
+     "top_class": 0,
+     "purity": 0.30569948186528495,
+     "mi_contrib": 0.01821157882504396
+    },
+    {
+     "symbol": 116,
+     "use": 0.0355,
+     "top_class": 4,
+     "purity": 0.2535211267605634,
+     "mi_contrib": 0.01369618383601715
+    },
+    {
+     "symbol": 119,
+     "use": 0.0559,
+     "top_class": 4,
+     "purity": 0.20214669051878353,
+     "mi_contrib": 0.022802345968527222
+    },
+    {
+     "symbol": 124,
+     "use": 0.0416,
+     "top_class": 9,
+     "purity": 0.1658653846153846,
+     "mi_contrib": 0.00378342643388902
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.5209,
+    "agree_all": 0.5209,
+    "decoded_symbols_in_use": 20
+   },
+   "probe": {
+    "linear_acc": 0.4016000032424927,
+    "wd": 0.001
+   },
+   "effective_rank": 31.883779525756836,
+   "total_variance": 62.00393262330608,
+   "metrics_csv": {}
+  },
+  "50": {
+   "epoch": 50,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.09752270299145299,
+    "full": 0.029580662393162392,
+    "crop": 0.09037793803418803
+   },
+   "used": 21,
+   "entropy_bits": 4.345372874773793,
+   "effective_vocabulary": 20.327668872043212,
+   "memory_format_flip": 0.0017,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.240675,
+     "view_pair_agreement": 0.19191666666666665,
+     "view_ari": 0.021219065530613666
+    },
+    "crop": {
+     "agree_with_reference": 0.5558,
+     "view_pair_agreement": 0.5202833333333334,
+     "view_ari": 0.2702690790631156
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.2624611873969863,
+    "mean_r": 0.03909929126389135,
+    "mean_g": 0.023588503820384743,
+    "mean_b": 0.14762206514590956,
+    "brightness": 0.0172464182359025,
+    "contrast": 0.03857920476620834,
+    "saturation": 0.2791040374922341,
+    "edges": 0.020765063167785616,
+    "top_minus_bottom": 0.032113014613717565,
+    "left_minus_right": 0.0024024319571168407
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0481,
+     "top_class": 1,
+     "purity": 0.22245322245322247,
+     "mi_contrib": 0.013279169565252205
+    },
+    {
+     "symbol": 24,
+     "use": 0.0582,
+     "top_class": 0,
+     "purity": 0.2697594501718213,
+     "mi_contrib": 0.039432875728384394
+    },
+    {
+     "symbol": 42,
+     "use": 0.0505,
+     "top_class": 3,
+     "purity": 0.16831683168316833,
+     "mi_contrib": 0.005866286543715624
+    },
+    {
+     "symbol": 43,
+     "use": 0.0667,
+     "top_class": 3,
+     "purity": 0.191904047976012,
+     "mi_contrib": 0.013979547812969633
+    },
+    {
+     "symbol": 48,
+     "use": 0.0374,
+     "top_class": 1,
+     "purity": 0.15508021390374332,
+     "mi_contrib": 0.004382745741889148
+    },
+    {
+     "symbol": 49,
+     "use": 0.0529,
+     "top_class": 6,
+     "purity": 0.22684310018903592,
+     "mi_contrib": 0.022554811884286378
+    },
+    {
+     "symbol": 52,
+     "use": 0.0684,
+     "top_class": 6,
+     "purity": 0.2309941520467836,
+     "mi_contrib": 0.023433129225089114
+    },
+    {
+     "symbol": 53,
+     "use": 0.0347,
+     "top_class": 1,
+     "purity": 0.17579250720461095,
+     "mi_contrib": 0.005828780745772508
+    },
+    {
+     "symbol": 58,
+     "use": 0.0507,
+     "top_class": 9,
+     "purity": 0.27416173570019725,
+     "mi_contrib": 0.018724306686090812
+    },
+    {
+     "symbol": 61,
+     "use": 0.0341,
+     "top_class": 6,
+     "purity": 0.1935483870967742,
+     "mi_contrib": 0.0051636885187854205
+    },
+    {
+     "symbol": 70,
+     "use": 0.0461,
+     "top_class": 6,
+     "purity": 0.3080260303687636,
+     "mi_contrib": 0.027580531686327694
+    },
+    {
+     "symbol": 75,
+     "use": 0.0506,
+     "top_class": 8,
+     "purity": 0.21146245059288538,
+     "mi_contrib": 0.015749886595022376
+    },
+    {
+     "symbol": 87,
+     "use": 0.0617,
+     "top_class": 7,
+     "purity": 0.15235008103727715,
+     "mi_contrib": 0.003811570696370406
+    },
+    {
+     "symbol": 95,
+     "use": 0.036,
+     "top_class": 2,
+     "purity": 0.2111111111111111,
+     "mi_contrib": 0.005661063660828241
+    },
+    {
+     "symbol": 96,
+     "use": 0.0603,
+     "top_class": 3,
+     "purity": 0.14759535655058043,
+     "mi_contrib": 0.007662387377446748
+    },
+    {
+     "symbol": 97,
+     "use": 0.0343,
+     "top_class": 7,
+     "purity": 0.24198250728862974,
+     "mi_contrib": 0.009116063088981986
+    },
+    {
+     "symbol": 113,
+     "use": 0.0259,
+     "top_class": 1,
+     "purity": 0.18146718146718147,
+     "mi_contrib": 0.004402030402269478
+    },
+    {
+     "symbol": 115,
+     "use": 0.0598,
+     "top_class": 0,
+     "purity": 0.24247491638795987,
+     "mi_contrib": 0.01431353995395912
+    },
+    {
+     "symbol": 116,
+     "use": 0.0448,
+     "top_class": 4,
+     "purity": 0.23660714285714285,
+     "mi_contrib": 0.011445727404792107
+    },
+    {
+     "symbol": 119,
+     "use": 0.0486,
+     "top_class": 4,
+     "purity": 0.2366255144032922,
+     "mi_contrib": 0.021135604725255806
+    },
+    {
+     "symbol": 124,
+     "use": 0.0302,
+     "top_class": 1,
+     "purity": 0.1490066225165563,
+     "mi_contrib": 0.002059570757749856
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.524,
+    "agree_all": 0.524,
+    "decoded_symbols_in_use": 20
+   },
+   "probe": {
+    "linear_acc": 0.4007999897003174,
+    "wd": 0.001
+   },
+   "effective_rank": 31.93805694580078,
+   "total_variance": 61.38789600539079,
+   "metrics_csv": {
+    "test_acc": 0.09732238247863248,
+    "used": 21.0,
+    "exp_H": 20.32998034363122
+   }
+  },
+  "51": {
+   "epoch": 51,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.0907451923076923,
+    "full": 0.028812767094017096,
+    "crop": 0.08473557692307693
+   },
+   "used": 21,
+   "entropy_bits": 4.143573129380783,
+   "effective_vocabulary": 17.67420146669297,
+   "memory_format_flip": 0.0006,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.314475,
+     "view_pair_agreement": 0.23866666666666667,
+     "view_ari": 0.035866964579835
+    },
+    "crop": {
+     "agree_with_reference": 0.72335,
+     "view_pair_agreement": 0.6912333333333333,
+     "view_ari": 0.48299675091239475
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.2780120054083632,
+    "mean_r": 0.05015889769456229,
+    "mean_g": 0.029293627188725434,
+    "mean_b": 0.15882839885658603,
+    "brightness": 0.022287777723771225,
+    "contrast": 0.04426029708107532,
+    "saturation": 0.41762090347611713,
+    "edges": 0.019601904348898972,
+    "top_minus_bottom": 0.03516924964007924,
+    "left_minus_right": 0.0005357407714665658
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.1031,
+     "top_class": 9,
+     "purity": 0.15615906886517944,
+     "mi_contrib": 0.016156007082554394
+    },
+    {
+     "symbol": 24,
+     "use": 0.0215,
+     "top_class": 8,
+     "purity": 0.34418604651162793,
+     "mi_contrib": 0.015050087364057042
+    },
+    {
+     "symbol": 42,
+     "use": 0.0156,
+     "top_class": 7,
+     "purity": 0.16025641025641027,
+     "mi_contrib": 0.0018570701113711445
+    },
+    {
+     "symbol": 43,
+     "use": 0.0057,
+     "top_class": 5,
+     "purity": 0.3684210526315789,
+     "mi_contrib": 0.004611340580495862
+    },
+    {
+     "symbol": 48,
+     "use": 0.0751,
+     "top_class": 1,
+     "purity": 0.19307589880159787,
+     "mi_contrib": 0.016193037399056486
+    },
+    {
+     "symbol": 49,
+     "use": 0.0767,
+     "top_class": 3,
+     "purity": 0.2138200782268579,
+     "mi_contrib": 0.023266972993172114
+    },
+    {
+     "symbol": 52,
+     "use": 0.0818,
+     "top_class": 6,
+     "purity": 0.24327628361858192,
+     "mi_contrib": 0.03698998834469294
+    },
+    {
+     "symbol": 53,
+     "use": 0.0518,
+     "top_class": 9,
+     "purity": 0.16023166023166024,
+     "mi_contrib": 0.003528606529696352
+    },
+    {
+     "symbol": 58,
+     "use": 0.0575,
+     "top_class": 9,
+     "purity": 0.30782608695652175,
+     "mi_contrib": 0.029075301818778494
+    },
+    {
+     "symbol": 61,
+     "use": 0.0502,
+     "top_class": 6,
+     "purity": 0.16733067729083664,
+     "mi_contrib": 0.006559007515641571
+    },
+    {
+     "symbol": 70,
+     "use": 0.0481,
+     "top_class": 6,
+     "purity": 0.26403326403326405,
+     "mi_contrib": 0.037094675101785435
+    },
+    {
+     "symbol": 75,
+     "use": 0.0638,
+     "top_class": 8,
+     "purity": 0.19435736677115986,
+     "mi_contrib": 0.007210576043923695
+    },
+    {
+     "symbol": 87,
+     "use": 0.0353,
+     "top_class": 9,
+     "purity": 0.14730878186968838,
+     "mi_contrib": 0.001540558976749597
+    },
+    {
+     "symbol": 95,
+     "use": 0.0855,
+     "top_class": 2,
+     "purity": 0.16374269005847952,
+     "mi_contrib": 0.005972993343653747
+    },
+    {
+     "symbol": 96,
+     "use": 0.0346,
+     "top_class": 3,
+     "purity": 0.15895953757225434,
+     "mi_contrib": 0.005735795826036336
+    },
+    {
+     "symbol": 97,
+     "use": 0.02,
+     "top_class": 7,
+     "purity": 0.335,
+     "mi_contrib": 0.00863992878882457
+    },
+    {
+     "symbol": 113,
+     "use": 0.0393,
+     "top_class": 0,
+     "purity": 0.24173027989821882,
+     "mi_contrib": 0.010649043244949821
+    },
+    {
+     "symbol": 115,
+     "use": 0.0633,
+     "top_class": 0,
+     "purity": 0.31437598736176936,
+     "mi_contrib": 0.029840933210432723
+    },
+    {
+     "symbol": 116,
+     "use": 0.0144,
+     "top_class": 4,
+     "purity": 0.3472222222222222,
+     "mi_contrib": 0.01021043119043413
+    },
+    {
+     "symbol": 119,
+     "use": 0.0464,
+     "top_class": 6,
+     "purity": 0.1853448275862069,
+     "mi_contrib": 0.019553833525208498
+    },
+    {
+     "symbol": 124,
+     "use": 0.0103,
+     "top_class": 7,
+     "purity": 0.18446601941747573,
+     "mi_contrib": 0.001670982834268238
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4574,
+    "agree_all": 0.4574,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.39389997720718384,
+    "wd": 0.0001
+   },
+   "effective_rank": 30.708751678466797,
+   "total_variance": 60.553409440670045,
+   "metrics_csv": {}
+  },
+  "52": {
+   "epoch": 52,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.08867521367521368,
+    "full": 0.03158386752136752,
+    "crop": 0.0828659188034188
+   },
+   "used": 21,
+   "entropy_bits": 4.030905297512861,
+   "effective_vocabulary": 16.346448262197814,
+   "memory_format_flip": 0.0009,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.3202,
+     "view_pair_agreement": 0.22701666666666664,
+     "view_ari": 0.040086874106832246
+    },
+    "crop": {
+     "agree_with_reference": 0.720275,
+     "view_pair_agreement": 0.68785,
+     "view_ari": 0.5232864277825382
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.27489312016993334,
+    "mean_r": 0.04763893973200201,
+    "mean_g": 0.04172281276506923,
+    "mean_b": 0.19356008581453868,
+    "brightness": 0.0367592928286835,
+    "contrast": 0.029271661037995243,
+    "saturation": 0.32484753468462185,
+    "edges": 0.018198658080838922,
+    "top_minus_bottom": 0.03796826604466124,
+    "left_minus_right": 0.0030322509923461933
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0274,
+     "top_class": 3,
+     "purity": 0.16423357664233576,
+     "mi_contrib": 0.004442606604288532
+    },
+    {
+     "symbol": 24,
+     "use": 0.0366,
+     "top_class": 8,
+     "purity": 0.24043715846994534,
+     "mi_contrib": 0.028766547355208675
+    },
+    {
+     "symbol": 42,
+     "use": 0.0293,
+     "top_class": 2,
+     "purity": 0.15699658703071673,
+     "mi_contrib": 0.0034297050329251586
+    },
+    {
+     "symbol": 43,
+     "use": 0.0287,
+     "top_class": 5,
+     "purity": 0.18118466898954705,
+     "mi_contrib": 0.0044737426256767476
+    },
+    {
+     "symbol": 48,
+     "use": 0.0044,
+     "top_class": 8,
+     "purity": 0.2727272727272727,
+     "mi_contrib": 0.0017698450916857292
+    },
+    {
+     "symbol": 49,
+     "use": 0.0232,
+     "top_class": 3,
+     "purity": 0.21120689655172414,
+     "mi_contrib": 0.01094184639344173
+    },
+    {
+     "symbol": 52,
+     "use": 0.1268,
+     "top_class": 6,
+     "purity": 0.21214511041009465,
+     "mi_contrib": 0.03680784562461687
+    },
+    {
+     "symbol": 53,
+     "use": 0.0503,
+     "top_class": 2,
+     "purity": 0.1550695825049702,
+     "mi_contrib": 0.004331745364927963
+    },
+    {
+     "symbol": 58,
+     "use": 0.0664,
+     "top_class": 1,
+     "purity": 0.2033132530120482,
+     "mi_contrib": 0.012422236830145907
+    },
+    {
+     "symbol": 61,
+     "use": 0.0486,
+     "top_class": 0,
+     "purity": 0.31893004115226337,
+     "mi_contrib": 0.0194992560476619
+    },
+    {
+     "symbol": 70,
+     "use": 0.0126,
+     "top_class": 6,
+     "purity": 0.31746031746031744,
+     "mi_contrib": 0.011083365036534846
+    },
+    {
+     "symbol": 75,
+     "use": 0.1311,
+     "top_class": 8,
+     "purity": 0.2151029748283753,
+     "mi_contrib": 0.035549941282498033
+    },
+    {
+     "symbol": 87,
+     "use": 0.0151,
+     "top_class": 9,
+     "purity": 0.152317880794702,
+     "mi_contrib": 0.0019051079995520512
+    },
+    {
+     "symbol": 95,
+     "use": 0.0459,
+     "top_class": 1,
+     "purity": 0.1568627450980392,
+     "mi_contrib": 0.0049810432827746675
+    },
+    {
+     "symbol": 96,
+     "use": 0.0875,
+     "top_class": 7,
+     "purity": 0.1657142857142857,
+     "mi_contrib": 0.013243909287580681
+    },
+    {
+     "symbol": 97,
+     "use": 0.1072,
+     "top_class": 7,
+     "purity": 0.2080223880597015,
+     "mi_contrib": 0.03288041176133365
+    },
+    {
+     "symbol": 113,
+     "use": 0.0152,
+     "top_class": 0,
+     "purity": 0.2631578947368421,
+     "mi_contrib": 0.006347707695740276
+    },
+    {
+     "symbol": 115,
+     "use": 0.0445,
+     "top_class": 0,
+     "purity": 0.24719101123595505,
+     "mi_contrib": 0.017999674747336124
+    },
+    {
+     "symbol": 116,
+     "use": 0.0362,
+     "top_class": 4,
+     "purity": 0.281767955801105,
+     "mi_contrib": 0.01710580676563432
+    },
+    {
+     "symbol": 119,
+     "use": 0.0347,
+     "top_class": 7,
+     "purity": 0.19596541786743515,
+     "mi_contrib": 0.012041720992929413
+    },
+    {
+     "symbol": 124,
+     "use": 0.0283,
+     "top_class": 9,
+     "purity": 0.24028268551236748,
+     "mi_contrib": 0.0080545860329466
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.452,
+    "agree_all": 0.452,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.4032999873161316,
+    "wd": 0.0001
+   },
+   "effective_rank": 29.96468162536621,
+   "total_variance": 60.06883559642788,
+   "metrics_csv": {}
+  },
+  "55": {
+   "epoch": 55,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.10443376068376069,
+    "full": 0.033553685897435896,
+    "crop": 0.09575320512820513
+   },
+   "used": 21,
+   "entropy_bits": 4.147113484833222,
+   "effective_vocabulary": 17.7176269954556,
+   "memory_format_flip": 0.0002,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.326625,
+     "view_pair_agreement": 0.24711666666666668,
+     "view_ari": 0.04111894971225613
+    },
+    "crop": {
+     "agree_with_reference": 0.729275,
+     "view_pair_agreement": 0.6990833333333334,
+     "view_ari": 0.5063031540908419
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.3263440645170371,
+    "mean_r": 0.035369712292386314,
+    "mean_g": 0.04349475743414355,
+    "mean_b": 0.23178871131272885,
+    "brightness": 0.030486200756286427,
+    "contrast": 0.051384438458835724,
+    "saturation": 0.4990240137576178,
+    "edges": 0.029134049356317714,
+    "top_minus_bottom": 0.04725710361281486,
+    "left_minus_right": 0.00404302210393435
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0654,
+     "top_class": 8,
+     "purity": 0.23853211009174313,
+     "mi_contrib": 0.03274784597318023
+    },
+    {
+     "symbol": 24,
+     "use": 0.0441,
+     "top_class": 6,
+     "purity": 0.31519274376417233,
+     "mi_contrib": 0.03026129263364506
+    },
+    {
+     "symbol": 42,
+     "use": 0.0594,
+     "top_class": 5,
+     "purity": 0.2037037037037037,
+     "mi_contrib": 0.009181897124780696
+    },
+    {
+     "symbol": 43,
+     "use": 0.0409,
+     "top_class": 0,
+     "purity": 0.18092909535452323,
+     "mi_contrib": 0.008322715700578156
+    },
+    {
+     "symbol": 48,
+     "use": 0.0597,
+     "top_class": 1,
+     "purity": 0.23115577889447236,
+     "mi_contrib": 0.023092761920870897
+    },
+    {
+     "symbol": 49,
+     "use": 0.1141,
+     "top_class": 3,
+     "purity": 0.15249780893952672,
+     "mi_contrib": 0.00920689904248878
+    },
+    {
+     "symbol": 52,
+     "use": 0.0307,
+     "top_class": 3,
+     "purity": 0.2768729641693811,
+     "mi_contrib": 0.015845952292241193
+    },
+    {
+     "symbol": 53,
+     "use": 0.0422,
+     "top_class": 9,
+     "purity": 0.16113744075829384,
+     "mi_contrib": 0.0028107031595307197
+    },
+    {
+     "symbol": 58,
+     "use": 0.0302,
+     "top_class": 7,
+     "purity": 0.271523178807947,
+     "mi_contrib": 0.014332990348642096
+    },
+    {
+     "symbol": 61,
+     "use": 0.044,
+     "top_class": 0,
+     "purity": 0.33636363636363636,
+     "mi_contrib": 0.03263815187299141
+    },
+    {
+     "symbol": 70,
+     "use": 0.0845,
+     "top_class": 2,
+     "purity": 0.2118343195266272,
+     "mi_contrib": 0.024581316963277818
+    },
+    {
+     "symbol": 75,
+     "use": 0.0472,
+     "top_class": 0,
+     "purity": 0.20127118644067796,
+     "mi_contrib": 0.0094755501152064
+    },
+    {
+     "symbol": 87,
+     "use": 0.0551,
+     "top_class": 9,
+     "purity": 0.27404718693284935,
+     "mi_contrib": 0.024905934393147044
+    },
+    {
+     "symbol": 95,
+     "use": 0.071,
+     "top_class": 6,
+     "purity": 0.3154929577464789,
+     "mi_contrib": 0.036871274416330466
+    },
+    {
+     "symbol": 96,
+     "use": 0.0338,
+     "top_class": 4,
+     "purity": 0.13313609467455623,
+     "mi_contrib": 0.0033099958550652686
+    },
+    {
+     "symbol": 97,
+     "use": 0.075,
+     "top_class": 7,
+     "purity": 0.19066666666666668,
+     "mi_contrib": 0.021859521122327006
+    },
+    {
+     "symbol": 113,
+     "use": 0.0008,
+     "top_class": 9,
+     "purity": 0.375,
+     "mi_contrib": 0.0009330312261262368
+    },
+    {
+     "symbol": 115,
+     "use": 0.038,
+     "top_class": 0,
+     "purity": 0.33421052631578946,
+     "mi_contrib": 0.02101962863055526
+    },
+    {
+     "symbol": 116,
+     "use": 0.0111,
+     "top_class": 4,
+     "purity": 0.27927927927927926,
+     "mi_contrib": 0.00765326380428292
+    },
+    {
+     "symbol": 119,
+     "use": 0.0048,
+     "top_class": 7,
+     "purity": 0.2708333333333333,
+     "mi_contrib": 0.003337038026774281
+    },
+    {
+     "symbol": 124,
+     "use": 0.048,
+     "top_class": 2,
+     "purity": 0.15625,
+     "mi_contrib": 0.007051035693620537
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.5854,
+    "agree_all": 0.5854,
+    "decoded_symbols_in_use": 20
+   },
+   "probe": {
+    "linear_acc": 0.4048999845981598,
+    "wd": 0.001
+   },
+   "effective_rank": 28.590576171875,
+   "total_variance": 50.542871350837416,
+   "metrics_csv": {
+    "test_acc": 0.10443376068376069,
+    "used": 21.0,
+    "exp_H": 17.716460248875503
+   }
+  },
+  "60": {
+   "epoch": 60,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.10787259615384616,
+    "full": 0.034755608974358976,
+    "crop": 0.09819043803418803
+   },
+   "used": 21,
+   "entropy_bits": 4.258203884222909,
+   "effective_vocabulary": 19.135820865495,
+   "memory_format_flip": 0.0004,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.3202,
+     "view_pair_agreement": 0.22106666666666666,
+     "view_ari": 0.034097832040661885
+    },
+    "crop": {
+     "agree_with_reference": 0.71985,
+     "view_pair_agreement": 0.6913833333333335,
+     "view_ari": 0.48297583191604715
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.33589697708562577,
+    "mean_r": 0.049498996339163326,
+    "mean_g": 0.050291977901898065,
+    "mean_b": 0.2576208632368244,
+    "brightness": 0.03801295042431221,
+    "contrast": 0.06030761642309584,
+    "saturation": 0.5409929974346629,
+    "edges": 0.03304654241887152,
+    "top_minus_bottom": 0.04261065334895413,
+    "left_minus_right": 0.003980325585911895
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0848,
+     "top_class": 8,
+     "purity": 0.2028301886792453,
+     "mi_contrib": 0.028843845834510665
+    },
+    {
+     "symbol": 24,
+     "use": 0.0221,
+     "top_class": 8,
+     "purity": 0.2398190045248869,
+     "mi_contrib": 0.009016621042721211
+    },
+    {
+     "symbol": 42,
+     "use": 0.0209,
+     "top_class": 3,
+     "purity": 0.22966507177033493,
+     "mi_contrib": 0.006211807429648658
+    },
+    {
+     "symbol": 43,
+     "use": 0.0373,
+     "top_class": 1,
+     "purity": 0.2546916890080429,
+     "mi_contrib": 0.014589826873367915
+    },
+    {
+     "symbol": 48,
+     "use": 0.0421,
+     "top_class": 6,
+     "purity": 0.27790973871733965,
+     "mi_contrib": 0.02210866043400577
+    },
+    {
+     "symbol": 49,
+     "use": 0.0218,
+     "top_class": 9,
+     "purity": 0.3486238532110092,
+     "mi_contrib": 0.019219401739658356
+    },
+    {
+     "symbol": 52,
+     "use": 0.0613,
+     "top_class": 0,
+     "purity": 0.367047308319739,
+     "mi_contrib": 0.05536417126714191
+    },
+    {
+     "symbol": 53,
+     "use": 0.0328,
+     "top_class": 3,
+     "purity": 0.2347560975609756,
+     "mi_contrib": 0.00550664322606498
+    },
+    {
+     "symbol": 58,
+     "use": 0.0242,
+     "top_class": 5,
+     "purity": 0.23553719008264462,
+     "mi_contrib": 0.010635897769758186
+    },
+    {
+     "symbol": 61,
+     "use": 0.0642,
+     "top_class": 8,
+     "purity": 0.16510903426791276,
+     "mi_contrib": 0.01415488242232301
+    },
+    {
+     "symbol": 70,
+     "use": 0.0611,
+     "top_class": 3,
+     "purity": 0.18166939443535188,
+     "mi_contrib": 0.03236982498529327
+    },
+    {
+     "symbol": 75,
+     "use": 0.0616,
+     "top_class": 9,
+     "purity": 0.16883116883116883,
+     "mi_contrib": 0.015226845228876894
+    },
+    {
+     "symbol": 87,
+     "use": 0.075,
+     "top_class": 6,
+     "purity": 0.24266666666666667,
+     "mi_contrib": 0.016495265580667023
+    },
+    {
+     "symbol": 95,
+     "use": 0.0742,
+     "top_class": 4,
+     "purity": 0.28975741239892183,
+     "mi_contrib": 0.0390067159222187
+    },
+    {
+     "symbol": 96,
+     "use": 0.0719,
+     "top_class": 2,
+     "purity": 0.18497913769123783,
+     "mi_contrib": 0.014860920224146684
+    },
+    {
+     "symbol": 97,
+     "use": 0.0683,
+     "top_class": 3,
+     "purity": 0.1595900439238653,
+     "mi_contrib": 0.003353331645536218
+    },
+    {
+     "symbol": 113,
+     "use": 0.0259,
+     "top_class": 0,
+     "purity": 0.23552123552123552,
+     "mi_contrib": 0.005110374062735393
+    },
+    {
+     "symbol": 115,
+     "use": 0.0483,
+     "top_class": 0,
+     "purity": 0.23395445134575568,
+     "mi_contrib": 0.012270677328835286
+    },
+    {
+     "symbol": 116,
+     "use": 0.0376,
+     "top_class": 2,
+     "purity": 0.15691489361702127,
+     "mi_contrib": 0.0035571147257277298
+    },
+    {
+     "symbol": 119,
+     "use": 0.0348,
+     "top_class": 6,
+     "purity": 0.25,
+     "mi_contrib": 0.015914962987623665
+    },
+    {
+     "symbol": 124,
+     "use": 0.0298,
+     "top_class": 8,
+     "purity": 0.22483221476510068,
+     "mi_contrib": 0.005204326502598157
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4748,
+    "agree_all": 0.4748,
+    "decoded_symbols_in_use": 20
+   },
+   "probe": {
+    "linear_acc": 0.38819998502731323,
+    "wd": 0.001
+   },
+   "effective_rank": 25.197946548461914,
+   "total_variance": 41.27752235316357,
+   "metrics_csv": {
+    "test_acc": 0.10790598290598291,
+    "used": 21.0,
+    "exp_H": 19.136047831929822
+   }
+  },
+  "75": {
+   "epoch": 75,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.10099492521367522,
+    "full": 0.032184829059829057,
+    "crop": 0.09371661324786325
+   },
+   "used": 21,
+   "entropy_bits": 4.136210961777295,
+   "effective_vocabulary": 17.584238593565757,
+   "memory_format_flip": 0.0005,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.32485,
+     "view_pair_agreement": 0.2465833333333333,
+     "view_ari": 0.04700728144403361
+    },
+    "crop": {
+     "agree_with_reference": 0.7243,
+     "view_pair_agreement": 0.6941499999999999,
+     "view_ari": 0.5013764732750141
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.32924643223583694,
+    "mean_r": 0.05268050923367165,
+    "mean_g": 0.03658433476318089,
+    "mean_b": 0.20757173292978076,
+    "brightness": 0.030637580926168043,
+    "contrast": 0.06288199751232158,
+    "saturation": 0.48836895809533476,
+    "edges": 0.022192385762355233,
+    "top_minus_bottom": 0.043126261974241756,
+    "left_minus_right": 0.004809687075008535
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0603,
+     "top_class": 6,
+     "purity": 0.35323383084577115,
+     "mi_contrib": 0.04121915155452465
+    },
+    {
+     "symbol": 24,
+     "use": 0.0393,
+     "top_class": 7,
+     "purity": 0.19083969465648856,
+     "mi_contrib": 0.007727657543784862
+    },
+    {
+     "symbol": 42,
+     "use": 0.0703,
+     "top_class": 4,
+     "purity": 0.20483641536273114,
+     "mi_contrib": 0.027759019377885236
+    },
+    {
+     "symbol": 43,
+     "use": 0.0187,
+     "top_class": 6,
+     "purity": 0.24598930481283424,
+     "mi_contrib": 0.0073408532920492394
+    },
+    {
+     "symbol": 48,
+     "use": 0.0583,
+     "top_class": 6,
+     "purity": 0.23499142367066894,
+     "mi_contrib": 0.03151500762484871
+    },
+    {
+     "symbol": 49,
+     "use": 0.0443,
+     "top_class": 5,
+     "purity": 0.16027088036117382,
+     "mi_contrib": 0.005117019400547573
+    },
+    {
+     "symbol": 52,
+     "use": 0.0117,
+     "top_class": 7,
+     "purity": 0.18803418803418803,
+     "mi_contrib": 0.0013428767775165579
+    },
+    {
+     "symbol": 53,
+     "use": 0.0779,
+     "top_class": 0,
+     "purity": 0.1668806161745828,
+     "mi_contrib": 0.01153033225338752
+    },
+    {
+     "symbol": 58,
+     "use": 0.0263,
+     "top_class": 9,
+     "purity": 0.13688212927756654,
+     "mi_contrib": 0.00113373110556568
+    },
+    {
+     "symbol": 61,
+     "use": 0.0353,
+     "top_class": 8,
+     "purity": 0.3597733711048159,
+     "mi_contrib": 0.027428020470117505
+    },
+    {
+     "symbol": 70,
+     "use": 0.0321,
+     "top_class": 7,
+     "purity": 0.2087227414330218,
+     "mi_contrib": 0.010384111091325001
+    },
+    {
+     "symbol": 75,
+     "use": 0.0774,
+     "top_class": 4,
+     "purity": 0.26098191214470284,
+     "mi_contrib": 0.029585159614612527
+    },
+    {
+     "symbol": 87,
+     "use": 0.0737,
+     "top_class": 3,
+     "purity": 0.18995929443690637,
+     "mi_contrib": 0.00899347233271441
+    },
+    {
+     "symbol": 95,
+     "use": 0.0086,
+     "top_class": 8,
+     "purity": 0.3023255813953488,
+     "mi_contrib": 0.008253862080392024
+    },
+    {
+     "symbol": 96,
+     "use": 0.0515,
+     "top_class": 0,
+     "purity": 0.3048543689320388,
+     "mi_contrib": 0.04022711201245282
+    },
+    {
+     "symbol": 97,
+     "use": 0.0142,
+     "top_class": 3,
+     "purity": 0.24647887323943662,
+     "mi_contrib": 0.006432869998465685
+    },
+    {
+     "symbol": 113,
+     "use": 0.0456,
+     "top_class": 0,
+     "purity": 0.2631578947368421,
+     "mi_contrib": 0.013094022841198276
+    },
+    {
+     "symbol": 115,
+     "use": 0.0188,
+     "top_class": 9,
+     "purity": 0.30319148936170215,
+     "mi_contrib": 0.013212653437785424
+    },
+    {
+     "symbol": 116,
+     "use": 0.0601,
+     "top_class": 1,
+     "purity": 0.18469217970049917,
+     "mi_contrib": 0.00716590656613212
+    },
+    {
+     "symbol": 119,
+     "use": 0.1338,
+     "top_class": 1,
+     "purity": 0.1711509715994021,
+     "mi_contrib": 0.026322402189169904
+    },
+    {
+     "symbol": 124,
+     "use": 0.0418,
+     "top_class": 8,
+     "purity": 0.2894736842105263,
+     "mi_contrib": 0.015863731053274734
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4833,
+    "agree_all": 0.4833,
+    "decoded_symbols_in_use": 20
+   },
+   "probe": {
+    "linear_acc": 0.36959999799728394,
+    "wd": 0.001
+   },
+   "effective_rank": 26.1645450592041,
+   "total_variance": 37.4031406538803,
+   "metrics_csv": {
+    "test_acc": 0.10099492521367522,
+    "used": 21.0,
+    "exp_H": 17.581843596552087
+   }
+  },
+  "76": {
+   "epoch": 76,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.09809027777777778,
+    "full": 0.03225160256410257,
+    "crop": 0.08804086538461539
+   },
+   "used": 21,
+   "entropy_bits": 4.119407104214757,
+   "effective_vocabulary": 17.380613525312203,
+   "memory_format_flip": 0.0004,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.32375,
+     "view_pair_agreement": 0.23080000000000003,
+     "view_ari": 0.040733169454624935
+    },
+    "crop": {
+     "agree_with_reference": 0.731225,
+     "view_pair_agreement": 0.69775,
+     "view_ari": 0.5317214451176926
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.26727030113772654,
+    "mean_r": 0.04795926664783048,
+    "mean_g": 0.022046573234802427,
+    "mean_b": 0.17263329501923547,
+    "brightness": 0.019985885495472946,
+    "contrast": 0.05272529970520957,
+    "saturation": 0.4505346819094372,
+    "edges": 0.023611457848546732,
+    "top_minus_bottom": 0.033383519562265936,
+    "left_minus_right": 0.004659401128921737
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0722,
+     "top_class": 6,
+     "purity": 0.29778393351800553,
+     "mi_contrib": 0.022726044220133138
+    },
+    {
+     "symbol": 24,
+     "use": 0.0216,
+     "top_class": 7,
+     "purity": 0.3333333333333333,
+     "mi_contrib": 0.008767790787405248
+    },
+    {
+     "symbol": 42,
+     "use": 0.1426,
+     "top_class": 3,
+     "purity": 0.1640953716690042,
+     "mi_contrib": 0.0064961982731459415
+    },
+    {
+     "symbol": 43,
+     "use": 0.0291,
+     "top_class": 6,
+     "purity": 0.23024054982817868,
+     "mi_contrib": 0.0072259403720747305
+    },
+    {
+     "symbol": 48,
+     "use": 0.0296,
+     "top_class": 2,
+     "purity": 0.21621621621621623,
+     "mi_contrib": 0.005670808716979019
+    },
+    {
+     "symbol": 49,
+     "use": 0.0307,
+     "top_class": 4,
+     "purity": 0.3485342019543974,
+     "mi_contrib": 0.020921091258318786
+    },
+    {
+     "symbol": 52,
+     "use": 0.0179,
+     "top_class": 0,
+     "purity": 0.25139664804469275,
+     "mi_contrib": 0.009979752545451604
+    },
+    {
+     "symbol": 53,
+     "use": 0.0287,
+     "top_class": 8,
+     "purity": 0.23693379790940766,
+     "mi_contrib": 0.009351380327720506
+    },
+    {
+     "symbol": 58,
+     "use": 0.0153,
+     "top_class": 3,
+     "purity": 0.1895424836601307,
+     "mi_contrib": 0.0024493324491005365
+    },
+    {
+     "symbol": 61,
+     "use": 0.0236,
+     "top_class": 7,
+     "purity": 0.16101694915254236,
+     "mi_contrib": 0.0024127347389375038
+    },
+    {
+     "symbol": 70,
+     "use": 0.0657,
+     "top_class": 5,
+     "purity": 0.2009132420091324,
+     "mi_contrib": 0.022250034425046056
+    },
+    {
+     "symbol": 75,
+     "use": 0.0679,
+     "top_class": 4,
+     "purity": 0.30338733431516934,
+     "mi_contrib": 0.04135628524869063
+    },
+    {
+     "symbol": 87,
+     "use": 0.013,
+     "top_class": 6,
+     "purity": 0.2230769230769231,
+     "mi_contrib": 0.003384735826393502
+    },
+    {
+     "symbol": 95,
+     "use": 0.0669,
+     "top_class": 0,
+     "purity": 0.24514200298953662,
+     "mi_contrib": 0.03886920533484404
+    },
+    {
+     "symbol": 96,
+     "use": 0.0398,
+     "top_class": 9,
+     "purity": 0.19597989949748743,
+     "mi_contrib": 0.012224497847161498
+    },
+    {
+     "symbol": 97,
+     "use": 0.0278,
+     "top_class": 3,
+     "purity": 0.20503597122302158,
+     "mi_contrib": 0.005143478133331212
+    },
+    {
+     "symbol": 113,
+     "use": 0.0545,
+     "top_class": 0,
+     "purity": 0.25137614678899084,
+     "mi_contrib": 0.014886605748821563
+    },
+    {
+     "symbol": 115,
+     "use": 0.0714,
+     "top_class": 9,
+     "purity": 0.2927170868347339,
+     "mi_contrib": 0.029724813064277676
+    },
+    {
+     "symbol": 116,
+     "use": 0.0814,
+     "top_class": 2,
+     "purity": 0.16339066339066338,
+     "mi_contrib": 0.006291324667834396
+    },
+    {
+     "symbol": 119,
+     "use": 0.0756,
+     "top_class": 3,
+     "purity": 0.167989417989418,
+     "mi_contrib": 0.007602420508401934
+    },
+    {
+     "symbol": 124,
+     "use": 0.0247,
+     "top_class": 4,
+     "purity": 0.15789473684210525,
+     "mi_contrib": 0.0024690527145645393
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4601,
+    "agree_all": 0.4601,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.36959999799728394,
+    "wd": 0.001
+   },
+   "effective_rank": 28.021299362182617,
+   "total_variance": 37.974588580126785,
+   "metrics_csv": {}
+  },
+  "90": {
+   "epoch": 90,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.0993255876068376,
+    "full": 0.034555288461538464,
+    "crop": 0.08567040598290598
+   },
+   "used": 21,
+   "entropy_bits": 4.230231810876087,
+   "effective_vocabulary": 18.768374630147242,
+   "memory_format_flip": 0.0007,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.305575,
+     "view_pair_agreement": 0.23631666666666665,
+     "view_ari": 0.045965695452798216
+    },
+    "crop": {
+     "agree_with_reference": 0.695775,
+     "view_pair_agreement": 0.6592333333333332,
+     "view_ari": 0.4509725226691363
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.28667306297578266,
+    "mean_r": 0.04631389545770826,
+    "mean_g": 0.02693839357741232,
+    "mean_b": 0.17203831689999696,
+    "brightness": 0.018931778569993823,
+    "contrast": 0.03602301163478333,
+    "saturation": 0.35275287865885546,
+    "edges": 0.01787973489189587,
+    "top_minus_bottom": 0.03659971716174955,
+    "left_minus_right": 0.0017285423331304065
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0549,
+     "top_class": 9,
+     "purity": 0.23861566484517305,
+     "mi_contrib": 0.01553288182716057
+    },
+    {
+     "symbol": 24,
+     "use": 0.0523,
+     "top_class": 6,
+     "purity": 0.21414913957934992,
+     "mi_contrib": 0.017834503939040527
+    },
+    {
+     "symbol": 42,
+     "use": 0.0555,
+     "top_class": 4,
+     "purity": 0.2756756756756757,
+     "mi_contrib": 0.027656746030142624
+    },
+    {
+     "symbol": 43,
+     "use": 0.034,
+     "top_class": 0,
+     "purity": 0.21764705882352942,
+     "mi_contrib": 0.007071127401654182
+    },
+    {
+     "symbol": 48,
+     "use": 0.075,
+     "top_class": 0,
+     "purity": 0.288,
+     "mi_contrib": 0.039369616114227624
+    },
+    {
+     "symbol": 49,
+     "use": 0.0435,
+     "top_class": 4,
+     "purity": 0.2413793103448276,
+     "mi_contrib": 0.018124475051651805
+    },
+    {
+     "symbol": 52,
+     "use": 0.0638,
+     "top_class": 8,
+     "purity": 0.2006269592476489,
+     "mi_contrib": 0.021284194347158635
+    },
+    {
+     "symbol": 53,
+     "use": 0.0963,
+     "top_class": 6,
+     "purity": 0.26375908618899274,
+     "mi_contrib": 0.02984164611379775
+    },
+    {
+     "symbol": 58,
+     "use": 0.071,
+     "top_class": 2,
+     "purity": 0.16901408450704225,
+     "mi_contrib": 0.014319699705771982
+    },
+    {
+     "symbol": 61,
+     "use": 0.0093,
+     "top_class": 5,
+     "purity": 0.21505376344086022,
+     "mi_contrib": 0.001963627255739129
+    },
+    {
+     "symbol": 70,
+     "use": 0.0279,
+     "top_class": 6,
+     "purity": 0.2724014336917563,
+     "mi_contrib": 0.010514620420464667
+    },
+    {
+     "symbol": 75,
+     "use": 0.0579,
+     "top_class": 5,
+     "purity": 0.18998272884283246,
+     "mi_contrib": 0.0070565249349103165
+    },
+    {
+     "symbol": 87,
+     "use": 0.0361,
+     "top_class": 3,
+     "purity": 0.14681440443213298,
+     "mi_contrib": 0.001580811800297523
+    },
+    {
+     "symbol": 95,
+     "use": 0.0225,
+     "top_class": 9,
+     "purity": 0.24888888888888888,
+     "mi_contrib": 0.00958193610191913
+    },
+    {
+     "symbol": 96,
+     "use": 0.0318,
+     "top_class": 8,
+     "purity": 0.1918238993710692,
+     "mi_contrib": 0.006590370987278117
+    },
+    {
+     "symbol": 97,
+     "use": 0.0308,
+     "top_class": 5,
+     "purity": 0.18181818181818182,
+     "mi_contrib": 0.007788468950942355
+    },
+    {
+     "symbol": 113,
+     "use": 0.0389,
+     "top_class": 6,
+     "purity": 0.22879177377892032,
+     "mi_contrib": 0.020842017729990323
+    },
+    {
+     "symbol": 115,
+     "use": 0.0319,
+     "top_class": 8,
+     "purity": 0.21003134796238246,
+     "mi_contrib": 0.010044137961910504
+    },
+    {
+     "symbol": 116,
+     "use": 0.0172,
+     "top_class": 1,
+     "purity": 0.23255813953488372,
+     "mi_contrib": 0.0030776420340510504
+    },
+    {
+     "symbol": 119,
+     "use": 0.0691,
+     "top_class": 0,
+     "purity": 0.2272069464544139,
+     "mi_contrib": 0.01870903226182961
+    },
+    {
+     "symbol": 124,
+     "use": 0.0803,
+     "top_class": 9,
+     "purity": 0.15442092154420922,
+     "mi_contrib": 0.011174958926044972
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4815,
+    "agree_all": 0.4815,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.37939998507499695,
+    "wd": 0.001
+   },
+   "effective_rank": 27.648527145385742,
+   "total_variance": 44.92832545531377,
+   "metrics_csv": {
+    "test_acc": 0.09949252136752136,
+    "used": 21.0,
+    "exp_H": 18.77400690016157
+   }
+  },
+  "98": {
+   "epoch": 98,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.09568643162393162,
+    "full": 0.03205128205128205,
+    "crop": 0.08627136752136752
+   },
+   "used": 21,
+   "entropy_bits": 4.24776009901454,
+   "effective_vocabulary": 18.99779531397141,
+   "memory_format_flip": 0.0008,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.288175,
+     "view_pair_agreement": 0.23375,
+     "view_ari": 0.04367079614153912
+    },
+    "crop": {
+     "agree_with_reference": 0.62885,
+     "view_pair_agreement": 0.6002833333333334,
+     "view_ari": 0.3838341865895776
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.25605390118637866,
+    "mean_r": 0.03548669296774804,
+    "mean_g": 0.025994121957449094,
+    "mean_b": 0.15141967936664477,
+    "brightness": 0.020071623641877635,
+    "contrast": 0.03137247946570366,
+    "saturation": 0.3034388380019699,
+    "edges": 0.015060827152619673,
+    "top_minus_bottom": 0.030089867124675138,
+    "left_minus_right": 0.002425800134055637
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0352,
+     "top_class": 9,
+     "purity": 0.2215909090909091,
+     "mi_contrib": 0.010508061033535106
+    },
+    {
+     "symbol": 24,
+     "use": 0.0316,
+     "top_class": 5,
+     "purity": 0.21835443037974683,
+     "mi_contrib": 0.011678831888414455
+    },
+    {
+     "symbol": 42,
+     "use": 0.0703,
+     "top_class": 4,
+     "purity": 0.25889046941678523,
+     "mi_contrib": 0.03290373158584943
+    },
+    {
+     "symbol": 43,
+     "use": 0.0787,
+     "top_class": 8,
+     "purity": 0.1588310038119441,
+     "mi_contrib": 0.005107379956460723
+    },
+    {
+     "symbol": 48,
+     "use": 0.0258,
+     "top_class": 8,
+     "purity": 0.3178294573643411,
+     "mi_contrib": 0.016815055857554717
+    },
+    {
+     "symbol": 49,
+     "use": 0.0406,
+     "top_class": 2,
+     "purity": 0.20689655172413793,
+     "mi_contrib": 0.011770161129013865
+    },
+    {
+     "symbol": 52,
+     "use": 0.0442,
+     "top_class": 8,
+     "purity": 0.22624434389140272,
+     "mi_contrib": 0.018118968694603232
+    },
+    {
+     "symbol": 53,
+     "use": 0.057,
+     "top_class": 6,
+     "purity": 0.21578947368421053,
+     "mi_contrib": 0.006357266081263809
+    },
+    {
+     "symbol": 58,
+     "use": 0.057,
+     "top_class": 6,
+     "purity": 0.19824561403508772,
+     "mi_contrib": 0.014873793724160336
+    },
+    {
+     "symbol": 61,
+     "use": 0.0552,
+     "top_class": 0,
+     "purity": 0.19021739130434784,
+     "mi_contrib": 0.005122221723867772
+    },
+    {
+     "symbol": 70,
+     "use": 0.0417,
+     "top_class": 6,
+     "purity": 0.23501199040767387,
+     "mi_contrib": 0.01575807047057691
+    },
+    {
+     "symbol": 75,
+     "use": 0.0229,
+     "top_class": 3,
+     "purity": 0.17903930131004367,
+     "mi_contrib": 0.003727999524222317
+    },
+    {
+     "symbol": 87,
+     "use": 0.061,
+     "top_class": 3,
+     "purity": 0.16721311475409836,
+     "mi_contrib": 0.004195501277327798
+    },
+    {
+     "symbol": 95,
+     "use": 0.0288,
+     "top_class": 9,
+     "purity": 0.3333333333333333,
+     "mi_contrib": 0.018668078426238823
+    },
+    {
+     "symbol": 96,
+     "use": 0.0114,
+     "top_class": 8,
+     "purity": 0.19298245614035087,
+     "mi_contrib": 0.0022308277809741425
+    },
+    {
+     "symbol": 97,
+     "use": 0.0386,
+     "top_class": 7,
+     "purity": 0.18393782383419688,
+     "mi_contrib": 0.010644712916489323
+    },
+    {
+     "symbol": 113,
+     "use": 0.0533,
+     "top_class": 3,
+     "purity": 0.21951219512195122,
+     "mi_contrib": 0.02829247743120924
+    },
+    {
+     "symbol": 115,
+     "use": 0.0183,
+     "top_class": 9,
+     "purity": 0.2185792349726776,
+     "mi_contrib": 0.00472380093431321
+    },
+    {
+     "symbol": 116,
+     "use": 0.0561,
+     "top_class": 1,
+     "purity": 0.17290552584670232,
+     "mi_contrib": 0.008012020980450037
+    },
+    {
+     "symbol": 119,
+     "use": 0.0847,
+     "top_class": 0,
+     "purity": 0.26210153482880755,
+     "mi_contrib": 0.029345478134278284
+    },
+    {
+     "symbol": 124,
+     "use": 0.0876,
+     "top_class": 1,
+     "purity": 0.1461187214611872,
+     "mi_contrib": 0.009931228104724932
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4227,
+    "agree_all": 0.4227,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.375,
+    "wd": 0.001
+   },
+   "effective_rank": 28.800357818603516,
+   "total_variance": 43.48969923164283,
+   "metrics_csv": {}
+  },
+  "99": {
+   "epoch": 99,
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.09428418803418803,
+    "full": 0.03125,
+    "crop": 0.08924278846153846
+   },
+   "used": 21,
+   "entropy_bits": 4.265244515541327,
+   "effective_vocabulary": 19.229435622119045,
+   "memory_format_flip": 0.0013,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.2661,
+     "view_pair_agreement": 0.21846666666666667,
+     "view_ari": 0.03443722816530282
+    },
+    "crop": {
+     "agree_with_reference": 0.610325,
+     "view_pair_agreement": 0.5811000000000001,
+     "view_ari": 0.38478326526278794
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.25344373900104783,
+    "mean_r": 0.042587978547838246,
+    "mean_g": 0.026692085080286598,
+    "mean_b": 0.1605656066482628,
+    "brightness": 0.01826241515478355,
+    "contrast": 0.03503942133206251,
+    "saturation": 0.3019712132097993,
+    "edges": 0.02075892600280754,
+    "top_minus_bottom": 0.031206525439645725,
+    "left_minus_right": 0.003063315279080195
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.028,
+     "top_class": 9,
+     "purity": 0.16428571428571428,
+     "mi_contrib": 0.004225328291892138
+    },
+    {
+     "symbol": 24,
+     "use": 0.078,
+     "top_class": 7,
+     "purity": 0.19743589743589743,
+     "mi_contrib": 0.019927558475421516
+    },
+    {
+     "symbol": 42,
+     "use": 0.0312,
+     "top_class": 4,
+     "purity": 0.26282051282051283,
+     "mi_contrib": 0.013485920225343572
+    },
+    {
+     "symbol": 43,
+     "use": 0.0489,
+     "top_class": 8,
+     "purity": 0.17177914110429449,
+     "mi_contrib": 0.005559752301095144
+    },
+    {
+     "symbol": 48,
+     "use": 0.0405,
+     "top_class": 0,
+     "purity": 0.34074074074074073,
+     "mi_contrib": 0.03602788967964443
+    },
+    {
+     "symbol": 49,
+     "use": 0.0531,
+     "top_class": 7,
+     "purity": 0.1977401129943503,
+     "mi_contrib": 0.014919609842876345
+    },
+    {
+     "symbol": 52,
+     "use": 0.0376,
+     "top_class": 1,
+     "purity": 0.22340425531914893,
+     "mi_contrib": 0.01812863576152317
+    },
+    {
+     "symbol": 53,
+     "use": 0.107,
+     "top_class": 6,
+     "purity": 0.2523364485981308,
+     "mi_contrib": 0.02489879701401804
+    },
+    {
+     "symbol": 58,
+     "use": 0.0431,
+     "top_class": 5,
+     "purity": 0.16473317865429235,
+     "mi_contrib": 0.009390717445007595
+    },
+    {
+     "symbol": 61,
+     "use": 0.0747,
+     "top_class": 0,
+     "purity": 0.16733601070950468,
+     "mi_contrib": 0.004930838209814558
+    },
+    {
+     "symbol": 70,
+     "use": 0.0446,
+     "top_class": 6,
+     "purity": 0.25112107623318386,
+     "mi_contrib": 0.021897094647770506
+    },
+    {
+     "symbol": 75,
+     "use": 0.0412,
+     "top_class": 3,
+     "purity": 0.16019417475728157,
+     "mi_contrib": 0.004251793207627337
+    },
+    {
+     "symbol": 87,
+     "use": 0.0507,
+     "top_class": 3,
+     "purity": 0.19723865877712032,
+     "mi_contrib": 0.005312234690061926
+    },
+    {
+     "symbol": 95,
+     "use": 0.0623,
+     "top_class": 9,
+     "purity": 0.27447833065810595,
+     "mi_contrib": 0.02973658617774181
+    },
+    {
+     "symbol": 96,
+     "use": 0.0765,
+     "top_class": 9,
+     "purity": 0.13856209150326798,
+     "mi_contrib": 0.004720040399266199
+    },
+    {
+     "symbol": 97,
+     "use": 0.0372,
+     "top_class": 5,
+     "purity": 0.20430107526881722,
+     "mi_contrib": 0.006475473199615194
+    },
+    {
+     "symbol": 113,
+     "use": 0.0204,
+     "top_class": 3,
+     "purity": 0.25,
+     "mi_contrib": 0.011791893407204402
+    },
+    {
+     "symbol": 115,
+     "use": 0.0234,
+     "top_class": 8,
+     "purity": 0.20512820512820512,
+     "mi_contrib": 0.006534900672156385
+    },
+    {
+     "symbol": 116,
+     "use": 0.0381,
+     "top_class": 1,
+     "purity": 0.2047244094488189,
+     "mi_contrib": 0.00850708223752892
+    },
+    {
+     "symbol": 119,
+     "use": 0.0301,
+     "top_class": 1,
+     "purity": 0.2059800664451827,
+     "mi_contrib": 0.008238682367159269
+    },
+    {
+     "symbol": 124,
+     "use": 0.0334,
+     "top_class": 1,
+     "purity": 0.19161676646706588,
+     "mi_contrib": 0.007472672115968117
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4913,
+    "agree_all": 0.4913,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.37369999289512634,
+    "wd": 0.001
+   },
+   "effective_rank": 28.75425910949707,
+   "total_variance": 43.26707414255603,
+   "metrics_csv": {}
+  },
+  "final": {
+   "epoch": "final",
+   "mode": "discrete",
+   "vocab": 128,
+   "game_acc": {
+    "clean": 0.1016292735042735,
+    "full": 0.032552083333333336,
+    "crop": 0.0921474358974359
+   },
+   "used": 21,
+   "entropy_bits": 4.367758310002644,
+   "effective_vocabulary": 20.645540877337975,
+   "memory_format_flip": 0.001,
+   "used_channels_last": 21,
+   "augmentation": {
+    "full": {
+     "agree_with_reference": 0.243125,
+     "view_pair_agreement": 0.19000000000000003,
+     "view_ari": 0.027121946341079336
+    },
+    "crop": {
+     "agree_with_reference": 0.56635,
+     "view_pair_agreement": 0.5342833333333333,
+     "view_ari": 0.2897881959017345
+    }
+   },
+   "excess_mi_bits": {
+    "class": 0.2657197030259843,
+    "mean_r": 0.03666276224637842,
+    "mean_g": 0.02723214396902001,
+    "mean_b": 0.16104739917269076,
+    "brightness": 0.020016150607571545,
+    "contrast": 0.03499552908418369,
+    "saturation": 0.29261864408872545,
+    "edges": 0.019728101692679495,
+    "top_minus_bottom": 0.033573603722755,
+    "left_minus_right": 0.002441090482417847
+   },
+   "per_symbol": [
+    {
+     "symbol": 23,
+     "use": 0.0441,
+     "top_class": 9,
+     "purity": 0.17687074829931973,
+     "mi_contrib": 0.00931228294064344
+    },
+    {
+     "symbol": 24,
+     "use": 0.0546,
+     "top_class": 5,
+     "purity": 0.1813186813186813,
+     "mi_contrib": 0.01662501896438016
+    },
+    {
+     "symbol": 42,
+     "use": 0.0477,
+     "top_class": 4,
+     "purity": 0.2578616352201258,
+     "mi_contrib": 0.02158782789717029
+    },
+    {
+     "symbol": 43,
+     "use": 0.0418,
+     "top_class": 8,
+     "purity": 0.1674641148325359,
+     "mi_contrib": 0.0034256842002657224
+    },
+    {
+     "symbol": 48,
+     "use": 0.04,
+     "top_class": 0,
+     "purity": 0.3175,
+     "mi_contrib": 0.03411612412467732
+    },
+    {
+     "symbol": 49,
+     "use": 0.0406,
+     "top_class": 7,
+     "purity": 0.19704433497536947,
+     "mi_contrib": 0.012526015301939591
+    },
+    {
+     "symbol": 52,
+     "use": 0.0513,
+     "top_class": 8,
+     "purity": 0.21637426900584794,
+     "mi_contrib": 0.02405308867721169
+    },
+    {
+     "symbol": 53,
+     "use": 0.0603,
+     "top_class": 6,
+     "purity": 0.2537313432835821,
+     "mi_contrib": 0.012870671013199601
+    },
+    {
+     "symbol": 58,
+     "use": 0.0606,
+     "top_class": 2,
+     "purity": 0.15676567656765678,
+     "mi_contrib": 0.010313945779068417
+    },
+    {
+     "symbol": 61,
+     "use": 0.0662,
+     "top_class": 0,
+     "purity": 0.16314199395770393,
+     "mi_contrib": 0.003490241639801318
+    },
+    {
+     "symbol": 70,
+     "use": 0.0525,
+     "top_class": 6,
+     "purity": 0.26857142857142857,
+     "mi_contrib": 0.026834567795985368
+    },
+    {
+     "symbol": 75,
+     "use": 0.0406,
+     "top_class": 5,
+     "purity": 0.16502463054187191,
+     "mi_contrib": 0.004263231195847164
+    },
+    {
+     "symbol": 87,
+     "use": 0.044,
+     "top_class": 3,
+     "purity": 0.16818181818181818,
+     "mi_contrib": 0.0038158037252015386
+    },
+    {
+     "symbol": 95,
+     "use": 0.0448,
+     "top_class": 9,
+     "purity": 0.29910714285714285,
+     "mi_contrib": 0.02645699430956303
+    },
+    {
+     "symbol": 96,
+     "use": 0.0397,
+     "top_class": 8,
+     "purity": 0.14357682619647355,
+     "mi_contrib": 0.0023926608620753447
+    },
+    {
+     "symbol": 97,
+     "use": 0.0432,
+     "top_class": 5,
+     "purity": 0.18287037037037038,
+     "mi_contrib": 0.007242542190403319
+    },
+    {
+     "symbol": 113,
+     "use": 0.0435,
+     "top_class": 3,
+     "purity": 0.2160919540229885,
+     "mi_contrib": 0.02360835347928662
+    },
+    {
+     "symbol": 115,
+     "use": 0.0295,
+     "top_class": 7,
+     "purity": 0.1694915254237288,
+     "mi_contrib": 0.0042286672976424265
+    },
+    {
+     "symbol": 116,
+     "use": 0.0467,
+     "top_class": 1,
+     "purity": 0.20342612419700215,
+     "mi_contrib": 0.007850856108505999
+    },
+    {
+     "symbol": 119,
+     "use": 0.0626,
+     "top_class": 0,
+     "purity": 0.2124600638977636,
+     "mi_contrib": 0.015901628811745592
+    },
+    {
+     "symbol": 124,
+     "use": 0.0457,
+     "top_class": 9,
+     "purity": 0.15536105032822758,
+     "mi_contrib": 0.007367253555809382
+    }
+   ],
+   "receiver": {
+    "agree_in_use": 0.4735,
+    "agree_all": 0.4735,
+    "decoded_symbols_in_use": 21
+   },
+   "probe": {
+    "linear_acc": 0.374099999666214,
+    "wd": 0.001
+   },
+   "effective_rank": 28.826627731323242,
+   "total_variance": 44.00808192041018,
+   "metrics_csv": {
+    "test_acc": 0.10146233974358974,
+    "used": 21.0,
+    "exp_H": 20.644554110028025
+   }
+  }
+ },
+ "to_reference": {
+  "0": {
+   "ari": 0.0008031508669253141,
+   "vi_bits": 4.8612641999691775,
+   "matched_agreement": 0.0688,
+   "literal_agreement": 0.0411,
+   "receiver_ari": 0.0,
+   "receiver_literal": 0.0595,
+   "cka": 0.019869341377601185,
+   "knn10_overlap": 0.006920000072568655,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.02314847359875173,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "4": {
+   "ari": 0.08744175149863559,
+   "vi_bits": 6.647709397057358,
+   "matched_agreement": 0.2,
+   "literal_agreement": 0.0283,
+   "receiver_ari": 0.14391615471030567,
+   "receiver_literal": 0.0277,
+   "cka": 0.4260612860228106,
+   "knn10_overlap": 0.06210999935865402,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.1750135165186543,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "10": {
+   "ari": 0.11718623507503019,
+   "vi_bits": 6.270058064325523,
+   "matched_agreement": 0.2568,
+   "literal_agreement": 0.0277,
+   "receiver_ari": 0.19296303802479342,
+   "receiver_literal": 0.0454,
+   "cka": 0.48165247345607093,
+   "knn10_overlap": 0.09837999939918518,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.1891841284652983,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "25": {
+   "ari": 0.11848455789704211,
+   "vi_bits": 6.162092875882772,
+   "matched_agreement": 0.2769,
+   "literal_agreement": 0.0458,
+   "receiver_ari": 0.20328284828258186,
+   "receiver_literal": 0.0354,
+   "cka": 0.5306637434018329,
+   "knn10_overlap": 0.16769999265670776,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.21325337104121606,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "26": {
+   "ari": 0.113079252468802,
+   "vi_bits": 6.07657407192109,
+   "matched_agreement": 0.246,
+   "literal_agreement": 0.0503,
+   "receiver_ari": 0.18875219338723934,
+   "receiver_literal": 0.0587,
+   "cka": 0.4960300190793312,
+   "knn10_overlap": 0.1655000001192093,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.20490119774829954,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "40": {
+   "ari": 0.11459982630350594,
+   "vi_bits": 6.262935088353425,
+   "matched_agreement": 0.2567,
+   "literal_agreement": 0.0526,
+   "receiver_ari": 0.17986271177140623,
+   "receiver_literal": 0.0196,
+   "cka": 0.5231545703999254,
+   "knn10_overlap": 0.21964000165462494,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.23389308422345692,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "49": {
+   "ari": 0.09316978667229744,
+   "vi_bits": 6.546492530598497,
+   "matched_agreement": 0.2237,
+   "literal_agreement": 0.0417,
+   "receiver_ari": 0.17411116027864829,
+   "receiver_literal": 0.0269,
+   "cka": 0.5167016514903481,
+   "knn10_overlap": 0.20913000404834747,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.22500526588334285,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "50": {
+   "ari": 0.09142777336739659,
+   "vi_bits": 6.665319120928325,
+   "matched_agreement": 0.2285,
+   "literal_agreement": 0.0337,
+   "receiver_ari": 0.17026669459570595,
+   "receiver_literal": 0.0272,
+   "cka": 0.5165655598242712,
+   "knn10_overlap": 0.20702999830245972,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.2359447427510061,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "51": {
+   "ari": 0.10997121852626686,
+   "vi_bits": 6.177276990206984,
+   "matched_agreement": 0.2557,
+   "literal_agreement": 0.0318,
+   "receiver_ari": 0.18365942638637206,
+   "receiver_literal": 0.03,
+   "cka": 0.5224960923508033,
+   "knn10_overlap": 0.20239000022411346,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.22209186770179046,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "52": {
+   "ari": 0.09133194163175924,
+   "vi_bits": 6.299596989539888,
+   "matched_agreement": 0.2231,
+   "literal_agreement": 0.0425,
+   "receiver_ari": 0.17690511998637623,
+   "receiver_literal": 0.0423,
+   "cka": 0.4908498581285453,
+   "knn10_overlap": 0.16613000631332397,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.19894622038751067,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "55": {
+   "ari": 0.12538024319074373,
+   "vi_bits": 6.026083082012171,
+   "matched_agreement": 0.2841,
+   "literal_agreement": 0.0591,
+   "receiver_ari": 0.2430130481559309,
+   "receiver_literal": 0.0719,
+   "cka": 0.5409426318511177,
+   "knn10_overlap": 0.18764999508857727,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.2162828395332889,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "60": {
+   "ari": 0.12646500891293547,
+   "vi_bits": 6.166686510109566,
+   "matched_agreement": 0.298,
+   "literal_agreement": 0.0369,
+   "receiver_ari": 0.2118660057750602,
+   "receiver_literal": 0.0165,
+   "cka": 0.49885808407798987,
+   "knn10_overlap": 0.17045000195503235,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.2127131951420236,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "75": {
+   "ari": 0.11028853305441481,
+   "vi_bits": 6.201937177994017,
+   "matched_agreement": 0.2527,
+   "literal_agreement": 0.1131,
+   "receiver_ari": 0.2225304858314812,
+   "receiver_literal": 0.1136,
+   "cka": 0.4853585974813783,
+   "knn10_overlap": 0.2316800057888031,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.2020005591312502,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "76": {
+   "ari": 0.10438538592380203,
+   "vi_bits": 6.20205624040141,
+   "matched_agreement": 0.2324,
+   "literal_agreement": 0.0732,
+   "receiver_ari": 0.20239771923116,
+   "receiver_literal": 0.0973,
+   "cka": 0.5098363643284427,
+   "knn10_overlap": 0.2289000004529953,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.21946749893216708,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "90": {
+   "ari": 0.18395476437850786,
+   "vi_bits": 5.745405286963718,
+   "matched_agreement": 0.3917,
+   "literal_agreement": 0.3917,
+   "receiver_ari": 0.5046169838485531,
+   "receiver_literal": 0.6889,
+   "cka": 0.8315790107277358,
+   "knn10_overlap": 0.4578700065612793,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.37701940665411043,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "98": {
+   "ari": 0.4171805797831376,
+   "vi_bits": 3.89765447515121,
+   "matched_agreement": 0.6564,
+   "literal_agreement": 0.6564,
+   "receiver_ari": 0.8820239524557685,
+   "receiver_literal": 0.936,
+   "cka": 0.9906524791322778,
+   "knn10_overlap": 0.8452699780464172,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.7449608540151584,
+   "kmeans_retest_ari": 0.7077321604347386
+  },
+  "99": {
+   "ari": 0.49377529311059,
+   "vi_bits": 3.2705921374177,
+   "matched_agreement": 0.7172,
+   "literal_agreement": 0.7172,
+   "receiver_ari": 0.9329170842646962,
+   "receiver_literal": 0.9646,
+   "cka": 0.9957515091583296,
+   "knn10_overlap": 0.8997600078582764,
+   "kmeans_k": 21,
+   "kmeans_ari": 0.6456550915157951,
+   "kmeans_retest_ari": 0.7077321604347386
+  }
+ },
+ "pipeline_checks": {
+  "probe_final_minus_readouts_points": -0.049999356269836426,
+  "game_clean_minus_metrics_e10": 0.0,
+  "used_channels_last_minus_metrics_e10": 0.0,
+  "game_clean_minus_metrics_e25": 0.00013354700854700807,
+  "used_channels_last_minus_metrics_e25": 0.0,
+  "game_clean_minus_metrics_e40": -6.677350427350404e-05,
+  "used_channels_last_minus_metrics_e40": 0.0,
+  "game_clean_minus_metrics_e50": 0.0002003205128205121,
+  "used_channels_last_minus_metrics_e50": 0.0,
+  "game_clean_minus_metrics_e55": 0.0,
+  "used_channels_last_minus_metrics_e55": 0.0,
+  "game_clean_minus_metrics_e60": -3.338675213675202e-05,
+  "used_channels_last_minus_metrics_e60": 0.0,
+  "game_clean_minus_metrics_e75": 0.0,
+  "used_channels_last_minus_metrics_e75": 0.0,
+  "game_clean_minus_metrics_e90": -0.0001669337606837601,
+  "used_channels_last_minus_metrics_e90": 0.0,
+  "game_clean_minus_metrics_efinal": 0.0001669337606837601,
+  "used_channels_last_minus_metrics_efinal": 0.0
+ },
+ "pipeline_ok": true
+}

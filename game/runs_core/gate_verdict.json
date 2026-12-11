@@ -1,0 +1,138 @@
+{
+ "HA": {
+  "scales": {
+   "raw": {
+    "mean": 12.806663910547892,
+    "lo": 10.423730389574459,
+    "hi": 15.189597431521324,
+    "n": 3,
+    "per_seed": [
+     13.70999813079834,
+     12.909993529319763,
+     11.800000071525574
+    ],
+    "positive_every_seed": true,
+    "ci_excludes_zero_above": true
+   },
+   "norm": {
+    "mean": 0.3633532996440338,
+    "lo": 0.30164848798212474,
+    "hi": 0.42505811130594284,
+    "n": 3,
+    "per_seed": [
+     0.38948861834812315,
+     0.3605136152328222,
+     0.340057665351156
+    ],
+    "positive_every_seed": true,
+    "ci_excludes_zero_above": true
+   },
+   "logit": {
+    "mean": 0.4085378365900066,
+    "lo": 0.2994971500653878,
+    "hi": 0.5175785231146254,
+    "n": 3,
+    "per_seed": [
+     0.44943127001622196,
+     0.41401864088701745,
+     0.3621635988667804
+    ],
+    "positive_every_seed": true,
+    "ci_excludes_zero_above": true
+   }
+  },
+  "status": "SUPPORTED",
+  "why": "positive in every confirmatory seed, interval above 0 on the raw and normalised scales, logit agrees"
+ },
+ "HA_prime": {
+  "status": "CAPACITY-LIKE",
+  "ratio": 0.5304347240181007,
+  "i7": 6.099997460842133,
+  "i128": 11.499996483325958,
+  "n_seeds": [
+   2,
+   2
+  ],
+  "per_seed_ratio": {
+   "0": 0.5449824331278107,
+   "1": 0.515734410107786
+  }
+ },
+ "HB": {
+  "status": "UNRESOLVED",
+  "n_channels_qualifying": 0,
+  "channels": {
+   "one-hot V=4": {
+    "spearman": 0.26666666666666666,
+    "d_class": -0.16393901109213868,
+    "n": [
+     3,
+     3
+    ],
+    "qualifies": false,
+    "backbone_probes_rise": true,
+    "d_probe": {
+     "perm6": 0.32363332311312354,
+     "bright3": 0.05406666795412701
+    }
+   },
+   "one-hot V=128": {
+    "spearman": 0.45,
+    "d_class": -0.7176400948333272,
+    "n": [
+     3,
+     3
+    ],
+    "qualifies": false,
+    "backbone_probes_rise": true,
+    "d_probe": {
+     "perm6": 0.4198333124319712,
+     "bright3": 0.20476665099461872
+    }
+   }
+  },
+  "all_seeds_tier": {
+   "one-hot V=4": {
+    "spearman": 0.35,
+    "d_class": -0.20200197831665084,
+    "n": [
+     5,
+     5
+    ]
+   },
+   "one-hot V=128": {
+    "spearman": 0.45,
+    "d_class": -0.6999621962211839,
+    "n": [
+     5,
+     5
+    ]
+   },
+   "one-hot V=2048": {
+    "spearman": 0.6166666666666666,
+    "d_class": -0.835559972645763,
+    "n": [
+     2,
+     2
+    ]
+   },
+   "7 bits": {
+    "spearman": 0.43333333333333335,
+    "d_class": -0.7351183736793063,
+    "n": [
+     2,
+     2
+    ]
+   }
+  }
+ },
+ "gate": "STOP",
+ "may_claim": [
+  "an augmentation interaction exists for the one-hot channel V = 128, on three scales",
+  "the interaction is capacity-like (7 bits against V = 128, two seeds)"
+ ],
+ "never_claim": [
+  "a new principle (InfoMin, feature suppression and shortcut learning are prior work)",
+  "an exact mutual information (InfoNCE is a critic-dependent lower bound)"
+ ]
+}

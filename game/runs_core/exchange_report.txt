@@ -1,0 +1,37 @@
+BLOCK E OF THE PRE-REGISTRATION, applied mechanically (rules in REPORT_NOTES.md, written 2026-11-20 before the runs)
+
+HC1  eta of the unseen vocabularies V = 32, 512 in [0.14, 0.23] (full augmentation, seeds 0-2): SUPPORTED
+      full V=32    eta 0.189  inside: True  runs 0.203 0.172 0.192
+      full V=512   eta 0.193  inside: True  runs 0.195 0.192 0.192
+      [exploratory] full V=10    eta 0.188  inside: True  n=2
+      [exploratory] full 5 bits  eta 0.189  inside: True  n=2
+      [exploratory] full 9 bits  eta 0.147  inside: True  n=2
+      [exploratory] full 11 bits eta 0.090  inside: False  n=2
+HC2  eta of the colour-only V = 128 cell below 0.12: SUPPORTED  eta 0.029 (n=2; runs 0.024 0.035)
+HD   pooled over 15 cells: Spearman(I, probe) 0.95, Spearman(H, probe) 0.59, gap 0.36 (needs >= 0.85 and >= 0.25): SUPPORTED
+      out-of-sample check, colour-only cell: rank by probe 1, by I 2, within one place: True
+HB2  colour-only intervention: Spearman(Delta S, Delta C) +0.05, selection contrast +0.012 bit, pooled with crop-only +0.23, range of Delta S 1.00: REFUTED  (the word's information falls for every attribute (nine attributes are not what the word is made of))
+      Delta S: mean_r +0.07 mean_g +0.07 mean_b +0.09 brightne +0.08 contrast +0.06 saturati +0.03 edges +0.12 top_minu +1.03 left_min +0.56
+      Delta C: mean_r -0.160 mean_g -0.192 mean_b -0.207 brightne -0.197 contrast -0.189 saturati -0.062 edges -0.169 top_minu -0.184 left_min -0.034
+      attributes whose word information rises: none
+HA2  interaction under colour-only, raw: seed 0 +18.49 (drop V128 44.2, drop cont 25.7)  seed 1 +14.82 (drop V128 40.7, drop cont 25.9)  -> SUPPORTED
+
+Cells (probe %, H(W) bits, I(W;class) bits, eta; seed means):
+  full V=4      n=5  probe  46.5  H  1.93  I 0.322  eta 0.167
+  full V=128    n=5  probe  67.1  H  5.24  I 0.960  eta 0.183
+  full V=2048   n=2  probe  70.0  H  7.78  I 1.453  eta 0.187
+  full 7 bits   n=2  probe  63.5  H  6.84  I 1.180  eta 0.172
+  crop V=4      n=5  probe  30.3  H  1.90  I 0.120  eta 0.063
+  crop V=128    n=5  probe  37.5  H  4.47  I 0.260  eta 0.058
+  crop V=2048   n=2  probe  41.8  H  7.49  I 0.618  eta 0.082
+  crop 7 bits   n=2  probe  39.9  H  6.96  I 0.445  eta 0.064
+  full V=32     n=3  probe  62.1  H  3.62  I 0.683  eta 0.189
+  full V=512    n=3  probe  69.3  H  6.70  I 1.295  eta 0.193
+  full V=10     n=2  probe  53.9  H  2.88  I 0.541  eta 0.188
+  full 5 bits   n=2  probe  57.6  H  4.84  I 0.915  eta 0.189
+  full 9 bits   n=2  probe  67.2  H  8.79  I 1.293  eta 0.147
+  full 11 bits  n=2  probe  69.0  H 10.58  I 0.957  eta 0.090
+  color V=128   n=2  probe  24.9  H  4.57  I 0.135  eta 0.029
+
+May claim: class bits per used bit of the word (eta) is about the same at V = 32 and V = 512 as at the seen vocabularies, under full augmentation; removing the crop lowers eta, as removing colour did: the augmentation sets the exchange rate; across channels and augmentations the Sender probe follows the word's class information, not its used bits (an association, not a mediation); the V = 128 channel loses more than the continuous channel also when the crop is removed (two seeds, sign only)
+Never claim: a new principle; an exact mutual information (the InfoNCE quantities are lower bounds; I(W; class) is a plug-in estimate); a causal word -> backbone path (I(W; class) and the probe are both read from the same backbone); anything about the continuous channel from I(W; class)

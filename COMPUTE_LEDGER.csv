@@ -1,0 +1,44 @@
+block,registry_id,runs_in_ledger,runs_finished_or_trained,training_hours,device_occupancy_hours,registry_estimate_or_note,source_ledger
+earlier work (before 2026-11-19),,192,192,91.89,91.90,,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+DR dose-response (2026-11-21),DR,32,32,17.25,12.99,"15.81 process-hours, 12.47 device-occupancy hours (31 runs in the ledger of 2026-11-23; gate applied 2026-11-23 03:24 UTC)",cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+LG longitudinal snapshots (2026-11-28),LG,29,29,13.90,13.90,"21.8 h wall (04:22 UTC 11-28 to 02:12 UTC 11-29, interleaved with E12-E14 under the GPU lock); process and device time in the next cost ledger",cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+F2 temperature-matched SimCLR profile (2026-11-22),F2,21,21,12.74,5.68,12.74 (training time; 9.8 registered for exclusive use),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+OPT optimisation diagnostics (2026-11-21),OPT,10,10,10.47,8.63,10.47 (ledger process time; 8.63 device occupancy; ~11 registered),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+BT timing of the usage-balance weight (2026-12-01),BT,20,20,9.51,9.51,"9.64 h of device time for 22 training jobs (20 runs and 2 stopped attempts), read-outs 616 s; the waits for the card (28 h at the start, about 4 h after the two stops) are not counted",cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+CB codebook use moved by the balance weight (2026-11-27),CB,20,20,9.34,9.34,20 runs from 14:43 UTC 11-27 to 00:17 UTC 11-28 (9.6 h wall); cost-ledger totals refreshed with the next ledger update,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+CUb curriculum with a restarted learning rate (2026-11-26),CUb,20,20,9.22,9.22,"20 runs between 02:31 and 14:43 UTC 11-27 (12.2 h wall, about 2.8 h of it behind block E10b); cost-ledger totals refreshed after CB",cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+BW window of a late balance push (2026-12-03),BW,18,18,8.58,8.58,estimated about 9.6 GPU-hours; actual 8.58 process-hours (the card was ours alone),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E7 capacity edge (2026-11-23),E7,270,270,7.98,7.99,6.81 (ledger process time = device occupancy; ~10 registered) + pilot 2.04 process / 0.70 device,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+F planted tag,F,16,16,7.53,7.53,7.5,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+T tag replication,T,14,14,7.24,4.30,~6.8,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+G five-seed table,G,15,15,7.17,3.87,7.17,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E1 synthetic world (2026-11-21),E1,132,132,6.85,3.63,~5.3,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+L2 factorial ladder (2026-11-21),L2,13,13,6.03,6.03,6.03,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+CU augmentation curriculum on CIFAR-10 (2026-11-24),CU,13,13,5.92,5.92,~6.2 (13 runs of about 28 minutes; ledger at the next refresh),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+F1 quantised SimCLR profile (2026-11-21),F1,12,12,5.53,5.53,5.53,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+K100 CIFAR-100 interaction (2026-11-21),K100,12,12,5.43,5.43,~6,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+X heterogeneous parties,X,12,12,5.36,5.36,5.6,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+D1 crop-only seeds 2-4 (2026-11-19),GATE1,11,11,4.92,4.92,~25 (D1 4.9 + earlier),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E8 initialisation interventions (2026-11-23),E8,105,105,4.27,2.75,4.27 (ledger process time of the game steps; 4.48 with the pretraining; ~5-6 registered),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+H SimCLR 7 bits,H,9,9,4.19,2.44,4.2 (actual 4.19),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+L ladder,L,8,8,3.79,3.79,3.5,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E4 synthetic world (2026-11-21),E4,105,105,3.39,1.75,3.39,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E6 synthetic world (2026-11-22),E6,70,70,3.24,1.12,3.38,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E3 synthetic world (2026-11-21),E3,50,50,3.05,1.71,~3.5,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+SimCLR baselines (2026-11-19),GATE1,6,6,2.72,2.72,~25 (D1 4.9 + earlier),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E11 price of readability (2026-11-27),E11,70,70,2.57,2.57,3.2 h wall (01:11-04:21 UTC 11-28); process and device time in the next cost ledger,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+RS learning-rate restart under the strong balance weight (2026-12-05),RS,10,8,2.53,2.53,"estimated about 2.6 GPU-hours; actual 2.66 h of lock time (19 lock entries, one of them the interrupted 5.5-minute attempt of A2 in the first parent) and 2.53 h of logged epoch time over 500 epochs; no device-occupancy sampling (nvidia-smi was down)",cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E10 revival of unused symbols (2026-11-26),E10,70,70,2.39,2.39,~2.5 (70 runs of about 2 minutes),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E10b competitors-first ceiling (2026-11-27),E10b,65,65,2.23,2.23,65 runs between 02:50 and 05:38 UTC 11-27 (2.8 h wall); cost-ledger totals refreshed after CUb and CB,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E12 filling the codebook (2026-11-28),E12,60,60,2.08,2.08,"3.1 h wall (05:19-08:25 UTC 11-28, interleaved with E13 and LG); process and device time in the next cost ledger",cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E2 synthetic world (2026-11-21),E2,64,64,2.07,1.06,~2.6,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E7 pilot (2026-11-23),E7,44,44,2.03,0.70,6.81 (ledger process time = device occupancy; ~10 registered) + pilot 2.04 process / 0.70 device,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E9 curriculum and resets (2026-11-23),E9,60,60,2.02,2.01,2.01 (ledger process time = device occupancy; ~3 registered),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E5 synthetic world (2026-11-21),E5,60,60,1.90,1.10,1.90,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+T9 clean tag against colour (2026-11-21),T9,4,4,1.86,1.87,1.86,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E colour-only policy,E,4,4,1.80,1.80,1.8 + earlier,cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E14 two fillings of the codebook (2026-11-28),E14,30,30,1.48,1.48,"1.9 h wall (08:44-10:36 UTC 11-28, interleaved with LG); process and device time in the next cost ledger",cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E9b restarted-schedule curriculum (2026-11-24),E9b,40,40,1.39,1.39,~1.5 (40 runs of about 2.2 minutes; ledger at the next refresh),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E8b readability dose-response (2026-11-23),E8b,30,30,0.91,0.91,0.91 (ledger process time = device occupancy; ~1.8 registered),cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+E13 held-out competitor configuration (2026-11-28),E13,20,20,0.71,0.71,"1.7 h wall (05:01-06:42 UTC 11-28, interleaved with E12 and LG); process and device time in the next cost ledger",cost_ledger_2026-12-06a.csv + occupancy_ledger_2026-12-06a.csv
+TOTAL,,1866,1864,305.49,271.37,training_hours = sum of process wall times (counts device time twice where chains overlapped); device_occupancy_hours = length of the union of the run intervals (every moment once),cost_ledger_2026-12-06a.csv

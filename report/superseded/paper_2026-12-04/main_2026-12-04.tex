@@ -1,0 +1,50 @@
+% DRAFT (started 2026-11-23) for Heming to revise in his own voice.  Every number in the text is a macro from numbers_final.tex, which names the file it comes from;
+% `python ../../audit/number_index.py check main.tex sec*.tex` lists numbers that no result file explains.  The sections that depend on blocks not yet judged (K100)
+% carry a \todo marker and no claim.  See ../REPORT_PLAN.md and ../REPORT_NOTES.md.
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.7in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,microtype,xcolor,float,needspace}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[colorlinks=true,urlcolor=blue!55!black,linkcolor=black,citecolor=black]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\usepackage[compact]{titlesec}
+\titlespacing*{\section}{0pt}{1.6ex plus .4ex minus .2ex}{0.8ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.2ex plus .3ex minus .2ex}{0.5ex plus .2ex}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\bit}{\,\mathrm{bit}}
+\graphicspath{{../figs_core/}}
+\input{numbers_final.tex}
+\title{What Survives a Discrete Bottleneck?\\ Information Selection and Augmentation in Contrastive Self-Supervised Learning}
+\author{Heming Liu\\STAT 578 Final Project}
+\date{December 2026}
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+
+\begin{abstract}
+Two networks that see two augmented views of one image can be made to coordinate through one symbol out of $V$. I ask how far, in this discrete contrastive game, the use of the codebook, the content of the message and what the Sender's backbone keeps evolve independently, and what the augmentation and the training decide. On CIFAR-10, removing the colour jitter costs a one-word channel with $V=128$ an extra \NGvHundred\ points [\NGvHundredLo, \NGvHundredHi] of linear-probe accuracy beyond a continuous message; filling the codebook does not remove this cost on the registered readout, whether the stronger penalty that fills it acts throughout or only in the first epochs, and CIFAR-100 does not replicate it. In runs whose augmentation is switched halfway, the number of symbols in use stays where the first half put it, while the word's content and the backbone's probe follow the augmentation applied last (after removing the jitter the probe falls close to an untrained backbone's with the codebook unchanged). The assignment of images to symbols keeps changing from one epoch to the next, and not only between two leading symbols; under the full augmentation the next epoch's Receiver nevertheless understands the changed words nearly as well as its own Sender's, but over the rest of training, at the recipe's weight, a run's code from a quarter of the way through, with its symbols renamed, is no measurably more intelligible to its final Receiver than another run's, whereas a codebook filled in the first epochs keeps the names of its symbols, though not a better backbone. In a synthetic world with known factors, the game's loss is exactly tied between codes that keep the class and codes that keep another copied factor; what both agents can read at the start, and what they learned first, decide which one the word takes, and two ways of filling the codebook with similar use leave backbones that read the class very differently. Every confirmatory block was pre-registered and its rules were applied by a script; \NLedgerSup\ of \NLedgerPred\ predictions held, and the failures, including my own manipulation checks, are reported.
+\end{abstract}
+
+\input{sec1_intro}
+\input{sec2_related}
+\input{sec3_setting}
+\input{sec4_theory}
+\input{sec5_cifar}
+\input{sec6_synthetic}
+\input{sec7_course}
+\input{sec8_limits}
+
+\section*{Acknowledgment of AI assistance}
+\textcolor{red}{[AUTHOR TO CONFIRM AND CORRECT; see \texttt{../AI\_DISCLOSURE\_DRAFT.md}.]}
+
+\input{bibliography}
+\clearpage
+\input{appendix}
+\end{document}

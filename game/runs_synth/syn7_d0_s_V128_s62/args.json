@@ -1,0 +1,43 @@
+{
+  "arch": "small",
+  "balance": 0.01,
+  "balance_mode": "all",
+  "batch_size": 128,
+  "bg_contrast": 0.05,
+  "cond": "w6_colour_shared",
+  "device": "cuda",
+  "dyn_rel": "100,300,600,1000,2000",
+  "dyn_steps": "100,300,1000,2500",
+  "emit": "argmax",
+  "eps": {
+    "bg": 0.3,
+    "colour": 0.0,
+    "pos": 1.0,
+    "scale": 0.3,
+    "shape": 0.0
+  },
+  "grad_steps": "0,50,200",
+  "lr": 0.001,
+  "mode": "discrete",
+  "msg_dim": 128,
+  "out": "runs_synth/syn7_d0_s_V128_s62",
+  "phases": [
+    [
+      "w6_colour_shared",
+      6000
+    ]
+  ],
+  "pretrain": "",
+  "pretrain_agents": "sender,receiver",
+  "pretrain_steps": 600,
+  "quant": "none",
+  "reset": "",
+  "reset_at": 0,
+  "seed": 62,
+  "steps": 6000,
+  "tau": 1.0,
+  "temperature": 0.1,
+  "vocab": 128,
+  "warmup": 300,
+  "wd": 0.01
+}

@@ -1,0 +1,80 @@
+GPU USE CHECK of the compute machine (read-only: nvidia-smi queries and /proc; nothing was started or stopped). Host, account and paths are masked.
+Rule of this project: exactly one GPU (physical GPU 3 of four); the other three cards belong to other work under the same account and are never touched.
+Made while block LG was training (first job lg_V128_FFr_s5); not made when chain_synth11.sh and chain_lg.sh were started, which the 2026-11-24 rule asked for.
+
+== check, 2026-11-28 04:37:59 UTC (the ssh shell that ran this check, which holds no CUDA context, is left out)
+PHYSICAL GPUs (index, MiB used / total, utilisation)
+  GPU 0:      0 / 46068 MiB  util   0%
+  GPU 1:      0 / 46068 MiB  util   0%
+  GPU 2:      0 / 46068 MiB  util   0%
+  GPU 3:   2447 / 46068 MiB  util  95%
+COMPUTE APPS (every process with a CUDA context; command line and environment are read only for ours)
+  pid 2686282 GPU 3  2438 MiB  OURS  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug full --aug_to full --
+OUR processes (working directory inside the project)
+  2616614 S       03:07:46  CUDA_VISIBLE_DEVICES=3  | bash chain_lg.sh
+  2683601 S          15:37  CUDA_VISIBLE_DEVICES=3  | bash queue_curr_polite.sh jobs_lg_curr.txt
+  2683610 S          15:37  CUDA_VISIBLE_DEVICES=3  | bash gpu_lock.sh lg_V128_FFr_s5:train nice -n 19 python train_game_curr2.py --epochs 100 --eval_every 5 --work
+  2686282 RNl        11:07  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug full --aug_to full --
+  2686441 RNl        11:00  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug full --aug_to full --
+  2686504 RNl        11:00  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug full --aug_to full --
+  2686567 RNl        11:00  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug full --aug_to full --
+  2686630 RNl        11:00  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug full --aug_to full --
+  2686693 RNl        11:00  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug full --aug_to full --
+  2686756 RNl        11:00  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug full --aug_to full --
+
+== check, 2026-11-28 05:01:35 UTC, before chain_synth13.sh was started (the ssh shell that ran this check is left out)
+PHYSICAL GPUs (index, MiB used / total, utilisation)
+  GPU 0:      0 / 46068 MiB  util   0%
+  GPU 1:      0 / 46068 MiB  util   0%
+  GPU 2:      0 / 46068 MiB  util   0%
+  GPU 3:   1917 / 46068 MiB  util  29%
+COMPUTE APPS (every process with a CUDA context; command line and environment are read only for ours)
+  pid 2733082 GPU 3  1908 MiB  OURS  CUDA_VISIBLE_DEVICES=3  | python validate_interventions2.py
+OUR processes (working directory inside the project)
+  2616614 S       03:31:21  CUDA_VISIBLE_DEVICES=3  | bash chain_lg.sh
+  2683601 S          39:12  CUDA_VISIBLE_DEVICES=3  | bash queue_curr_polite.sh jobs_lg_curr.txt
+  2730439 S          07:45  CUDA_VISIBLE_DEVICES=3  | bash gpu_lock.sh lg_V128_CCr_s5:train nice -n 19 python train_game_curr2.py --epochs 100 --eval_every 5 --work
+  2733068 Ss         02:20  CUDA_VISIBLE_DEVICES=3  | bash run_validate2.sh
+  2733074 S          02:20  CUDA_VISIBLE_DEVICES=3  | bash gpu_lock.sh validate-interventions2 nice -n 19 python validate_interventions2.py
+  2733082 SNl        02:20  CUDA_VISIBLE_DEVICES=3  | python validate_interventions2.py
+  2735192 S          00:05  CUDA_VISIBLE_DEVICES=3  | sleep 10
+
+== check, before chain_synth12.sh was started (the ssh shell that ran this check is left out)
+server UTC: 2026-11-28T05:19:28Z
+PHYSICAL GPUs (index, MiB used / total, utilisation)
+  GPU 0:      0 / 46068 MiB  util   0%
+  GPU 1:      0 / 46068 MiB  util   0%
+  GPU 2:      0 / 46068 MiB  util   0%
+  GPU 3:   1749 / 46068 MiB  util  28%
+COMPUTE APPS (every process with a CUDA context; command line and environment are read only for ours)
+  pid 2745002 GPU 3  1740 MiB  OURS  CUDA_VISIBLE_DEVICES=3  | python train_synth_u.py --cond w7_inv_s --eps bg=0.3 --bg_contrast 0.05 --mode discrete --vocab 96 --emit argm
+OUR processes (working directory inside the project)
+  2616614 S       03:49:15  CUDA_VISIBLE_DEVICES=3  | bash chain_lg.sh
+  2683601 S          57:06  CUDA_VISIBLE_DEVICES=3  | bash queue_curr_polite.sh jobs_lg_curr.txt
+  2730439 S          25:39  CUDA_VISIBLE_DEVICES=3  | bash gpu_lock.sh lg_V128_CCr_s5:train nice -n 19 python train_game_curr2.py --epochs 100 --eval_every 5 --work
+  2738035 Ss         17:45  CUDA_VISIBLE_DEVICES=3  | bash chain_synth13.sh
+  2738039 S          17:45  CUDA_VISIBLE_DEVICES=3  | bash queue_synth_polite.sh jobs_s_e13.txt
+  2744994 S          02:01  CUDA_VISIBLE_DEVICES=3  | bash gpu_lock.sh syn13_cs_V96_B_s120 nice -n 19 python train_synth_u.py --cond w7_inv_s --eps bg=0.3 --bg_cont
+  2745002 RNl        02:01  CUDA_VISIBLE_DEVICES=3  | python train_synth_u.py --cond w7_inv_s --eps bg=0.3 --bg_contrast 0.05 --mode discrete --vocab 96 --emit argm
+  2745964 S          00:08  CUDA_VISIBLE_DEVICES=3  | sleep 10
+
+== before starting chain_synth14.sh (block E14)
+server UTC: 2026-11-28T08:43:40Z
+PHYSICAL GPUs (index, MiB used / total, utilisation)
+  GPU 0:      0 / 46068 MiB  util   0%
+  GPU 1:      0 / 46068 MiB  util   0%
+  GPU 2:      0 / 46068 MiB  util   0%
+  GPU 3:   2447 / 46068 MiB  util  53%
+COMPUTE APPS (every process with a CUDA context; command line and environment are read only for ours)
+  pid 2828684 GPU 3  2438 MiB  OURS  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug crop --aug_to crop --
+OUR processes (working directory inside the project)
+  2616614 S       07:13:27  CUDA_VISIBLE_DEVICES=3  | bash chain_lg.sh 
+  2683601 S       04:21:18  CUDA_VISIBLE_DEVICES=3  | bash queue_curr_polite.sh jobs_lg_curr.txt 
+  2730439 S       03:49:50  CUDA_VISIBLE_DEVICES=3  | bash gpu_lock.sh lg_V128_CCr_s5:train nice -n 19 python train_game_curr2.py --epochs 100 --eval_every 5 --work
+  2828684 RNl        13:41  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug crop --aug_to crop --
+  2829362 SNl        13:34  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug crop --aug_to crop --
+  2829425 SNl        13:34  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug crop --aug_to crop --
+  2829488 RNl        13:34  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug crop --aug_to crop --
+  2829551 RNl        13:34  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug crop --aug_to crop --
+  2829614 RNl        13:34  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug crop --aug_to crop --
+  2829677 RNl        13:34  CUDA_VISIBLE_DEVICES=3  | python train_game_curr2.py --epochs 100 --eval_every 5 --workers 6 --fast --resume --aug crop --aug_to crop --

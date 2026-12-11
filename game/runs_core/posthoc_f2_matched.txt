@@ -1,0 +1,45 @@
+POST HOC READING OF BLOCK F2 AGAINST BLOCK F1 (exploratory; computed from the stored runs; seeds 0-2; sd over the three seeds)
+
+1. Sender linear probe (%), full / crop-only / drop = full - crop-only
+channel     tau   full (seeds; mean)         crop-only (seeds; mean)    drop (seeds; mean, sd)    
+7 bits      0.5   60.88 63.72 64.03; 62.88   37.84 39.08 38.83; 38.58   23.04 24.64 25.20; 24.29, 1.12
+7 bits      0.1   56.58 56.67 58.46; 57.24   38.08 37.68 39.80; 38.52   18.50 18.99 18.66; 18.72, 0.25
+32 bits     0.5   80.67 81.27 81.52; 81.15   57.40 57.55 57.06; 57.34   23.27 23.72 24.46; 23.82, 0.60
+32 bits     0.1   80.82 80.88 81.05; 80.92   57.22 57.85 58.09; 57.72   23.60 23.03 22.96; 23.20, 0.35
+128 bits    0.5   84.26 83.99 84.22; 84.16   59.57 60.06 60.12; 59.92   24.69 23.93 24.10; 24.24, 0.40
+128 bits    0.1   82.65 82.57 83.20; 82.81   61.13 61.29 60.66; 61.03   21.52 21.28 22.54; 21.78, 0.67
+continuous  0.5   84.42 84.85 84.82; 84.70   62.74 62.88 62.85; 62.82   21.68 21.97 21.97; 21.87, 0.17
+continuous  0.1   81.98 82.11 82.24; 82.11   62.02 62.03 61.87; 61.97   19.96 20.08 20.37; 20.14, 0.21
+
+2. G5 per seed (change of the backbone's probe bits, crop-only minus full, mean over mean_r, mean_g, mean_b, brightness, contrast); saturation change and the mean change of the three layout attributes (edges, top_minus_bottom, left_minus_right) in brackets
+7 bits      tau 0.5  G5 -0.155 -0.123 -0.208  mean -0.162 (sd 0.043)   [saturation +1.25; the three layout attributes -0.29]
+7 bits      tau 0.1  G5 +0.028 -0.043 +0.011  mean -0.001 (sd 0.037)   [saturation +1.14; the three layout attributes -0.03]
+32 bits     tau 0.5  G5 +0.099 +0.135 +0.102  mean +0.112 (sd 0.020)   [saturation +1.17; the three layout attributes -0.17]
+32 bits     tau 0.1  G5 +0.316 +0.280 +0.287  mean +0.294 (sd 0.019)   [saturation +1.14; the three layout attributes -0.34]
+128 bits    tau 0.5  G5 +0.069 +0.022 +0.016  mean +0.036 (sd 0.029)   [saturation +1.13; the three layout attributes -0.34]
+128 bits    tau 0.1  G5 +0.377 +0.375 +0.374  mean +0.375 (sd 0.001)   [saturation +1.15; the three layout attributes -0.29]
+continuous  tau 0.5  G5 +0.261 +0.258 +0.186  mean +0.235 (sd 0.042)   [saturation +1.12; the three layout attributes -0.29]
+continuous  tau 0.1  G5 +0.471 +0.431 +0.424  mean +0.442 (sd 0.025)   [saturation +1.12; the three layout attributes -0.27]
+
+3. The effect of the temperature on this instrument (F2 at 0.1 minus F1 at 0.5, same seeds); per-seed differences are paired by seed
+channel     drop (points)                  G5 (bits)                      full probe (points)           
+7 bits      -5.58 (sd 1.00)                +0.161 (sd 0.072)              -5.64 (sd 1.38)               
+32 bits     -0.62 (sd 0.92)                +0.182 (sd 0.036)              -0.24 (sd 0.34)               
+128 bits    -2.46 (sd 0.82)                +0.339 (sd 0.028)              -1.35 (sd 0.30)               
+continuous  -1.74 (sd 0.15)                +0.207 (sd 0.032)              -2.59 (sd 0.15)               
+
+4. How much of the F1-to-game difference does the temperature close? (share = (F2 - F1) / (game - F1); a share below 0 means that the temperature moved the cell away from the game)
+  G5, 7 bits     F1 -0.162 -> F2 -0.001; the game -0.253; share closed -178%   (what remains: -0.251)
+  G5, 128 bits   F1 +0.036 -> F2 +0.375; the game +0.476; share closed 77%   (what remains: +0.101)
+  G5, continuous F1 +0.235 -> F2 +0.442; the game +0.558; share closed 64%   (what remains: +0.116)
+  loss of the continuous reference under crop-only (points): F1 21.87 -> F2 20.14; the game 17.35; share closed 38%   (what remains: 2.78 points; F2d asked for <= 19.7, the midpoint, i.e. a share of 50%)
+
+5. The interaction I_S(k) = drop(k) - drop(continuous), per seed (the drop of the continuous reference of the same seed), points; the game (block BC5, five seeds, same probe) in brackets
+  tau 0.5  7 bits    +1.36 +2.67 +3.23  mean +2.42 (sd 0.96)  [game +5.30]
+  tau 0.5  32 bits   +1.59 +1.75 +2.49  mean +1.94 (sd 0.48)
+  tau 0.5  128 bits  +3.01 +1.96 +2.13  mean +2.37 (sd 0.56)  [game +2.66]
+  tau 0.1  7 bits    -1.46 -1.09 -1.71  mean -1.42 (sd 0.31)  [game +5.30]
+  tau 0.1  32 bits   +3.64 +2.95 +2.59  mean +3.06 (sd 0.53)
+  tau 0.1  128 bits  +1.56 +1.20 +2.17  mean +1.64 (sd 0.49)  [game +2.66]
+
+What this table does not show: why the 7-bit cell changes sign, or why the loss peaks at 32 bits.  Four channels, three seeds, one backbone: no capacity law.

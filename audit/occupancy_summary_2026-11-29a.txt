@@ -1,0 +1,50 @@
+OCCUPANCY LEDGER of GPU 3 (reconstructed from metrics.csv times; one row per run in runs_core/occupancy_ledger.csv)
+runs: 1818   process-runtime (sum of the per-process wall times): 284.87 h   device occupancy (union of the intervals, every moment counted once): 250.75 h   ratio 1.14
+first start 2026-11-05T05:04:42Z, last end 2026-11-29T00:01:57Z, wall-clock span 571.0 h, the device was occupied by this project in 44% of it
+
+block                                             runs process_h occupancy_h
+earlier work (before 2026-11-19)                   192     91.90     91.90
+LG longitudinal snapshots (2026-11-28)              29     13.90     13.90
+DR dose-response (2026-11-21)                       32     17.25     12.99
+CB codebook use moved by the balance weight (2026-11-27)    20      9.34      9.34
+CUb curriculum with a restarted learning rate (2026-11-26)    20      9.22      9.22
+OPT optimisation diagnostics (2026-11-21)           10     10.47      8.63
+E7 capacity edge (2026-11-23)                      270      7.99      7.99
+F planted tag                                       16      7.53      7.53
+L2 factorial ladder (2026-11-21)                    13      6.03      6.03
+CU augmentation curriculum on CIFAR-10 (2026-11-24)    13      5.92      5.92
+F2 temperature-matched SimCLR profile (2026-11-22)    21     12.74      5.68
+F1 quantised SimCLR profile (2026-11-21)            12      5.53      5.53
+K100 CIFAR-100 interaction (2026-11-21)             12      5.43      5.43
+X heterogeneous parties                             12      5.36      5.36
+D1 crop-only seeds 2-4 (2026-11-19)                 11      4.92      4.92
+T tag replication                                   14      7.24      4.30
+G five-seed table                                   15      7.17      3.87
+L ladder                                             8      3.79      3.79
+E1 synthetic world (2026-11-21)                    132      6.84      3.63
+E8 initialisation interventions (2026-11-23)       105      4.27      2.75
+SimCLR baselines (2026-11-19)                        6      2.72      2.72
+E11 price of readability (2026-11-27)               70      2.57      2.57
+H SimCLR 7 bits                                      9      4.19      2.44
+E10 revival of unused symbols (2026-11-26)          70      2.39      2.39
+E10b competitors-first ceiling (2026-11-27)         65      2.23      2.23
+E12 filling the codebook (2026-11-28)               60      2.08      2.08
+E9 curriculum and resets (2026-11-23)               60      2.01      2.01
+T9 clean tag against colour (2026-11-21)             4      1.87      1.87
+E colour-only policy                                 4      1.80      1.80
+E4 synthetic world (2026-11-21)                    105      3.38      1.75
+E3 synthetic world (2026-11-21)                     50      3.05      1.71
+E14 two fillings of the codebook (2026-11-28)       30      1.48      1.48
+E9b restarted-schedule curriculum (2026-11-24)      40      1.39      1.39
+E6 synthetic world (2026-11-22)                     70      3.24      1.12
+E5 synthetic world (2026-11-21)                     60      1.90      1.10
+E2 synthetic world (2026-11-21)                     64      2.07      1.06
+E8b readability dose-response (2026-11-23)          30      0.91      0.91
+E13 held-out competitor configuration (2026-11-28)    20      0.71      0.71
+E7 pilot (2026-11-23)                               44      2.04      0.70
+TOTAL                                             1818    284.87    250.75
+
+largest differences between the queue-log start and the reconstructed start (h; interrupted-and-resumed runs, runs started by hand, or runs of an earlier queue): lg_V128_CCr_s5 +3.61, syn8_st_V6_kb_s40 +1.29, syn8_s6_V8_none_s41 +1.29, syn8_st_V16_cb_s40 +1.27, syn14_d4c_T6_B_s130 +0.24, syn10b_d4_V72_R_s95 +0.23
+runs by the largest number of runs that were active at the same time during them (1/2/3/4/5+): 1177/491/145/5/0
+lock log: 1105 locked commands, 90.80 h held in total, longest wait 893.5 min, overlapping holders 0 (must be 0), first 2026-11-23T02:24:03Z, last 2026-11-29T05:17:53Z
+sampler: 9619 samples from 2026-11-23T01:54:11Z to 2026-11-26T22:50:32Z (92.9 h); utilisation > 0 in 48% of the samples; number of compute processes (0/1/2/3/4+): 4512/3975/635/477/20; reconstructed union of the runs inside the window: 39.51 h

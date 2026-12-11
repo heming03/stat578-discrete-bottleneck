@@ -1,0 +1,4 @@
+V65536_e200_s0 --mode discrete --vocab 65536 --seed 0 {RECIPE} --epochs 200
+sigk16_e200_s0 --mode continuous --msg_dim 16 --quant sigmoid --balance 0.01 --balance_mode all --seed 0 --epochs 200
+V2048_e200_s0 --mode discrete --vocab 2048 --seed 0 {RECIPE} --epochs 200
+V8192_e200_s0 --mode discrete --vocab 8192 --seed 0 {RECIPE} --epochs 200

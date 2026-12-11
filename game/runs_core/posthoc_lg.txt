@@ -1,0 +1,34 @@
+POST HOC, block LG
+(1) symbols in use per run after epochs 4, 10, 25, 26, 50, final; new = first used after epoch 4; gone = used at epoch 4, not at the end
+  FFr        38/38/38/38/38/38 39/39/39/39/39/39 39/39/39/39/39/39 41/41/41/41/41/41 39/39/39/39/39/39   new 0 0 0 0 0   gone 0 0 0 0 0   same set at all six: 5/5
+  CCr        24/24/24/24/24/24 22/22/22/22/22/22 21/21/21/21/21/21 24/24/24/24/24/24 22/22/22/22/22/22   new 0 0 0 0 0   gone 0 0 0 0 0   same set at all six: 5/5
+  FCr        40/40/40/40/40/40 39/39/39/39/39/39 35/35/35/35/35/35 36/36/36/36/36/36 40/40/40/40/40/40   new 0 0 0 0 0   gone 0 0 0 0 0   same set at all six: 5/5
+  CFr        22/22/22/22/22/21 23/23/23/23/23/22 19/19/19/19/19/19 22/22/22/22/22/20 23/23/23/23/23/21   new 0 0 0 0 0   gone 1 1 0 2 2   same set at all six: 1/5
+  FF         39/39/39/39/39/39 41/41/41/41/41/41 42/42/42/42/42/42   new 0 0 0   gone 0 0 0   same set at all six: 3/3
+  CC         20/20/20/20/20/20 25/25/25/25/25/25 25/25/25/25/25/25   new 0 0 0   gone 0 0 0   same set at all six: 3/3
+  full_b0.3  123/128/128/128/128/128 123/127/128/128/128/128 126/128/128/128/128/128   new 5 5 2   gone 0 0 0   same set at all six: 0/3
+  at weight 0.01: 26 runs, 0 with a symbol first used after epoch 4, 22 with the same set at all six snapshots; CFr symbols gone by epoch 50: [0, 0, 0, 0, 0]
+(2) share of test images with the same symbol (percent), arm means: 25 -> 26 and 50 -> end
+  FFr         38.4   22.7
+  CCr         32.3    6.6
+  FCr         39.8    3.1
+  CFr         28.6    5.8
+  FF          37.1   30.2
+  CC          33.6   12.5
+  full_b0.3   39.2   36.7
+  range over arms, 25 -> 26: 28.6 to 39.8
+(3) ARI of consecutive snapshots (arm means) and the step size of the epoch between them
+  step size >= 1.6e-4   31 pairs, ARI 0.093 to 0.349
+  step size <= 5e-6     18 pairs, ARI 0.380 to 0.768
+  between                0 pairs, ARI -
+  restart arms, 49-50: ARI 0.531 to 0.709
+  restart arms, 50-51: ARI 0.093 to 0.263
+(4) same weights, two memory layouts: median 0.050% of images change, at most 0.220% (232 run-snapshots)
+(5) arm means after epoch 50 and at the end: probe (%), the word's class information (bit), symbols used; untrained backbones' probe 43.24
+  FFr        probe 63.90 -> 67.20   class 0.949 -> 0.962   saturation 0.074 -> 0.070   used 39.2 -> 39.2
+  CCr        probe 39.19 -> 37.43   class 0.277 -> 0.274   saturation 0.355 -> 0.322   used 22.6 -> 22.6
+  FCr        probe 63.89 -> 45.36   class 0.932 -> 0.458   saturation 0.076 -> 0.400   used 38.0 -> 38.0
+  CFr        probe 38.84 -> 56.06   class 0.260 -> 0.705   saturation 0.349 -> 0.098   used 21.8 -> 20.6
+  FF         probe 65.24 -> 66.90   class 0.975 -> 0.977   saturation 0.070 -> 0.068   used 40.7 -> 40.7
+  CC         probe 37.73 -> 36.69   class 0.307 -> 0.274   saturation 0.450 -> 0.333   used 23.3 -> 23.3
+  full_b0.3  probe 67.78 -> 69.22   class 1.277 -> 1.340   saturation 0.100 -> 0.098   used 128.0 -> 128.0

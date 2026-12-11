@@ -1,0 +1,45 @@
+BLOCK E11, POST HOC (after the gate; nothing here is registered)
+
+A. cell means over the five seeds (bits): H(M), symbols used, I(M; factor), Sender class bits, game accuracy
+  cell          H(M)  used |  class colour   pos  scale    bg |  Sender class bits  game
+  none e0.00    2.33   5.6 |   0.01   1.81  0.03   0.01  0.01 |    0.26           0.0359
+  none e0.15    2.25   5.8 |   0.26   1.51  0.01   0.00  0.02 |    0.81           0.0313
+  none e0.30    2.65   6.6 |   2.46   0.04  0.00   0.02  0.00 |    2.58           0.0483
+  none e0.45    2.42   6.0 |   2.20   0.00  0.02   0.01  0.02 |    2.58           0.0418
+  none e0.60    2.24   5.0 |   1.95   0.00  0.03   0.01  0.00 |    2.58           0.0338
+  none e0.75    2.40   5.6 |   2.23   0.00  0.01   0.01  0.00 |    2.58           0.0396
+  none e0.90    2.46   5.8 |   2.27   0.00  0.02   0.00  0.00 |    2.58           0.0414
+  cb   e0.00    2.24   5.4 |   1.28   0.34  0.03   0.00  0.00 |    2.50           0.0286
+  cb   e0.15    2.28   5.2 |   1.76   0.02  0.03   0.01  0.00 |    2.58           0.0330
+  cb   e0.30    2.33   5.6 |   1.95   0.00  0.04   0.01  0.00 |    2.58           0.0360
+  cb   e0.45    2.34   5.4 |   1.98   0.00  0.02   0.01  0.00 |    2.58           0.0364
+  cb   e0.60    2.43   5.8 |   2.26   0.00  0.02   0.01  0.00 |    2.58           0.0414
+  cb   e0.75    2.28   5.2 |   1.88   0.00  0.04   0.01  0.00 |    2.58           0.0337
+  cb   e0.90    2.37   5.4 |   2.18   0.00  0.01   0.01  0.00 |    2.58           0.0399
+
+B. phi_c(cb) - phi_c(none), paired by seed, 95% t interval (registered at eps 0.3 only)
+  eps 0.00   +0.492 [+0.277, +0.707]   symbols used, cb - none: -0.2
+  eps 0.15   +0.582 [+0.407, +0.757]   symbols used, cb - none: -0.6
+  eps 0.30   -0.199 [-0.478, +0.081]   symbols used, cb - none: -1.0
+  eps 0.45   -0.089 [-0.447, +0.270]   symbols used, cb - none: -0.6
+  eps 0.60   +0.119 [-0.036, +0.274]   symbols used, cb - none: +0.8
+  eps 0.75   -0.138 [-0.330, +0.054]   symbols used, cb - none: -0.4
+  eps 0.90   -0.034 [-0.268, +0.201]   symbols used, cb - none: -0.4
+
+C. runs whose word carries more about the class than about the colour: class information by symbols used
+  runs: 61 (none 26, cb 35); I(M; colour) at most 0.050 bit in 55 of them, median 0.003
+  used 4:  7 runs, I(M; class) mean 1.32 (min 0.76, max 1.67); ceiling of a 4-symbol deterministic code 1.92
+  used 5: 26 runs, I(M; class) mean 1.79 (min 1.13, max 2.20); ceiling of a 5-symbol deterministic code 2.25
+  used 6: 17 runs, I(M; class) mean 2.41 (min 1.35, max 2.58); ceiling of a 6-symbol deterministic code 2.58
+  used 7:  9 runs, I(M; class) mean 2.35 (min 0.87, max 2.58); ceiling of a 7-symbol deterministic code 2.58
+  used 8:  2 runs, I(M; class) mean 2.46 (min 2.43, max 2.49); ceiling of a 8-symbol deterministic code 2.58
+  restricted to the 55 class-only words (I(M; colour) <= 0.05 bit):
+    used 4:  6 runs, I(M; class) mean 1.41 (min 1.03, max 1.67); ceiling 1.92
+    used 5: 25 runs, I(M; class) mean 1.81 (min 1.55, max 2.20); ceiling 2.25
+    used 6: 16 runs, I(M; class) mean 2.48 (min 2.37, max 2.58); ceiling 2.58
+    used 7:  7 runs, I(M; class) mean 2.56 (min 2.53, max 2.58); ceiling 2.58
+    used 8:  1 runs, I(M; class) mean 2.43 (min 2.43, max 2.43); ceiling 2.58
+  correlation of symbols used with I(M; class): all 61 runs Pearson 0.70, Spearman 0.77; class-only words Pearson 0.88, Spearman 0.90 (observational: both are outcomes of the same training)
+
+D. margins: E11-5 largest adjacent fall 0.0990 (threshold 0.1); the random-start mean phi_c falls by 0.197 in two steps from eps 0.3 to 0.6, which the rule (adjacent steps only) does not test
+   cb mean phi_c at eps 0: 0.4958 (threshold 0.5 of eps50): the cb word is half-way there with no colour noise at all; a value of 0.5 would only have moved eps50(cb) to 0

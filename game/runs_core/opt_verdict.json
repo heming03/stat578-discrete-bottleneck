@@ -1,0 +1,252 @@
+{
+ "probe_200": {
+  "cont full s0": 80.75999617576599,
+  "cont full s1": 80.68000078201294,
+  "cont crop s0": 62.07999587059021,
+  "cont crop s1": 61.97999715805054,
+  "V128 full s0": 69.16999816894531,
+  "V128 full s1": 69.66999769210815,
+  "V128 crop s0": 33.629998564720154,
+  "V128 crop s1": 33.85999798774719
+ },
+ "probe_100_reference": {
+  "cont full s0": 78.4500002861023,
+  "cont full s1": 78.56000065803528,
+  "cont crop s0": 61.10999584197998,
+  "cont crop s1": 60.909998416900635,
+  "V128 full s0": 67.3200011253357,
+  "V128 full s1": 67.28999614715576,
+  "V128 crop s0": 38.419997692108154,
+  "V128 crop s1": 38.199999928474426
+ },
+ "OPT1": {
+  "status": "SUPPORTED",
+  "I200": [
+   16.859999299049377,
+   17.10999608039856
+  ],
+  "mean_I200": 16.98499768972397,
+  "I100_same_seeds": [
+   11.559998989105225,
+   11.439993977546692
+  ]
+ },
+ "OPT2": {
+  "status": "REFUTED",
+  "pairs_with_lower_hard_cosine": 1,
+  "late_cosine": {
+   "cont full s0": 0.004476064565824345,
+   "cont full s1": 0.010900155918352538,
+   "cont crop s0": 0.0020837345742620527,
+   "cont crop s1": 0.007095582458714489,
+   "V128 full s0": 0.007260620110901073,
+   "V128 full s1": 0.011402814710163512,
+   "V128 crop s0": 0.0031403939676238222,
+   "V128 crop s1": 0.00443941567937145
+  }
+ },
+ "OPT3": {
+  "status": "REFUTED",
+  "colour_group_change_20_to_200_hard_crop": [
+   -0.36296231902538484,
+   -0.4011409196730704
+  ],
+  "colour_group_change_20_to_200_cont_crop": [
+   -0.23074999690777243,
+   -0.24308405518186893
+  ]
+ },
+ "OPT4": {
+  "status": "DESCRIPTIVE",
+  "trajectories": {
+   "cont full s0": {
+    "20": {
+     "colour_group_bits": 0.8898790667245581,
+     "class_probe": 73.39000105857849,
+     "layout_group_bits": 1.0324536301944063
+    },
+    "50": {
+     "colour_group_bits": 0.8182844376606546,
+     "class_probe": 76.99999809265137,
+     "layout_group_bits": 0.9427203635730792
+    },
+    "100": {
+     "colour_group_bits": 0.8057538963738909,
+     "class_probe": 79.71000075340271,
+     "layout_group_bits": 0.8811306245766937
+    },
+    "200": {
+     "colour_group_bits": 0.7651412539323191,
+     "class_probe": 80.95999956130981,
+     "layout_group_bits": 0.8175652062147464
+    }
+   },
+   "cont full s1": {
+    "20": {
+     "colour_group_bits": 0.8743596389484497,
+     "class_probe": 73.39999675750732,
+     "layout_group_bits": 1.007176480083845
+    },
+    "50": {
+     "colour_group_bits": 0.8377717488342568,
+     "class_probe": 77.02999711036682,
+     "layout_group_bits": 0.9666184421339219
+    },
+    "100": {
+     "colour_group_bits": 0.7984831004984646,
+     "class_probe": 79.00999784469604,
+     "layout_group_bits": 0.8977361514567758
+    },
+    "200": {
+     "colour_group_bits": 0.7729472884810056,
+     "class_probe": 80.59999942779541,
+     "layout_group_bits": 0.845871200117203
+    }
+   },
+   "cont crop s0": {
+    "20": {
+     "colour_group_bits": 1.6142593937278489,
+     "class_probe": 57.739996910095215,
+     "layout_group_bits": 0.7496305399438544
+    },
+    "50": {
+     "colour_group_bits": 1.5546013495340665,
+     "class_probe": 59.77999567985535,
+     "layout_group_bits": 0.6991749291005519
+    },
+    "100": {
+     "colour_group_bits": 1.4732182634028124,
+     "class_probe": 61.44999861717224,
+     "layout_group_bits": 0.6384295102648021
+    },
+    "200": {
+     "colour_group_bits": 1.3835093968200765,
+     "class_probe": 62.049996852874756,
+     "layout_group_bits": 0.5775168956286386
+    }
+   },
+   "cont crop s1": {
+    "20": {
+     "colour_group_bits": 1.6148374704130612,
+     "class_probe": 57.30000138282776,
+     "layout_group_bits": 0.7485673718599957
+    },
+    "50": {
+     "colour_group_bits": 1.5527139474300038,
+     "class_probe": 59.88999605178833,
+     "layout_group_bits": 0.7135588987518888
+    },
+    "100": {
+     "colour_group_bits": 1.4581066996491687,
+     "class_probe": 61.079996824264526,
+     "layout_group_bits": 0.6349658370039754
+    },
+    "200": {
+     "colour_group_bits": 1.3717534152311923,
+     "class_probe": 62.059998512268066,
+     "layout_group_bits": 0.5891743956520724
+    }
+   },
+   "V128 full s0": {
+    "20": {
+     "colour_group_bits": 0.6257547041977397,
+     "class_probe": 60.280001163482666,
+     "layout_group_bits": 0.6303184358210351
+    },
+    "50": {
+     "colour_group_bits": 0.5072743655020433,
+     "class_probe": 64.87999558448792,
+     "layout_group_bits": 0.502271734153746
+    },
+    "100": {
+     "colour_group_bits": 0.43867421236363763,
+     "class_probe": 67.64999628067017,
+     "layout_group_bits": 0.4154394135596225
+    },
+    "200": {
+     "colour_group_bits": 0.40844978065458165,
+     "class_probe": 69.02999877929688,
+     "layout_group_bits": 0.3604808669601045
+    }
+   },
+   "V128 full s1": {
+    "20": {
+     "colour_group_bits": 0.588342544233624,
+     "class_probe": 59.380000829696655,
+     "layout_group_bits": 0.5981247454320497
+    },
+    "50": {
+     "colour_group_bits": 0.5136234490239456,
+     "class_probe": 65.20999670028687,
+     "layout_group_bits": 0.5365395066483617
+    },
+    "100": {
+     "colour_group_bits": 0.4661116652154618,
+     "class_probe": 66.76999926567078,
+     "layout_group_bits": 0.4380664256754885
+    },
+    "200": {
+     "colour_group_bits": 0.40963958529702577,
+     "class_probe": 69.83000040054321,
+     "layout_group_bits": 0.3693396359784975
+    }
+   },
+   "V128 crop s0": {
+    "20": {
+     "colour_group_bits": 0.6174185761234313,
+     "class_probe": 40.77000021934509,
+     "layout_group_bits": 0.196034266547903
+    },
+    "50": {
+     "colour_group_bits": 0.38889012211251656,
+     "class_probe": 37.7700001001358,
+     "layout_group_bits": 0.1587655687783821
+    },
+    "100": {
+     "colour_group_bits": 0.2903746617480933,
+     "class_probe": 34.10999774932861,
+     "layout_group_bits": 0.08093378823451287
+    },
+    "200": {
+     "colour_group_bits": 0.2544562570980465,
+     "class_probe": 33.6899995803833,
+     "layout_group_bits": 0.025871306786323465
+    }
+   },
+   "V128 crop s1": {
+    "20": {
+     "colour_group_bits": 0.6612192896278222,
+     "class_probe": 39.86999988555908,
+     "layout_group_bits": 0.2093702025886572
+    },
+    "50": {
+     "colour_group_bits": 0.44342365658608984,
+     "class_probe": 36.8399977684021,
+     "layout_group_bits": 0.13446717193388102
+    },
+    "100": {
+     "colour_group_bits": 0.3196360336079802,
+     "class_probe": 35.1500004529953,
+     "layout_group_bits": 0.0805998552540876
+    },
+    "200": {
+     "colour_group_bits": 0.26007836995475175,
+     "class_probe": 34.00999903678894,
+     "layout_group_bits": 0.060872183994017115
+    }
+   }
+  },
+  "relaxed_late_cosine": [
+   0.010735268110875041,
+   -0.001894532545702532
+  ]
+ },
+ "may_claim": [
+  "twice the training does not close the gap between the narrow and the continuous channel under crop-only augmentation"
+ ],
+ "never_claim": [
+  "that optimisation explains or does not explain the gap beyond 200 epochs",
+  "gradient cosines as a causal account of the gap",
+  "two seeds are not an interval"
+ ]
+}

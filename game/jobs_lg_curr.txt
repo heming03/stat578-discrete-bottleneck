@@ -1,0 +1,21 @@
+# Block LG (2026-11-28), restart curricula, seeds 5-9: train_game_curr2.py, 20 runs; registration in report/REPORT_NOTES.md
+lg_V128_FFr_s5 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 5 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CCr_s5 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 5 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FCr_s5 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 5 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CFr_s5 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 5 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FFr_s6 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 6 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CCr_s6 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 6 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FCr_s6 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 6 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CFr_s6 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 6 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FFr_s7 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 7 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CCr_s7 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 7 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FCr_s7 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 7 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CFr_s7 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 7 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FFr_s8 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 8 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CCr_s8 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 8 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FCr_s8 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 8 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CFr_s8 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 8 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FFr_s9 --aug full --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 9 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CCr_s9 --aug crop --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 9 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_FCr_s9 --aug full --aug_to crop --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 9 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99
+lg_V128_CFr_s9 --aug crop --aug_to full --aug_switch 50 --lr_restart 1 --mode discrete --vocab 128 --seed 9 {RECIPE} --save_epochs 4,10,25,26,40,49,50,51,52,55,60,75,76,90,98,99

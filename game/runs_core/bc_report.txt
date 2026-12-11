@@ -1,0 +1,13 @@
+BLOCK BC OF THE PRE-REGISTRATION (is the backbone's selection capacity-dependent?), applied mechanically
+
+BC1  rho rises with capacity: V128 < V2048 < 128 bits: SUPPORTED  [rho {"V128": 0.367, "V2048": 0.817, "7 bits": 0.417, "128 bits": 0.917, "continuous": 0.8}]
+BC2  rho(128 bits) >= 0.6: SUPPORTED  [rho_128_bits 0.917  needed 0.600]
+BC3  saturation share falls with capacity: V128 > V2048 > 128 bits >= continuous: SUPPORTED  [saturation_share {"V128": 1.0, "V2048": 0.909, "7 bits": 0.941, "128 bits": 0.34, "continuous": 0.293}]
+  V128        rho +0.37  per seed +0.35 +0.35 +0.27 +0.35 +0.35  saturation share 1.00
+  V2048       rho +0.82  per seed +0.83 +0.82  saturation share 0.91
+  7 bits      rho +0.42  per seed +0.30 +0.42  saturation share 0.94
+  128 bits    rho +0.92  per seed +0.92 +0.87  saturation share 0.34
+  continuous  rho +0.80  per seed +0.80 +0.80 +0.82 +0.80 +0.80  saturation share 0.29
+
+May claim: the backbone's selection of what the views share grows with channel capacity: from one winner (narrow) to a graded retention (wide); the share of the single most shareable attribute (saturation) in the backbone's gain falls as the channel widens
+Never claim: a capacity law (four channels); that the nine coarse attributes capture everything that becomes shareable (they miss the layout information); a new principle

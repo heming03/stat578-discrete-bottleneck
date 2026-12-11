@@ -1,0 +1,49 @@
+POST HOC reading of the cells of block E6 (seeds 20-24; the five numbers of a row are the five seeds in order)
+B = the Sender backbone's linear-probe bits about the class factor (at most 2.585); floor = the same for the untrained backbone of the same seed (dynamics step 0)
+
+== background contrast 0.05
+  U V4    B    2.55  2.58  2.58  2.58  2.58   mean 2.58   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  S V4    B    0.36  0.15  0.14  0.35  0.22   mean 0.24   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  U V8    B    2.58  2.56  2.58  2.58  2.58   mean 2.58   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  S V8    B    0.26  0.22  0.21  0.19  0.19   mean 0.21   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  U V16   B    2.58  2.58  2.58  2.58  2.58   mean 2.58   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  S V16   B    0.22  0.90  1.11  0.27  0.21   mean 0.54   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  U V64   B    2.58  2.58  2.58  2.58  2.58   mean 2.58   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  S V64   B    2.17  2.35  2.52  2.27  2.34   mean 2.33   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  U cont  B    2.58  2.58  2.58  2.58  2.58   mean 2.58   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+  S cont  B    2.58  2.58  2.58  2.58  2.58   mean 2.58   | floor  0.27  0.22  0.17  0.10  0.21   mean 0.20
+
+== background contrast 1
+  U V8    B    0.06  0.05  0.07  0.05  0.05   mean 0.06   | floor  0.09  0.00  0.11  0.11  0.10   mean 0.08
+  S V8    B    0.06  0.42  0.55  0.85  0.59   mean 0.50   | floor  0.09  0.00  0.11  0.11  0.10   mean 0.08
+  U cont  B    2.58  2.58  2.58  2.58  2.58   mean 2.58   | floor  0.09  0.00  0.11  0.11  0.10   mean 0.08
+  S cont  B    2.58  2.58  2.58  2.58  2.58   mean 2.58   | floor  0.09  0.00  0.11  0.11  0.10   mean 0.08
+
+== the interaction per seed, c = 0.05 (bit; [B(U) - B(S)] at the channel minus the same at the continuous channel)
+  V4    per seed  2.19  2.43  2.44  2.23  2.35   mean 2.33   95% t interval [2.19, 2.47]   min 2.19   max 2.44
+  V8    per seed  2.32  2.33  2.37  2.40  2.39   mean 2.36   95% t interval [2.32, 2.40]   min 2.32   max 2.40
+  V16   per seed  2.36  1.69  1.47  2.32  2.37   mean 2.04   95% t interval [1.51, 2.57]   min 1.47   max 2.37
+  V64   per seed  0.41  0.23  0.06  0.31  0.24   mean 0.25   95% t interval [0.09, 0.41]   min 0.06   max 0.41
+  V8   c=1 (negative control) per seed -0.01 -0.37 -0.48 -0.81 -0.55   mean -0.44   95% t interval [-0.80, -0.08]
+
+== what the word identifies (phi = share of the factor's entropy identified by the word), c = 0.05, with the theory's optimal code (information only)
+  V4    class factor in U  0.53  0.60  0.57  0.57  0.55  mean 0.56 (theory 0.74) | class factor in S  0.00  0.00  0.00  0.00  0.00  mean 0.00 (theory 0.00) | colour in S  0.57  0.42  0.42  0.42  0.35  mean 0.43 (theory 0.67)
+  V8    class factor in U  0.98  0.63  0.98  0.80  0.99  mean 0.88 (theory 1.00) | class factor in S  0.01  0.01  0.00  0.02  0.01  mean 0.01 (theory 0.00) | colour in S  0.65  0.57  0.65  0.68  0.57  mean 0.62 (theory 1.00)
+  V16   class factor in U  0.97  0.93  0.92  0.94  0.99  mean 0.95 (theory 1.00) | class factor in S  0.00  0.00  0.02  0.01  0.01  mean 0.01 (theory 0.39) | colour in S  0.69  0.98  0.80  0.56  0.57  mean 0.72 (theory 1.00)
+  V64   class factor in U  0.97  0.92  0.95  0.90  0.95  mean 0.94 (theory 1.00) | class factor in S  0.27  0.28  0.25  0.29  0.28  mean 0.27 (theory 1.00) | colour in S  0.70  0.89  0.75  0.75  0.74  mean 0.77 (theory 1.00)
+
+== Spearman(phi_shape, B) over the discrete runs at c = 0.05
+  pooled (the registered EI5)  n = 40   Spearman 0.85
+  within U                     n = 20   Spearman 0.19
+  within S                     n = 20   Spearman 0.61
+  (within U the backbone is at the ceiling in nearly every run, so the ranks there carry little information)
+
+== the cells of the negative control (c = 1, V = 8): what the word takes and what the backbone keeps
+  U  phi_shape   0.00  0.01  0.01  0.01  0.01  mean 0.01
+  U  phi_colour  0.05  0.00  0.01  0.04  0.05  mean 0.03
+  U  phi_bg      1.00  1.00  1.00  1.00  1.00  mean 1.00
+  U  B (class)      0.06  0.05  0.07  0.05  0.05  mean 0.06
+  S  phi_shape   0.01  0.03  0.05  0.12  0.02  mean 0.04
+  S  phi_colour  0.01  0.51  0.64  0.61  0.51  mean 0.46
+  S  phi_bg      1.00  0.13  0.00  0.00  0.19  mean 0.26
+  S  B (class)      0.06  0.42  0.55  0.85  0.59  mean 0.50

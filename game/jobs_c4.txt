@@ -1,0 +1,25 @@
+# Block E: does a narrow channel need stronger augmentation?  SimCLR with its 128-d projection cut to k bits (sigmoid = softmax-Jacobian
+# backward), full augmentation vs crop-and-flip only, k = 2 ... 32, plus the continuous SimCLR with crop-only.  queue_simclr.sh.  (2026-11-19)
+simclrb2sig_s0 --seed 0 --temperature 0.5 --bits 2 --quant sigmoid --aug full
+simclrb2sig_s1 --seed 1 --temperature 0.5 --bits 2 --quant sigmoid --aug full
+simclrb4sig_s0 --seed 0 --temperature 0.5 --bits 4 --quant sigmoid --aug full
+simclrb4sig_s1 --seed 1 --temperature 0.5 --bits 4 --quant sigmoid --aug full
+simclrb8sig_s0 --seed 0 --temperature 0.5 --bits 8 --quant sigmoid --aug full
+simclrb8sig_s1 --seed 1 --temperature 0.5 --bits 8 --quant sigmoid --aug full
+simclrb16sig_s0 --seed 0 --temperature 0.5 --bits 16 --quant sigmoid --aug full
+simclrb16sig_s1 --seed 1 --temperature 0.5 --bits 16 --quant sigmoid --aug full
+simclrb32sig_s0 --seed 0 --temperature 0.5 --bits 32 --quant sigmoid --aug full
+simclrb32sig_s1 --seed 1 --temperature 0.5 --bits 32 --quant sigmoid --aug full
+simclrb2sig_crop_s0 --seed 0 --temperature 0.5 --bits 2 --quant sigmoid --aug crop
+simclrb2sig_crop_s1 --seed 1 --temperature 0.5 --bits 2 --quant sigmoid --aug crop
+simclrb4sig_crop_s0 --seed 0 --temperature 0.5 --bits 4 --quant sigmoid --aug crop
+simclrb4sig_crop_s1 --seed 1 --temperature 0.5 --bits 4 --quant sigmoid --aug crop
+simclrb8sig_crop_s0 --seed 0 --temperature 0.5 --bits 8 --quant sigmoid --aug crop
+simclrb8sig_crop_s1 --seed 1 --temperature 0.5 --bits 8 --quant sigmoid --aug crop
+simclrb16sig_crop_s0 --seed 0 --temperature 0.5 --bits 16 --quant sigmoid --aug crop
+simclrb16sig_crop_s1 --seed 1 --temperature 0.5 --bits 16 --quant sigmoid --aug crop
+simclrb32sig_crop_s0 --seed 0 --temperature 0.5 --bits 32 --quant sigmoid --aug crop
+simclrb32sig_crop_s1 --seed 1 --temperature 0.5 --bits 32 --quant sigmoid --aug crop
+simclr_crop_s0 --seed 0 --temperature 0.5 --aug crop
+simclr_crop_s1 --seed 1 --temperature 0.5 --aug crop
+simclr_crop_s2 --seed 2 --temperature 0.5 --aug crop

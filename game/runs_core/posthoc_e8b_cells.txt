@@ -1,0 +1,89 @@
+POST HOC READING OF BLOCK E8b (exploratory; computed from the stored runs; seeds 40-44; intervals 95%% t over five seeds)
+
+A. The manipulation check EB0, recomputed run by run (registered conditions, for each pretrained agent: colour bits after <= 1.0, class bits after <= 1.5, class bits before <= 1.0)
+   V=8  pb   agents checked 10   violations {'colour_after>1.0': 0, 'class_after>1.5': 0, 'class_before>1.0': 0}   largest values: colour after 0.81, class after 1.07, class before 0.26   -> passes
+   V=8  sb   agents checked 10   violations {'colour_after>1.0': 0, 'class_after>1.5': 1, 'class_before>1.0': 0}   largest values: colour after 0.31, class after 1.58, class before 0.26   -> FAILS
+   V=8  psb  agents checked 10   violations {'colour_after>1.0': 0, 'class_after>1.5': 1, 'class_before>1.0': 0}   largest values: colour after 0.16, class after 1.68, class before 0.26   -> FAILS
+   V=16 pb   agents checked 10   violations {'colour_after>1.0': 0, 'class_after>1.5': 0, 'class_before>1.0': 0}   largest values: colour after 0.80, class after 0.92, class before 0.26   -> passes
+   V=16 sb   agents checked 10   violations {'colour_after>1.0': 0, 'class_after>1.5': 1, 'class_before>1.0': 0}   largest values: colour after 0.38, class after 1.53, class before 0.26   -> FAILS
+   V=16 psb  agents checked 10   violations {'colour_after>1.0': 0, 'class_after>1.5': 0, 'class_before>1.0': 0}   largest values: colour after 0.13, class after 1.43, class before 0.26   -> passes
+   failing cells recomputed here: ['V8 sb', 'V8 psb', 'V16 sb']   (the gate reports ['V8 sb', 'V8 psb', 'V16 sb'])
+   (the registered bound on the class after the pretraining, 1.5 bit, was meant to say 'only partly readable'; the failing runs are ones whose class readability came out HIGHER than the bound, not lower)
+
+B. The cells as they are: R (Sender class bits - colour bits at step 0), the Sender's and the Receiver's class bits at step 0, phi_c, phi_colour, rho (mean over the five seeds)
+   V    init      R   Sclass   Rclass  Scolour  Rcolour   phi_c   phi_col
+   8    none  -2.43     0.17     0.21     2.60     2.53   0.007     0.638
+   8    kb    -2.65     0.35     0.31     3.00     3.00   0.002     0.634
+   8    ckb   -0.42     2.58     2.58     3.00     3.00   0.187     0.259
+   8    pb    +0.14     0.77     0.82     0.64     0.48   0.015     0.465
+   8    sb    +1.01     1.24     1.30     0.23     0.20   0.004     0.612
+   8    psb   +1.16     1.28     1.29     0.12     0.09   0.017     0.544
+   8    cb    +2.45     2.58     2.58     0.13     0.13   0.486     0.111
+   16   none  -2.43     0.17     0.21     2.60     2.53   0.004     0.696
+   16   kb    -2.67     0.33     0.32     3.00     3.00   0.020     0.743
+   16   ckb   -0.42     2.58     2.58     3.00     3.00   0.362     0.350
+   16   pb    +0.11     0.77     0.73     0.66     0.61   0.012     0.668
+   16   sb    +1.06     1.26     1.26     0.20     0.20   0.037     0.741
+   16   psb   +1.21     1.29     1.20     0.08     0.08   0.003     0.661
+   16   cb    +2.48     2.58     2.58     0.11     0.13   0.501     0.110
+
+C. What the registered statistics of EB1 and EB3 are (the rules are VOID; these are descriptive numbers, not verdicts): Spearman over the 35 runs of R against phi_c
+   V = 8   Spearman(R, phi_c) = +0.411   [the registered threshold was 0.80]   Spearman(Sender class bits at step 0, phi_c) = +0.629   (not registered)
+   V = 16  Spearman(R, phi_c) = +0.252   [the registered threshold was 0.80]   Spearman(Sender class bits at step 0, phi_c) = +0.627   (not registered)
+
+D. phi_c against the class's own readability, cells sorted by the Sender's class bits at step 0 (mean of five seeds); the colour's bits beside them; one more row per V: the cell's R
+   V = 8
+      class bits 0.17  colour bits 2.60  R -2.43  none  phi_c 0.007
+      class bits 0.35  colour bits 3.00  R -2.65  kb    phi_c 0.002
+      class bits 0.77  colour bits 0.64  R +0.14  pb    phi_c 0.015
+      class bits 1.24  colour bits 0.23  R +1.01  sb    phi_c 0.004
+      class bits 1.28  colour bits 0.12  R +1.16  psb   phi_c 0.017
+      class bits 2.58  colour bits 3.00  R -0.42  ckb   phi_c 0.187
+      class bits 2.58  colour bits 0.13  R +2.45  cb    phi_c 0.486
+   V = 16
+      class bits 0.17  colour bits 2.60  R -2.43  none  phi_c 0.004
+      class bits 0.33  colour bits 3.00  R -2.67  kb    phi_c 0.020
+      class bits 0.77  colour bits 0.66  R +0.11  pb    phi_c 0.012
+      class bits 1.26  colour bits 0.20  R +1.06  sb    phi_c 0.037
+      class bits 1.29  colour bits 0.08  R +1.21  psb   phi_c 0.003
+      class bits 2.58  colour bits 3.00  R -0.42  ckb   phi_c 0.362
+      class bits 2.58  colour bits 0.11  R +2.48  cb    phi_c 0.501
+
+E. Pairs of cells that the registered rules would have compared or that isolate one change (paired by seed; exploratory)
+  -- V = 8
+  phi_c(ckb) - phi_c(sb): class bits 1.9-2.6 vs ~1 (R -0.4 vs +1.0) +0.183 [+0.073, +0.293]   per seed +0.17 +0.21 +0.04 +0.26 +0.24
+  phi_c(ckb) - phi_c(psb)                              +0.170 [+0.072, +0.268]   per seed +0.17 +0.19 +0.03 +0.23 +0.23
+  phi_c(sb) - phi_c(none)                              -0.003 [-0.013, +0.007]   per seed -0.01 +0.00 -0.01 -0.00 +0.01
+  phi_c(pb) - phi_c(none)                              +0.009 [-0.015, +0.032]   per seed +0.03 -0.00 -0.01 +0.03 -0.01
+  phi_c(psb) - phi_c(none)                             +0.010 [-0.014, +0.034]   per seed -0.01 +0.02 -0.01 +0.03 +0.02
+  phi_c(cb) - phi_c(ckb)   (EB2; VOID; E8 had given V = 8) +0.299 [+0.215, +0.384]   per seed +0.23 +0.41 +0.31 +0.27 +0.29
+  -- V = 16
+  phi_c(ckb) - phi_c(sb): class bits 1.9-2.6 vs ~1 (R -0.4 vs +1.0) +0.325 [+0.098, +0.553]   per seed +0.06 +0.43 +0.41 +0.51 +0.22
+  phi_c(ckb) - phi_c(psb)                              +0.359 [+0.194, +0.523]   per seed +0.22 +0.43 +0.40 +0.52 +0.22
+  phi_c(sb) - phi_c(none)                              +0.033 [-0.053, +0.118]   per seed +0.16 +0.00 -0.00 -0.00 +0.01
+  phi_c(pb) - phi_c(none)                              +0.008 [-0.011, +0.026]   per seed +0.00 +0.02 +0.00 -0.01 +0.03
+  phi_c(psb) - phi_c(none)                             -0.001 [-0.010, +0.008]   per seed -0.00 +0.00 +0.01 -0.01 -0.00
+  phi_c(cb) - phi_c(ckb)   (EB2; VOID; E8 had given V = 8) +0.138 [-0.147, +0.424]   per seed +0.48 +0.14 -0.04 -0.10 +0.23
+
+F. The early predictors of E8's exploratory EA8 (P1 = Sender probe bits class - colour at step 0 = R; P2 = Sender gradient share rho_adj class - colour at steps 25 and 50), on the cells of E8b
+   (winner as in EA8: the factor with the larger word share if that share is >= 0.30, else 'none'; the new cells are pb, sb, psb; the cells none, cb, kb, ckb are the ones EA8 scored)
+   V    init    phi_c   phi_k winner        P1       P2   P1 right     P2 right    
+   8    none    0.007   0.638 colour     -2.43   -0.109   yes          yes         
+   8    kb      0.002   0.634 colour     -2.65   -0.340   yes          yes         
+   8    ckb     0.187   0.259 none       -0.42   +0.027   -            -           
+   8    pb      0.015   0.465 colour     +0.14   -0.004   NO           yes         
+   8    sb      0.004   0.612 colour     +1.01   +0.002   NO           NO          
+   8    psb     0.017   0.544 colour     +1.16   -0.000   NO           yes         
+   8    cb      0.486   0.111 class      +2.45   +0.324   yes          yes         
+   16   none    0.004   0.696 colour     -2.43   -0.075   yes          yes         
+   16   kb      0.020   0.743 colour     -2.67   -0.353   yes          yes         
+   16   ckb     0.362   0.350 class      -0.42   +0.014   NO           yes         
+   16   pb      0.012   0.668 colour     +0.11   -0.002   NO           yes         
+   16   sb      0.037   0.741 colour     +1.06   +0.001   NO           NO          
+   16   psb     0.003   0.661 colour     +1.21   -0.003   NO           yes         
+   16   cb      0.501   0.110 class      +2.48   +0.251   yes          yes         
+   cells of E8 (none, cb, kb, ckb)    cells with a realised winner: 7   P1 right in 6   P2 right in 7
+   cells of E8b (pb, sb, psb)         cells with a realised winner: 6   P1 right in 0   P2 right in 4
+   (a cell whose winner is 'none' is not scored; a winner of 'colour' with phi_c < 0.05 and R > 0 is a miss of P1 by construction: R > 0 names the class)
+
+What these tables do not show: that the word follows the class's own readability (cells differ in several readabilities at once and in the pretraining's other effects), or anything outside this synthetic world.

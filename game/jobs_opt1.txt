@@ -1,0 +1,13 @@
+# Block OPT (2026-11-21): optimisation diagnostics and early/late retention on CIFAR-10 (report/REPORT_NOTES.md, "Pre-registration, block OPT").
+# 200 epochs (twice the main sweep), gradient statistics (--grad_log 1, gradlog.csv) and checkpoints at epochs 20, 50, 100, 200 (--save_epochs).  Channels: the continuous message, one word V = 128 (hard recipe),
+# and, under full augmentation only, the relaxed V = 128 channel of the original protocol (no balance loss, as in block R: optimisation control).  Seeds 0 and 1.  EPOCHS=200 must be set in the environment of queue.sh.  About 55 minutes each.
+opt_cont_full_s0 --aug full --mode continuous --seed 0 --grad_log 1 --save_epochs 20,50,100,200
+opt_V128_full_s0 --aug full --mode discrete --vocab 128 {RECIPE} --seed 0 --grad_log 1 --save_epochs 20,50,100,200
+opt_cont_crop_s0 --aug crop --mode continuous --seed 0 --grad_log 1 --save_epochs 20,50,100,200
+opt_V128_crop_s0 --aug crop --mode discrete --vocab 128 {RECIPE} --seed 0 --grad_log 1 --save_epochs 20,50,100,200
+opt_V128relaxed_full_s0 --aug full --mode discrete --vocab 128 --emit relaxed --tau 5 --seed 0 --grad_log 1 --save_epochs 20,50,100,200
+opt_cont_full_s1 --aug full --mode continuous --seed 1 --grad_log 1 --save_epochs 20,50,100,200
+opt_V128_full_s1 --aug full --mode discrete --vocab 128 {RECIPE} --seed 1 --grad_log 1 --save_epochs 20,50,100,200
+opt_cont_crop_s1 --aug crop --mode continuous --seed 1 --grad_log 1 --save_epochs 20,50,100,200
+opt_V128_crop_s1 --aug crop --mode discrete --vocab 128 {RECIPE} --seed 1 --grad_log 1 --save_epochs 20,50,100,200
+opt_V128relaxed_full_s1 --aug full --mode discrete --vocab 128 --emit relaxed --tau 5 --seed 1 --grad_log 1 --save_epochs 20,50,100,200

@@ -1,0 +1,19 @@
+PRE-REGISTERED GATE (mechanical application of the rules in REPORT_NOTES.md)
+
+HA  interaction at V = 128, confirmatory seeds 2-4: SUPPORTED  (positive in every confirmatory seed, interval above 0 on the raw and normalised scales, logit agrees)
+      raw    mean +12.807  95% interval [+10.424, +15.190]  n=3  per seed +13.710 +12.910 +11.800
+      norm   mean +0.363  95% interval [+0.302, +0.425]  n=3  per seed +0.389 +0.361 +0.340
+      logit  mean +0.409  95% interval [+0.299, +0.518]  n=3  per seed +0.449 +0.414 +0.362
+HA' capacity or format (seeds 0-1, raw): CAPACITY-LIKE  ratio I(7 bits)/I(V=128) = 0.53  (I7 +6.1, I128 +11.5)
+HB  selection against degradation (strict tier, seeds 2-4, channels V = 4 and V = 128): UNRESOLVED  (qualifying channels: 0)
+      one-hot V=4    Spearman(Delta S, Delta C) +0.27  Delta C(class) -0.164 bits  qualifies: False  backbone perm6 +0.324 bright3 +0.054 (rise: True)
+      one-hot V=128  Spearman(Delta S, Delta C) +0.45  Delta C(class) -0.718 bits  qualifies: False  backbone perm6 +0.420 bright3 +0.205 (rise: True)
+      [all seeds, exploratory] one-hot V=4    Spearman +0.35  Delta C(class) -0.202  n=[5, 5]
+      [all seeds, exploratory] one-hot V=128  Spearman +0.45  Delta C(class) -0.700  n=[5, 5]
+      [all seeds, exploratory] one-hot V=2048 Spearman +0.62  Delta C(class) -0.836  n=[2, 2]
+      [all seeds, exploratory] 7 bits         Spearman +0.43  Delta C(class) -0.735  n=[2, 2]
+
+GATE: STOP
+  -> report a negative or mixed result; run nothing further.
+May claim: an augmentation interaction exists for the one-hot channel V = 128, on three scales; the interaction is capacity-like (7 bits against V = 128, two seeds)
+Never claim: a new principle (InfoMin, feature suppression and shortcut learning are prior work); an exact mutual information (InfoNCE is a critic-dependent lower bound)

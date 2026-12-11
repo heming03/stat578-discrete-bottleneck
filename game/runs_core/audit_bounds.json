@@ -1,0 +1,64 @@
+{
+ "n_checked": 316,
+ "violations": [],
+ "accuracy_bound": {
+  "n_checked": 476,
+  "violations": [],
+  "tightest": [
+   {
+    "ratio": 1.0000000000000002,
+    "run": "V4_relaxed_s0",
+    "views": "full",
+    "path": "test",
+    "metric": "acc_128",
+    "accuracy": 0.03125,
+    "bound": 0.031249999999999997
+   },
+   {
+    "ratio": 0.9999999747378752,
+    "run": "crop_V4_s2",
+    "views": "full",
+    "path": "train",
+    "metric": "acc_all",
+    "accuracy": 0.0007999999797903001,
+    "bound": 0.0008
+   },
+   {
+    "ratio": 0.9999999747378752,
+    "run": "crop_V4_s2",
+    "views": "full",
+    "path": "test",
+    "metric": "acc_all",
+    "accuracy": 0.0007999999797903001,
+    "bound": 0.0008
+   },
+   {
+    "ratio": 0.9999999747378752,
+    "run": "crop_V4_s2",
+    "views": "crop",
+    "path": "train",
+    "metric": "acc_all",
+    "accuracy": 0.0007999999797903001,
+    "bound": 0.0008
+   },
+   {
+    "ratio": 0.9999999747378752,
+    "run": "crop_V4_s2",
+    "views": "crop",
+    "path": "test",
+    "metric": "acc_all",
+    "accuracy": 0.0007999999797903001,
+    "bound": 0.0008
+   },
+   {
+    "ratio": 0.9999999747378752,
+    "run": "V4_s4",
+    "views": "full",
+    "path": "train",
+    "metric": "acc_all",
+    "accuracy": 0.0007999999797903001,
+    "bound": 0.0008
+   }
+  ]
+ }
+}

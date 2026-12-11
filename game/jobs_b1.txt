@@ -1,0 +1,29 @@
+V4_s2 --mode discrete --vocab 4 --seed 2 {RECIPE}
+V10_s2 --mode discrete --vocab 10 --seed 2 {RECIPE}
+V32_s2 --mode discrete --vocab 32 --seed 2 {RECIPE}
+V4_s3 --mode discrete --vocab 4 --seed 3 {RECIPE}
+V10_s3 --mode discrete --vocab 10 --seed 3 {RECIPE}
+V32_s3 --mode discrete --vocab 32 --seed 3 {RECIPE}
+V4_s4 --mode discrete --vocab 4 --seed 4 {RECIPE}
+V10_s4 --mode discrete --vocab 10 --seed 4 {RECIPE}
+V32_s4 --mode discrete --vocab 32 --seed 4 {RECIPE}
+contk3_s0 --mode continuous --msg_dim 3 --seed 0
+contk3_s1 --mode continuous --msg_dim 3 --seed 1
+contk9_s0 --mode continuous --msg_dim 9 --seed 0
+contk9_s1 --mode continuous --msg_dim 9 --seed 1
+contk31_s0 --mode continuous --msg_dim 31 --seed 0
+contk31_s1 --mode continuous --msg_dim 31 --seed 1
+V4_nobal_s0 --mode discrete --vocab 4 --seed 0 --emit argmax --tau 1 --balance 0 --balance_mode all
+V4_nobal_s1 --mode discrete --vocab 4 --seed 1 --emit argmax --tau 1 --balance 0 --balance_mode all
+V10_nobal_s0 --mode discrete --vocab 10 --seed 0 --emit argmax --tau 1 --balance 0 --balance_mode all
+V10_nobal_s1 --mode discrete --vocab 10 --seed 1 --emit argmax --tau 1 --balance 0 --balance_mode all
+V32_nobal_s0 --mode discrete --vocab 32 --seed 0 --emit argmax --tau 1 --balance 0 --balance_mode all
+V32_nobal_s1 --mode discrete --vocab 32 --seed 1 --emit argmax --tau 1 --balance 0 --balance_mode all
+V4_mlp_s0 --mode discrete --vocab 4 --seed 0 {RECIPE} --head mlp
+V4_mlp_s1 --mode discrete --vocab 4 --seed 1 {RECIPE} --head mlp
+V10_mlp_s0 --mode discrete --vocab 10 --seed 0 {RECIPE} --head mlp
+V10_mlp_s1 --mode discrete --vocab 10 --seed 1 {RECIPE} --head mlp
+V32_mlp_s0 --mode discrete --vocab 32 --seed 0 {RECIPE} --head mlp
+V32_mlp_s1 --mode discrete --vocab 32 --seed 1 {RECIPE} --head mlp
+V128_mlp_s0 --mode discrete --vocab 128 --seed 0 {RECIPE} --head mlp
+V128_mlp_s1 --mode discrete --vocab 128 --seed 1 {RECIPE} --head mlp

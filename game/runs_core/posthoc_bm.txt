@@ -1,0 +1,41 @@
+POST HOC, block BM (descriptive; the registered rules and their verdicts are in bm_report.txt)
+(1)-(4) per run: births; unused symbols; median and largest mean probability of the unused symbols (linear); AUC of three scores for 'born'; the threshold that would reproduce the births; the push of the balance loss
+  bt_V128_full_lp_s0     births  58 of  92  median pbar 5.2e-07  largest 5.8e-06  AUC mean/max/margin 0.63 0.63 0.61  c_repro -6.40  push/eps 85
+  bt_V128_full_lp_s1     births  50 of  87  median pbar 5.3e-07  largest 8.1e-06  AUC mean/max/margin 0.51 0.49 0.50  c_repro -6.35  push/eps 1e+02
+  bt_V128_full_lp_s2     births  44 of  88  median pbar 1.4e-06  largest 4.3e-05  AUC mean/max/margin 0.48 0.48 0.48  c_repro -5.90  push/eps 2.6e+02
+  bt_V128_full_lp_s3     births  53 of  90  median pbar 5.8e-07  largest 4.3e-06  AUC mean/max/margin 0.51 0.49 0.52  c_repro -6.30  push/eps 86
+  bt_V128_full_lp_s4     births  49 of  89  median pbar 4.3e-07  largest 2.9e-05  AUC mean/max/margin 0.49 0.49 0.50  c_repro -6.45  push/eps 74
+  bt_V128_crop_lp_s0     births  68 of 105  median pbar 5.4e-07  largest 6.7e-06  AUC mean/max/margin 0.43 0.45 0.45  c_repro -6.35  push/eps 1.1e+02
+  bt_V128_crop_lp_s1     births  60 of 106  median pbar 5.3e-07  largest 5.3e-06  AUC mean/max/margin 0.56 0.57 0.57  c_repro -6.35  push/eps 1.1e+02
+  bt_V128_crop_lp_s2     births  51 of 102  median pbar 6.2e-07  largest 9.4e-06  AUC mean/max/margin 0.42 0.39 0.40  c_repro -6.25  push/eps 1.2e+02
+  bt_V128_crop_lp_s3     births  67 of 108  median pbar 1.1e-06  largest 2.0e-05  AUC mean/max/margin 0.49 0.51 0.51  c_repro -6.05  push/eps 2.5e+02
+  bt_V128_crop_lp_s4     births  82 of 106  median pbar 5.6e-07  largest 5.3e-06  AUC mean/max/margin 0.63 0.61 0.61  c_repro -6.45  push/eps 1.2e+02
+  bw_V128_full_p10_s0    births  47 of  92  median pbar 2.9e-07  largest 3.5e-06  AUC mean/max/margin 0.42 0.42 0.42  c_repro -6.55  push/eps 51
+  bw_V128_full_p10_s1    births  29 of  87  median pbar 1.8e-07  largest 2.5e-06  AUC mean/max/margin 0.48 0.51 0.52  c_repro -6.65  push/eps 28
+  bw_V128_full_p10_s2    births  33 of  90  median pbar 2.8e-07  largest 7.0e-06  AUC mean/max/margin 0.40 0.41 0.42  c_repro -6.50  push/eps 40
+  bw_V128_full_p10_s3    births  31 of  90  median pbar 2.0e-07  largest 4.2e-06  AUC mean/max/margin 0.56 0.55 0.56  c_repro -6.60  push/eps 36
+  bw_V128_full_p10_s4    births  23 of  87  median pbar 1.9e-07  largest 2.4e-06  AUC mean/max/margin 0.54 0.52 0.53  c_repro -6.55  push/eps 26
+  bw_V128_full_p25_s0    births   0 of  85  median pbar 7.5e-08  largest 8.0e-07  AUC mean/max/margin   -     -     -    c_repro   -    push/eps 9.7
+  bw_V128_full_p25_s1    births   8 of  91  median pbar 3.2e-08  largest 2.5e-07  AUC mean/max/margin 0.36 0.36 0.36  c_repro -7.10  push/eps 4.2
+  bw_V128_full_p25_s2    births  13 of  92  median pbar 3.2e-08  largest 3.7e-07  AUC mean/max/margin 0.26 0.22 0.23  c_repro -7.00  push/eps 6.3
+  bw_V128_full_p25_s3    births   0 of  86  median pbar 1.4e-08  largest 1.2e-07  AUC mean/max/margin   -     -     -    c_repro   -    push/eps 2
+  bw_V128_full_p25_s4    births   2 of  88  median pbar 2.3e-08  largest 4.1e-07  AUC mean/max/margin 0.58 0.53 0.53  c_repro -6.45  push/eps 3.4
+  bw_V128_full_p50_s0    births   0 of  91  median pbar 5.5e-10  largest 3.0e-09  AUC mean/max/margin   -     -     -    c_repro   -    push/eps 0.074
+  bw_V128_full_p50_s1    births   0 of  89  median pbar 3.1e-10  largest 5.4e-09  AUC mean/max/margin   -     -     -    c_repro   -    push/eps 0.043
+  bw_V128_full_p50_s2    births   0 of  86  median pbar 4.4e-10  largest 6.5e-09  AUC mean/max/margin   -     -     -    c_repro   -    push/eps 0.061
+  bw_V128_full_p50_s3    births   0 of  89  median pbar 7.4e-10  largest 2.5e-09  AUC mean/max/margin   -     -     -    c_repro   -    push/eps 0.1
+  bw_V128_full_p50_s4    births   0 of  85  median pbar 9.9e-10  largest 5.4e-09  AUC mean/max/margin   -     -     -    c_repro   -    push/eps 0.12
+  bw_V128_crop_p25_s0    births  33 of 105  median pbar 2.5e-08  largest 2.1e-07  AUC mean/max/margin 0.33 0.38 0.38  c_repro -7.50  push/eps 5.7
+  bw_V128_crop_p25_s1    births  27 of 103  median pbar 2.6e-08  largest 1.0e-07  AUC mean/max/margin 0.23 0.23 0.23  c_repro -7.45  push/eps 5.1
+  bw_V128_crop_p25_s2    births  22 of 103  median pbar 2.5e-08  largest 1.7e-07  AUC mean/max/margin 0.40 0.40 0.40  c_repro -7.40  push/eps 5.1
+
+cell means (over the runs where defined)
+  cell        births  median p largest p  AUCmean   AUCmax  AUCmarg      c_repro   push/eps
+  full_p5       50.8   6.9e-07   1.8e-05     0.52     0.52     0.52        -6.28    1.2e+02
+  full_p10      32.6   2.3e-07   3.9e-06     0.48     0.48     0.49        -6.57         36
+  full_p25       4.6   3.5e-08   3.9e-07     0.40     0.37     0.38        -6.85        5.1
+  full_p50       0.0   6.0e-10   4.6e-09     -        -        -            -         0.079
+  crop_p5       65.6   6.7e-07   9.3e-06     0.51     0.50     0.51        -6.29    1.4e+02
+  crop_p25      27.3   2.5e-08   1.6e-07     0.32     0.34     0.34        -7.45        5.3
+
+(5) the registered correlation of births and m over the 28 runs (Spearman 0.89), split: the six cell means 0.94; within the cells (residuals from the cell means, the 23 runs of the cells whose births vary, Pearson) 0.02

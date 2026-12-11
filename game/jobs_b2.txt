@@ -1,0 +1,29 @@
+V32_N16_s0 --mode discrete --vocab 32 --seed 0 --n_cand 16 {RECIPE}
+V128_N16_s0 --mode discrete --vocab 128 --seed 0 --n_cand 16 {RECIPE}
+V512_N16_s0 --mode discrete --vocab 512 --seed 0 --n_cand 16 {RECIPE}
+V32_N64_s0 --mode discrete --vocab 32 --seed 0 --n_cand 64 {RECIPE}
+V128_N64_s0 --mode discrete --vocab 128 --seed 0 --n_cand 64 {RECIPE}
+V512_N64_s0 --mode discrete --vocab 512 --seed 0 --n_cand 64 {RECIPE}
+V10_N32_s1 --mode discrete --vocab 10 --seed 1 --n_cand 32 {RECIPE}
+V32_N32_s1 --mode discrete --vocab 32 --seed 1 --n_cand 32 {RECIPE}
+V128_N32_s1 --mode discrete --vocab 128 --seed 1 --n_cand 32 {RECIPE}
+V512_N32_s1 --mode discrete --vocab 512 --seed 1 --n_cand 32 {RECIPE}
+V2048_N32_s0 --mode discrete --vocab 2048 --seed 0 --n_cand 32 {RECIPE}
+V4_relaxed_s0 --mode discrete --vocab 4 --seed 0 --emit relaxed --tau 5
+V32_relaxed_s0 --mode discrete --vocab 32 --seed 0 --emit relaxed --tau 5
+V128_relaxed_s0 --mode discrete --vocab 128 --seed 0 --emit relaxed --tau 5
+V512_relaxed_s0 --mode discrete --vocab 512 --seed 0 --emit relaxed --tau 5
+V2048_relaxed_s1 --mode discrete --vocab 2048 --seed 1 --emit relaxed --tau 5
+V2048_relaxedbal_s0 --mode discrete --vocab 2048 --seed 0 --emit relaxed --tau 5 --balance 0.01 --balance_mode all
+cont_s2 --mode continuous --seed 2
+cont_s3 --mode continuous --seed 3
+cont_s4 --mode continuous --seed 4
+V128_s2 --mode discrete --vocab 128 --seed 2 {RECIPE}
+V512_s2 --mode discrete --vocab 512 --seed 2 {RECIPE}
+V2048_s2 --mode discrete --vocab 2048 --seed 2 {RECIPE}
+V128_s3 --mode discrete --vocab 128 --seed 3 {RECIPE}
+V512_s3 --mode discrete --vocab 512 --seed 3 {RECIPE}
+V2048_s3 --mode discrete --vocab 2048 --seed 3 {RECIPE}
+V128_s4 --mode discrete --vocab 128 --seed 4 {RECIPE}
+V512_s4 --mode discrete --vocab 512 --seed 4 {RECIPE}
+V2048_s4 --mode discrete --vocab 2048 --seed 4 {RECIPE}

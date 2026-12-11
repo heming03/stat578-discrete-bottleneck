@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrrrrrr}\toprule
+ & \multicolumn{4}{c}{$V=4$ ($k=3$)} & \multicolumn{4}{c}{$V=10$ ($k=9$)} & \multicolumn{4}{c}{$V=32$ ($k=31$)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}
+ & lin. & $k$-NN & rank & voc. & lin. & $k$-NN & rank & voc. & lin. & $k$-NN & rank & voc. \\\midrule
+untrained (5 seeds) & 43.2 & 34.3 & 2.9 & -- & 43.2 & 34.3 & 2.9 & -- & 43.2 & 34.3 & 2.9 & -- \\
+main recipe (5 seeds) & 46.5 & 34.8 & 4.2 & 4 & 55.0 & 46.6 & 7.9 & 7 & 62.0 & 55.0 & 16.3 & 12 \\
+main recipe, seeds 0--1 & 48.4 & 37.3 & 4.1 & 4 & 53.9 & 45.8 & 8.6 & 7 & 63.1 & 56.1 & 19.2 & 14 \\
+\midrule
+no balance loss (seeds 0--1) & 45.6 & 33.1 & 4.3 & 4 & 55.0 & 45.0 & 6.3 & 6 & 51.3 & 39.6 & 5.2 & 5 \\
+MLP head (seeds 0--1) & 53.5 & 42.9 & 5.1 & 4 & 55.1 & 44.2 & 8.9 & 7 & 61.7 & 51.9 & 15.2 & 12 \\
+continuous, $k=V-1$ (seeds 0--1) & 71.1 & 59.8 & 8.1 & -- & 74.7 & 68.4 & 24.8 & -- & 78.5 & 78.2 & 57.7 & -- \\
+\bottomrule\end{tabular}

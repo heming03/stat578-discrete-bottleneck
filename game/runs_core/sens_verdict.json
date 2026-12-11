@@ -1,0 +1,111 @@
+{
+ "n_runs": {
+  "V128 full": 5,
+  "V128 crop": 5,
+  "V128 color": 2,
+  "cont full": 5,
+  "cont crop": 5,
+  "cont color": 2
+ },
+ "SP1": {
+  "status": "SUPPORTED",
+  "crop_seeds_colour_gt_geometry": 5,
+  "colour_seeds_geometry_gt_colour": 2
+ },
+ "cells": {
+  "V128 full": {
+   "R_C": 0.2233949936926365,
+   "R_G": 0.5037799835205078,
+   "D_C": 0.12091919136615788,
+   "D_G": 0.34060921960605983,
+   "L_C": 0.005269987881183625,
+   "L_G": 0.07581999599933624
+  },
+  "V128 crop": {
+   "R_C": 0.761034981906414,
+   "R_G": 0.3198399916291237,
+   "D_C": 0.7058516748137195,
+   "D_G": 0.14988631290323856,
+   "L_C": 0.0995750030502677,
+   "L_G": 0.012400005757808686
+  },
+  "V128 color": {
+   "R_C": 0.23997499607503414,
+   "R_G": 0.5954499822109938,
+   "D_C": 0.09540790598306927,
+   "D_G": 0.40542023874481087,
+   "L_C": 0.0021749958395957947,
+   "L_G": 0.017899993807077408
+  },
+  "cont full": {
+   "R_C": null,
+   "R_G": null,
+   "D_C": 0.10391024968295684,
+   "D_G": 0.3152066396859171,
+   "L_C": 0.005219992995262146,
+   "L_G": 0.08412998616695404
+  },
+  "cont crop": {
+   "R_C": null,
+   "R_G": null,
+   "D_C": 0.6721995554294189,
+   "D_G": 0.17445817145856846,
+   "L_C": 0.15183001160621643,
+   "L_G": 0.02432000935077667
+  },
+  "cont color": {
+   "R_C": null,
+   "R_G": null,
+   "D_C": 0.08238012172569442,
+   "D_G": 0.5486012089501999,
+   "L_C": 0.008312491700053215,
+   "L_G": 0.10707500204443932
+  }
+ },
+ "SP2": {
+  "status": "SUPPORTED",
+  "ratio_crop": 2.3794240927472448,
+  "ratio_color": 0.4030145322768699
+ },
+ "SP3": {
+  "status": "SUPPORTED",
+  "R_C_crop_gt_full": true,
+  "R_G_color_gt_full": true,
+  "R_C": [
+   0.761034981906414,
+   0.2233949936926365
+  ],
+  "R_G": [
+   0.5954499822109938,
+   0.5037799835205078
+  ]
+ },
+ "SP4": {
+  "status": "SUPPORTED",
+  "ratio_crop": 3.8530700500266195,
+  "ratio_color": 0.15016394492337437
+ },
+ "SP5": {
+  "status": "SUPPORTED",
+  "crop_colour_loss_at_least_twice_geometry": true,
+  "color_geometry_loss_at_least_twice_colour": true,
+  "crop": [
+   0.0995750030502677,
+   0.012400005757808686
+  ],
+  "color": [
+   0.0021749958395957947,
+   0.017899993807077408
+  ]
+ },
+ "may_claim": [
+  "double dissociation: the word of a crop-only model moves for colour, that of a colour-only model for geometry: what it is invariant to is what the augmentation randomised",
+  "randomising a family is what makes the word insensitive to it (against full augmentation)",
+  "the same dissociation holds for the continuous channel's features",
+  "the class information a clean probe reads breaks under the family that was left shareable"
+ ],
+ "never_claim": [
+  "a new principle (augmentation invariance is the premise of contrastive learning)",
+  "that an unchanged word proves the information is absent from the features"
+ ]
+}

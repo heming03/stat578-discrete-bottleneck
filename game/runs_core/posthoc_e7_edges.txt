@@ -1,0 +1,64 @@
+POST HOC READING OF BLOCK E7 (exploratory; computed from the stored runs; seeds 60-64, paired across worlds; intervals 95%% t over five seeds)
+
+A. Edges (log2 of the V at which the Sender backbone's class bits first stay above 1.29; 'low' = already above at the smallest grid V, 'high' = still below at the largest + 0.5), per seed
+   d0   grid V = 16..256   per seed  4.33  4.00  4.30  4.64  4.00   flags - low - - low   mean 4.25 [3.92, 4.59]  (V about 19)   position redrawn (the world S of E6)
+   d1   grid V = 16..2048   per seed  4.00  5.25  4.00  4.00  4.00   flags low - low low low   mean 4.25 [3.56, 4.95]  (V about 19)   position kept w.p. 0.2 (0.008 bit)
+   d2   grid V = 16..2048   per seed  4.24  5.33  4.54  4.00  5.65   flags - - - low -   mean 4.75 [3.87, 5.63]  (V about 27)   position kept w.p. 0.5 (0.25 bit)
+   d3   grid V = 64..2048   per seed  8.84  8.95  8.89  9.08  8.82   flags - - - - -   mean 8.92 [8.79, 9.04]  (V about 483)   position kept w.p. 0.8 (1.31 bit)
+   d4   grid V = 128..2048   per seed  8.86  8.82  9.50  9.30  8.84   flags - - - - -   mean 9.06 [8.68, 9.45]  (V about 535)   position copied (3.17 bit)
+   inv  grid V = 16..2048   per seed 11.50 10.48 10.55 10.20  8.30   flags high - - - -   mean 10.21 [8.75, 11.66]  (V about 1182)   position redrawn, size and background copied without noise (2.83 bit in factors the untrained backbone barely reads)
+   (the flagged values are bounds: 'low' means the true edge is at or below the value shown, 'high' at or above it)
+
+B. The registered contrasts, bounded where the censoring only moves them away from zero (these are bounds, NOT verdicts: the registered status stays INCOMPLETE)
+   ER1   edge(d3) - edge(d0)          mean +4.66 [+4.39, +4.93]   per seed +4.51 +4.95 +4.60 +4.43 +4.82   registered >= 2.0 bit, lower end > 0   -> a LOWER bound (every censoring pushes it up)
+   ER3/ER3x edge(inv) - edge(d0)      mean +5.95 [+4.60, +7.30]   per seed +7.17 +6.48 +6.25 +5.56 +4.30   registered ER3: <= 1.0; ER3x: >= 2.0, lower end > 0   -> a LOWER bound (every censoring pushes it up)
+         edge(d4) - edge(d0)          mean +4.81 [+4.50, +5.12]   per seed +4.53 +4.82 +5.20 +4.66 +4.84   registered (not registered)   -> a LOWER bound (every censoring pushes it up)
+   ER2a  edge(d1) - edge(d0)          mean -0.00 [-0.92, +0.91]   per seed -0.33 +1.25 -0.30 -0.64 +0.00   registered >= 1.5 bit, lower end > 0   -> censoring can bias it either way: no bound
+   ER2b  edge(d2) - edge(d0)          mean +0.50 [-0.70, +1.70]   per seed -0.09 +1.33 +0.24 -0.64 +1.65   registered >= 1.5 bit, lower end > 0   -> censoring can bias it either way: no bound
+         edge(d4) - edge(d3)          mean +0.15 [-0.21, +0.50]   per seed +0.02 -0.13 +0.61 +0.22 +0.02   registered (not registered)   -> censoring can bias it either way: no bound
+         edge(inv) - edge(d4)         mean +1.14 [-0.30, +2.58]   per seed +2.64 +1.66 +1.05 +0.91 -0.54   registered (not registered)   -> a LOWER bound (every censoring pushes it up)
+   (d0, d1, d2 are censored at the LOW end in 2, 4, 1 seeds, inv at the HIGH end in 1: the contrasts against d0 move away from zero, the contrasts d1-d0 and d2-d0 have censoring in both terms)
+
+C. B(V): the Sender backbone's class bits (mean over seeds, with the 95% interval) at each grid V; the U twin at V = 256
+   d0   16: 1.00 [0.34, 1.66]  32: 1.87 [1.58, 2.16]  64: 2.05 [1.93, 2.17]  128: 2.53 [2.45, 2.61]  256: 2.58 [2.58, 2.59]   | U twin V=256: 2.58
+   d1   16: 1.38 [0.88, 1.88]  32: 1.58 [1.14, 2.01]  64: 2.09 [1.89, 2.29]  128: 2.52 [2.42, 2.61]  256: 2.58 [2.58, 2.59]  512: 2.58 [2.58, 2.58]  1024: 2.58 [2.58, 2.59]  2048: 2.57 [2.56, 2.59]   | U twin V=256: 2.58
+   d2   16: 0.86 [0.18, 1.55]  32: 1.36 [0.41, 2.30]  64: 2.15 [1.87, 2.42]  128: 2.54 [2.50, 2.57]  256: 2.58 [2.57, 2.59]  512: 2.58 [2.58, 2.59]  1024: 2.58 [2.58, 2.58]  2048: 2.58 [2.57, 2.58]   | U twin V=256: 2.58
+   d3   64: 0.19 [0.12, 0.26]  128: 0.22 [0.14, 0.29]  256: 0.29 [0.21, 0.37]  512: 1.39 [1.25, 1.52]  1024: 2.19 [2.12, 2.26]  2048: 2.48 [2.44, 2.52]   | U twin V=256: 2.58
+   d4   128: 0.11 [0.08, 0.15]  256: 0.08 [0.04, 0.13]  512: 1.13 [0.42, 1.84]  1024: 2.22 [2.06, 2.38]  2048: 2.30 [2.07, 2.53]   | U twin V=256: 2.58
+   inv  16: 0.36 [0.16, 0.56]  32: 0.49 [0.15, 0.83]  64: 0.55 [0.09, 1.00]  128: 0.71 [0.18, 1.23]  256: 0.75 [0.14, 1.36]  512: 0.86 [0.20, 1.51]  1024: 1.32 [0.13, 2.51]  2048: 1.85 [1.12, 2.59]   | U twin V=256: 2.56
+
+D. The word's shares of the class / colour / position factors (mean over seeds) at each grid V
+   d0   16: 0.04/0.72/0.00  32: 0.12/0.74/0.00  64: 0.17/0.80/0.01  128: 0.47/0.83/0.01  256: 0.71/0.91/0.01
+   d1   16: 0.06/0.76/0.00  32: 0.10/0.74/0.00  64: 0.23/0.77/0.01  128: 0.45/0.87/0.01  256: 0.73/0.91/0.01  512: 0.99/0.99/0.01  1024: 0.99/0.99/0.03  2048: 0.98/0.98/0.16
+   d2   16: 0.02/0.71/0.00  32: 0.07/0.75/0.01  64: 0.22/0.79/0.01  128: 0.50/0.86/0.01  256: 0.74/0.91/0.01  512: 0.99/0.99/0.01  1024: 0.99/0.99/0.05  2048: 0.98/0.98/0.18
+   d3   64: 0.01/0.64/0.61  128: 0.01/0.74/0.63  256: 0.01/0.90/0.76  512: 0.21/0.84/0.73  1024: 0.48/0.87/0.68  2048: 0.73/0.90/0.76
+   d4   128: 0.00/0.45/0.96  256: 0.01/0.58/0.98  512: 0.12/0.76/0.98  1024: 0.60/0.86/0.97  2048: 0.79/0.89/0.96
+   inv  16: 0.01/0.45/0.01  32: 0.02/0.49/0.01  64: 0.02/0.52/0.01  128: 0.04/0.72/0.01  256: 0.07/0.72/0.01  512: 0.19/0.78/0.00  1024: 0.36/0.82/0.01  2048: 0.75/0.94/0.01
+   (class / colour / position)
+   inv, the factors that inv copies without noise: share of the size factor / of the background factor in the word: 16: 0.09/0.31  32: 0.11/0.31  64: 0.11/0.31  128: 0.26/0.32  256: 0.39/0.39  512: 0.54/0.51  1024: 0.69/0.51  2048: 0.88/0.20
+   d0, for comparison (the same factors, redrawn with noise): 16: 0.01/0.00  32: 0.01/0.01  64: 0.01/0.00  128: 0.01/0.00  256: 0.02/0.00
+
+E. The four registered predictors against the observed mean edges (n = 6 worlds; ranks only; the d0, d1, d2 edges are upper bounds in some seeds)
+   world         d0      d1      d2      d3      d4     inv   Spearman with the observed edges
+   observed    4.25    4.25    4.75    8.92    9.06   10.21
+   x_info      6.34    6.35    6.59    7.64    9.51    9.17   +0.89
+   x_need      3.58    3.58    3.58    3.58    7.00    7.00   +0.83
+   x_acc       3.00    3.01    3.25    4.31    6.17    3.00   +0.20
+   x_pres      1.00    2.00    2.00    2.00    2.00    1.00   -0.21
+   (x_info is log2 of the total cross-view information in bits: H7 literally says edge = x_info; the observed edge minus x_info is -2.09 -2.10 -1.84 +1.27 -0.44 +1.04 for the six worlds)
+   the ordering of the observed edges: d1 < d0 < d2 < d3 < d4 < inv; of x_info: d0 < d1 < d2 < d3 < inv < d4
+   ER4 and ER5 computed as if the flagged edges were not bounds (the registered rule is INCOMPLETE because of them; this is the registered calculation on the observed means: least squares edge = a + b x on d0, d3, d4, then the absolute errors on d1, d2, inv)
+     x_info  a = -3.70  b = +1.42   absolute errors on d1, d2, inv: 1.06 0.90 0.89   mean 0.95 bit   (the registered ER4 asks whether this is >= 1.5 for x_info)
+     x_need  a = +3.98  b = +0.73   absolute errors on d1, d2, inv: 2.33 1.83 1.14   mean 1.77 bit
+     x_acc   a = +1.04  b = +1.42   absolute errors on d1, d2, inv: 1.06 0.90 4.91   mean 2.29 bit
+     x_pres  a = -0.48  b = +4.74   absolute errors on d1, d2, inv: 4.74 4.24 5.95   mean 4.98 bit
+
+F. Does the order of the edges survive another level (the registered level is half of the maximum, 1.29 bit)?  Mean edge, log2 V
+   level       d0      d1      d2      d3      d4     inv   n censored seeds (d0 d1 d2 d3 d4 inv)
+   0.80      4.07    4.05    4.32    8.47    8.74    8.61   4 4 3 0 0 0     order: d1 < d0 < d2 < d3 < inv < d4
+   1.00      4.12    4.16    4.58    8.65    8.88    9.90   2 4 2 0 0 1     order: d0 < d1 < d2 < d3 < d4 < inv
+   1.29      4.25    4.25    4.75    8.92    9.06   10.21   2 4 1 0 0 1     order: d1 < d0 < d2 < d3 < d4 < inv
+   1.60      4.70    4.64    5.16    9.26    9.31   10.51   0 2 0 0 0 1     order: d1 < d0 < d2 < d3 < d4 < inv
+   2.00      5.45    5.75    5.54    9.76    9.80   11.21   0 0 0 0 0 3     order: d0 < d2 < d1 < d3 < d4 < inv
+
+What these tables do not show: a capacity law (six worlds, one small CNN), that the position's presence rather than its information sets the edge (d1 and d2 are censored), or anything about natural images.
